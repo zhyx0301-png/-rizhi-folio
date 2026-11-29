@@ -5,286 +5,218 @@
   "count": 3,
   "articles": [
     {
-      "title": "珍奇柜：现代博物馆的孕育之所",
+      "title": "珍奇柜：现代博物馆的前夜",
       "category": "历史",
       "source": "Aeon",
       "link": "https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums",
       "lang": "en",
       "read_time": "约 2 分钟",
-      "intro": "16世纪欧洲兴起的“珍奇柜”既是全球贸易与殖民扩张带来的异域奇观缩影，也是人类面对知识大爆炸时的秩序重构尝试。本文简述了这种兼具私人画廊、博物学家书房与奇观秀场属性的空间，如何作为枢纽节点连接了旧时代的猎奇收藏与现代制度化的博物馆体系。",
+      "intro": "16世纪兴起的“珍奇柜”（Wunderkammer）既是私人画廊与博物学者书房的结合体，亦带有奇观集锦的色彩。在全球贸易与殖民扩张重塑人类视野的历史枢纽期，这些汇聚异域标本与艺术珍品的空间，不仅折射出早期现代欧洲面对膨胀世界时的焦虑与好奇，更奠定了现代公共博物馆在分类、展陈与知识整合上的雏形。",
       "paragraphs": [
         {
-          "zh": "16世纪在欧洲兴起的“珍奇柜”（Wunderkammern，或称好奇心柜），兼具私人画廊、博物学家书房与马戏团奇观秀场的重重属性。在为华盛顿国家美术馆制作的这支视频中，美国视频论述家埃文·普查克（Evan Puschak，即 The Nerdwriter）梳理了这些折衷主义收藏的兴衰脉络，将其置于历史的转折关头——彼时，全球贸易与殖民主义正使世界显得前所未有地辽阔、令人应接不暇且难以揣度。在此过程中，他阐释了这些展示全球动植物标本、艺术品及科学仪器的奇观空间，是如何演变为现代博物馆之雏形的。",
+          "zh": "16世纪流行于欧洲的“珍奇柜”（Wunderkammer）兼具私人画廊、博物学者书房与马戏团奇观的多重色彩。在这段为华盛顿国家美术馆制作的视频随笔中，美国创作者埃文·普查克（Evan Puschak，网名 The Nerdwriter）梳理了这些兼收并揽的收藏体系之兴衰。他将珍奇柜置于历史的关键转折点——彼时全球贸易与殖民主义使世界显得空前辽阔、繁复且难以掌握。借此，普查克阐明了这些展示全球动植物标本、艺术品及科学器械的奇观空间，是如何一步步演化为现代博物馆之雏形的。",
           "en": "The ‘cabinets of curiosities’ (or Wunderkammern) that emerged in Europe in the 16th century were part private art gallery, part naturalist’s study, part circus sideshow. In this video created for the National Gallery of Art in Washington, DC, the US video essayist Evan Puschak (aka The Nerdwriter) contextualises the rise and fall of these eclectic collections, placing them at a hinge point in history, when global trade and colonialism made the world seem ever more expansive, overwhelming and difficult to understand. In doing so, he elucidates how these spaces of extraordinary spectacle – which featured plant and animal specimens, art and scientific objects from around the world – were precursors to the museums of today."
         }
       ],
       "clues": [
-        "历史背景：16-17世纪的欧洲珍奇柜不仅是个人财富与学识的炫耀，更是科学革命前夕人类尝试对全球未知物种进行分类与归纳的具象化努力。",
-        "延伸阅读：考托尔德艺术学院等机构关于“物质文化与帝国扩张”的论述——珍奇柜中陈列的异域藏品，印证了早期全球化进程中掠夺、贸易与博物学交织的复杂历史。"
+        "阿什莫林博物馆（Ashmolean Museum）：成立于1683年，被普遍视为世界上首个对公众开放的现代大学博物馆，其初始核心馆藏正源自17世纪特拉德斯坎特父子（Tradescants）著名的“珍奇柜”。",
+        "保罗·芬德伦《占有自然》（Possessing Nature）：艺术史与科学史名作，探讨了文艺复兴晚期意大利学者与贵族如何通过收集与展示奇珍异宝，重构对自然秩序的理解与掌控。"
       ],
       "orig_title": "Wunderkammer"
     },
     {
-      "title": "马造就了国家：重审国家的游牧起源",
-      "category": "历史",
+      "title": "马铸就了国家：重构国家起源的“超人体运输”视域",
+      "category": "全球史",
       "source": "Aeon",
       "link": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist",
       "lang": "en",
       "read_time": "约 12 分钟",
-      "intro": "长期以来，从詹姆斯·C·斯科特到尤瓦尔·赫拉利的主流史学均将国家的起源归因于谷物农业与定居社会的“生态笼屉”。本文提出了反直觉的颠覆性视角：真正催生国家与文明的并非谷物，而是以马匹和牲畜为代表的“超人类运输力”。文章指出，将定居农耕奉为文明唯一源头的“华夏中心/谷物范式”不仅抹杀了游牧文明对世界历史的塑造力，更在根本上扭曲了我们对政治秩序形成机制的认知。",
+      "intro": "主流文明史观往往将国家的起源归功于农耕与谷物，将人类置于定居农业形成的“生态牢笼”之中。本文深刻挑战了以詹姆斯·C·斯科特和欧文·拉铁摩尔为代表的农耕/中原中心论，指出决定国家建构与帝国拓展的关键并非粮食盈余，而是由马匹与游牧业带来的“超人体运输”能力。通过将游牧文明与空间流动性置回历史舞台中心，文章为解构现代国家起源学说提供了全新的批判性视角。",
       "paragraphs": [
         {
-          "zh": "运输是文明的脊梁，这正是控制霍尔木兹海峡能赋予全球杠杆力的原因所在。鉴于石油提供了全球 90% 以上运输的动力，这种权力的根源不在于水道本身，而在于对全球流动性的掌控。切断所有石油供应将几乎瘫痪一切运输、通讯和供应链：城市瓦解，国家崩解，社会解体，人口灭绝，使人类重回工业化之前的时代。而若没有运输型动物，人类至今仍将滞留于石器时代。",
+          "zh": "运输是文明的脊梁，正因如此，掌控霍尔木兹海峡才拥有影响全球的筹码。由于石油驱动着全球九成以上的运输，这种权力的根源并不在于水道本身，而在于对全球流动性的控制。一旦切断所有石油供应，几乎所有的交通、通讯和供应链都将瘫痪：城市崩溃，国家解体，社会瓦解，人口锐减，人类将倒退回前工业时代。而倘若没有驮运动物，人类至今仍会滞留在石器时代。",
           "en": "Transportation is the backbone of civilisation, which is why controlling the Strait of Hormuz grants global leverage. Because oil fuels more than 90 per cent of global transit, the source of this power lies not in the waterway, but in the control of global mobility. Halting all oil supplies paralyses virtually all transport, communication and supply lines: cities collapse, states disintegrate, societies break down and populations die off, throwing humanity back to the pre-industrial age. Without transport animals, humanity would still be back in the Stone Age."
         },
         {
-          "zh": "没有任何城市或国家能够脱离运输而存在，因为没有运输就无法实现人口与资源的聚集。没有现代与牲畜运输，意味着不存在任何“超人类运输力”，徒步与背负便成为唯二的出行方式。这一底线决定了人类共同体的规模与结构。生产被限制在能背负回家者的范围内，从而界定了人类得以安居与殖民的区域。生产能力与资源可得性迫使群体保持微小，不得不走向分裂与分散。由于规模决定结构，微小意味着无分化与平等主义。归根结底，出行与负重物理能力的内在局限，构成了对不平等现象的天然免疫：它保持了共同体的微小、平等与自主，使其土地免遭征服。",
+          "zh": "没有运输，就不可能形成人口与资源的集聚，因而也不会有城市或国家存在。缺少运输，意味着不存在人体之外的运输手段，行走和徒手搬运便成了唯一的通行方式。这一基准决定了早期人类共同体的规模与结构。生产仅限于能搬回家的物资数量，从而限制了人类定居与开拓的区域。生产能力与资源获取强制共同体维持微小规模，不得不走向分裂与分散。由于规模决定结构，微小意味着无分化与平等主义。归根结底，行进与负重生理极限带来的固有约束，构成了抵抗不平等的天然免疫屏障：它使共同体保持微小、平等和自治，使其领土免遭征服。",
           "en": "No city or state can exist without transportation, for there can be no concentration of population and resources. No transportation means no extrahuman transportation, leaving walking and carrying as the only means of transit. This baseline determined the size and structure of human communities. Production was limited to what could be carried home, circumscribing the areas where humans could settle and colonise. Production capacity and resource availability kept communities small, forcing them to split and disperse. Because size dictates structure, small meant undifferentiated and egalitarian. Ultimately, the inherent limit of the physical capability of travel and portage formed a natural immunity to inequality: it kept communities small, egalitarian and autonomous, leaving their lands beyond conquest."
         },
         {
-          "zh": "只要这种约束依然存在，人类共同体就类似于亚马逊盆地或新几内亚高地的部落。动物的驯化与船只的发明解放了人类，使远距离动员成为可能。凭借这种新获得的能力，共同体不再需要强行适应其即时环境；相反，它们能够建立城市并整合辽阔的区域——条条大路通罗马。是运输——而非谷物——催生了国家与文明，并持续维持着它们的运转。让我们从当下回溯至国家的源头，来审视这种力量。",
+          "zh": "只要这种约束依然存在，人类共同体就类似于亚马逊盆地或新几内亚高地的土著部落。动物的驯化与船只的发明解放了人类，使远距离动员成为可能。凭借这种新获得的能力，共同体不再需要委曲求全于眼前受限的自然环境；相反，它们能够建立城市并整合广袤的地域——正如“条条大路通罗马”。恰恰是运输——而非粮食——孕育了国家与文明，并持续维持着它们的运转。让我们从当下回溯至国家的源起，以此审视这种权力的本质。",
           "en": "As long as this constraint existed, communities resembled those of the Amazon Basin or the New Guinea Highlands. The domestication of animals and the invention of boats liberated humanity, making long-distance mobilisation possible. With this newfound capacity, communities no longer needed to fit their immediate environments; instead, they could build cities and integrate expansive areas – all roads lead to Rome. Transportation – not grain – is what brought the state and civilisation into existence, and what continues to maintain them. Let’s examine this power by looking from the present back to the origin of the state."
         },
         {
-          "zh": "谁控制了海洋，谁就控制了世界！没有海军和空军，美国就无法拥有全球触达能力或在世界范围内投射力量。欧洲殖民帝国亦复如是；归根结底，是战舰与炮艇铸就了它们。在更早的时期，维京人依靠长船建立帝国，阿兹特克人依靠独木舟，埃及人依靠河船，而罗马人、希腊人和腓尼基人则依靠划桨战船。",
+          "zh": "“谁控制了海洋，谁就控制了世界！”倘若没有海军与空军，美国便无法拥有全球投射能力或在世界范围内施加影响。欧洲殖民帝国亦复如是；归根结底，是战舰与炮舰塑造了它们。在更早的时期，维京人凭借长船建构帝国，阿兹特克人倚仗独木舟，埃及人依托河船，而罗马人、希腊人和腓尼基人则仰赖桨帆战船。",
           "en": "Whoever rules the waves rules the world! Without its navy and air force, the United States cannot command global reach or project power worldwide. The same was true of European colonial empires; ultimately, warships and gunboats forged them. In earlier periods, Vikings built their empire on longships, Aztecs on canoes, Egyptians on riverboats, and Romans, Greeks and Phoenicians on galleys."
         },
         {
-          "zh": "俗语有云：马上得天下易。在陆地上，马科动物（驴与马）铸就了国家与文明，美洲羊驼则为印加帝国扮演了相同的角色。乌尔城的库恩加（kunga）战车投射出美索不达米亚城邦的军事威能，而阿拜多斯的驴骨遗存则证明了它们在早期埃及王权中的关键作用。到了公元前第 3 千纪末，中亚草原的游牧民族已开始将整辆马战车——当时的高科技、高价值战争机器——随葬，以在辛塔什塔殉葬仪式中尊崇其王者。马战车随后象征着商周两朝的权势；公元前 1046 年，周人部署了 4000 辆战车一举击溃了商人。",
+          "zh": "俗话说，马背上打天下易。在陆地上，马科动物（驴与马）铸就了国家与文明，美洲驼则为印加帝国做出了同样的贡献。乌尔城址出土的“昆加”战车折射出美索不达米亚城邦的军事威权，而阿拜多斯的驴骨遗存则证明了它们在早期埃及王权中的关键作用。到公元前第三千纪末，中欧亚草原的游牧民在辛塔什塔将整辆马拉战车——那个时代的高科技、高价值战争机器——随葬于陵墓中以尊崇其君王。马战车随后成为商周权力的象征；公元前1046年，周正是部署了四千乘战车方才击溃商朝。",
           "en": "Conquering the world on horseback is easy, as the saying goes. On land, equids – donkeys and horses – forged states and civilisations, while the llama did the same for the Inkas. Ur’s kunga chariots project the military might of Mesopotamian cities, and the Abydos donkeys demonstrate their vital role in early Egyptian kingship. By the end of the 3rd millennium BCE, Central Eurasian nomads were entombing entire horse chariots – the high-tech, high-value war machines of their time – to honour their kings in Sintashta. Horse chariots later symbolised the power of the Shang and the Zhou; the latter deployed 4,000 chariots to overwhelm the former in 1046 BCE."
         },
         {
-          "zh": "建国未必需要谷物，却必然依赖超人类运输力。\n正如德国社会学家亚历山大·吕斯托夫（Alexander Rüstow）在 20 世纪 50 年代所言：“骑手如同一类全新的人种登上历史舞台”——那是一个半人马般的结合体。欧亚大陆的游牧民早已将野马驯化培育为现代家马，为彻底重塑世界的帝国时代铺平了道路。马匹主宰人类历史长达近四千年。即便对海洋强权而言，马匹依然是陆路征服的关键；从迦太基到大英帝国，无一不依赖马匹进行内陆扩张。法兰西斯克·皮萨罗对印加帝国的征服，生动地例证了马匹对抗一个本质上建立在羊驼运输基础上的步行帝国时所展现的绝对优势。马匹同样使北美洲的科曼奇人得以建立帝国，并与欧洲列强抗衡了近一个世纪。",
-          "en": "Building a state does not require grain, but does demand extrahuman transportation\n‘The rider appears on the stage of history like a new breed of man’ – a centaur, as the German sociologist Alexander Rüstow put it in the 1950s. Eurasian nomads had long bred their mounts into the modern domestic horse, paving the way for an age of empires that would fundamentally reshape the world. Horses dominated human history for nearly four millennia. Even for maritime powers, horses remained key to conquest; from Carthage to the British, all relied on horses for inland expansion. Francisco Pizarro’s conquest of the Inkas is a prime illustration of the power of horses against an essentially pedestrian empire built on llama transportation. Horses also enabled the Comanche in North America to forge their empire and compete with European powers for nearly a century."
+          "zh": "建立国家无需粮食，却必须依赖超人体运输",
+          "en": "Building a state does not require grain, but does demand extrahuman transportation"
         },
         {
-          "zh": "科曼奇帝国？他们真的靠谷物建立国家吗？不，他们根本没有谷物，甚至没有任何农业。马匹养殖与水牛猎杀维持了他们的生计。事实上，包括蒙古人在内的所有欧亚草原强权都依赖游牧业。他们最不缺的是丰富的超人类运输力，而最匮乏的是农产品。归根结底，建立国家不需要谷物，但确实需要超人类运输力。",
+          "zh": "正如德国社会学家亚历山大·吕斯托夫（Alexander Rüstow）在1950年代所言：“骑者如同一类新型人类——半人马——登上历史舞台。”欧亚草原的游牧民历经漫长岁月，将其坐骑育种为现代驯化马，为根本性重塑世界的帝国时代铺平了道路。在近四千年的岁月里，马匹主宰着人类历史。即使对于海洋强国而言，马匹依然是陆路征服的关键；从迦太基到大英帝国，无一例外依赖马匹进行深入内陆的扩张。弗朗西斯科·皮萨罗对印加帝国的征服，正是马匹的力量碾压一个本质上建立在步兵与美洲驼运输之上的帝国的绝佳例证。马匹同样让北美洲的科曼奇人建立了帝国，并与欧洲列强抗衡了近一个世纪。",
+          "en": "‘The rider appears on the stage of history like a new breed of man’ – a centaur, as the German sociologist Alexander Rüstow put it in the 1950s. Eurasian nomads had long bred their mounts into the modern domestic horse, paving the way for an age of empires that would fundamentally reshape the world. Horses dominated human history for nearly four millennia. Even for maritime powers, horses remained key to conquest; from Carthage to the British, all relied on horses for inland expansion. Francisco Pizarro’s conquest of the Inkas is a prime illustration of the power of horses against an essentially pedestrian empire built on llama transportation. Horses also enabled the Comanche in North America to forge their empire and compete with European powers for nearly a century."
+        },
+        {
+          "zh": "科曼奇帝国？他们难道真有粮食来建立国家？不，他们没有粮食，甚至压根没有农业。养马与猎捕美洲野牛维持了他们的生计。事实上，包括蒙古人在内的所有欧亚草原强权都仰赖游牧业。他们最富足的是充沛的超人体运输能力；最匮乏的则是农产品。归根结底，建立国家并不必然需要粮食，但势必要求超人体运输能力。",
           "en": "The Comanche Empire? Did they actually have grain to build a state? No, they had no grain – nor any agriculture, for that matter. Horse husbandry and bison hunting sustained their livelihood. In fact, all the Eurasian steppe powers – including the Mongols – relied on pastoralism. What they enjoyed most was an abundance of extrahuman transportation; what they lacked most was agricultural produce. Ultimately, building a state does not require grain, but it does demand extrahuman transportation."
         },
         {
-          "zh": "审视罗马帝国与蒙古帝国的政治地理：罗马人的足迹能延伸至船只所及之处，而蒙古人的足迹能延伸至马匹所及之处。欧洲殖民帝国亦然；一切归结为超人类运输力的力量。驴、马以及所有其他群居动物都是游牧者的创造。超人类运输力使国家与文明成为可能；这使得游牧业处于国家与文明起源的核心，并将欧亚草原置于人类历史的中心。",
+          "zh": "审视罗马帝国与蒙古帝国的政治地理：船只所及之处即为罗马之疆界，马匹所至之地即为蒙古之版图。欧洲殖民帝国亦然；一切本质上都归结为超人体运输的力量。驴、马以及所有其他群居牲畜，皆是游牧者的创造。正是超人体运输使国家与文明成为可能；这便将游牧业置于国家与文明起源的核心位置，也将欧亚草原置于人类历史的中心。",
           "en": "Look at the political geography of the Roman and Mongol empires: the Romans could reach where ships could reach, and the Mongols could reach where horses could reach. The same is true of European colonial empires; it all comes down to the power of extrahuman transportation. Donkeys, horses and all other herd animals are the creations of pastoralists. Extrahuman transportation made the state and civilisation possible; this places pastoralism at the origin of the state and civilisation, and the Eurasian steppe at the centre of human history."
         },
         {
-          "zh": "然而，“中华中心范式”（Sinocentric paradigm）——这种以中国为中心、占据主导地位的人类历史与文明视角——在结构上抹去了超人类运输力，并随之抹去了游牧业、草原帝国以及国家形成过程中的领袖魅力，从而否定了欧亚草原作为人类历史核心源头的地位。这一理论框架塑造了我们目前对世界历史的认知，留给我们一种被困窘、厄运与绝望所定义的史观。如果我们想要摆脱这种暗淡的前景，更好地理解我们所生活的世界并勾勒更明亮的未来，意识到这一范式的存在至关重要。",
+          "zh": "然而，“中华中心主义范式”——即以中国为中心构想人类历史与文明的主流视域——在结构上抹煞了超人体运输，随之也抹去了游牧业、草原帝国以及领袖魅惑力在国家形成中的作用，从而否定了欧亚草原作为人类历史首要中心的地位。这一框架塑造了我们当下对全球史的理解，给人们留下了由困顿、灭顶与绝望所定义的历史观。唯有觉察到这一范式，我们才能摆脱这种暗淡的视域，更好地理解我们所生活的世界，并擘画更加明朗的未来。",
           "en": "Yet the Sinocentric paradigm – the predominant vision of human history and civilisation with China at its centre – structurally erases extrahuman transportation and, with it, pastoralism, steppe empires and charisma from state formation, thereby negating the Eurasian steppe as the prime centre of human history. This framework shapes our current understanding of world history, leaving us with a view defined by entrapment, doom and despair. Becoming aware of this paradigm is essential if we are to break free from this bleak outlook, better comprehend the world we live in, and chart a brighter future."
         },
         {
-          "zh": "尽管学者们批评世界史带有欧洲中心主义偏见，但其概念框架与叙事本质上却是深刻的“中华中心主义”。因为国家的起源——以及随之而来的文明诞生——正是塑造我们世界历史视角的根本问题。该观点最新且最具权威性的阐述，是詹姆斯·C·斯科特（James C. Scott）的《反对谷物：早期国家的深度历史》（2017）及其《不被统治的艺术》（2009）。约拉姆·麦沙尔（Joram Mayshar）及其同事发表的《国家的起源：土地生产力还是可扣押性》则是其经济学重申。读者或许会反驳称斯科特几乎专门关注美索不达米亚，极少提及中国。然而，其底层框架实际上重新阐释了美国东方学家欧文·拉蒂摩尔（Owen Lattimore）在影响深远的影响力著作《中国的内亚边疆》（1940）中确立的范式。正因如此，斯科特不仅频繁提及“黄河沿岸黄土高原的土壤”，而且直接引用拉蒂摩尔的话宣称，“在古代中国的黄土核心区，灌溉带来了惊人的回报”。",
-          "en": "While scholars critique world history for its Eurocentric bias, its conceptual framework and narrative are profoundly Sinocentric. This is me cause the origin of the state – and consequently the birth of civilisation – is the question that shapes our vision of world history. The latest authoritative iteration of this view is James C Scott’s Against the Grain: A Deep History of the Earliest States (2017), along with his The Art of Not Being Governed (2009). ‘The Origin of the State: Land Productivity or Appropriability’ by Joram Mayshar and colleagues is its economic restatement. Scott, readers might counter, focuses almost exclusively on Mesopotamia and rarely mentions China. Yet his underlying framework actually rearticulates the paradigm established by the American Orientalist Owen Lattimore’s influential work, Inner Asian Frontiers of China (1940). Precisely for this reason, Scott not only frequently mentions ‘the loess soils along the Yellow River’, but also, directly quoting Lattimore, claims that ‘irrigation was spectacularly rewarding in the loess core of ancient China’."
+          "zh": "尽管学者们常批评全球史存在欧洲中心主义偏见，但其底层概念框架与叙事结构却带有深刻的“中华中心主义”色彩。因为国家的起源——以及随之而来的文明诞生——正是塑造我们全球史视域的核心问题。这一观点的最新权威阐释当属詹姆斯·C·斯科特（James C Scott）的《反对谷物：最早国家的深历史》（2017）及其《不被统治的艺术》（2009）。约拉姆·迈沙尔（Joram Mayshar）及其同事发表的论文《国家的起源：土地生产力抑或可征扣性》则是该观点的经济学再表述。读者或许会反驳称，斯科特几乎完全聚焦于美索不达米亚，极少提及中国。然而，其底层框架实际上重述了美国东方学家拉铁摩尔（Owen Lattimore）在影响深远的著作《中国的内亚边疆》（1940）中所确立的范式。正因如此，斯科特不仅频繁提及“黄河沿岸的黄土地”，更直接引用拉铁摩尔的话，断言“在古代中国的黄土核心区，灌溉农业带来了惊人的回报”。",
+          "en": "While scholars critique world history for its Eurocentric bias, its conceptual framework and narrative are profoundly Sinocentric. This is because the origin of the state – and consequently the birth of civilisation – is the question that shapes our vision of world history. The latest authoritative iteration of this view is James C Scott’s Against the Grain: A Deep History of the Earliest States (2017), along with his The Art of Not Being Governed (2009). ‘The Origin of the State: Land Productivity or Appropriability’ by Joram Mayshar and colleagues is its economic restatement. Scott, readers might counter, focuses almost exclusively on Mesopotamia and rarely mentions China. Yet his underlying framework actually rearticulates the paradigm established by the American Orientalist Owen Lattimore’s influential work, Inner Asian Frontiers of China (1940). Precisely for this reason, Scott not only frequently mentions ‘the loess soils along the Yellow River’, but also, directly quoting Lattimore, claims that ‘irrigation was spectacularly rewarding in the loess core of ancient China’."
         },
         {
-          "zh": "拉蒂摩尔试图为中华民国对蒙古、满洲国、西藏和东突厥斯坦的领土主张赋予合法性。为此，他提出了谷物假说，将国家建构与文明起源定位在黄河流域，将中国塑造成“东方文明的摇篮”。通过将弗雷德里克·杰克逊·特纳（Frederick Jackson Turner）的美国边疆假说映射到该地区，拉蒂摩尔将中国构想为文明中心，并将上述领土贬低为“内亚”——一个类似于美国西部的地缘历史边疆。在此过程中，拉蒂摩尔抛弃了自己此前曾拥护的传统征服理论，该理论认为中国早期国家及其后来的大多数帝国，都是由欧亚游牧征服者而非本土内部演化所铸就的。对征服理论的摒弃，是对超人类运输力和游牧业作为推导国家建构力量的否定，转而极度推崇定居主义与谷物农业。",
+          "zh": "拉铁摩尔试图为中华民国对蒙古、满洲国、西藏与东突厥斯坦的主权诉求提供合法性。为此，他提出了“谷物决定论”，将国家建构与文明起源置于黄河流域，把中国定位为“东方文明的摇篮”。通过将弗雷德里克·杰克逊·特纳的“美国边疆假说”套用至该区域，拉铁摩尔将中国塑造为文明中心，而将上述区域贬低为“内亚”——一个类似于美国西部的地理历史边疆。在此过程中，拉铁摩尔放弃了他先前拥护的传统“征服理论”；该理论认为，中国早期国家及其后的大多数帝国，皆是由欧亚游牧征服者而非本土内生动力所塑造。对征服理论的摒弃，是对超人体运输与游牧业作为立国力量的否定，转而对定居主义与谷物农业进行了无以复加的尊崇。",
           "en": "Lattimore sought to legitimise the Republic of China’s claims over Mongolia, Manchukuo, Tibet and Eastern Turkestan. To this end, he advanced the grain thesis to locate the origins of statehood and civilisation in the Yellow River Valley, positioning China as the Cradle of the East. By mapping Frederick Jackson Turner’s American frontier thesis onto the region, Lattimore framed China as the civilised centre and reduced the aforementioned territories to ‘Inner Asia’ – a mere geohistorical frontier akin to the American West. In doing so, Lattimore abandoned the traditional conquest theory – a framework he had previously espoused – which held that both China’s early states and most of its subsequent empires were forged by Eurasian nomadic conquerors rather than indigenous dynamics. The rejection of the conquest theory was a repudiation of extrahuman transportation and pastoralism as forces that led to statehood, and an exaltation of sedentism and grain agriculture instead."
         },
         {
-          "zh": "该范式的形成源于冷战政治，且与考古学证据相左。\n在学术界巩固拉蒂摩尔论点的理论，是罗伯特·卡内罗（Robert Carneiro）发表在《科学》杂志上的“环境限制假说”（《国家起源的理论》，1970）。不仅是传统叙事，包括迈克尔·曼（Michael Mann）、贾雷德·戴蒙德（Jared Diamond）、弗朗西斯·福山（Francis Fukuyama）和尤瓦尔·诺亚·赫拉利（Yuval Noah Harari）在内的大批杰出思想家，都以不同的形式普及了卡内罗的理论。即便是大卫·格雷伯（David Graeber）和大卫·温格罗（David Wengrow），最终也未能跳出这一框架。",
-          "en": "The paradigm owes its formation to Cold War politics and is at odds with archaeological evidence\nThe theory that entrenched Lattimore’s thesis in academia is Robert Carneiro’s circumscription hypothesis, published in the journal Science as ‘A Theory of the Origin of the State’ (1970). Not just conventional narratives, but a wide array of prominent thinkers – including Michael Mann, Jared Diamond, Francis Fukuyama and Yuval Noah Harari – popularised Carneiro’s theory in different guises. Even David Graeber and David Wengrow ultimately remain within this framework."
+          "zh": "该范式成型于冷战政治，且与考古学证据背道而驰",
+          "en": "The paradigm owes its formation to Cold War politics and is at odds with archaeological evidence"
         },
         {
-          "zh": "基于卡内罗的“受限农业用地”概念，曼的《社会权力的来源》（1986）提出了没有“逃逸路线”的生态与社会笼屉；戴蒙德的《枪炮、病菌与钢铁》（1997）同样关注“无处可逃”的区域，以剥离出产生国家兴起所需人口压力所需的环境条件。然而，福山的《政治秩序的起源》（2011）在描绘原始国家形成的首要条件时则更加直接：“人口需要在物理上受到限制，以便密度增加”以及“臣民在受到胁迫时无法逃跑”。当戴蒙德 2002 年在《自然》杂志撰文称农业可贮藏的食物剩余“导致了社会分层、政治集权和常备军”时，他不过是将拉蒂摩尔-卡内罗的人口压力教条理性化为一种“自催化”过程。赫拉利在《人类简史》（2011）中提到的充满疾病的“奢侈陷阱”，斯科特的《不被统治的艺术》与其《反对谷物》，以及格雷伯与温格罗关于人类沦为“作物的奴隶”的叹息，归根结底都源于同一个谷物假说。",
+          "zh": "使得拉铁摩尔的假说在学术界固若金汤的理论，是罗伯特·卡内罗（Robert Carneiro）发表于《科学》杂志的“环境限制假说”（《国家起源理论》，1970）。不仅是传统叙事，众多的显赫思想家——包括迈克尔·曼（Michael Mann）、贾雷德·戴蒙德（Jared Diamond）、弗朗西斯·福山（Francis Fukuyama）与尤瓦尔·赫拉利（Yuval Noah Harari）——都以不同形式普及了卡内罗的理论。即便是大卫·格雷伯（David Graeber）与大卫·温格罗（David Wengrow），最终亦未能走出这一框架。",
+          "en": "The theory that entrenched Lattimore’s thesis in academia is Robert Carneiro’s circumscription hypothesis, published in the journal Science as ‘A Theory of the Origin of the State’ (1970). Not just conventional narratives, but a wide array of prominent thinkers – including Michael Mann, Jared Diamond, Francis Fukuyama and Yuval Noah Harari – popularised Carneiro’s theory in different guises. Even David Graeber and David Wengrow ultimately remain within this framework."
+        },
+        {
+          "zh": "借用卡内罗“受限农田”的概念，曼在《社会权力的来源》（1986）中假定了不存在“逃逸路线”的生态与社会牢笼；戴蒙德在《枪炮、病菌与钢铁》（1997）中同样关注“无处可逃”的区域，用以孤立出产生国家崛起所需人口压力环境条件。然而，福山在《政治秩序的起源》（2011）中则更为直接地划定了原生国家形成的首要条件：“人口需要在物理层面受到约束，从而使其密度增加”，以及“臣民在遭受胁迫时无法逃跑”。当戴蒙德在2002年的《自然》杂志上撰文指出，农业可储存的剩余粮食“导致了社会分层、政治集权与常备军”时，他不过是将“拉铁摩尔-卡内罗人口压力教条”合理化为一种“自催化”过程。赫拉利《人类简史》（2011）中充斥着疾病的“奢侈陷阱”，斯科特的《不被统治的艺术》与《反对谷物》，以及格雷伯与温格罗对人类成为“被作物奴役的物种”的叹息，归根结底都源自这一相同的谷物假说。",
           "en": "Drawing on Carneiro’s concept of circumscribed agricultural land, Mann’s The Sources of Social Power (1986) posits ecological and social cages with no ‘escape route’, while Diamond’s Guns, Germs, and Steel (1997) similarly focuses on regions with ‘nowhere to flee’ to isolate the environmental conditions that generate the population pressure needed for the rise of the state. Fukuyama’s The Origins of Political Order (2011), however, is far more direct in delineating the primary conditions for pristine state formation: ‘that population needs to be physically constrained so that it increases in density’ and ‘that subjects cannot run away when coerced’. When Diamond wrote in Nature in 2002 that agricultural storable food surpluses ‘led to social stratification, political centralisation and standing armies’, he was merely rationalising the Lattimore-Carneiro population-pressure dogma as an ‘autocatalytic’ process. Harari’s Sapiens (2011), with its disease-ridden ‘luxury trap’, Scott’s The Art of Not Being Governed, along with his Against the Grain, and Graeber and Wengrow’s lamentation that ours is a species ‘enslaved to its crops’ all ultimately stem from the same grain thesis."
         },
         {
-          "zh": "诚然，拉蒂摩尔-卡内罗框架依赖于人口压力模型，主张农业和定居引发了人口过剩，从而迫使阶层与国家的产生。然而，卡内罗的环境限制假说要求美索不达米亚、尼罗河流域和秘鲁海岸等地区完全过度拥挤。相反，实证聚落调查表明，这些地区缺乏耗尽可耕地的人口密度，有些地区在早期国家形成期间甚至经历了人口减少。由于不存在催化国家形成的人口压力，考古发现使卡内罗的理论归于无效。",
+          "zh": "诚然，“拉铁摩尔-卡内罗框架”依赖于人口压力模型，主张农业与定居引发了人口过剩，进而迫使阶级与国家的产生。然而，卡内罗的环境限制假说要求美索不达米亚、尼罗河流域与秘鲁海岸等地区达到极度的拥挤程度。相反，实证聚落调查表明，这些地区根本缺乏耗尽可耕地的人口密度，有些地区甚至在早期国家形成时期出现了人口减少。由于不存在催化国家形成的人口压力，考古学发现彻底否定了卡内罗的理论。",
           "en": "Indeed, the Lattimore-Carneiro framework relied on a population-pressure model, arguing that agriculture and sedentism triggered overpopulation, forcing the creation of hierarchies and states. However, Carneiro’s circumscription thesis required areas such as Mesopotamia, the Nile Valley and the Peruvian coast to be entirely overcrowded. Instead, empirical settlement surveys revealed that these areas lacked the demographic density to exhaust arable land, with some even experiencing depopulation during early state-formation. Because no population pressure existed to catalyse state formation, archaeological findings invalidated Carneiro’s theory."
         },
         {
-          "zh": "斯科特的新意既不在于其“政治作物”的修辞，也不在于其对“冲积平原或黄土土壤”这些“受限生态龛位”的专注，而在于其理论上的隐蔽手法：动态气候限制。他肥沃的冲积土或黄土土壤 mirror（镜像反映了）卡内罗的受限农业用地，尽管规模微乎其微，且是由长达千年的干旱而非地理屏障所塑造的。归根结底，斯科特重新利用了卡内罗的资源集中模型——一种将人群从周边地区吸引而来的富饶栖息地——但他用干旱的推动力强化了这一模型。总之，干旱在将物理地形重新重塑为局域化笼屉的同时，将人口向内挤压，使斯科特得以将乌鲁克城仅 250 公顷的微小足迹孤立为受限农业用地。斯科特的模型在这里是一种挽救中华中心范式的巧营妙计。我们将看到，该范式的形成源于冷战政治，且与考古学证据相左。",
+          "zh": "斯科特的新意既不在于其“政治作物”的修辞，也不在于其对“冲积土或黄土”这一“受限生态位”的聚焦，而在于其理论上的魔术把戏：动态气候限制。他笔下肥沃的冲积土或黄土镜像了卡内罗的受限农田，只不过规模极小，且是由长达千年的干旱而非地理屏障所重塑的。归根结底，斯科特重新利用了卡内罗的资源集聚模型（即富饶栖息地吸引周边人口），但借由干旱的推力赋予其强劲动能。概言之，干旱一方面将物理地形重构为局部牢笼，另一方面将人口向内收拢，使得斯科特得以将乌鲁克那块微乎其微的250公顷遗址分离出来，视作受限农田。斯科特在此的模型不过是拯救中华中心主义范式的巧妙权宜之计。正如我们将要看到的，该范式的形成归因于冷战政治，且与考古学证据背道而驰。",
           "en": "Scott’s novelty lies neither in his rhetoric of ‘political crops’, nor in his laser-focused ‘circumscribed ecological niches’ of ‘alluvial or loess soils’, but rather in his theoretical sleight of hand: dynamic climatic circumscription. His fertile alluvial or loess soils mirror Carneiro’s circumscribed agricultural land, though on a minuscule scale, engineered by a millennium-long drought rather than geographic barriers. Ultimately, Scott repurposes Carneiro’s model of resource concentration – a resource-rich habitat that draws people from surrounding regions – yet he supercharges it with the driving force of drought. In sum, drought – simultaneously reconfiguring the physical terrain into a localised cage and driving populations inward – enables Scott to isolate the minuscule, 250-hectare footprint of Uruk as the circumscribed agricultural land. Scott’s model here is a clever manoeuvre to salvage the Sinocentric paradigm. That paradigm, as we shall see, owes its formation to Cold War politics and is at odds with archaeological evidence."
         },
         {
-          "zh": "无论是气候性的还是地理性的，农业笼屉本质上都是一种反流动性的构架，在结构上抹去了游牧业在国家形成中的作用。然而，这种抹杀不仅是一个概念上的缺陷；它已被写进该范式的基因之中，因为该框架本质上就是为了反对流动性而构建的，并积极为其排除进行辩护。这种抹杀采取了知识盗用的形式：将牲畜驯化和游牧业的开创权归功于农民，通过高度严格的定义推迟游牧业出现的日期，并依赖排他性的构架。虽然最初的框架是一个出于政治动机的实用主义方案，但后续的模型则是范式偏见的结果。",
+          "zh": "无论是气候上的还是地理上的，农业牢笼本质上都是一种反流动性的构架，在结构上抹煞了游牧业在国家形成中的作用。然而，这种抹杀不仅仅是一个概念上的缺陷；它被写进了该范式的基因之中，因为该框架从根本上就是针对流动性建立起来的，并主动主张将其排除在外。这种抹杀表现为一种认识论盗窃：将牲畜驯化与游牧业的创制归功于农民，通过极具排他性的定义推迟游牧业兴起的时间，并依赖排他性的叙事构架。尽管最初的框架是一个出于政治动机的功利方案，但随后的模型则是范式偏见演化的产物。",
           "en": "Whether climatic or geographical, the agricultural cage is inherently an anti-mobility framing that structurally erases pastoralism from the formation of the state. This erasure is, however, not just a conceptual flaw; it is written into the paradigm’s DNA, as the framework is fundamentally built against mobility, and actively argues for its exclusion. The erasure takes the form of epistemic theft by way of attributing the authorship of domestication of livestock and pastoralism to farmers, delaying the date of the advent of pastoralism through hyper-restrictive definitions, and relying on exclusionary framing. While the initial framework was a politically motivated, instrumental scheme, subsequent models have resulted from paradigmatic biases."
         },
         {
-          "zh": "导致这种抹杀性构架的问题，并非国家的起源于……",
+          "zh": "导致这一抹杀性框架的核心问题，最初并非国家的起源……",
           "en": "The question that led to this erasive framing was not the origin of the state in"
         }
       ],
       "clues": [
-        "欧文·拉蒂摩尔（Owen Lattimore）《中国的内亚边疆》（Inner Asian Frontiers of China, 1940）：探讨农耕与游牧边疆互动机制的经典著作，奠定了后续内亚研究与边疆史观的重要基调。",
-        "詹姆斯·C·斯科特（James C. Scott）《反对谷物》（Against the Grain, 2017）：代表了当下将早期国家视为“农业/人口笼屉”的流行史观，可与本文提出的游牧/超人类运输力视角形成强烈的对话与对照。"
+        "James C. Scott, 《Against the Grain: A Deep History of the Earliest States》(2017) —— 斯科特在此书中将国家起源归结为谷物种植与定居生态牢笼，本文对其核心前提进行了颠覆性批判。",
+        "Owen Lattimore, 《Inner Asian Frontiers of China》(1940) —— 拉铁摩尔确立的内亚边疆假说被作者视为“农耕/中华中心主义范式”的源头，这一框架深刻影响了后世关于国家起源的叙事。"
       ],
       "orig_title": "The horse made the state"
     },
     {
-      "title": "关于简中版《献给虚无的供物》的问题——文本雷同，错字，病句与错译",
-      "category": "文学",
-      "source": "豆瓣书评",
-      "link": "https://book.douban.com/review/17909014/",
-      "lang": "zh",
-      "read_time": "约 8 分钟",
-      "intro": "本文针对中井英夫推理名作《献给虚无的供物》简体中文译本进行了极其细致的校勘批评。作者通过对比繁体版、网络电子版及日文原本，揭示了该译本在出版过程中存在的盗用网络文本、保留 OCR 扫描错字以及大量误译、漏译与逻辑病句等严重质量问题，是考察当代引进文学翻译校对现状的代表性案例。",
+      "title": "如何体面地批评：哲学家丹尼尔·丹尼特论理性争论的四个步骤",
+      "category": "哲学 / 心理学",
+      "source": "The Marginalian",
+      "link": "https://www.themarginalian.org/2026/11/20/daniel-dennett-rapoport-rules-criticism/",
+      "lang": "en",
+      "read_time": "约 5 分钟",
+      "intro": "在公共讨论日益极化的当下，批评往往沦为一种应激式的攻击而非智性的交流。本文通过哲学家丹尼尔·丹尼特引介的“拉波波特法则”，探讨了如何通过善意的重构与共识的建立，将争论转化为通往真理的协作过程。",
       "paragraphs": [
         {
-          "zh": "《献给虚无的供物》是我最喜欢的推理小说之一。我个人大约是在十年前读完了本作的简中版本，当时还在上高中的我反复阅读本作多次，其中有本作文体和观念确实出色的原因，而另外一大原因就是经常能从书中找到若干错字和病句，有些藏得还相当隐蔽。",
-          "en": ""
+          "zh": "“在道德或科学观点的争论中，”亚瑟·马丁在他 1866 年那部卓越的谈话艺术指南中建议道，“你的目标应当是抵达真理，而非征服对手。如此一来，即便输掉辩论，你也不会有所损失，反而能获得新的发现。”然而，在现实的争论中——无论线上线下，尤其是当我们躲在键盘的舒适护盾后，架起自以为是的正义火炮时——情况往往并非如此。那种“批评”本质上是一种应激式的威胁，而非理性的回应，正契合马克·吐温那句令人难忘的评价：“批评者的象征应当是蜣螂：他把卵产在别人的粪便里，否则就无法孵化。”但情况并非必须如此——我们完全可以在保持批判性的同时兼顾宽容，旨在“抵达真理”而非“征服对手”，不求不惜代价地胜出，而求理解并推动集体认知的进步。",
+          "en": "“In disputes upon moral or scientific points,” Arthur Martine counseled in his magnificent 1866 guide to the art of conversation, “let your aim be to come at truth, not to conquer your opponent. So you never shall be at a loss in losing the argument, and gaining a new discovery.” Of course, this isn’t what happens most of the time when we argue, both online and off, but especially when we deploy the artillery of our righteousness from behind the comfortable shield of the keyboard. That form of “criticism” — which is really a menace of reacting rather than responding — is worthy of Mark Twain’s memorable remark that “the critic’s symbol should be the tumble-bug: he deposits his egg in somebody else’s dung, otherwise he could not hatch it.” But it needn’t be this way — there are ways to be critical while remaining charitable, of aiming not to “conquer” but to “come at truth,” not to be right at all costs but to understand and advance the collective understanding."
         },
         {
-          "zh": "在去年应推理电台《推心置理》之邀聊一聊《献给虚无的供物》之时，我首先想到的就是关于本作简中版的种种微妙之处，于是进行了一番探索，还发现了许多离谱的问题，后来在电台节目中也有提及。那么，我就以四个方面来简单介绍一下简中版《献给虚无的供物》 的问题。",
-          "en": ""
+          "zh": "丹尼尔·丹尼特（1942年3月28日–2024年4月19日）被人工智能先驱马文·明斯基称为“当代最优秀的哲学家”和“下一个伯特兰·罗素”。他提出了一个恰如其分的问题，直指当今“人人皆为批评者”文化中的基本倾向与动态：“在批评对手的观点时，你究竟应该保持多大程度的宽容？”",
+          "en": "Daniel Dennett (March 28, 1942–April 19, 2024), whom artificial intelligence pioneer Marvin Minsky has called “our best current philosopher” and “the next Bertrand Russell,” poses an apt question that probes some of the basic tendencies and dynamics of today’s everyone-is-a-critic culture: “Just how charitable are you supposed to be when criticizing the views of an opponent?”"
         },
         {
-          "zh": "【一、文本雷同】",
-          "en": ""
+          "zh": "在《直觉泵及其他思考工具》一书中——正是这本精彩的著作，为我们呈现了丹尼特关于犯错的尊严及其艺术与科学的论述——他提出了所谓的“针对丑化对手倾向的最佳解药”：这是一组由传奇社会心理学家、博弈论专家阿纳托尔·拉波波特在几十年前制定的规则，拉波波特最著名的成就便是提出了博弈论中著名的“以牙还牙”策略。丹尼特将这些步骤总结如下：",
+          "en": "In Intuition Pumps and Other Tools for Thinking (public library) — the same fantastic volume that gave us Dennett on the dignity and art-science of making mistakes — he offers what he calls “the best antidote [for the] tendency to caricature one’s opponent”: a list of rules formulated decades ago by the legendary social psychologist and game theorist Anatol Rapoport, best-known for originating the famous tit-for-tat strategy of game theory. Dennett synthesizes the steps:"
         },
         {
-          "zh": "常在网络上看轻小说的朋友们肯定知道有个叫做“轻小说文库”的网站。在这个网站上静静地沉睡着一篇《献给虚无的供物》的中文文本。",
-          "en": ""
+          "zh": "如何撰写一份成功的批评性评论：",
+          "en": "How to compose a successful critical commentary:"
         },
         {
-          "zh": "这份文本的封面采用了台版旧版的封面，而且译者标注为林敏生，也就是台版旧版的译者。而这份文本和现在的简中版相似程度极高，大家可以自行查看。而让我觉得更加不可思议的是，这份文本竟然有与简中版几乎相同的错字情况，例如第一章最为经典的“余余绯沙绪”，这些错字大多基本都可以确定为 OCR 问题。另外考虑到简中版的译者署名，就更加让人好奇简中版和这份互联网上的 OCR 电子版之间的关系。",
-          "en": ""
+          "zh": "- 你应当尝试重新表述对方的立场，做到清晰、生动且公正，以至于对方会说：“谢谢，我希望我当时也能表达得这么好。”",
+          "en": "- You should attempt to re-express your target’s position so clearly, vividly, and fairly that your target says, “Thanks, I wish I’d thought of putting it that way.”"
         },
         {
-          "zh": "由于未知原因，简中版还有一些离谱的错行，例如以下这处：\n“我虽然不懂什么石魔葛雷姆，但皓吉究竟有何可怪之处？是像杰奇医生与海德·杰奇（注： 《化身博士》中具备双重人格的角色。）医生本为善良的知名人士，却因喝了一种药水，成了人人厌恶的猥琐男子海德一样，被另外的人格取代吗？”",
-          "en": ""
+          "zh": "- 你应当列出所有达成共识的点（尤其是那些尚未获得普遍认同的观点）。",
+          "en": "- You should list any points of agreement (especially if they are not matters of general or widespread agreement)."
         },
         {
-          "zh": "网站上的版本是这样的：\n「我虽然不懂什么石魔葛雷姆，但皓占究竟有何可怪之处？是像杰奇医生与海德（注：《化身博士》中具备双重人格的角色，杰奇医生本为善良的知名人士，却因喝了一种药水，成了人人厌恶的猥琐男子海德。作者为史帝文生（Robert Louis Stevenson，1850-1894））一样，被另外的人格取代吗？」\n简中版改了一些错字识别，但又出现了更离谱的编辑错误。",
-          "en": ""
+          "zh": "- 你应当提到从对方身上学到的任何东西。",
+          "en": "- You should mention anything you have learned from your target."
         },
         {
-          "zh": "另外简中缺少了疑似繁中文本中开头译出的引用：\n“将少许美酒加在献给虚无的供物上，\n少许倒入海中。\n——P·瓦勒里”\n以及题献：\n“——献给那些人们”",
-          "en": ""
+          "zh": "- 唯有在完成上述步骤后，你才被允许说出哪怕一句反驳或批评的话。",
+          "en": "- Only then are you permitted to say so much as a word of rebuttal or criticism."
         },
         {
-          "zh": "最后顺便一提，这一文本在网站上的最后更新时间是 2010-08-21，而简中版的出版时间是 2012-3。",
-          "en": ""
+          "zh": "若是这套行为准则能应用于网络评论，尤其是那如炼狱般难以磨灭的评论区，该有多好。",
+          "en": "If only the same code of conduct could be applied to critical commentary online, particularly to the indelible inferno of comments."
         },
         {
-          "zh": "【二、错字】",
-          "en": ""
+          "zh": "丹尼特指出，这并非一种天真的乌托邦式或盲目乐观的辩论方法，而是一种稳健的心理策略。它达成了一个关键目标：将你的对手转化为一个更愿意倾听你批评或异议的受众，从而有助于推动讨论的深入。",
+          "en": "But rather than a naively utopian, Pollyannaish approach to debate, Dennett points out this is actually a sound psychological strategy that accomplishes one key thing: It transforms your opponent into a more receptive audience for your criticism or dissent, which in turn helps advance the discussion."
         },
         {
-          "zh": "前面也提到过，本作包含大量错字。其中最为夸张的无疑是“凶乌”，这个在全书中出现五十余次的词，在原文中作“凶鳥”，也就是凶鸟。另外刚才提到的“余余绯沙绪”，在原文中名为“奈々緋紗緒”，也就是奈奈绯沙绪。除去这些看原文才能确定错误的，以下错字无疑可以作为只凭简中版就能实现的“找茬游戏”：",
-          "en": ""
-        },
-        {
-          "zh": "1. 《序章 莎乐美之夜》的注释：“在各艺术领城中激发许多创作”（领域 -> 领城）。\n2. 《序章 牧羊神之群》：“男同志个个花技招展地在街上出没”（花枝招展 -> 花技招展）。\n3. 《第四章 第三玫瑰园》：“脸烦瘦削、像老男妓的老头”（脸颊 -> 脸烦）。\n4. 《序章 蛇神之夜》：“按着，他灵光一闪似的补充道”（接着 -> 按着）。\n5. 《第一章 哈姆雷特之死》（出现两次）：“如果知道被列入涉赚者名单”（涉嫌者 -> 涉赚者）。",
-          "en": ""
-        },
-        {
-          "zh": "【三、病句】",
-          "en": ""
-        },
-        {
-          "zh": "和上面的错字一样，书中存在大量不通顺或逻辑断裂的句子。例如：",
-          "en": ""
-        },
-        {
-          "zh": "《第三章 瞋者之死》：“这些或许还可以说是因为晚报的截稿期限逼近的缘故。”\n《终章 非现实的鞭子》：“就在内心痛苦非常的时候，很讽刺的是除了橙二郎的死亡之外，我所准备的诡计对其他的所有事件也都有所助益。为了掩饰意料不到的红司与玄次的死亡，居然只是变成添加你们粗糙的推理竞赛的热闹素材。”\n《第二章 黑月的诅咒》：“至于洞爷丸的赔偿金更是不足倚恃，倒不如趁尚未确定国铁有否责任之前，和解会更有利。”",
-          "en": ""
-        },
-        {
-          "zh": "【四、错译与错误】",
-          "en": ""
-        },
-        {
-          "zh": "这里仅以全文六十节中的第一节《莎乐美之夜》为例：",
-          "en": ""
-        },
-        {
-          "zh": "1. “炫目的白光转眼收束，成为舞台上鲜明的光圈。”\n原文是“あてどなく漂っていた仄白い照明”，说的是灯光隐约泛白，而非“炫目”。另外，“あてどなく漂っていた”所营造的漫无目的的漂浮感，在译文中也消失了。",
-          "en": ""
-        },
-        {
-          "zh": "2. “光圈中出现了一位妖精似的年轻舞者，她纤细的双脚套着芭蕾舞鞋，丰满的下半身裹着只及腰间的轻纱……”\n原文与“丰满的下半身裹着只及腰间的轻纱”相对的是“引緊った胴から腰にかけては紗の布を纏いつけただけ”，说的是躯干紧实，而非“下半身丰满”。",
-          "en": ""
-        },
-        {
-          "zh": "3. “入夜的热闹时段过后，下谷龙泉寺的‘阿拉比克’酒吧……”\n“入夜”对应原文的“お酉様”。译者似乎误将其当作“酉时”，实际上“お酉様”指的是“酉之市”，即日本关东地区每年11月举办的传统民俗祭典。",
-          "en": ""
-        },
-        {
-          "zh": "4. “店内处处响起酒杯互碰的声音，并满溢紫烟与人们吐息的炽热气流。”\n原文为“暖房のきいた店の中は、触れ合うグラスや合図めくめくばせ”。译文漏译了“暖房のきいた”（室内暖气足）与“合図めくめくばせ”（人们用眼神暗中交流）。",
-          "en": ""
-        },
-        {
-          "zh": "5. “这一带的商店都由魔芋店、烤饭团店、手工面包厂这些小店的低矮房舍组成。”\n“烤饭团店”原文为“炭団屋”，即煤球店/碳球店。",
-          "en": ""
-        },
-        {
-          "zh": "6. “因此可以说老板是从小就在脂粉味浓厚的红灯区长大。”\n原文“大門湯で白粉臭い産湯を使って育った”完全未译出，意为“老板刚出生时就在大门汤用一池带有脂粉香气的澡水洗了洗礼澡”。",
-          "en": ""
-        },
-        {
-          "zh": "7. “但在厚生省环境卫生局的大幅消毒之下，许多人对此事记的记忆都已逐渐淡化。”\n译反了。原文是“厚生省の環境衛生局あたりから、くり返しおすすめいただいた”，意为“厚生省环境卫生局甚至一再反复推荐（该做法）”，后半句则是“（即便如此）人们的记忆也逐渐淡化”。",
-          "en": ""
-        },
-        {
-          "zh": "8. “……再由店内小弟拿着半边包覆厚纸板、半边包覆玻璃纸的灯泡从地面由下往上打光。”\n原文“ボール紙で電球をくるんで色ガラスをあてがう”，意为“用厚纸板围住灯泡，再配上彩色玻璃”。",
-          "en": ""
-        },
-        {
-          "zh": "9. “奈奈村久生脱下黑白分明的长大衣与绿色皮手套后……”\n原文“ざっくりした黒白の七分コートに、緑の革手袋を脱いだところ”，角色只脱了手套，译文擅自帮她把大衣也脱了。",
-          "en": ""
-        },
-        {
-          "zh": "10. “虽然 Pirouette 只是芭蕾的基础动作，但能这样一直旋转也很了不起了。”\n再次译反。原文“やたらにピルエットばかり見せるのは感心しないけど、テクニックは一応本式みたい”，意为“光顾着展现单足旋转实在令人摇摇脑袋，但技术倒像受过正统训练”。",
-          "en": ""
-        },
-        {
-          "zh": "11. “君子是老板引以为傲的招牌，舞技与歌喉皆有职业水准……”\n原文“アクロバットでも声色でも玄人はだし”，指“杂技与口技（声色）”，错译为歌喉直接削弱了后文的伏笔。",
-          "en": ""
-        },
-        {
-          "zh": "12. “一九五四年九月二十六日，北海道青森至函馆间的渡轮洞爷丸号因台风而翻覆……”\n注释错误。青森位于日本本州岛最北部，函馆位于北海道南侧，绝非“北海道青森”。",
-          "en": ""
-        },
-        {
-          "zh": "以上仅为本书第一节中出现的冰山一角，全文翻译质量可见一斑。中井英夫以及喜爱《献给虚无的供物》的读者遭遇如此品质的译文，甚至在再版及电子版中也未作修正，实在令人叹息。",
-          "en": ""
+          "zh": "读者不妨将其与苏珊·桑塔格反驳论点的三个步骤进行对比，并亲自翻阅丹尼特那部极佳的著作《直觉泵及其他思考工具》。",
+          "en": "Compare and contrast with Susan Sontag’s three steps to refuting any argument, and treat yourself to Dennett’s wholly excellent Intuition Pumps and Other Tools for Thinking."
         }
       ],
       "clues": [
-        "《献给虚无的供物》（虚無への供物）：日本作家中井英夫于 1964 年发表的文学巨著，与梦野久作《脑髓地狱》、小栗虫太郎《黑死馆杀人事件》并称为日本推理四大“奇书”（反推理小说代表作）。",
-        "早年出版界 OCR 技术缺陷：早期部分引进图书在编校过程中过度依赖早期 OCR 扫描技术，导致日文汉字“奈々”被误识为“余余”、“凶鳥”误识为“凶乌”，此类现象曾广泛存在于早期无纸化排版的图书中。"
+        "阿纳托尔·拉波波特（Anatol Rapoport）的博弈论研究，特别是他在“囚徒困境”竞赛中获胜的“以牙还牙”（Tit-for-Tat）策略，是理解其辩论规则背后协作逻辑的关键背景。",
+        "丹尼尔·丹尼特的《直觉泵及其他思考工具》不仅讨论了批评的艺术，还系统介绍了如何利用“思想实验”来拆解意识、自由意志等复杂的哲学命题。"
       ],
-      "orig_title": "关于简中版《献给虚无的供物》的问题——文本雷同，错字，病句与错译 (评论: 献给虚无的供物)"
+      "orig_title": "How to Criticize with Kindness: Philosopher Daniel Dennett on the Four Steps to Arguing Intelligently"
     }
   ],
   "vocab": [
     {
-      "word": "leverage",
-      "phonetic": "/ˈlevərɪdʒ/",
-      "meaning": "影响力；杠杆作用",
-      "example_en": "Transportation is the backbone of civilisation, which is why controlling the Strait of Hormuz grants global leverage.",
-      "example_zh": "交通是文明的支柱，这就是为什么控制霍尔木兹海峡能赋予全球性的影响力。",
+      "word": "eclectic",
+      "phonetic": "/ɪˈklektɪk/",
+      "meaning": "兼收并蓄的，折衷的（由各种不同来源、风格组成的）",
+      "example_en": "Evan Puschak (aka The Nerdwriter) contextualises the rise and fall of these eclectic collections, placing them at a hinge point in history.",
+      "example_zh": "埃文·普查克（又名 The Nerdwriter）将这些兼收并蓄的藏品的兴衰置于历史背景中，将其定位在历史的转折点上。",
       "source": "Aeon"
     },
     {
       "word": "precursor",
       "phonetic": "/ˌpriːˈkɜːrsər/",
-      "meaning": "先驱；前身",
-      "example_en": "In doing so, he elucidates how these spaces of extraordinary spectacle... were precursors to the museums of today.",
-      "example_zh": "通过这种方式，他阐明了这些充满非凡奇观的空间如何成为了当今博物馆的前身。",
+      "meaning": "先驱，前身",
+      "example_en": "He elucidates how these spaces of extraordinary spectacle... were precursors to the museums of today.",
+      "example_zh": "他阐明了这些充满非凡奇观的空间……是如何成为当今博物馆的前身的。",
       "source": "Aeon"
     },
     {
-      "word": "expansive",
-      "phonetic": "/ɪkˈspænsɪv/",
-      "meaning": "广阔的；扩张性的",
-      "example_en": "...when global trade and colonialism made the world seem ever more expansive, overwhelming and difficult to understand.",
-      "example_zh": "当时全球贸易和殖民主义使世界显得比以往任何时候都更加广阔、更具压倒性且难以理解。",
+      "word": "leverage",
+      "phonetic": "/ˈlevərɪdʒ/",
+      "meaning": "影响力，（用于达成目的的）杠杆力量",
+      "example_en": "Transportation is the backbone of civilisation, which is why controlling the Strait of Hormuz grants global leverage.",
+      "example_zh": "交通运输是文明的支柱，这就是为什么控制霍尔木兹海峡能赋予全球性的影响力。",
       "source": "Aeon"
     },
     {
       "word": "egalitarian",
       "phonetic": "/iˌɡælɪˈteriən/",
-      "meaning": "平等主义的",
-      "example_en": "Ultimately, the inherent limit of the physical capability of travel and portage formed a natural immunity to inequality: it kept communities small, egalitarian and autonomous...",
-      "example_zh": "最终，旅行和搬运体力的内在限制形成了一种对不平等的天然免疫力：它使社区保持小型、平等且自治。",
+      "meaning": "平等主义的，主张人人平等的",
+      "example_en": "Ultimately, the inherent limit of the physical capability of travel and portage formed a natural immunity to inequality: it kept communities small, egalitarian and autonomous.",
+      "example_zh": "最终，旅行和运输体力能力的固有限制形成了对不平等的天然免疫：它使社区保持小规模、平等主义且自治。",
       "source": "Aeon"
     },
     {
-      "word": "disintegrate",
-      "phonetic": "/dɪsˈɪntɪɡreɪt/",
-      "meaning": "瓦解；崩溃",
-      "example_en": "Halting all oil supplies paralyses virtually all transport, communication and supply lines: cities collapse, states disintegrate, societies break down...",
-      "example_zh": "停止所有石油供应几乎会瘫痪所有的交通、通讯和供应线：城市崩溃，国家瓦解，社会停摆。",
-      "source": "Aeon"
+      "word": "charitable",
+      "phonetic": "/ˈtʃærətəbl/",
+      "meaning": "（在评价或辩论时）宽厚的，仁慈的，给予他人好评的",
+      "example_en": "But it needn’t be this way — there are ways to be critical while remaining charitable, of aiming not to 'conquer' but to 'come at truth'.",
+      "example_zh": "但情况并非必须如此——我们有办法在保持批判性的同时保持宽厚，目标不是“征服”，而是“探求真理”。",
+      "source": "The Marginalian"
     }
   ]
 }
