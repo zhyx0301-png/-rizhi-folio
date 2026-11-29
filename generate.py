@@ -1,11 +1,14 @@
 import os
+import re
 import sys
 import json
 import time
 import datetime
+from urllib.parse import urljoin
 import feedparser
 import requests
 import trafilatura
+from bs4 import BeautifulSoup
 
 sys.stdout.reconfigure(line_buffering=True)
 
@@ -14,6 +17,18 @@ KIMI_API_KEY = os.environ.get("KIMI_API_KEY")
 
 GEMINI_BASE = "https://" + "generativelanguage.googleapis.com/v1beta"
 KIMI_URL = "https://" + "api.moonshot.cn/v1/chat/completions"
+
+DEFAULT_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/124.0.0.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    "Referer": "https://www.thepaper.cn/",
+    "Connection": "keep-alive",
+}
 
 
 def parse_json_safe(text):
@@ -150,7 +165,6 @@ def load_seen_articles(issues_dir="data/issues", current_date=None):
     for fname in os.listdir(issues_dir):
         if not fname.endswith(".json"):
             continue
-        # 同一天重跑时，不把今天已有的文章挡掉，避免重跑时候选池变空
         if current_date and fname == f"{current_date}.json":
             continue
         path = os.path.join(issues_dir, fname)
@@ -172,8 +186,92 @@ def load_seen_articles(issues_dir="data/issues", current_date=None):
     return seen_links, seen_titles
 
 
+def fetch_thepaper_entries(src_url, limit=15):
+    """针对澎湃频道/页面进行直连提取，失败时返回空列表但不中断全局抓取。"""
+    candidate_urls = []
+    if src_url and "rsshub.app" not in src_url:
+        candidate_urls.append(src_url)
+    candidate_urls.extend([
+        "[https://www.thepaper.cn/channel_25950](https://www.thepaper.cn/channel_25950)",  # 思想市场频道页
+        "[https://m.thepaper.cn/channel_25950](https://m.thepaper.cn/channel_25950)",
+        "[https://www.thepaper.cn/](https://www.thepaper.cn/)",
+    ])
+
+    session = requests.Session()
+    session.headers.update(DEFAULT_HEADERS)
+
+    for target in candidate_urls:
+        try:
+            resp = session.get(target, timeout=20)
+            resp.raise_for_status()
+            html_text = resp.text
+
+            # 1. 若本身就是 XML/RSS
+            if "<rss" in html_text[:400].lower() or "<feed" in html_text[:400].lower():
+                feed = feedparser.parse(resp.content)
+                entries = []
+                for e in feed.entries[:limit]:
+                    t = (e.get("title") or "").strip()
+                    l = (e.get("link") or "").strip()
+                    if t and l:
+                        entries.append({
+                            "title": t,
+                            "link": l,
+                            "summary": (e.get("summary") or "")[:400]
+                        })
+                if entries:
+                    return entries
+
+            # 2. 解析网页中的 newsDetail_forward_id_ 链接
+            soup = BeautifulSoup(html_text, "html.parser")
+            found = []
+            seen_href = set()
+
+            for a in soup.find_all("a", href=True):
+                href = a["href"].strip()
+                title = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+                if not title or len(title) < 6 or len(title) > 120:
+                    continue
+                if "newsDetail_forward_" in href or re.search(r"/newsDetail_\d+", href):
+                    full_link = urljoin(target, href)
+                    if full_link in seen_href:
+                        continue
+                    seen_href.add(full_link)
+                    found.append({
+                        "title": title,
+                        "link": full_link,
+                        "summary": title[:400]
+                    })
+                    if len(found) >= limit:
+                        break
+
+            # 3. 兜底匹配纯文本/脚本里的 contId 或 newsDetail_forward_
+            if not found:
+                for match in re.finditer(r"newsDetail_forward_(\d+)", html_text):
+                    cid = match.group(1)
+                    full_link = f"[https://www.thepaper.cn/newsDetail_forward](https://www.thepaper.cn/newsDetail_forward)_{cid}"
+                    if full_link in seen_href:
+                        continue
+                    seen_href.add(full_link)
+                    found.append({
+                        "title": f"澎湃文章 {cid}",
+                        "link": full_link,
+                        "summary": ""
+                    })
+                    if len(found) >= limit:
+                        break
+
+            if found:
+                return found
+        except Exception as e:
+            print(f"    · 尝试 {target} 未成功: {e}")
+            continue
+
+    return []
+
+
 def fetch_candidates(sources, per_source_limit=15, current_date=None):
-    print("正在抓取 RSS 订阅源...")
+    print("正在抓取 RSS / 订阅源...")
     seen_links, seen_titles = load_seen_articles(current_date=current_date)
     candidates = []
     for src in sources:
@@ -182,14 +280,40 @@ def fetch_candidates(sources, per_source_limit=15, current_date=None):
             print(f"  - [{src_name}] 已禁用，跳过")
             continue
         try:
-            resp = requests.get(src["url"], timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+            is_thepaper = ("澎湃" in src_name) or ("thepaper" in (src.get("url") or "").lower())
+            if is_thepaper:
+                raw_items = fetch_thepaper_entries(src.get("url", ""), limit=per_source_limit)
+                added = 0
+                skipped_dup = 0
+                for item in raw_items:
+                    title = item["title"].strip()
+                    link = item["link"].strip()
+                    if (link and link in seen_links) or (title and title in seen_titles):
+                        skipped_dup += 1
+                        continue
+                    candidates.append({
+                        "source": src_name,
+                        "lang": src.get("lang", "zh"),
+                        "category": src.get("category", "历史与社会"),
+                        "title": title,
+                        "link": link,
+                        "summary": item.get("summary", "")[:400]
+                    })
+                    added += 1
+                if skipped_dup > 0:
+                    print(f"  - [{src_name}] 抓取 {len(raw_items)} 条，新增 {added} 条（跳过往期重复 {skipped_dup} 条）")
+                else:
+                    print(f"  - [{src_name}] 抓取 {len(raw_items)} 条，新增 {added} 条")
+                continue
+
+            resp = requests.get(src["url"], timeout=20, headers=DEFAULT_HEADERS)
             resp.raise_for_status()
             feed = feedparser.parse(resp.content)
             raw_entries = feed.entries[:per_source_limit]
             added = 0
             skipped_dup = 0
             for entry in raw_entries:
-                title = entry.get("title", "").strip()
+                title = (entry.get("title") or "").strip()
                 link = (entry.get("link") or "").strip()
                 if (link and link in seen_links) or (title and title in seen_titles):
                     skipped_dup += 1
@@ -200,7 +324,7 @@ def fetch_candidates(sources, per_source_limit=15, current_date=None):
                     "category": src.get("category", "通识"),
                     "title": title,
                     "link": link,
-                    "summary": entry.get("summary", "")[:400]
+                    "summary": (entry.get("summary") or "")[:400]
                 })
                 added += 1
             if skipped_dup > 0:
@@ -222,6 +346,16 @@ def extract_full_text(url, fallback_summary):
                 return text[:12000]
     except Exception as e:
         print(f"正文提取失败 {url}: {e}")
+
+    try:
+        resp = requests.get(url, timeout=20, headers=DEFAULT_HEADERS)
+        resp.raise_for_status()
+        text = trafilatura.extract(resp.text, include_comments=False, include_tables=False)
+        if text and len(text) > 200:
+            return text[:12000]
+    except Exception as e:
+        print(f"带请求头抓取正文失败 {url}: {e}")
+
     return fallback_summary
 
 
@@ -343,7 +477,6 @@ def main():
     else:
         index_data = []
 
-    # 按日期去重，同一天只保留一条记录
     dedup_by_date = {}
     for item in index_data:
         d = item.get("date")
@@ -351,7 +484,6 @@ def main():
             dedup_by_date[d] = item
 
     sorted_prev = sorted(dedup_by_date.values(), key=lambda x: x.get("date", ""), reverse=True)
-    # 每天固定一期，期号按总天数/日期顺序统一编排（最新一天排在最前）
     today_entry = {
         "no": f"{len(sorted_prev) + 1:03d}",
         "date": date_str,
@@ -372,7 +504,6 @@ def main():
         json.dump(issue_payload, f, ensure_ascii=False, indent=2)
 
     new_index_data = [today_entry] + sorted_prev
-    # 从旧到新重编期号，保证每天只有唯一一期且期号不重复
     for idx_pos, entry in enumerate(reversed(new_index_data), 1):
         entry["no"] = f"{idx_pos:03d}"
         issue_file = f"data/issues/{entry['date']}.json"
