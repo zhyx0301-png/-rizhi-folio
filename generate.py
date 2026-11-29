@@ -4,11 +4,11 @@ import sys
 import json
 import time
 import datetime
+from html.parser import HTMLParser
 from urllib.parse import urljoin
 import feedparser
 import requests
 import trafilatura
-from bs4 import BeautifulSoup
 
 sys.stdout.reconfigure(line_buffering=True)
 
@@ -29,6 +29,32 @@ DEFAULT_HEADERS = {
     "Referer": "https://www.thepaper.cn/",
     "Connection": "keep-alive",
 }
+
+
+class _LinkExtractor(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self._current_href = None
+        self._chunks = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "a":
+            href = dict(attrs).get("href")
+            if href:
+                self._current_href = href.strip()
+                self._chunks = []
+
+    def handle_data(self, data):
+        if self._current_href is not None and data:
+            self._chunks.append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self._current_href is not None:
+            text = re.sub(r"\s+", " ", " ".join(self._chunks)).strip()
+            self.links.append((self._current_href, text))
+            self._current_href = None
+            self._chunks = []
 
 
 def parse_json_safe(text):
@@ -192,7 +218,7 @@ def fetch_thepaper_entries(src_url, limit=15):
     if src_url and "rsshub.app" not in src_url:
         candidate_urls.append(src_url)
     candidate_urls.extend([
-        "[https://www.thepaper.cn/channel_25950](https://www.thepaper.cn/channel_25950)",  # 思想市场频道页
+        "[https://www.thepaper.cn/channel_25950](https://www.thepaper.cn/channel_25950)",
         "[https://m.thepaper.cn/channel_25950](https://m.thepaper.cn/channel_25950)",
         "[https://www.thepaper.cn/](https://www.thepaper.cn/)",
     ])
@@ -206,7 +232,6 @@ def fetch_thepaper_entries(src_url, limit=15):
             resp.raise_for_status()
             html_text = resp.text
 
-            # 1. 若本身就是 XML/RSS
             if "<rss" in html_text[:400].lower() or "<feed" in html_text[:400].lower():
                 feed = feedparser.parse(resp.content)
                 entries = []
@@ -222,14 +247,12 @@ def fetch_thepaper_entries(src_url, limit=15):
                 if entries:
                     return entries
 
-            # 2. 解析网页中的 newsDetail_forward_id_ 链接
-            soup = BeautifulSoup(html_text, "html.parser")
+            parser = _LinkExtractor()
+            parser.feed(html_text)
             found = []
             seen_href = set()
 
-            for a in soup.find_all("a", href=True):
-                href = a["href"].strip()
-                title = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+            for href, title in parser.links:
                 if not title or len(title) < 6 or len(title) > 120:
                     continue
                 if "newsDetail_forward_" in href or re.search(r"/newsDetail_\d+", href):
@@ -245,7 +268,6 @@ def fetch_thepaper_entries(src_url, limit=15):
                     if len(found) >= limit:
                         break
 
-            # 3. 兜底匹配纯文本/脚本里的 contId 或 newsDetail_forward_
             if not found:
                 for match in re.finditer(r"newsDetail_forward_(\d+)", html_text):
                     cid = match.group(1)
