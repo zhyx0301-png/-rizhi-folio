@@ -5,310 +5,214 @@
   "count": 3,
   "articles": [
     {
-      "title": "精神疾病是普适的吗？文化如何重塑心灵的病理",
-      "category": "精神医学",
-      "source": "Aeon",
-      "link": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
+      "title": "沉船背后的残忍生意：海权、俗例与近世打捞史",
+      "category": "历史",
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/",
       "lang": "en",
-      "read_time": "约 10 分钟",
-      "intro": "精神障碍究竟是人脑内部固有的神经生物学故障，抑或很大程度上是由文化语境塑造的产物？本文探究了精神病学中“疾病实体”与“患病体验”的模糊边界，指出大脑的可塑性或许意味着文化不仅改变了心理痛苦的表达方式，更深入到了精神病理的底层机制本身。",
+      "read_time": "约 6 分钟",
+      "intro": "在近世海贸的繁荣期，沉船不仅是航海者的噩梦，更演化为沿海领主、拾荒者与货主之间激烈争夺的财富风暴。本文从法理俗例的演变切入，梳理了“沉船特权”（droit du naufrage）如何重塑海岸文明，并揭示了被奴役的非洲潜水员在此类残酷打捞产业链中所处的特殊地位。",
       "paragraphs": [
         {
-          "zh": "1994年11月的一天，香港一名叫许智盈（Charlene Hsu Chi-Ying）的14岁少女在光天化日之下倒在了拥挤的人行道上。身着校服的她，活活将自己饿死。许智盈此前从未被确诊为厌食症——并非因为她的绝食行为未被察觉，而是因为这种源自西方的诊断模式在东方尚鲜为人知。她的离世在一夜之间改变了这一切。各大报章的头条赫然写着：“倒毙街头少女形同行走骷髅”。",
-          "en": "On a November day in 1994, a 14-year-old girl in Hong Kong named Charlene Hsu Chi-Ying collapsed on a busy sidewalk, in broad daylight, in her school uniform. She had starved herself to death. Charlene had never been diagnosed with anorexia, not because her self-starvation went unnoticed, but because the diagnosis, in its Western form, was mostly unknown in the East. Her death changed that overnight. Splashed across the front pages were stark headlines such as ‘Girl Who Died In Street Was A Walking Skeleton’."
+          "zh": "1627年，各类珍宝开始漂上法国海岸：钻石、乌木、珍贵瓷器、香料、象牙、龙涎香，以及粪石。两艘规模庞大、被称为“海上浮城”的葡萄牙商船在波尔多海岸附近失事沉没，无数奢侈货物随波涛倾泻而出。",
+          "en": "In 1627, treasures started to wash up on the beaches of France: diamonds, ebony, precious porcelain, spices, ivory, ambergris, and bezoars. Two Portuguese ships, so huge they were referred to as “floating cities,” had shipwrecked off the coast of Bordeaux, spilling luxury goods into the waves."
         },
         {
-          "zh": "当地媒体急于解释这起悲剧，并迅速找到了一个现成的解释范本：一套关于厌食症“是什么、感受如何、患病群体是谁以及病因为何”的西方叙事。这些观念迅速传播——尤其是“厌食症源于对自身体貌的扭曲认知（身体畸形）以及对体重增加的极度乃至近乎妄想的恐惧”，而这种恐惧往往受到主流审美标准（尤其是对女性纤细身材的文化执念）的诱发。随后，大规模的公众科普运动展开，求助热线纷纷设立，名人也公开呼吁。厌食症由此融入了时代的精神风尚之中。",
-          "en": "Local journalists scrambled for an explanation of this tragedy, and quickly found a template ready-made: a Western account of what anorexia was, what it felt like, who got it, what caused it. The ideas spread rapidly – particularly that anorexia involved distorted self-perceptions about one’s body (dysmorphia) and an intense, borderline delusional, fear of gaining weight, often cued by prevailing beauty standards (notably, a cultural fixation with slender female bodies). Mass public education campaigns followed. Hotlines opened, celebrities spoke out. Anorexia became part of the zeitgeist."
+          "zh": "这场灾难迅速演变为一场国际纠纷。货主们理所当然地希望收回失物，但沿海居民却声称，根据古老的“沉船特权”（droit du naufrage），凡被冲上岸的物资一律归他们所有。",
+          "en": "The disaster quickly threatened to become an international incident. The owners of the cargo (unsurprisingly) wanted their goods back—but the coast dwellers claimed that anything that washed up on shore was theirs by the ancient droit du naufrage, the “right of wreck.”"
         },
         {
-          "zh": "在许智盈去世之前，精神科医生李诚（Sing Lee）一直在默默研究香港少数将自己饿到危险地步的女性。这些女性大多并未执念于自身体态，也不害怕发胖；相反，她们主诉的是躯体上的不适：腹胀难受，或是极度缺乏食欲。西方厌食症的核心认知特征——扭曲的身体意象——在此基本缺失。李诚记录的似乎是一种具备本土逻辑的、独特的绝食形式。然而，此后的局势发生了剧烈变化。到2007年，李诚治疗的厌食症患者中，超过四分之三将“恐胖”列为核心动因。如今，厌食症在香港已极其普遍，约每200名女中学生中就有一人受其困扰，与美国的趋势相当。",
-          "en": "Before Charlene’s death, the psychiatrist Sing Lee had been quietly studying a small number of women in Hong Kong who were starving themselves to dangerous degrees. Most of these women did not obsess over their bodies, nor fear becoming fat. They instead complained of somatic (bodily) ailments: uncomfortable bloating, a profound lack of appetite. The cognitive hallmark of Western anorexia – a distorted body image – was largely absent. Lee seemed to be documenting a distinct form of self-starvation with its own local logic. The situation has changed dramatically since then. By 2007, more than three-quarters of the anorexic patients Lee treated cited ‘fat phobia’ as a central motivation. Today, anorexia in Hong Kong is terrifyingly common, affecting roughly one in 200 schoolgirls – comparable to trends in the United States."
+          "zh": "拾荒者在沙滩上捡到钻石想据为己有固然符合人性，但他们的主张背后亦有法律依据。“沉船特权”是一项历史悠久且流传甚广的俗例，它甚至塑造了沿海城镇的建筑形态：丹尼尔·笛福在游历诺福克郡时曾写道，“乡民们的谷仓、棚屋或马厩……几乎无一例外都是用旧木板、大梁、舷檐和船材建造的；那些全是沉船的残骸，是水手与商人倾家荡产后的遗存。”",
+          "en": "It’s easy to understand why a beachcomber who found a diamond in the sand might want to hold onto it, but there was a legal basis for their claims. The “right of wreck” was a long-lived and widespread custom, one that shaped the very architecture of seaside towns: in his travels through Norfolk, Daniel Defoe wrote that the “country people had scarce a barn, or a shed, or a stable…but what was built of old planks, beams, wales and timbers, &c. the wrecks of ships, and ruins of mariners and merchants’ fortunes.”"
         },
         {
-          "zh": "我们已无法确知许智盈当年所患疾病的具体形态。但可以确定的是，她的离世成为了迅速引入西方概念框架的催化剂，从根本上重塑了香港对年轻女性进食障碍的理解与体验方式。",
-          "en": "We do not know the form that Charlene’s illness took. What we do know is that her death became a catalyst for the rapid importation of a Western conceptual framework that reshaped how Hong Kong understood and experienced disordered eating in young women."
+          "zh": "然而在法律层面，“沉船特权”远比“先到先得”复杂。在许多地方，理应拥有失物所有权的并非第一发现者，而是当地的领主。在这种观念的早期演变中，可怜的幸存者往往会被强行剥夺所有财物——约在1191年，英格兰国王理查一世就曾有此遭遇：他的舰队不幸在塞浦路斯海岸遇险，其未婚妻与妹妹被岛上的统治者俘虏，随行财物也被一扫而空。（当然，这位统治者最终落得个在后续战争中王位不保的下场。）",
+          "en": "That said, in legal terms, the right of wreck was a little more complicated than “finders keepers.” In many places, it wasn’t actually the person who stumbled on the shipwrecked goods who held the right to them; rather, they became the property of the local lord. In the earliest iterations of this idea, poor shipwreck survivors could find themselves roughly stripped of all their goods—as King Richard I of England found when his fleet was unlucky enough to wash up off the coast of Cyprus, circa 1191. His fiancée and his sister were taken as captives by the emperor of the island, who also helped himself to all the treasure they’d been traveling with. (This didn’t end well for the emperor, who lost his throne in the ensuing war.)"
         },
         {
-          "zh": "在文化塑造精神障碍的一系列奇特案例中，厌食症仅是冰山一角。例如，人类学家曾记录下文化如何塑造“苦痛的表达语汇”（idioms of distress）——即经由社会习得并认可的、用以传达异常精神发作与心理痛苦模式的途径。在世界各地，幻觉与解离状态常被解释为某种神灵附体，例如东北非和中东地区的“扎尔”（Zār）仪式。",
-          "en": "Anorexia is just one example from a compendium of curious cases in which culture seemingly shapes mental disorders. For example, anthropologists have documented how cultures sculpt ‘idioms of distress’ – socially learned and sanctioned ways of communicating unusual mental episodes and patterns of psychological suffering. Hallucinations and dissociative states are routinely interpreted as forms of spiritual possession across the globe, as with Zār in northeast Africa and the Middle East."
+          "zh": "无论是富商还是巡游的君主，都不愿接受“海上意外即意味着丧失全部货物”的规矩；而另一边，权势显赫的领主们则极力维护这一能带来意外之财的特权。随着国际贸易的增长，沉船特权在长达数个世纪的法律博弈中被逐步重塑。法院在裁决财产权属的过程中，最终确立了一系列精准的法律术语，例如“漂流货物”（flotsam，指失事后自然浮出水面的物资）与“抛弃货物”（jetsam，指为减轻船重而主动投海的物资）。",
+          "en": "Neither wealthy merchants nor traveling kings were particularly enthusiastic about the idea that an accident at sea could mean forfeiting all their cargo. On the other hand, powerful landowners were eager to preserve their right to the occasional random windfall. As international trade increased, the right of wreck was slowly reshaped by centuries of legal wrangling. Courts battling over who could keep what ended up creating, for instance, highly specific legal definitions for terms like “flotsam” (goods that just happened to float to the surface after a wreck) and “jetsam” (goods intentionally tossed from a ship to make it lighter)."
         },
         {
-          "zh": "这些案例并非边缘的奇闻轶事。即便是可以说是世界上最普遍的精神疾病——抑郁症，在不同的时代与地域似乎也展现出迥异的面貌。在中国，符合西方抑郁症诊断标准的患者主要表现为躯体症状，如疲劳、失眠和头痛，而非低自尊与情感淡漠等心理症状。妄想、多重人格和社交焦虑在不同的文化环境中同样呈现出不同的形态。",
-          "en": "These cases are not fringe oddities. Even depression – arguably the most common psychiatric condition in the world – seems to look strikingly different depending on when and where it appears. In China, patients who meet Western criteria for depression present mainly with bodily symptoms, such as fatigue, insomnia and headaches, rather than psychological symptoms, like low self-esteem and apathy. Delusions, multiple personality and social anxiety also take different forms in different cultures."
+          "zh": "由此产生的复杂法规体系，使得每一次船难都演变成一场多方利益交织的严密谈判。通常情况下，货主有权在支付一定费用后领回财产。至于这笔费用究竟算作“赎金”还是拯救物资的“合理报酬”，则取决于立场。",
+          "en": "The resulting patchwork of rules meant that every shipwreck was a complex negotiation between competing interests. Usually, the owners of the shipwrecked goods were entitled to their property back, in exchange for some kind of fee. Whether that was a ransom or a fair reward for helping salvage the goods is a matter of perspective."
         },
         {
-          "zh": "精神医学中的文化差异对“异常心灵”提出了根本且日益紧迫的追问：文化究竟能塑造什么？我们通常认为精神障碍是人体内部出现的某种故障，而文化仅仅塑造了这种内部问题被表达和被社会理解的方式。那么，文化能否渗透得更深，直接重塑内部故障本身？若果真如此，那又会是一种怎样的景象？",
-          "en": "Cultural variation in psychiatry raises fundamental and increasingly urgent questions about abnormal minds. What precisely can culture shape? We usually think of mental disorder as something going wrong inside a person, and of culture as shaping how that internal problem is expressed and socially understood. Can culture penetrate deeper, to reshape the internal problem itself? What would that even look like?"
+          "zh": "1236年，英格兰国王亨利三世颁布敕令，规定若船难中有“人、狗或猫”幸存，拾得者须将失物妥善保管三个月，以便幸存者在此期间认领。然而这项规定存在致命漏洞：它极易诱使沿海居民杀人灭口——或处置掉幸存的猫狗——以顺理成章地将货物据为己有。",
+          "en": "In 1236, King Henry III of England issued an edict stating that if “man, dog, or cat” escaped the shipwreck alive, finders were obligated to hold on to the wrecked goods for three months, allowing the survivors to claim them in that time. There is a bit of an issue with that rule: it’s easy to see how it could create an incentive for shore dwellers to do away with shipwreck survivors in order to claim their goods (whether those survivors be man, dog, or cat)"
         },
         {
-          "zh": "若主张文化变量能够显著塑造精神障碍的内部机制（包括底层的神经生物学硬件），这似乎违反直觉，甚至显得激进。但我认为，在某些疾病和某种程度上，文化所具备的这种塑造能力远超普遍认知。其根本原因在于，作为心灵器官的大脑具有可塑性，具备表征并适应丰富社会世界的功能。",
-          "en": "The suggestion that cultural variables can significantly shape the internal mechanisms of mental disorders, including brute neurobiological hardware, may seem counterintuitive, even radical. But I’ll make the case that culture may possess a more substantial ability to do so – in some disorders, to some degrees – than is generally acknowledged. The basic reason is that the brain, the organ of the mind, is plastic and has functions of representing and adapting to a rich social world."
+          "zh": "关于此类暗黑行径的传说流传了数个世纪，但几乎没有确凿证据表明其普遍存在。尽管如此，人们在“救援”时的手段依然粗暴。例如在爱沙尼亚，由于法律规定领主协助拯救危船即可获得赏金，当地人便养成了无论船只是否真正遇险都蜂拥而出进行“热情救援”的习惯。",
+          "en": "Legends of these dark deeds swirled for centuries, but there’s little evidence they really happened. Still, people could be rough in their efforts to “salvage.” In Estonia, for instance, where the local lords were entitled to rewards if they helped to save ships in distress, people developed a habit of launching into enthusiastic “rescue” operations, whether or not there was any real danger."
         },
         {
-          "zh": "这完全可能使得文化生态系统孕育出“地方性”的疾病类型——它们可能与跨文化的同类疾病外表相似，但在心理乃至神经特征上存在差异，进而对科学分类与治疗产生重大影响。在某种文化语境下的“厌食症”或“抑郁症”，在另一种语境中或许最好被理解为完全不同的疾病。众所周知，精神障碍本身就具有高度的异质性：一项针对3703名确诊抑郁症患者的研究发现了1030种不同的症状组合。这种变异的来源之一可能正是文化环境，包括一国疆域内的亚文化。这些可能性取决于一些尚未解决的悬案：精神障碍的机制究竟有多大的可塑性，以及文化因素是否具备对其产生作用的恰当因果路径。",
-          "en": "This could well allow cultural ecosystems to inculcate ‘local’ kinds of disorders – ones that may look similar to their cross-cultural counterparts, but differ in their psychological and even neurological profiles in ways consequential for scientific classification and treatment. ‘Anorexia’ or ‘depression’ in one cultural context may then be best understood as a different condition altogether in another. Mental disorders are already notoriously heterogeneous: one study of 3,703 patients diagnosed with depression found 1,030 distinct combinations of symptoms. One source of this variation may be cultural environments, including subcultures within a country’s borders. These possibilities hinge on unsettled questions about how plastic the mechanisms of mental disorders really are, and whether cultural factors have the right kind of causal access to them."
+          "zh": "一艘载满珍品的沉船往往能引发一场狂热的哄抢。1641年“金葡萄号”（Golden Grape）沉没的记载生动地展现了当时的混乱景象：",
+          "en": "A particularly good wreck could spark a feeding frenzy. An account of the wreck of the Golden Grape in 1641 gives a sense of the chaos:"
         },
         {
-          "zh": "首先，在探讨文化是否能塑造精神障碍的内部机制之前，请允许我区分三种公认的文化塑造精神障碍的方式。我所说的“文化”，是指广义的社会文化因素，包括社会角色、规范、价值观、制度与政治结构，乃至具体的医学观念与实践。而我所说的“塑造”，则是指产生因果上的影响。",
-          "en": "To begin, let me distinguish three widely accepted ways that culture can shape mental disorders, before investigating whether it can also shape their internal mechanisms. When I say ‘culture’, I mean a broad class of sociocultural factors, including social roles, norms, values, institutional and political structures, even particular medical beliefs and practices. By ‘shape’, I mean causally influence."
+          "zh": "“最先赶到沙滩的人满足于砸开木桶，把亚麻袋和口袋装满葡萄干，或者脱下背心将袖子当成袋子用。但很快，各个村庄成群结队的壮丁赶了过来……有些团伙抢走了二三十桶葡萄干或同等数量的油罐，但如果不能在逃到安全地带前没被更强悍的帮派分走战利品，那就算他们走运了。”",
+          "en": "The first arrivals on the beach contented themselves with staving in barrels and filling linen bags and pockets with raisins or, stripping off their waistcoats, used the sleeves as bags. But soon bands of men appeared from the various villages… Some gangs or men took away a score or two of barrels of raisins or the same number of jars of oil, but they were lucky if they did not have to share their booty with a stronger gang before they could gain a place of safety."
         },
         {
-          "zh": "听到上帝说话似乎是精神病学的教科书式案例。然而，许多美国福音派信徒却主动培养这种体验。",
-          "en": "Hearing God speak seems a textbook case of psychosis. Yet many US evangelicals cultivate the experience"
+          "zh": "当然，并非所有财物都会漂打上岸，许多沉船宝藏沉入了海底。水下潜藏着巨额财富，但在潜水设备发明之前，如何获取成了难题。在近世早期，即便是欧洲水手也大多不会游泳。然而，生活在塞内冈比亚和黄金海岸沿海的非洲人却精通游泳与潜水——这使他们成为了奴隶贩子的目标，后者意识到这种独特技能可用于搜寻水下财富。正如历史学家凯文·道森（Kevin Dawson）在《水下历史：近世大西洋被奴役的打捞潜水员》中所写：",
+          "en": "Not everything washes ashore, of course; many of the treasures lost in wrecks sank under the waves. There were fortunes to be made, but in a time before diving equipment, the trouble was how to reach it. In the early modern era, for the most part, even European sailors could hardly swim. But Africans living by the sea in Senegambia and the Gold Coast were highly skilled swimmers and divers—leading them to be targeted by enslavers, who knew their specialized skills could be turned to the recovery of underwater riches. As historian Kevin Dawson writes in “History Below the Waterline: Enslaved Salvage Divers Harvesting Seaports’ Hinter-Seas in the Early Modern Atlantic”:"
         },
         {
-          "zh": "第一种普遍接受的方式是通过塑造我们对障碍的“概念”。在此，我采纳了一个基本区分，即我们对精神障碍的各种概念（包括大众和科学界对什么是障碍及其成因的理论）与其真实本质之间的区别。历史学家早就表明，精神病学概念会隐蔽地受到社会力量的塑造。何为“正常”、何为“怪异”、何为“病态”，往往由主流文化规范和科学权威（无论合法与否）所规定。1851年一个戏剧性的例子是“逃奴疯癫症”（Drapetomania）这一诊断，它专门针对逃离奴役的黑奴。其扭曲的逻辑建立在一种普遍且有害的信念之上，即上帝预定黑人应当受奴役，因此奴隶制是如此有益，以至于只有精神失常的人才会选择逃跑。在这个案例中，该概念纯属文化塑造的伪概念，因为它并不对应任何真实的疾病，仅仅是心理健全的个体在进行理性行动。",
-          "en": "The first widely accepted way is by shaping our concepts of disorder. Here I am accepting a basic distinction between our various concepts of mental disorder (including lay and scientific theories of what disorders are, and what explains them), and the actual nature of those conditions. Historians have long shown that psychiatric concepts can be covertly shaped by social forces. What counts as ‘normal’ versus ‘eccentric’ versus ‘pathological’ behaviour is often prescribed by prevailing cultural norms and scientific authorities (whether legitimate or pseudo). A particularly dramatic example from 1851 is the diagnosis ‘Drapetomania’, which was given exclusively to Black slaves who fled their captors. The warped logic – which rested on the widespread and pernicious belief that God had ordained Black people to be enslaved – was that slavery was so beneficial, only a mentally ill person would cut and run. In this case, the concept was culturally shaped and pseudo, because it did not refer to a genuine condition, only mentally competent agents acting rationally."
+          "zh": "“被奴役的潜水员带着在非洲磨练出的精湛技艺遍布大西洋世界，使他们能够迅速从沉船（尤其是西班牙旧宝藏船）中打捞出数吨黄金、白银和其他物资。凭借世界上极少数人才具备的技术，潜水员以快速创造资本的独特能力，换取了半独立且享有特殊照顾的受剥削生活。”",
+          "en": "The African-honed expertise that enslaved underwater divers carried throughout the Atlantic world allowed them to quickly recover several tons of gold, silver, and other items from shipwrecks, especially old Spanish treasure hulks. Possessing proficiencies held by few in the world, divers exchanged their unique ability to rapidly produce capital for semi-independent lives of privileged exploitation."
         },
         {
-          "zh": "但文化也能正当地为精神病学概念提供依据，例如界定何为伤害以及“适当”行为的门槛。诸如“多大程度的沮丧或淡漠算作病态？”以及“该人的赌博行为是否显著干扰了其生活？”等问题的答案，既是科学的，也是文化的。例如，听到上帝说话看似是精神病学的教科书式案例，然而许多美国福音派信徒却积极培养这种体验，并将其视为亲近上帝的标志。精神病学自身的指南也承认，此类体验可以是宗教生活的正常组成部分。",
-          "en": "But culture can legitimately inform psychiatric concepts, such as notions of harm and thresholds for ‘appropriate’ behaviour. Answers to questions like How much despondence or apathy is pathological? and Is this person’s gambling significantly interfering with their life? are partly scientific and partly cultural. For example, hearing God speak seems like a textbook case of psychosis. Yet many US evangelicals actively cultivate the experience and consider it a sign of closeness to God. Psychiatry’s own guidelines recognise that such experiences can be a normal part of religious life."
-        },
-        {
-          "zh": "第二种公认的塑造形式是通过多种途径（包括健康的社会决定因素）调节心理健康结果。贫困、歧视、社会隔离、污名化以及获取医疗服务的途径等社会心理风险因素，会显著影响精神障碍的发病率、治疗效果乃至死亡率。例如，移民及其子女患精神分裂症的概率是本土人口的三倍，研究人员认为这一差距与歧视和社会排斥密切相关。",
-          "en": "The second accepted form of cultural shaping is by modulating mental health outcomes, through various pathways, including the social determinants of health. Poverty, discrimination, social isolation, stigma and access to care comprise psychosocial risk factors that can significantly impact disorder prevalence, treatment success, even mortality rates. For example, migrants and their children develop schizophrenia at three times the rate of native-born populations, a gap that researchers have linked to discrimination and social exclusion."
-        },
-        {
-          "zh": "第三种方式涉及文化对精神障碍“切身体验”（lived experience）的塑造。医学人类学家将“疾病生物实体”（disease，指解释医学症状的生物学病理）与“患病体验”（illness，指疾病症状被如何体验、表达和社会化理解）区分开来。文化能显著重塑患病体验。例如，艾滋病毒感染在任何地方都是相同的生物疾病，但艾滋病（艾滋病毒感染的晚期）的体验在不同文化语境中可能大相径庭——例如在普遍认为艾滋病是某种神罚的地方。",
-          "en": "The third way involves culture shaping the lived experience of mental disorder. Medical anthropologists distinguish between a ‘disease’ – a biological pathology that explains medical symptoms – and an ‘illness’ – how the symptoms of disease are experienced, expressed and socially understood. Culture can significantly shape illness. For example, an HIV infection may be the same disease everywhere, but the experience of AIDS (the late stage of the HIV infection) can differ considerably across cultural contexts – eg, where there is widespread belief that AIDS is a form of divine punishment."
-        },
-        {
-          "zh": "香港绝食形式的转变，通常被解释为上述两种文化塑造方式相互作用的结果。首先，西方的厌食症理论重塑了香港临床医生与大众对厌食症的概念理解；其次，这种概念的接纳引发了理解、体验和表达厌食痛苦的新方式，进而塑造出新的症状。文化塑造了医学概念，概念又塑造了患病体验。哲学家伊安·哈金（Ian Hacking）指出，这种情况会创造出一个复杂的反馈循环，概念与患病体验在其中不断互相重塑。他在《什么的社会构造？》（1999）一书中将其称为“循环效应”（looping effect）。",
-          "en": "The changing form of self-starvation in Hong Kong is commonly explained as an interaction of two of those types of cultural shaping. First, a Western theory of anorexia reshaped the concept of anorexia in Hong Kong, as understood by both clinicians and laypeople. Second, that conceptual uptake induced new ways of understanding, experiencing and expressing anorexic distress, thereby producing new symptoms. Culture shaped medical concepts; concepts shaped illness. The philosopher Ian Hacking argued that this situation can create a complex feedback loop, where concepts and illness-experience continuously remake each other. In The Social Construction of What? (1999), he called this the ‘looping effect’."
-        },
-        {
-          "zh": "文化能否渗透得更深，直接塑造“疾病生物实体”本身？我所说的塑造疾病，是指创造出新的病理形态，或是对已有病理做出足够大的改变，使其演变为一种必须重新分类、解释和治疗的新病况。在躯体医学中，对于文化而言答案通常是“否”，但对于化学和生物学因素而言则是“是”。如果我们使用抗生素治疗肺结核，它可能会在患者体内演变为耐多药结核病，这就需要截然不同的诊断和治疗策略。环境毒素、基因突变、感染和饮食都能重塑病理。文化变量或许会在上游发挥作用，例如促使医生过度开具抗生素，但文化内容本身——即这些实践背后的信念与意涵——对疾病本身毫无影响。文化似乎缺乏与底层病理产生直接因果联系的恰当途径。",
-          "en": "Can culture penetrate deeper, to shape diseases themselves? By shaping disease, I mean creating new pathologies, or altering an existing one enough that it becomes a new condition, one we must classify, explain and treat differently. In somatic medicine, the answer is generally ‘no’ for culture, but ‘yes’ for chemical and biological factors. If we expose a case of tuberculosis to antibiotics, it can evolve inside a patient into multidrug-resistant TB, which calls for a distinct diagnosis and treatment strategy. Environmental toxins, genetic mutations, infections and diet can all reshape pathologies. Cultural variables may play an upstream role, for example, by disposing doctors to overprescribe antibiotics. But the cultural content – the beliefs and meanings behind such practices – makes no difference to the disease itself. Culture seems to lack the right sort of causal connection to underlying pathologies."
-        },
-        {
-          "zh": "“患病体验”与“疾病生物实体”之间的清晰区分，似乎适用于大多数躯体疾病：无论出现在北京还是波士顿，霍乱、癌症和肝硬化都是相同的疾病实体，即使患者的体验形态可能千差万别。然而，这种区分在精神病学中是否依然成立？",
-          "en": "A crisp distinction between ‘illness’ and ‘disease’ seems appropriate for most somatic disorders: cholera, cancer and cirrhosis are the same diseases whether they appear in Beijing or Boston, even if illness profiles can vary wildly. Does the distinction hold for psychiatry?"
-        },
-        {
-          "zh": "有两个理由让我们怀疑这一区分在精神病学中不再适用。首先，精神障碍的典型特征——异常的思想、感受与行为——与可被文化塑造的患病体验特征高度重叠。心脏病医生在诊断或解释心瓣膜渗漏时，无需参考患者的信仰观念；但精神科医生做出诊断所依据的，却是精神层面上的“体征”（如言语混乱等外在可观察行为）和“症状”（如低自尊或恐胖等关于切身体验的主诉）。这些特征也被认为能在一定程度上解释障碍本身：例如在厌食症中，“恐胖”有时被视为驱动绝食行为的因果因素。",
-          "en": "There are two reasons to suspect it does not. First, the paradigmatic features of mental disorders – abnormal thoughts, feelings, behaviours – overlap massively with features of illness, which can be shaped by culture. A cardiologist does not consult their patient’s beliefs to diagnose or explain a leaking heart valve. But psychiatrists make diagnoses based on mental ‘signs’ (outwardly observable behaviours, like disorganised speech) and ‘symptoms’ (self-reports about lived experience, such as low self-esteem or a fear of fatness). These features are also thought to partially explain disorders: in anorexia, a fear of fatness is sometimes thought to drive self-starvation."
-        },
-        {
-          "zh": "其次，精神障碍是否依赖于传统医学意义上的生物学疾病，这一点尚不明确。无论是厌食症、抑郁症、精神分裂症还是其他任何精神障碍，目前均未发现明确的病理生理学机制——没有关于系统功能失调的清晰解释，也没有所谓的“化学物质失衡”。实际情况要混乱得多：患有精神疾病的人的大脑和身体仅在无数微小的细节上与健康人群存在差异。这使得精神病学只能依靠处于不同解释层面的多样化理论——有些看似合理，但都偏于局部与零碎，尚无一能够成熟到颠覆我们认知的地步。",
-          "en": "Second, it is not obvious that mental disorders depend on biological diseases, at least in the familiar medical sense. There is no identified pathophysiology for anorexia, depression, schizophrenia or any other mental disorder – no clear account of system dysfunction, no ‘chemical imbalance’. The picture instead is far messier: the brains and bodies of mentally ill people differ from unafflicted populations in myriad subtle ways. Psychiatry is left with diverse theories of disorder pitched at different explanatory levels – some plausible, all partial and piecemeal, none yet mature enough to revolutionise our understanding."
-        },
-        {
-          "zh": "精神的“软件”与其神经的“硬件”并不能被清晰地切割开来。",
-          "en": "Mental software is not cleanly separable from its neural hardware"
-        },
-        {
-          "zh": "尽管如此，精神病学机构仍倾向于将精神状况设想为类似“疾病实体”的存在。制定并出版《精神障碍诊断与统计手册》（DSM）的美国精神医学学会（APA）将精神障碍定义为一种反映“心理、生物或发育过程功能失调”的紊乱模式——即一种在……",
-          "en": "Even so, psychiatric institutions conceptualise mental conditions as disease-like. The American Psychiatric Association (APA), which writes and publishes the Diagnostic and Statistical Manual of Mental Disorders (DSM), defines mental disorder as a pattern of disturbance reflecting ‘a dysfunction in the psychological, biological, or developmental processes underlying mental functioning’ – a ‘dysfunction in the i"
+          "zh": "他们的技能不可替代，因此得以争取到优于绝大多数奴隶的待遇，甚至能分得一部分打捞物资。当然，考虑到所有繁重且危险的工作都由他们承担，这点分红终究显得微不足道。",
+          "en": "Their skills were so irreplaceable that they were able to negotiate for better treatment than most enslaved people, including a share of what they salvaged. Though, of course, a share isn’t much when you’re doing all the work."
         }
       ],
       "clues": [
-        "伊安·哈金（Ian Hacking）在《什么的社会构造？》（1999）中提出的“循环效应”（looping effect）：科学分类与被分类的人类客体之间存在持续互相重塑的动态反馈。",
-        "伊桑·沃特斯（Ethan Watters）在《像我们一样发疯》（Crazy Like Us）中记录了美国精神医学概念（如厌食症、PTSD）如何全球化并重塑其他文化的精神苦痛表达。"
+        "法理背景：欧洲中世纪至近世的“沉船特权”（Droit du naufrage）曾规定凡进入领主辖区海岸的沉船残骸皆归领主所有，后经长达数个世纪的商业法庭博弈，演变为厘清“漂流物”（flotsam）与“抛弃物”（jetsam）的现代海事救助法基础。",
+        "学术延伸：历史学家凯文·道森（Kevin Dawson）的研究揭示了近世大西洋奴隶制中鲜为人知的“技能型剥削”——精通潜水的西非人因水下打捞能力而被高价贩卖，并在残酷的奴隶制中挤压出微小的谈判空间。"
       ]
     },
     {
-      "title": "争执的建筑：1854年雅典教堂对话录",
-      "category": "建筑史",
-      "source": "The Public Domain Review",
-      "link": "https://publicdomainreview.org/essay/bickering-buildings",
+      "title": "纳博科夫谈优秀读者的修养：何为真正的“重读”",
+      "category": "文学批评",
+      "source": "The Marginalian",
+      "link": "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader/",
       "lang": "en",
-      "read_time": "约 8 分钟",
-      "intro": "19世纪中叶的雅典在重新欧洲化与重塑国家身份的阵痛中挣扎。本文借1854年雅典报章上一篇拟人化的讽刺对话，剖析了古拜占庭遗存、新古典主义重塑与列强政治交织下的建筑场域，展现了建成环境如何成为帝国博弈与民族焦虑的声学放大器。",
+      "read_time": "约 6 分钟",
+      "intro": "纳博科夫在《文学讲稿》中打破了将阅读视为单纯信息摄入或情感代入的迷思，提出真正的阅读本质上是对文本的“重读”。他将图书与绘画作对观，强调阅读绝非肉眼的物理推演，而是心灵与艺术感官在摆脱时间束缚后的整体鉴赏。",
       "paragraphs": [
         {
-          "zh": "1854年，雅典的诸位教堂有话要说——当时一位匿名作者在报刊上构想了一场发生在它们之间的争吵。尼科斯·马古利奥蒂斯（Nikos Magouliotis）倾听了这段喧嚣的对话，从中发现了拟人化呈现的诸多焦虑：关于希腊建筑身份认同、外部力量的影响，以及这个新成立的国家与其过去历史的关系。",
-          "en": "The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation’s relation to its past."
+          "zh": "“凡欲修饬文学素养者，必始于明辨之阅读。”洛夫克拉夫特曾如此奉劝有志于写作的人。正如我们此前所指出的，阅读是一门习得的技巧与可优化的工艺，而“不读”与“阅读”本身同样是重大的智识选择。由此可见，阅读绝非仅仅是摄入文本这一单一行为，它存在着造诣的层阶。然而，究竟怎样才算是一名“优秀的读者”？",
+          "en": "“All attempts at gaining literary polish must begin with judicious reading,” H.P. Lovecraft advised aspiring writers. We’ve already seen that reading is a learned skill and an optimizable technique, and that non-reading is as important an intellectual choice as reading itself, so it follows that reading, more than the mere monolithic act of ingesting text, comes with degrees of mastery. But what, exactly, does it mean to be a good reader?"
         },
         {
-          "zh": "人们常将建筑视为“历史的无声见证者”，但在历史长河中，建筑其实屡屡开口，尤其是在危机降临之际。1641年宗教改革鼎盛时期于伦敦出版的一本小册子中，两处曾作为天主教虔诚信仰场所的古迹便展开了对话，试图理解（同时嘲弄）新教徒对其造成的破坏。到了18世纪，更发展出一整套文本类型，作者们借此想象若建筑能够互相交谈或向路人倾诉，它们会说些什么。",
-          "en": "Buildings are often thought of as “silent witnesses of history”, but they have a history of talking, especially in moments of crisis. In a pamphlet published in London in 1641, at the height of the Reformation, two monuments that served as sites of Catholic devotion literally converse, trying to make sense of (and poke fun at) the Protestant vandalism against them.1 In the eighteenth century, a whole genre of texts developed in which authors imagined what buildings might have said if they could speak to each other or passersby.2"
+          "zh": "弗拉基米尔·纳博科夫（1899年4月22日—1977年7月2日）对文学与生活向来持有独到乃至固执的见解。事实证明，他在衡量何为“优秀读者”的标准上也同样坚持己见。在其汇编的《文学讲稿》中，纳博科夫记下了他在一次漫长的巡回讲学期间向某所“偏远省份学院”的学生提出的测验题目：",
+          "en": "Vladimir Nabokov (April 22, 1899–July 2, 1977) was a man of wonderfully opinionated insights on literature and life. He was also, it turns out, equally opinionated in his criteria for what constitutes a good reader. In his collected Lectures on Literature (public library), Nabokov offers the following exercise, which he posed to students at a “remote provincial college” while on an extended lecture tour:"
         },
         {
-          "zh": "这并非仅仅是大众媒体的独占现象。18世纪末，随着一批建筑师主张建筑应当通过具象符号、字母或铭文向人们传递其功能与涵义，“说话的建筑”（architecture parlante）理念应运而生。当关于某一纪念性建筑或城市景观的社会舆情占据主导时，建筑本身就必须亲自开口以正视听。这不仅体现在克洛德-尼古拉·勒杜（Claude-Nicolas Ledoux）等人的实验性设计中，也通过小册子、单页印品、漫画以及面向更广泛大众的报纸文章得以实现，为建构的物理环境赋予了声音。",
-          "en": "This was not just a matter for the popular press. The end of the eighteenth century saw the emergence of “architecture parlante” (speaking architecture), through a group of architects who argued that buildings ought to communicate their function and meaning to people, through figurative symbols, letters, or inscriptions.3 When opinions about a certain monument or a cityscape predominate, buildings must speak for themselves to set things straight. This happened through experimental designs by Claude-Nicolas Ledoux and others, but also through pamphlets, broadsheets, cartoons, and newspaper articles that were written for a broader public and gave voice to the built environment.4"
+          "zh": "请从下列选项中选出四项，以回答“一个读者具备什么条件才能成为优秀的读者”：\n- 读者应当加入读书会。\n- 读者应当将自己代入男主角或女主角。\n- 读者应当侧重于社会经济视角。\n- 读者应当偏好有情节与对话的故事，而非毫无动作的文本。\n- 读者应当看过该书改编的电影。\n- 读者应当是一位初露头角的新进作家。\n- 读者应当拥有想象力。\n- 读者应当拥有记忆力。\n- 读者应当准备一本字典。\n- 读者应当具备某种艺术感官。",
+          "en": "Select four answers to the question what should a reader be to be a good reader:\n- The reader should belong to a book club.\n- The reader should identify himself or herself with the hero or heroine.\n- The reader should concentrate on the social-economic angle.\n- The reader should prefer a story with action and dialogue to one with none.\n- The reader should have seen the book in a movie.\n- The reader should be a budding author.\n- The reader should have imagination.\n- The reader should have memory.\n- The reader should have a dictionary.\n- The reader should have some artistic sense."
         },
         {
-          "zh": "19世纪中叶的雅典，随着新成立的希腊国家狂热地建设新首都，涌现出大量新建筑，却鲜有建筑理论产出。受过正规学院训练的建筑师们或许正忙于设计，又或许心存敌意、秘而不宣，未将理论落于纸端。然而，大众报刊上却充斥着建筑批评，多出自匿名作者之手，且往往带有讽刺意味。1854年2月3日，雅典报纸《雅典娜》（Athena）刊登了一篇匿名的讽刺文本，题为《首都钟楼对话录》（A Dialogue between the Belfries of the Capital）。在文中，雅典各教堂的钟楼对时政与城市的未来展开辩论，且对欧洲瞬息万变的地缘政治保持着敏锐的觉察。",
-          "en": "In mid-nineteenth-century Athens, the furious construction of the new capital in the recently established Greek state produced a lot of new buildings, but little architectural theory. Academically trained architects in Athens may have been too busy designing, or too antagonistic and secretive, to share their theories in writing. But architectural criticism abounded in the popular press, often penned by anonymous authors and frequently satirical. On February 3, 1854, the Athenian newspaper Athena (Αθηνά) published an anonymous satirical text titled “A Dialogue between the Belfries of the Capital [Διάλογος των κωδωνοστασίων της Πρωτευούσης]”.5 In it, the belfries of Athens’ churches debate current affairs and the future of the city, acutely aware of the shifting geopolitics of Europe."
+          "zh": "学生们大多倾向于情感共鸣、情节动作以及社会经济或历史视角。当然，正如你所料，优秀的读者是那些兼具想象力、记忆力、字典以及某种艺术感官的人——纳博科夫补充道，只要有机缘，他便致力于在自身与他人身上培养这种感官。",
+          "en": "The students leaned heavily on emotional identification, action, and the social-economic or historical angle. Of course, as you have guessed, the good reader is one who has imagination, memory, a dictionary, and some artistic sense–which sense I propose to develop in myself and in others whenever I have the chance."
         },
         {
-          "zh": "雅典在二十年前便已成为希腊首都，是密集建设活动的中心。当时制定了基于矩形网格重建城市并沿纪念性轴线拓展的规划。古代遗址被清理掉了碎石以及任何被视为障碍物的东西，其中包括拜占庭与奥斯曼时期的遗存。一座座宏伟的新古典主义建筑拔地而起，以承载国家的新机构：大学、研究院、图书馆、王宫……这座曾经的奥斯曼小镇，正试图将自己改造为一座欧洲式的首都。",
-          "en": "Athens had become the Greek capital two decades earlier, and was the epicentre of intensive building activity. Plans were drawn up to rebuild it on a rectangular grid and expand it on monumental axes.6 Its ancient sites were cleared of rubble and anything else that was seen as an obstruction, including Byzantine and Ottoman remains.7 Monumental neoclassical buildings were erected to house the country’s new institutions: a university, an academy, a library, a palace. . . The small Ottoman town of Athens was trying to transform itself into a European capital."
+          "zh": "随后，他进一步探讨了阅读中的时间维度，并阐明了“重读”的价值：",
+          "en": "He goes on to consider the element of time in reading, making a case for the value of rereading:"
         },
         {
-          "zh": "考虑到这种雄心，巧合的是，《对话录》恰以拜占庭式大天使教堂（Taxiarchs）的钟楼开口拉开序幕。这座建于11世纪的谦逊小礼拜堂坐落于古罗马阿哥拉（Roman Agora）旁，后来不幸被拆除，而在文中它却极度自信地夸耀道：",
-          "en": "Given this aspiration, it is fitting that the “Dialogue” opens with the belfry of the Byzantine church of Taxiarchs, a modest eleventh-century chapel that stood next to the Roman Agora and would in later years be demolished,8 boasting with great confidence:"
+          "zh": "顺便一提，我使用“读者”一词时是非常宽泛的。说来奇妙，人其实无法“阅读”一本书，人只能“重读”它。一个好的读者、一个主要读者、一个积极且富于创造力的读者，必然是一位重读者。让我来告诉你原因。当我们初读一本书时，双眼费劲地自左向右移过一行又一行、一页又一页，这种针对书本的复杂生理劳作，以及在时空维度上了解图书梗概的过程，本身构成了我们与艺术鉴赏之间的阻碍。而当我们观赏一幅画作时，即使画中同样包含深度与铺展的元素，我们也不必以某种特殊方式移动视线。在初次接触画作时，时间元素并未真正介入。然而阅读一本书，我们必须花费时间去熟悉它。我们没有某种肉体器官（就像观画时的眼睛那样）能够一举吞吐全貌然后再细细品味细节。但在第二次、第三次或第四次重读时，在某种意义上，我们对待一本书的态度就如同对待一幅画。不过，切勿将肉眼这一进化的奇迹巨作与心灵——那更为骇人的成就——混为一谈。一本书，无论它是虚构作品还是科学著作（两者之间的界限并不像人们普遍认为的那样清晰），虚构作品首先诉诸的是心灵。心灵、大脑，以及脊柱顶端那一阵战栗的感知，才是（或应当是）人在阅读时所使用的唯一器官。",
+          "en": "Incidentally, I use the word reader very loosely. Curiously enough, one cannot read a book: one can only reread it. A good reader, a major reader, an active and creative reader is a rereader. And I shall tell you why. When we read a book for the first time the very process of laboriously moving our eyes from left to right, line after line, page after page, this complicated physical work upon the book, the very process of learning in terms of space and time what the book is about, this stands between us and artistic appreciation. When we look at a painting we do not have to move our eyes in a special way even if, as in a book, the picture contains elements of depth and development. The element of time does not really enter in a first contact with a painting. In reading a book, we must have time to acquaint ourselves with it. We have no physical organ (as we have the eye in regard to a painting) that takes in the whole picture and then can enjoy its details. But at a second, or third, or fourth reading we do, in a sense, behave towards a book as we do towards a painting. However, let us not confuse the physical eye, that monstrous masterpiece of evolution, with the mind, an even more monstrous achievement. A book, no matter what it is—a work of fiction or a work of science (the boundary line between the two is not as clear as is generally believed)—a book of fiction appeals first of all to the mind. The mind, the brain, the top of the tingling spine, is, or should be, the only instrument used upon a book."
         },
         {
-          "zh": "“所有路过此地的旅行者都会把目光投向我，对我赞叹不已。许多人说，在全世界，值得一提的钟楼只有三座：提诺斯岛[圣母教堂]的钟楼、斯特拉斯堡[大教堂]的钟楼，以及我……我这么说绝非出自虚荣——前几天我看到一位[英国]勋爵，他不仅怀着极大的好奇心观察我，还惊呼道：‘凭宙斯起誓！这座钟楼值得被搬进大英博物馆！’……还有哪座建筑曾从这个开明的世界听到过如此这般的赞美呢？”",
-          "en": "All the travellers that pass by here fix their eyes on me and admire me. Many say that, in the whole world, there are only three belfries worth talking about: the one of [Our Lady of] Tinos, the one of [the Cathedral of] Strasbourg, and me. . . . And I do not say this out of any vanity — the other day I saw an [English] lord who not only observed me with great curiosity, but also cried in admiration: “By Zeus! This belfry is worthy of being transported to the British Museum!” . . . What other building has ever heard such praise from the Enlightened world?9"
-        },
-        {
-          "zh": "实际上，当时极少有外国旅行者（无论是旁观者还是掠夺者）或当地官方对希腊的拜占庭教堂感兴趣。对其进行系统性保护的努力要到19世纪末才开始，但起初，尽管表面上颁布了要求保护拜占庭、威尼斯及土耳其“中世纪遗存”的法律，这些建筑却几乎未受到关注。其中许多教堂因失修而被废弃，或为给新道路和新建筑让路而被拆除，甚至被回收用作修建新教堂的石料。1833年对雅典的一项调查记录了总共115座教堂，其中仅有30座被认为状况尚可、值得修复；而约十年后的另一项调查显示，这其中仅有一半得以存续。",
-          "en": "In reality, few foreign travellers (whether onlookers or looters) or local authorities were interested in Greece’s Byzantine churches at that time.10 Systematic efforts for their protection would begin toward the end of the nineteenth century,11 but initially, these buildings received little attention,12 despite the ostensible existence of a law ordering the preservation of the Byzantine, Venetian, and Turkish “relics of the Middle Ages”.13 Many of these churches were left in disrepair or demolished to make way for new streets and buildings,14 or even reclaimed as material for the construction of new churches.15 A survey of Athens in 1833 documented a total of 115 churches, of which only 30 were deemed in a good enough condition to merit repairs; a survey made roughly a decade later indicated that only half of those survived.16"
-        },
-        {
-          "zh": "大天使教堂钟楼吹嘘的口吻当然带有极强的讽刺意味，因为与后奥斯曼时期雅典的所有其他教堂一样，它充其量也是简陋的。1800年前后的城市景观图——例如爱德华·多德韦尔（Edward Dodwell）绘制的名作《雅典巴扎》——展示的天际线是由宣礼塔而非教堂钟楼所主导的。在奥斯曼统治下的基督教徒只有在其建筑不与清真寺竞争的前提下才被允许修建或修复教堂。在大多数情况下，独立式钟楼是不被允许的。雅典的旧教堂只有简陋的钟楼，通常位于现有墙体的延伸处，单面挂钟悬于拱形开口之下。",
-          "en": "The Taxiarchs belfry’s braggadocio was ironic, of course, because like all the rest of post-Ottoman Athens’ churches, it was modest at best. Views of the city around 1800 — such as Edward Dodwell’s famous image of The Bazaar at Athens — show a skyline dominated by minarets, not bell towers. Christians living under Ottoman rule were only allowed to build or repair churches as long as their architecture did not compete with that of the mosques.17 In most cases, freestanding bell towers were not allowed. The old churches of Athens only had modest belfries, usually at the extension of an existing wall, where a single bell hung under an arched opening."
-        },
-        {
-          "zh": "1833年奥斯曼军队撤出雅典后，城内所有的宣礼塔以及许多清真寺都被陆续拆除。在19世纪40与50年代，一系列新建教堂或翻修现有教堂的项目开始探索全新的建筑可能性、风格与类型，其中一些涉及宏伟乃至独立式的钟楼。正是在这种新建工程的背景下，《对话录》中的钟楼们聚在一起展开了讨论。",
-          "en": "After the withdrawal of Ottoman forces from Athens in 1833, all of the city’s minarets were gradually demolished, along with many of its mosques. In the 1840s and 50s, a number of projects for the erection of new churches or the refurbishment of existing ones began to explore new architectural possibilities, styles, and typologies, some of which involved monumental, at times freestanding bell towers.18 It was precisely such a new construction that the belfries of the “Dialogue” were meeting to discuss."
-        },
-        {
-          "zh": "这则消息是由位于提塞翁（Thisseion）附近的圣玛丽娜（Saint Marina）教堂钟楼宣布的：这座开凿于仙女丘（Hill of the Nymphs）岩石上的微型13世纪礼拜堂，几乎与大天使教堂一样鲜为人知，而且也同样在日后被拆除，取而代之的是一座现代教堂。",
-          "en": "The news is announced by the belfry of Saint Marina near Thisseion: carved into the rock of the Hill of the Nymphs, this minuscule thirteenth-century chapel was almost as obscure as the Taxiarchs, and, like it, was later demolished and replaced by a modern church.19"
-        },
-        {
-          "zh": "圣玛丽娜打断了大天使：\n[圣玛丽娜：] 安静点，兄弟，别喊了……你停止吹嘘的时候到了。\n[大天使：] 你在说什么呢，我那微不足道的小钟楼？原谅我，我甚至都不知道你的存在。告诉我，为了谁、为什么我要停止？\n[圣玛丽娜：] 我听说……一座耀眼、高耸且优雅的钟楼很快将在我们的城市拔地而起。\n[大天使：] 在哪里，小家伙，在哪里？你说它会很高？\n[圣玛丽娜：] 是的！老尼科德摩斯（Nikodemos）正计划耀瞎我们的双眼；他想按照自己的形象和样式造一个孩子。许多人说这将是最美丽的造物。\n[大天使：] 你说它很高？\n[圣玛丽娜：] 我听说它会很高，高耸入云……",
-          "en": "Saint Marina interrupts the Taxiarchs:\n[Saint Marina:] Quiet down, brother, stop shouting. . . . Now comes the time when you will cease your bragging.\n[Taxiarchs:] What are you talking about, my insignificant little belfry? Pardon me, I was unaware of your existence. Tell me, why and for whom should I cease?\n[Saint Marina:] I heard . . . that a gleaming, tall and elegant belfry will soon be erected in our city.\n[Taxiarchs:] Where, my little one, where? And it will be tall, you say?\n[Saint Marina:] Yes! the old Nikodemos is planning to dazzle our eyes; he wants to make a child in his own image and likeness. Many say that this will be the most beautiful creature.\n[Taxiarchs:] And tall, you say?\n[Saint Marina:] I heard it will be tall, as tall as the sky. . .20"
-        },
-        {
-          "zh": "“尼科德摩斯”[即救世主尼科德摩斯教堂，亦称吕科德摩斯教堂]是一座11世纪的拜占庭教堂，其彻底翻修工程包括修筑一座全新的、独立的四层钟楼，这在当时对雅典而言是前所未有的创举。在沙皇尼古拉一世递交请愿书后，该教堂被移交给雅典不断扩大的俄罗斯社群。或许正是当时新拜占庭建筑风格在俄罗斯帝国的流行，促成了这座钟楼模仿其相邻教堂的设计。这座于1855年竣工的钟楼，摹仿了教堂独特的建筑细节，从砖砌拱窗、掐丝砌石，到伪库法体（Kufic）装饰和细条状陶瓷齿饰，无不一一呼应。",
-          "en": "“Nikodemos” [Sotira Nikodemou, also known as Lykodemou] was an eleventh-century Byzantine church, whose complete refurbishment included the erection of a new, freestanding, four-storey bell tower, then an unprecedented novelty for the city. The church had been given to Athens’ expanding Russian community after a petition from Tsar Nicholas I. It was perhaps the popularity of neo-Byzantine architecture in the Russian Empire at the time that led to the bell tower being designed in imitation of the church it neighboured. The tower, completed in 1855, imitated the church’s distinctive details, from its brick-arched windows and cloisonné masonry to its pseudo-Kufic ornament and thin strips of ceramic dentils.21"
-        },
-        {
-          "zh": "这座由俄罗斯资金资助的炫目建筑具有重大的政治涵义。当时克里米亚战争（1853–1856）正处于酣战状态，而由巴伐利亚出身的奥托国王统治的希腊发现自己夹在欧洲大国之间进退维谷。俄罗斯对奥斯曼帝国的进攻，及其宣称保护苏丹统治下所有东正教徒权益的主张，深深吸引了新近独立的希腊人——其中一些复仇主义者甚至梦想着希腊能“收复”伊斯坦布尔与圣索菲亚大教堂。然而，英法两国正在施加压力要求希腊撤兵。1854年5月12日（即《对话录》发表三个月后，且该教堂的修复工程仍在进行之中），英法联军占领了比雷埃夫斯港和雅典城，迫使奥托国王从奥斯曼领土撤军并宣布希腊保持中立。",
-          "en": "Built with Russian funds, this flamboyant construction had important political implications. The Crimean War (1853–56) was in full swing, and Greece, ruled by the Bavarian-born King Otto, had found itself trapped between Europe’s Great Powers. Russia’s attack on the Ottoman Empire and its claim to defend the well-being of all Orthodox Christians living under the Sultan’s rule appealed to newly independent Greeks — some of whom were revanchists that dreamt of a Greek “reconquest” of Istanbul and the Hagia Sophia. However, England and France were applying their own pressure for Greece to withdraw. On May 12, 1854 (three months after the publication of the “Dialogue”, and while the restoration of the church was still under way), England and France occupied the port of Piraeus and the city of Athens, and forced King Otto to withdraw his troops from Ottoman territories and to declare Greece’s neutrality."
-        },
-        {
-          "zh": "因此，雅典的三座非本土建造物随后加入了对话：位于古罗马阿哥拉的埃尔金钟楼（建于1814年，用以容纳埃尔金勋爵掠夺帕特农神庙大理石雕刻后赠送的大型时钟）；位于菲勒利农街（Philhellenon Street）的新哥特式圣公会教堂圣保罗教堂的钟楼；以及位于大学大街（Panepistimiou Avenue）的天主教圣狄奥尼修教堂（Saint Denis）的钟楼（其缓慢的施工进度已成为当地笑谈）。这三座建筑拟人化地代表了在希腊的外国利益，以及1830年后在雅典定居并资助其修建的各个外国社群（德国人、奥地利人、法国人、英国人与美国人）和教派（天主教与新教）。俄罗斯的存在对所有这些西方大国都构成了威胁，因此这三座外国建筑诉诸当地的爱国情感，强烈反对圣尼科德摩斯钟楼项目。",
-          "en": "Accordingly, three less indigenous structures of Athens then join the conversation: the Clock Tower of Elgin in the Roman Agora, which was built in 1814 to accommodate a large clock gifted by Lord Elgin after he had looted the Parthenon marbles;22 the belfry of the recently completed Saint Paul’s, a neo-Gothic Anglican church on Philhellenon Street;23 and the belfry of the Catholic church of Saint Dionysius the Areopagite (“Saint Denis”) on Panepistimiou Avenue, whose slow construction had become a local joke.24 These three buildings personified foreign interests in Greece and the various foreign communities (Germans, Austrians, French, English, and Americans) and confessions (Catholics and Protestants) that had settled in Athens after 1830 and had funded their construction. Russian presence represented a threat to all these Western powers, and so the three foreign buildings fiercely oppose the project of the bell tower of Saint Nikodemos by appealing to local patriotic sentiment."
-        },
-        {
-          "zh": "埃尔金钟楼率先发言：\n“这是阴谋！小偷，强盗！拿起武器，兄弟们！朋友们！邻居们！看哪，我们要灭亡了！快来救命！……看在上帝的分上，醒醒吧！看哪……我们的敌人……他逼近了，他就在这里……他俘虏了我们，他在杀人！”",
-          "en": "The Clock Tower of Elgin speaks first:\nIt’s a conspiracy! Thieves, robbers! Grab your arms, brothers! friends! neighbours! Look, we are perishing! rush to the rescue! . . . For the love of God, wake up! behold. . . our enemy. . . he is approaching, he is here... he captures us, he murders!25"
-        },
-        {
-          "zh": "圣公会教堂和圣狄奥尼修教堂的钟楼加入合唱：\n“别让他靠近！”",
-          "en": "The belfries of the Anglican church and Saint Denis join the chorus:\nDo not let him approach!"
-        },
-        {
-          "zh": "当当地的一座钟楼询问他们来者何人时，埃尔金钟楼宣告：\n“是莫斯科的加乌尔[Giaour]。”",
-          "en": "When one of the local belfries asks them who that incoming enemy is, the Clock Tower of Elgin declares:\nIt’s the Moscov Giaour [sic: Ο Μοσκόβ Γκιαούρ].26"
-        },
-        {
-          "zh": "土耳其语词汇“Giaour [gâvur]”是奥斯曼时期对非穆斯林（特别是基督教徒）的贬称。《对话录》的作者借这座英国钟楼之口说出此词，暗示了这些西方大国真正的立场：并非忠于片刻前被他们称为“兄弟”的希腊人，而是忠于奥斯曼苏丹。",
-          "en": "The Turkish word “giaour [gâvur]” was a derogatory Ottoman term for a non-Muslim, particularly a Christian. By putting this word in the mouth of the English tower, the author of the “Dialogue” hints at the true allegiance of these Western powers: not to the Greeks, whom they called “brothers” a moment ago, but to the Sultan."
-        },
-        {
-          "zh": "对许多希腊精英和巴伐利亚出身的君主制政府而言，维持与这些西方大国的盟友关系是当务之急——雅典的外国社群必须妥善安顿。然而，新建新教与天主教教堂对当地东正教民众来说是一种冒犯，因为他们自己并没有获得任何新建教堂。1841年，一位匿名报纸专栏作家谴责了希腊政府在为官方庆祝活动“修建一座……具备足够容量与必要体面的[东正教]教堂”方面表现出的“不可原谅的冷漠”。更雪上加霜的是，奥托国王本人登基后仍保持天主教信仰。尽管他出席东正教仪式，甚至资助了雅典都主教座堂的修建（该堂于1862年竣工），但他从未接受过东正教洗礼。这让他的许多希腊臣民大为不满。",
-          "en": "For many Greek elites and the Bavarian-born monarchy, maintaining the alliance with these Western powers was a priority — Athens’ foreign communities needed to be accommodated. But the erection of new Protestant and Catholic churches was an affront to the local Orthodox population, who were receiving no new church of their own. In 1841, an anonymous newspaper columnist condemned “the unforgivable indifference” of the Greek government with regard to “building an [Orthodox] church . . . with sufficient capacity and the needed propriety” for official celebrations.27 Adding insult to injury, King Otto himself had remained Catholic on taking the throne. Although he attended Orthodox celebrations and even sponsored the erection of the city’s Metropolitan Cathedral (which would be completed in 1862), he had not received an Orthodox baptism. This did not sit well with many of his Greek subjects."
-        },
-        {
-          "zh": "在此背景下，由俄罗斯东正教沙皇资助的对一座古老拜占庭教堂的盛大修复，无疑会受到许多雅典人的欢迎——甚至可能包括《对话录》的这位匿名作者。然而，《对话录》中所有的东正教教堂并未形成统一战线，教堂内部同样充满分歧。在两座古拜占庭教堂与三座西方建筑出场后不久，一座现代东正教教堂登上了舞台：圣艾琳教堂（Saint Eirini）。圣艾琳教堂四年前刚刚竣工，当时充当着雅典的东正教都主教座堂，是一座熠熠生辉的新文艺复兴风格建筑，其带粉刷墙面与山花的立面屹立于雅典首批纪念性干道之一的埃奥路街（Aiolou Street）上。然而，正如雅典的其他教堂一样……",
-          "en": "In this context, the pompous restoration of an old Byzantine church by the Orthodox Tsar of Russia would have certainly been welcomed by many Athenians — perhaps even by the anonymous author of the “Dialogue”. Still, all the Orthodox churches of the “Dialogue” do not form a unified front. The churches are riven by internal divides. Soon after the appearance of the two old Byzantine churches and the three Western structures, a modern Orthodox church enters the scene: Saint Eirini. Completed just four years earlier and serving at the time as the city’s Orthodox cathedral, Saint Eirini was a gleaming neo-Renaissance edifice, whose plastered and pedimented facade stood on one of the city’s first monumental avenues, Aiolou Street. Like the other Athenian churches, however"
+          "zh": "（可辅以马克·吐温关于十四种读者类型的幽默清单，以及纳博科夫论伟大讲故事者必须具备的三种品质对比参阅。）",
+          "en": "Complement with Mark Twain’s humorous list of the fourteen types of readers and Nabokov on the three qualities a great storyteller must have."
         }
       ],
       "clues": [
-        "【概念对照】说话的建筑（Architecture parlante）：18世纪末以克洛德-尼古拉·勒杜为代表的法国建筑师提出的概念，主张建筑外形应直观传达其功能与伦理价值。",
-        "【历史背景】克里米亚战争与希腊地缘困局：1853-1856年战争期间，新独立的希腊意图借俄国之力收复失地，却遭到英法军舰封锁与占领，凸显出希腊在新古典主义想象与列强实权博弈间的被动处境。"
+        "纳博科夫《文学讲稿》（Lectures on Literature）：收录其在康奈尔大学等校的教学讲义，呈现了其崇尚“细节解剖”与拒绝意识形态附会的审美主义文本阅读法。",
+        "马塞尔·普鲁斯特《关于阅读》（Sur la lecture）：探讨阅读如何作为一种精神唤醒与审美沉思的仪式，可与纳博科夫“阅读诉诸心灵与脊髓战栗”的论述互为对照。"
       ]
     },
     {
-      "title": "不幸的战士：老乌尔斯·格拉夫的素描世界",
-      "category": "艺术史",
+      "title": "人即机器：拉·梅特里的异端思想及其现代预言",
+      "category": "思想史",
       "source": "The Public Domain Review",
-      "link": "https://publicdomainreview.org/essay/soldiers-of-misfortune",
+      "link": "https://publicdomainreview.org/collection/man-a-machine",
       "lang": "en",
-      "read_time": "约 12 分钟",
-      "intro": "文艺复兴时期的瑞士艺术家老乌尔斯·格拉夫兼具雇佣兵与恶棍的双重身份，他将切身经历的暴力与堕落凝结于纸上。本文通过解析格拉夫笔下的士兵与性工作者图像，揭示了16世纪初早期现代国家机器成型、雇佣兵文化兴起背景下，社会底层与战争狂热交织出的无力与抑郁美学。",
+      "read_time": "约 6 分钟",
+      "intro": "1747年，法国医师拉·梅特里将笛卡尔“动物即机器”的推论彻底延伸至人类自身，出版了震动欧洲的《人是机器》。本文梳理了该书英译本的出版脉络与其激进的哲学立场，展现了一位早期唯物主义者如何以解剖学与生理学视角破除神学藩篱，并意外预言了现代认知科学的诞生。",
       "paragraphs": [
         {
-          "zh": "瑞士文艺复兴时期艺术家老乌尔斯·格拉夫（Urs Graf the Elder）既是一名雇佣兵，也是个恶棍；他将自己身处的暴力与恶行跃然呈现于画稿之上。米亚·特库米苏（Miya Tokumitsu）带我们领略他笔下那些令人惊叹的士兵与性工作者素描，并在这些常如噩梦般的场景中，读出了一种无能为力的抑郁情绪。",
-          "en": "A mercenary and miscreant, the Swiss Renaissance artist Urs Graf lived the violence and vice he summoned on his drafting table. Miya Tokumitsu introduces us to his astonishing drawings of soldiers and sex workers, and finds an impotent melancholy within these often nightmarish scenes."
+          "zh": "1637年，法国哲学家勒内·笛卡尔在《谈谈方法》中宣称动物不过是某种机器，由此引发轩然大波。一个多世纪后的1747年，法国医师瑞利安·奥弗鲁瓦·德·拉·梅特里（1709—1751）将这一观点进一步延伸至人类身上，结果招致了流亡的命运。",
+          "en": "In 1637, the French philosopher René Descartes caused a stir by claiming, in his Discourse on the Method, that animals are little more than machines. When, a bit over a century later, in 1747, the French physician Julien Offray de La Mettrie (1709–51) extended the argument to humans, he was driven into exile."
         },
         {
-          "zh": "许多艺术家能画出功力扎实的素描，但极少数人拥有赋予画面生命的笔触，能让单条线条饱含意味、情绪与神韵。几笔轻柔的杂乱涂抹变成了面露威胁与冷笑的鸮鸟；一丛速记般的斜线交织成草簇，散发出前方人体——一位挺身卖淫的年轻女子——所辐射出的肉欲能量。这些笔触出自老乌尔斯·格拉夫（约1485年—约1528年）之手，他是执笔的绝代大师之一，拥有十六世纪最为狂野的想象力。作为一位神秘而令人不安的人物，格拉夫留给世人一套惊人的素描作品，其中充斥着情色与抑郁并存的意象：血气方刚的士兵、狡黠的妓女，以及由羊男、好色的修道士和愚人组成的配角阵容。他的视觉符号反映了十六世纪初意大利战争时期瑞士军事文化的语境，并借由其自觉的奇特感性予以阐释。然而，他的构图至今仍因其劲爆的视觉风格以及对性与死亡的胆大探讨而令人着迷。弗洛伊德诞生的几个世纪前，格拉夫就已经洞悉了人类这些基本本能的深远角落。",
-          "en": "Many artists draw ably; a rarefied few draw with an animating touch that can imbue a single line with meaning, mood, and character. Some soft scribbles and scratches become an owl with a scowl full of menace and cynicism. A thatch of quick slashes forms a clump of grass that radiates the carnal energy of the figure before it, a young woman offering herself for sex.1 These marks appear in the work of Urs Graf the Elder (ca. 1485–ca. 1528), one of the great maestros of the pen, who possessed one of the wilder imaginations of the sixteenth century. A mysterious and troubling figure, Graf bequeathed to the world a set of astonishing drawings filled with erotic-melancholic imagery: virile soldiers and wily prostitutes, with a supporting cast of satyrs, lecherous monks, and fools. His iconography reflects the context of Swiss martial culture during the Italian Wars of the early sixteenth century, interpreted via his self-consciously bizarre sensibility. Yet his compositions continue to fascinate due to their punchy, graphic style and their audacious visual meditations on sex and death. Centuries before Freud, Graf plumbed the far reaches of these fundamental human drives."
+          "zh": "腓特烈大帝的宫廷几十年来一直是伏尔泰等争议性法国学者的避难所。1751年，他在为担任其御医的拉·梅特里致悼词时，精辟地概括了这场风波：",
+          "en": "Frederick the Great, whose court had for decades been the refuge of controversial Frenchmen like Voltaire, was pithy about the scandal in his 1751 funeral oration for La Mettrie, who served as Frederick’s court physician:"
         },
         {
-          "zh": "格拉夫于1485年前后出生于瑞士索洛图恩，由金匠父亲胡格（Hug）启蒙。除金属工艺外，他大概还从父亲那里学到了设计与素描的基础。青年时代（1503—1509年间），他在斯特拉斯堡担任书籍插画设计师，并在苏黎世从事金匠工作，最终定居巴塞尔并创立了自己的事业。1511年，他与西比拉·冯·布伦（Sibylla von Brunn）结婚，次年他们的儿子出生。在建立艺术事业与家庭的同时，格拉夫作为瑞士雇佣兵（Reisläufer）至少参加了四次军事行动：1511年他随家乡索洛图恩的军队开赴罗马；1513年加入巴塞尔远征军前往第戎；1515年在马里尼亚诺与法德军队作战；1521年又远征米兰和比科卡。",
-          "en": "Born in Solothurn, Switzerland, around 1485, Graf was taught by his goldsmith father, Hug, from whom he presumably learned the fundamentals of design and draftsmanship in addition to metalwork techniques. As a young man, between 1503 and 1509, he worked as a designer of book illustrations in Strasbourg and as a goldsmith in Zürich, finally settling in Basel and establishing his own enterprise. In 1511, he married Sibylla von Brunn; their son was born the following year. While establishing his artistic career and family, Graf fought in at least four military campaigns as a Swiss mercenary, or Reisläufer: he set out to Rome with a troop from his hometown of Solothurn in 1511; joined a Basel expedition to Dijon in 1513; fought French and German forces at Marignano in 1515; and in 1521 marched on Milan and Bicocca.2"
+          "zh": "“这部著作注定会惹怒那些因自身立场而公然敌视人类理性进步的人，它激起了莱顿所有教士对作者的围攻。加尔文派、天主教徒和路德宗信徒暂时忘却了圣餐同质论、自由意志、亡者弥撒以及教皇无误论等分歧，重新联合起来，共同迫害这位不幸同时身为法国人的哲学家。”",
+          "en": "This work, which was bound to displease men who by their position are declared enemies of the progress of human reason, roused all the priests of Leyden against its author. Calvinists, Catholics and Lutherans forgot for the time that consubstantiation, free will, mass for the dead, and the infallibility of the pope divided them: they all united again to persecute a philosopher who had the additional misfortune of being French."
         },
         {
-          "zh": "在生活中，格拉夫是个声名狼藉且无可救药的恶徒。他因多种违法行为多次遭到谴责和监禁，其中包括：家暴妻子；通奸及嫖娼；嘲弄与诽谤当地市民（包括一名神父、裁缝和马车夫）；以及往往在毫无征兆的情况下袭击当地居民。1518年，他因一次极其暴力的袭击致使受害者永久残疾而逃离该城。然而，次年他就被允许返回，因为该市铸币厂急需一名模具雕刻师，而格拉夫的才华过于出众，令当局无法对他实施永久封杀。巴塞尔的出版商也继续寻求他作为插画师的服务。从1527年起，关于格拉夫活动的文献记载便凭空消失了。西比拉于1528年10月改嫁（人们希望是嫁给了一个更好的人），这表明格拉夫届时可能已经离世或离开巴塞尔。那一年，格拉夫大约四十三岁。",
-          "en": "At home, Graf was a notorious and incorrigible miscreant. He was censured and jailed numerous times for transgressions that included: spousal battery; adultery and patronizing prostitutes; mocking and slandering local citizens including a priest, tailor, and coachmaker; and assaulting locals, often without apparent provocation. In 1518, he fled the city following an assault so violent that his victim was permanently disabled. He was permitted to return the following year, however, as the city was in need of a die-cutter for its mint and Graf’s talents proved too compelling for them to cancel him permanently.3 Basel’s publishers, too, continued to seek his services as an illustrator. From 1527, documentation of Graf’s activity evaporates. Sibylla remarried in October 1528 (one hopes, to a nicer man), suggesting that Graf had died or disappeared from Basel by then.4 That year, Graf would have been about forty-three years old."
+          "zh": "拉·梅特里的论证既简单又激进：倘若如笛卡尔所言，动物是一种机器，那么人类何尝不是？归根结底，我们难道不也受制于血液与体液的生理作用吗？作为军医在奥地利王位继承战争等战役中的亲历，让拉·梅特里意识到人体乃至人类自身皆有其局限。身心平衡完全依赖于肉体的健康，而意志或灵魂能发挥的作用微乎其微。“唯有身心愉悦或英勇无畏之时，我们方能思考，甚至方能成为正直之人；一切皆取决于我们这部机器的发条是如何拧紧的。”",
+          "en": "La Mettrie’s argument was as simple as it was radical: if, as Descartes argued, animals are a kind of machine, why wouldn’t man be? Are we not also ultimately ruled by the physiological effects of blood and humors? La Mettrie’s experience as a physician, including in the War of the Austrian Succession, had taught him that the human body, and thus man himself, had its limits. Both physical and mental balance were dependent on the health of the body, and the will or soul could only do so much. “We think not, nay, we are not honest men, but as we are cheerful, or brave; all depends on the manner of winding up our machine.”"
         },
         {
-          "zh": "不知为何，在频频奔赴战场与在当地滋事生非之间，格拉夫仍成功塑造了自己高产且成功的艺术家形象。如果他活跃于今天，必然符合“多栖创作者”的定义，因为他精通书籍插画、单页木刻设计、金银器工艺、花窗玻璃制作、蚀刻版画与素描。格拉夫还尝试了1510年代初兴起的腐蚀蚀刻版画这一新技术。金匠训练赋予了他敏锐的设计感与装饰性构图能力，这使他极受巴塞尔和斯特拉斯堡图书出版商的青睐，聘用他为插画师。（他工作效率极高这一点无疑也是一大加分项。）然而，素描才是格拉夫真正具有开创性的媒介。他采用引人注目的视觉风格来描绘越轨场景中的俗世主题；这是一种时至今日依然有效的视觉策略，在卡拉·沃克（Kara Walker）的作品中尤为明显，后者同样将剪影和吟游诗人表演等流行媒介中的形象与典故重构为噩梦般的场景。",
-          "en": "Somehow, amid all his decamping for battle and local troublemaking, Graf managed to be a prolific and successful artist. If he were active today, he would surely qualify as a “multihyphenate creator”, skilled as he was in book illustration and single-sheet woodcut design, metalwork, stained glass production, engraving, and drawing. Graf also experimented in the novel technique of etching, which emerged around the 1510s. From his goldsmith training, he developed a keen sense of design and ornamental composition that disposed him favorably to the book publishers of Basel and Strasbourg who employed him as an illustrator. (That he evidently worked quickly was surely a boon, too.) Drawing was the medium in which Graf was truly groundbreaking, however.5 He employed an eye-catching graphic style to depict vernacular subjects in transgressive scenarios; it is a visual strategy that remains effective still today, evident in the work of Kara Walker, who also reformulates figures and tropes from popular media like silhouettes and minstrel shows into nightmarish scenes."
+          "zh": "对笛卡尔而言，人与野兽的根本区别在于语言能力，这表明了灵魂的存在。拉·梅特里回应道，诚然如此——但这或许只是类人猿嘴唇与舌头的机械结构问题，而非本质上的差异。尤其考虑到手语的最新发展，“猴子的生理结构与运作方式与人类如此相似，我毫不怀疑，若对其加以悉心辅导，便能教会它说话，并随之按其能力理解一种语言。届时，它不再是野蛮或残缺的人，而会成为一个完整的人，一个风度翩翩的小家伙。”",
+          "en": "For Descartes, the thing that distinguished man from beast was the ability to speak, which indicated the presence of a soul. Sure, La Mettrie answered — but that was maybe a mechanical issue of the simian mouth and tongue, not a question of fundamental difference. Especially with the recent development of sign language, “the similitude of the structure and operations in the monkey are such, that I scarce doubt, but that if we carefully tutored this animal, we might teach him to speak, and by consequence to understand, according to his capacity, a language. Then he would no longer be a wild or imperfect man; he would be a compleat man, a little polite fellow”."
         },
         {
-          "zh": "在格拉夫众多描绘性交易的素描之一中，一名雇佣兵与一名妓女如情侣般依偎在一起，半相拥抱。但这绝非爱情的结合；女人面露倦色，抚摸着男人的钱袋，钱袋悬挂在他的脖子上，刚好位于他的阴囊饰袋（codpiece）和垂直佩戴的长剑上方。男人低头看着正在被评估的金钱，伸出一只开掌的手做出一副讨价还价的姿势。每个人都有对方想要的东西，同时也都有各自需要权衡的风险。如果被拒绝，男人将蒙受性羞辱；而做出这种拒绝的女人，则面临招致殴打与强奸等报复手段的风险——男人壮硕的体格与庞大、如阳物般的武器暗示了这种可能性。她还可能婚外怀孕，这本身就带来重重危机与负担。而性病的阴影同时笼罩着两个人。看起来危害最小的结果，似乎是一场双方自愿的金钱与性爱的交易，事后男女主角各奔东西，身体无恙。但考虑到当时从事性交易的女性通常因缺乏其他生存手段而入行，这类交易很难说是在平等的条件下进行的。尽管如此，正如这位女性随身携带的钥匙、沉重的钱袋和短剑所表明的那样——这些都是早期现代时期户主的常见视觉象征——她显然已经将命运赋予她的牌打到了最好。她并非完全没有权力或权威。",
-          "en": "In one of Graf’s many drawings of sex work, a mercenary soldier and prostitute stand together as a couple, in a half embrace. This is no love match; wearing a weary expression, the woman fondles the man’s purse, which dangles from his neck just above his codpiece and a perpendicularly hanging sword. Gazing down at the coin bundle being evaluated, the man extends an open hand in a gesture of negotiation. Each person has something the other wants as well as their own risks to weigh. If rejected, the man suffers sexual humiliation. By issuing such a rejection, the woman risks provoking revenge in the form of battery and rape — a possibility suggested by the man’s burly physique and ample, priapic weaponry. She could become pregnant out of wedlock, a condition with its own jeopardies and burdens. The specter of venereal disease looms over both figures. The least harmful outcome seems a mutually agreeable exchange of sex for money in which both protagonists depart, health intact. But given that women in the sex trade at this time usually entered it for lack of other means of survival, such transactions were hardly made on equal terms.6 Nevertheless, this woman has apparently made the best of her lot in life, as evidenced by her keys, heavy purse, and dagger — all common visual signifiers of a head of household during the early modern period. She is not entirely without power or authority."
+          "zh": "将人称为动物（进而称为机器）已足够忤逆，但真正的问题在于拉·梅特里企图否认上帝的存在。在据传撰写仓促的《人是机器》中，他指责笛卡尔及其他自然神论者不过是胆小鬼和偏执狂，明明亲眼目睹了自然给出的证据，却拒绝接受。即便在18世纪激进分子的避风港莱顿，这种言论也过于越界。（更糟糕的是，他习惯在出版物中挑起论战，《人是机器》几乎将矛头指向了当时的所有知名哲学家，包括洛克、莱布尼茨和马勒伯朗士；不过，弗朗西斯·培根倒是被他奉为“勋爵”）。",
+          "en": "To call man an animal (and therefore a machine) was bad enough, but the real problem was that La Mettrie was attempting to disprove the existence of God. In Man a Machine, reportedly written relatively quickly, he accused Descartes and other deists of being cowards and bigots, able to see for themselves the proofs given by nature but unwilling to accept them. Even in Leiden, a haven for eighteenth-century radicals, that was going a bit far. (It also didn’t help that he had a habit of picking fights in print, and indeed Man a Machine directs its ire against nearly every prominent philosopher, including Locke, Leibniz, and Malebranche. Francis Bacon, however, is “my lord”.)"
         },
         {
-          "zh": "格拉夫的图像开启了一扇观察瑞士雇佣兵那令人头晕目眩且充满危险的世界的窗口，这一形象是现代黎明时期政治与社会剧变的象征。正是雇佣兵的日常劳动，推动了文艺复兴时期战争与国家治理模式的划时代变革。意大利战争（一场缠绕着瑞士、法国、意大利和德国军队的多年混战）孕育了新的作战方式，催生了前所未有的庞大职业军队，主要由精通现代武器与战术的步兵组成。与格拉夫同时代的德国艺术家阿尔布雷希特·杜勒（Albrecht Dürer，1471–1528）创作的双页全景木刻版画描绘了十六世纪的要塞围城战，画面中展示了庞大而训练有素的部队编队、重型火炮以及庞大后勤车队的协同运作。这绝非靠强征来的农家子弟和乡村无业游民所能完成的行动，它需要大量有能力、历经战火考验的士兵。这种以军队专业化与扩张为特征的新型战争模式，带来了前所未有的财政开支，从而产生了另一项如今人们所熟知的国家机器：庞大而精密的税收与信用体系。",
-          "en": "Graf’s imagery opens a view onto the heady and hazard-filled world of the Swiss mercenary, a figure emblematic of political and social upheaval at the dawn of the modern era. It was the mercenary’s daily labor that implemented epochal shifts in war- and statecraft that emerged during the Renaissance. The Italian Wars (a yearslong mêlée that entangled Swiss, French, Italian, and German forces) engendered new methods of warfare that entailed larger-than-ever armies of professional troops, mostly infantry, skilled in modern weapons and tactics.7 A two-sheet panoramic woodcut by Graf’s German contemporary, Albrecht Dürer (1471–1528), pictures a sixteenth-century fortress siege, complete with large, disciplined troop formations, heavy artillery, and the logistical coordination of massive baggage trains. This is not the kind of operation that can be carried out by a labor force significantly padded with pressed peasant boys and village layabouts. It required large numbers of competent, battle-hardened soldiers. This new way of making war, defined by the simultaneous professionalization and expansion of armies, came at an unprecedented financial cost, producing another now-familiar piece of state machinery: sprawling, sophisticated taxation and credit systems.8"
+          "zh": "此处展示的文本是该作法文版问世后不久出版的首个英译本。或许是基于法文匿名版末尾的一则附记，英译本将作者归为法国贵族让-巴蒂斯特·德·博耶，即达尔让斯侯爵（1704—1771）。后者同样流亡于腓特烈的宫廷，并因其风靡欧洲的色情兼哲学畅销小说《哲学家泰雷丝》（1748）而闻名。",
+          "en": "The text presented here is the first edition of the English translation of the work, which appeared soon after the French. Likely on the basis of a note in the back of the anonymous French edition, the English translation attributes the text to the French nobleman Jean-Baptiste de Boyer, the Marquis d’Argens (1704–71), a fellow exile at Frederick’s court who was known all over Europe for his best-selling pornographic-cum-philosophical novel Thérèse philosophe (1748)."
         },
         {
-          "zh": "这种现代战争艺术冲击了瑞士的社会秩序。1477年，瑞士长枪兵在南锡战役中击败“大胆查理”及其勃艮第骑士后名扬欧洲大陆。来自西欧各地的军队都急于招募瑞士新兵充实阵营。突然之间，此前面临放牛命运的瑞士乡村青年，如今有机会通过应征入伍享受旅行、冒险、性快感以及以战利品形式获取潜在财富的可能性。他所需要做的，只是向过路的招募者报名。事实上，参军的瑞士放牛郎数量众多，以至于他们在战场上的德意志宿敌——“国土佣仆”（Landsknechte，意为“大地之仆”）——创造了一整套以牛为主题的绰号来嘲讽他们：如“牛嘴”（Kuhmäuler）、“牛娃”（Kuhbuben）、“牛尾”（Kuhschwäntze）。雇佣兵文化迅速融入瑞士社会，不论是城市还是乡村的男子，参与一两次军旅远征成为了普遍现象。应征入伍的并不只有无知或贫困者，格拉夫的艺术家同胞尼克劳斯·曼努埃尔（Niklaus Manuel，约1484–1530）也曾多次担任雇佣兵。除了在视觉艺术上的追求外，曼努埃尔还是剧作家，并从1510年起担任伯尔尼市议会议员直至去世——是一位真正的文艺复兴式通才。",
-          "en": "This modern warcraft shook up the Swiss social order. In 1477, Swiss pikemen surged into continental renown following their victory over Charles the Bold and his Burgundian knights in the Battle of Nancy.9 Armies from all over Western Europe were keen to fill their ranks with Swiss recruits. Rather suddenly, a Swiss youth from the countryside, who had previously faced a future of cowherding, now had the opportunity to enjoy travel, adventure, sexual hijinks, and potential riches in the form of war booty. All he had to do was enlist with the recruiter passing through town. In fact, enough Swiss cowherds enlisted that their German battlefield antagonists, called Landsknechte (“servants of the land”), coined a panoply of cow-themed epithets to describe them: Kuhmäuler (cow mouths), Kuhbuben (cow boys), Kuhschwäntze (cow tails).10 Mercenary culture quickly embedded itself into Swiss society, and it became common for men, urban and rural, to dabble in warfare for a campaign or two.11 It was not only the uneducated or destitute who answered the calls to fight. Graf’s artist compatriot, Niklaus Manuel (ca. 1484–1530), also did some turns as a mercenary. In addition to his pursuits in the visual arts, Manuel was a playwright and member of the Bern civic council from 1510 until his death — a true Renaissance man.12"
+          "zh": "一篇语气急促的序言（署名仅为“MAN”）阐明了该书的论述赌注及其讨伐的敌人：“特定的一群人，他们似乎乐于反对任何鼓励我们摆脱习俗、偏见与教育强加给人类理性的枷锁之事。”因此据学者李芙·尤肯与吉·罗里克指出，这位匿名译者让英文版变得更具论辩色彩也就不足为奇了——或许是因为当时的英国读者自诩比法国同行更为自由和开放。",
+          "en": "A breathless preface (signed only as MAN) makes clear the discursive stakes of the work, and the enemies against whom it is directed: “a particular set of men, who seem to have an interest in opposing whatever encourages us to shake off the manacles with which custom, prejudice, and education, have fettered human reason.” Perhaps unsurprisingly, then, according to Lieve Jooken and Guy Rooryck, the anonymous translator made the English edition even more polemical, perhaps because English readers flattered themselves on being infinitely more liberal and free-thinking than their French counterparts."
         },
         {
-          "zh": "并非所有雇佣兵都能像曼努埃尔那样在军旅与市民生活之间游刃有余，远征打仗也绝非全是游侠式的洒脱与阶层跃升。即便在战场上幸存下来，伤残与疾病仍是长期的威胁。军饷很容易在酒馆、妓院和赌场中挥霍一空。即便有战利品，也往往比预想的要微薄。城镇居民往往对这些流落各地、留下满身恶习、受辱女性、孤儿和受损财产的士兵保持警惕。老兵常常沦为浪人、酗酒者和乞丐。残疾、成瘾或失去生产力的男子变成了由怨声载道的市民承担的社会成本。各市镇也承受着劳动力流失之苦，因为年轻男子选择去远方当战士，而不是在当地做有生产力的农夫或行业学徒。（城市政府名义上有权限制当地招募人数，但此类政策的执行毫无成效，无序征兵屡禁不住。）因此，雇佣兵是一个具有二元性的社会形象：一方面是潇洒的追名逐利者；另一方面则是危险、放荡的愚人，他们本来留在家里谋一份正当生计会过得更好。",
-          "en": "Not all mercenaries were able to toggle successfully between military and civilian life like Manuel, nor was campaigning all swashbuckling and upward social mobility. Even if one survived the battlefield, injury and disease were persistent hazards. Wages were easily drained in taverns, brothels, and gambling dens. Loot, if there was any at all, could be more meager than envisioned. Townsfolk were often wary of soldiers who left trails of vice, disgraced women, orphans, and damaged property. Veterans frequently descended into vagrancy, drunkenness, and beggary. Disabled, addicted, or otherwise unproductive men became a social cost borne by resentful citizens.13 Municipalities also suffered labor loss as young men opted to become faraway fighters rather than locally productive agricultural workers or trade apprentices.14 (City governments had nominal authority to cap the number of local recruits, but enforcement of such policies was ineffectual and unregulated enlistment abounded.)15 The mercenary was therefore a dyadic social figure: on the one hand, a dashing glory seeker; on the other, a dangerous, dissolute fool who would have done better to remain home and earn an honest living.16"
+          "zh": "在诸多方面，拉·梅特里的文本具有令人震惊的现代性。作为一名新亚里士多德主义唯物论者，他预言了现代类人猿语言实验；他主张特定犯罪者（尤其是产后女性）应能以精神失常为由获判无罪；他甚至像拉康那样提出想象界具有原生性，一切交流皆具象征意味；有时他的论调甚至酷似布鲁诺·拉图尔。然而在另一些时刻，他又深受时代的局限：他论及体液论与面相学，并在生育领域写道，“男性主导了一切，而女性仿佛沉浸于深沉的睡眠中，神游于某种狂喜状态。”不过，那毕竟还是1740年代。",
+          "en": "And La Mettrie’s text is, in many ways, shockingly modern. He was a neo-Aristotelian materialist who anticipated modern ape speech experiments; he argued that certain criminals, especially postpartum women, should be able to be found not guilty by reason of insanity. He even, like Lacan, suggested that the imaginary was primary, that all communication was symbolic. Sometimes he sounds like Bruno Latour. Yet at other moments, he is a man very much of his time: he writes of the humors and physiognomy and how, in the realm of reproduction, “the man does all, whilst the woman as it were enjoys a profound sleep, and is lost in a sort of extasy”. Well, it was still the 1740s."
         },
         {
-          "zh": "格拉夫在一幅将“战争命运”描绘为佩戴珠宝的绝代佳人的素描中，寓言化地展示了雇佣兵生涯的这场赌博。斜穿过她下体的剑柄，不加掩饰地暗示了胜诉战士除了金钱之外所享有的性战利品。然而，命运女神的姿态转瞬即逝。她站在平静如镜、映射着风景与天空的水面之上的球体上；艳阳高照，附近的一艘船降下了船帆。但风云总是变幻莫测，正如几朵绵羊般的白云和一缕缓缓漂移的烟囱炊烟所预示的那样。更明确的是，命运女神高举着一只沙漏，里面的细沙正在流动。",
-          "en": "Graf allegorizes the wager of the mercenary life in a drawing depicting War Fortune as a beautiful woman adorned with jewels. The sword shaft that passes over her genitals unsubtly indicates the sexual spoils that the victorious soldier enjoys alongside his financial ones. Fortune’s posture is fleeting, however. She stands atop a sphere in waters placid enough to mirror the landscape and sky; the sun shines and a nearby boat has lowered its sail. But the winds always change, portended by a few pillowy clouds and a gently drifting plume of chimney smoke. More to the point, Fortune holds aloft an hourglass whose sands are in motion."
+          "zh": "据传拉·梅特里是一位富有魅力且热情洋溢的人，但他最终因过于沉溺于享乐而在波茨坦失去了朋友——包括伏尔泰和达尔让斯。他出版的为享乐主义辩护的《享乐的艺术》（1751）成为了导火索。他迫切希望重返法国，却在一次派对上意外猝死，据传是因为食用过量的松露肉酱。在整个19世纪，他一直遭受“抹煞记录”（damnatio memoriae）的命运；而如今，他被公认为认知科学的先驱。",
+          "en": "Reportedly a charming, ebullient man, La Mettrie eventually lost friends in Potsdam — including Voltaire and d’Argens — through too much bon vivanterie. His publication of L’Art de jouir (1751), a defense of hedonism, was the last straw. He wanted desperately to go back to France, but died unexpectedly at a party, supposedly after eating too much truffle pâté. He was subject to a damnatio memoriae until well into the nineteenth century; today he is considered the forefather of cognitive science."
         },
         {
-          "zh": "在其他作品中，格拉夫将雇佣兵赞颂为充满青春活力与地方自豪感的形象，对战争在个人或社会层面付出的代价似乎毫无顾虑。格拉夫创作了许多素描和版画——包括一套出色的白线木刻版画——描绘了双脚扎实站立的旗手骄傲地展示他们所在州旗帜的画面。旗手是战场上的专业人员，任务是在战斗中展示部队的旗帜，以用于组织指挥和振奋士气；他们的显眼（以及由此带来的脆弱性）使他们有权获得额外的报酬。格拉夫笔下的旗手身穿拉条破缝的短袖上衣，头戴羽饰飘逸的帽子，旗帜完全舒展，充满了吹嘘与张扬。此类图像是自1490年代开始兴起的可收藏军事版画（及部分素描）这一更大视觉文化的一部分，当时由于步兵规模的扩张，士兵正成为一种日益显著的社会存在。格拉夫的木刻系列向收藏家的爱国情怀示好，描绘了来自各个州的士兵与旗手，同时也迎合了具有集邮心理的买家——他们可以“收集全套”，并享受对瑞士联邦各地雇佣兵特征进行对比的乐趣。此外，白线格式的新颖性对版画鉴赏家也极具吸引力。",
-          "en": "In other works, Graf celebrates the mercenary as a figure of youthful vigor and local pride, with little seeming hesitancy about the costs of war, personally or socially. Graf made a number of drawings and prints — including a remarkable suite of white-line woodcuts — depicting wide-stanced standard-bearers proudly displaying the flags of their cantons. Standard-bearers were field specialists tasked with displaying their units’ ensigns during battle for both organizational purposes and morale; their visibility (and hence vulnerability) entitled them to extra pay.17 Graf’s standard bearers are full of braggadocio with their slashed tunics, buoyant hat feathers, and flags in full spread. Such images were part of a larger visual culture of collectible military prints (and some drawings) that began to flourish in the 1490s, just as soldiers were becoming an increasing social presence due to the expansion of infantries.18 Graf’s woodcut series makes overtures to collectors’ patriotism, depicting a soldier and ensign from each canton, and also appealed to buyers with a completist bent — they could “collect the whole set” and enjoy comparing and contrasting the characteristics of mercenaries across the Swiss confederation. The novelty of the white-line format, too, would have appealed to print connoisseurs."
-        },
-        {
-          "zh": "正如格拉夫从切身体会中所了解到的那样，英雄主义的理想往往是对军旅生活的一种神秘化。在他贯穿始终的作品中，士兵们时而花哨愚蠢，时而脆弱残忍，时而沉静乃至偶尔温柔。在一幅幽默的素描中，一名瑞士士兵几乎完全被他对时髦鸵鸟羽毛失去控制的热爱所淹没。这种配饰在瑞士士兵中尤为流行，以至于德意志……",
-          "en": "As Graf knew from experience, the ideal of heroism is often a mystification of the soldiering life. Throughout his work, soldiers are by turns foppish and foolish, vulnerable and cruel, subdued and occasionally gentle. In one humorous drawing, a Swiss soldier is almost completely subsumed by his out-of-control penchant for fashionable ostrich feathers. This accessory was particularly popular among Swiss soldiers, so much so that the Germ"
+          "zh": "“这就是我的体系，”他在《人是机器》的结尾写道，“或者说，如果我没有大错特错的话，这就是真理。它简明扼要：随任何人去辩驳吧。”",
+          "en": "“This is my system”, he wrote at the end of Man a Machine. “Or rather, this is the truth, if I am not much mistaken. It is short and plain: Let who will dispute it.”"
         }
       ],
       "clues": [
-        "延伸参考：阿尔布雷希特·杜勒（Albrecht Dürer）同期的军事木刻版画，可对照观察同一时期德国与瑞士艺术家对军事宏大叙事与世俗情欲的不同呈现视角。",
-        "历史背景：16世纪初的意大利战争（Italian Wars）与瑞士雇佣兵（Reisläufer）文化，揭示了从中世纪向早期现代国家演进过程中，军事专业化与财税体制的深度关联。"
+        "抹煞记录（Damnatio Memoriae）：古罗马时期消灭反叛者存在印记的刑罚。拉·梅特里因激进的唯物论与享乐主义主张，曾长期被18及19世纪启蒙哲学主流排除在正统学术叙事之外。",
+        "笛卡尔二元论与机械唯物主义：笛卡尔主张“心物二元”，认为精神独立于肉体；拉·梅特里则将身心关系彻底拉回解剖学与生理学层面，成为从古典机制哲学向现代认知科学过渡的关键环扣。"
       ]
     }
   ],
   "vocab": [
     {
-      "word": "catalyst",
-      "phonetic": "/ˈkætəlɪst/",
-      "meaning": "催化剂；引发变化的因素",
-      "example_en": "What we do know is that her death became a catalyst for the rapid importation of a Western conceptual framework that reshaped how Hong Kong understood and experienced disordered eating in young women.",
-      "example_zh": "我们所确知的是，她的去世成了一个催化剂，促使西方概念框架被快速引入，进而重塑了香港对年轻女性饮食失调症的理解与体验。",
-      "source": "Aeon"
+      "word": "windfall",
+      "phonetic": "/ˈwɪndfɔːl/",
+      "meaning": "意外之财",
+      "example_en": "On the other hand, powerful landowners were eager to preserve their right to the occasional random windfall.",
+      "example_zh": "另一方面，有权势的地主们急于保留他们偶尔获得意外之财的权利。",
+      "source": "JSTOR Daily"
     },
     {
-      "word": "hallmark",
-      "phonetic": "/ˈhɔːlmɑːrk/",
-      "meaning": "显著特征；标志",
-      "example_en": "The cognitive hallmark of Western anorexia – a distorted body image – was largely absent.",
-      "example_zh": "西方厌食症在认知上的显著特征——扭曲的身体形象——在此基本上并不存在。",
-      "source": "Aeon"
+      "word": "forfeit",
+      "phonetic": "/ˈfɔːrfɪt/",
+      "meaning": "（因事故或违规）丧失，被没收",
+      "example_en": "Neither wealthy merchants nor traveling kings were particularly enthusiastic about the idea that an accident at sea could mean forfeiting all their cargo.",
+      "example_zh": "无论是富商还是出行的国王，都不太愿意接受“海上意外可能意味着丧失所有货物”这一观念。",
+      "source": "JSTOR Daily"
     },
     {
-      "word": "abound",
-      "phonetic": "/əˈbaʊnd/",
-      "meaning": "大量存在；丰富",
-      "example_en": "But architectural criticism abounded in the popular press, often penned by anonymous authors and frequently satirical.",
-      "example_zh": "但建筑批评在大众报刊上大量涌现，这些文章往往由匿名作者撰写，且频繁带有讽刺色彩。",
-      "source": "The Public Domain Review"
+      "word": "judicious",
+      "phonetic": "/dʒuːˈdɪʃəs/",
+      "meaning": "明智的，有见识的",
+      "example_en": "“All attempts at gaining literary polish must begin with judicious reading,” H.P. Lovecraft advised aspiring writers.",
+      "example_zh": "“所有提升文学修养的尝试都必须从有见识的阅读开始，”H.P. 洛夫克拉夫特这样建议有志于写作的人。",
+      "source": "The Marginalian"
     },
     {
-      "word": "imbue",
-      "phonetic": "/ɪmˈbjuː/",
-      "meaning": "使充满；赋予（某种品质或情感）",
-      "example_en": "Many artists draw ably; a rarefied few draw with an animating touch that can imbue a single line with meaning, mood, and character.",
-      "example_zh": "许多艺术家画功出众；但只有极少数人能以生动的笔触，赋予单单一根线条以意味、情绪与神采。",
-      "source": "The Public Domain Review"
+      "word": "laborious",
+      "phonetic": "/ləˈbɔːriəs/",
+      "meaning": "费力的，艰苦的",
+      "example_en": "When we read a book for the first time the very process of laboriously moving our eyes from left to right, line after line, page after page, this complicated physical work upon the book... stands between us and artistic appreciation.",
+      "example_zh": "当我们第一次读一本书时，双眼费力地一行又一行、一页又一页地从左向右移动，这种复杂的体力劳动阻碍了我们对艺术的鉴赏。",
+      "source": "The Marginalian"
     },
     {
-      "word": "prolific",
-      "phonetic": "/prəˈlɪfɪk/",
-      "meaning": "（艺术家、作家等）多产的",
-      "example_en": "Somehow, amid all his decamping for battle and local troublemaking, Graf managed to be a prolific and successful artist.",
-      "example_zh": "不知为何，在频频奔赴战场与在当地聚众滋事的间隙，格拉夫竟依然成功地成为了一位多产的艺术家。",
+      "word": "pithy",
+      "phonetic": "/ˈpɪθi/",
+      "meaning": "简练的，精辟的",
+      "example_en": "Frederick the Great, whose court had for decades been the refuge of controversial Frenchmen like Voltaire, was pithy about the scandal in his 1751 funeral oration for La Mettrie...",
+      "example_zh": "腓特烈大帝在1751年为拉·梅特里致的悼词中对这场丑闻做出了精辟简练的评价，数十年来他的宫廷一直是伏尔泰等有争议的法国人的避难所……",
       "source": "The Public Domain Review"
     }
   ]
