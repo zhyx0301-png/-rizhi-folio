@@ -12,6 +12,9 @@ sys.stdout.reconfigure(line_buffering=True)
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 KIMI_API_KEY = os.environ.get("KIMI_API_KEY")
 
+GEMINI_BASE = "https://" + "generativelanguage.googleapis.com/v1beta"
+KIMI_URL = "https://" + "api.moonshot.cn/v1/chat/completions"
+
 def parse_json_safe(text):
     text = text.strip()
     if text.startswith("```"):
@@ -29,7 +32,7 @@ def get_candidate_models():
     print("正在获取可用的 Gemini 模型列表...")
     try:
         res = requests.get(
-            f"[https://generativelanguage.googleapis.com/v1beta/models?key=](https://generativelanguage.googleapis.com/v1beta/models?key=){GEMINI_API_KEY}",
+            f"{GEMINI_BASE}/models?key={GEMINI_API_KEY}",
             timeout=30
         )
         res.raise_for_status()
@@ -53,7 +56,6 @@ def get_candidate_models():
     flash_models = sort_models([m for m in clean if "flash" in m.lower() and "lite" not in m.lower()])
     lite_models = sort_models([m for m in clean if "lite" in m.lower()])
 
-    # 顺序：Gemini Pro -> 所有标准 Flash -> Lite
     ordered = pro_models + flash_models + lite_models
     return ordered if ordered else clean[:5]
 
@@ -64,7 +66,6 @@ def call_kimi(prompt, expect_json=True):
     if not KIMI_API_KEY:
         raise RuntimeError("未配置 KIMI_API_KEY，无法使用 Kimi 兜底")
 
-    url = "[https://api.moonshot.cn/v1/chat/completions](https://api.moonshot.cn/v1/chat/completions)"
     headers = {
         "Authorization": f"Bearer {KIMI_API_KEY}",
         "Content-Type": "application/json"
@@ -80,8 +81,8 @@ def call_kimi(prompt, expect_json=True):
     last_err = None
     for attempt in range(2):
         try:
-            print(f"正在调用 Kimi 兜底模型 (kimi-k3.1-pro)...")
-            resp = requests.post(url, headers=headers, json=payload, timeout=120)
+            print("正在调用 Kimi 兜底模型 (kimi-k3.1-pro)...")
+            resp = requests.post(KIMI_URL, headers=headers, json=payload, timeout=120)
             if resp.status_code in (429, 500, 503):
                 print(f"Kimi 繁忙 ({resp.status_code})，5 秒后重试...")
                 time.sleep(5)
@@ -104,10 +105,9 @@ def call_llm(prompt, expect_json=True):
     if expect_json:
         payload["generationConfig"]["responseMimeType"] = "application/json"
 
-    # 1. 先一路尝试 Gemini（Pro -> Flash -> Lite）
     last_err = None
     for model in list(CANDIDATE_MODELS):
-        url = f"[https://generativelanguage.googleapis.com/v1beta/](https://generativelanguage.googleapis.com/v1beta/){model}:generateContent?key={GEMINI_API_KEY}"
+        url = f"{GEMINI_BASE}/{model}:generateContent?key={GEMINI_API_KEY}"
         for attempt in range(2):
             try:
                 resp = requests.post(url, json=payload, timeout=75)
@@ -133,7 +133,6 @@ def call_llm(prompt, expect_json=True):
                 print(f"Gemini {model} 调用异常: {e}")
                 time.sleep(3)
 
-    # 2. Gemini 全线（含最低配 Lite）都失败后，自动切 Kimi 兜底
     print(f"Gemini 所有模型均不可用（最后错误: {last_err}），自动切换 Kimi 兜底...")
     return call_kimi(prompt, expect_json=expect_json)
 
