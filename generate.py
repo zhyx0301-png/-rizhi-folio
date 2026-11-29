@@ -18,6 +18,8 @@ KIMI_API_KEY = os.environ.get("KIMI_API_KEY")
 GEMINI_BASE = "https://" + "generativelanguage.googleapis.com/v1beta"
 KIMI_URL = "https://" + "api.moonshot.cn/v1/chat/completions"
 
+MIN_ARTICLE_CHARS = 800
+
 DEFAULT_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -359,26 +361,34 @@ def fetch_candidates(sources, per_source_limit=15, current_date=None):
     return candidates
 
 
-def extract_full_text(url, fallback_summary):
+def extract_full_text(url, min_chars=MIN_ARTICLE_CHARS):
+    """提取全文；若正文过短（疑似残缺短文或摘要页），返回 None。"""
+    text = None
     try:
         downloaded = trafilatura.fetch_url(url)
         if downloaded:
-            text = trafilatura.extract(downloaded, include_comments=False, include_tables=False)
-            if text and len(text) > 300:
-                return text[:12000]
+            extracted = trafilatura.extract(downloaded, include_comments=False, include_tables=False)
+            if extracted and len(extracted.strip()) >= min_chars:
+                return extracted.strip()[:12000]
+            if extracted and len(extracted.strip()) > len(text or ""):
+                text = extracted.strip()
     except Exception as e:
         print(f"正文提取失败 {url}: {e}")
 
     try:
         resp = requests.get(url, timeout=20, headers=DEFAULT_HEADERS)
         resp.raise_for_status()
-        text = trafilatura.extract(resp.text, include_comments=False, include_tables=False)
-        if text and len(text) > 200:
-            return text[:12000]
+        extracted = trafilatura.extract(resp.text, include_comments=False, include_tables=False)
+        if extracted and len(extracted.strip()) >= min_chars:
+            return extracted.strip()[:12000]
+        if extracted and len(extracted.strip()) > len(text or ""):
+            text = extracted.strip()
     except Exception as e:
         print(f"带请求头抓取正文失败 {url}: {e}")
 
-    return fallback_summary
+    actual_len = len(text or "")
+    print(f"正文长度不足 {min_chars} 字（实际 {actual_len} 字），判定为残缺或过短条目并跳过：{url}")
+    return None
 
 
 def main():
@@ -423,7 +433,11 @@ def main():
             continue
         item = candidates[idx]
         print(f"第 2 步 ({count}/{len(indices)})：正在抓取并精翻《{item['title']}》（来源：{item['source']}）...")
-        raw_text = extract_full_text(item["link"], item["summary"])
+        raw_text = extract_full_text(item["link"], min_chars=MIN_ARTICLE_CHARS)
+        if not raw_text:
+            print(f"跳过残缺/过短文章：《{item['title']}》")
+            continue
+
         if item["lang"] == "en":
             english_corpus.append(f"【来源：{item['source']}】\n{raw_text[:4000]}")
 
