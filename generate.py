@@ -7,7 +7,29 @@ import requests
 import trafilatura
 
 API_KEY = os.environ.get("GEMINI_API_KEY")
-API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}"
+
+def get_api_url():
+    res = requests.get(
+        f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}",
+        timeout=30
+    )
+    res.raise_for_status()
+    all_models = [
+        m["name"] for m in res.json().get("models", [])
+        if "generateContent" in m.get("supportedGenerationMethods", [])
+    ]
+    flash_models = [
+        m for m in all_models
+        if "flash" in m.lower()
+        and "lite" not in m.lower()
+        and "tts" not in m.lower()
+        and "image" not in m.lower()
+    ]
+    model = flash_models[-1] if flash_models else all_models[0]
+    print(f"自动选用模型: {model}")
+    return f"https://generativelanguage.googleapis.com/v1beta/{model}:generateContent?key={API_KEY}"
+
+API_URL = get_api_url()
 
 def call_gemini(prompt, expect_json=True):
     payload = {
@@ -128,10 +150,11 @@ def main():
     # 3. 提取今日 5 个实用高频英语词
     vocab = []
     if english_corpus:
+        corpus_text = "\n\n".join(english_corpus)
         vocab_prompt = f"""
 请从以下今日英文文章中，挑选 5 个最适合中等词汇量读者积累的「外刊高频实用词」（避开冷门学术生僻词和过于基础的初中词，选在人文社科与日常表达中反复出现的好词）。
 文章摘录：
-{"\n\n".join(english_corpus)}
+{corpus_text}
 
 严格返回 JSON：
 {{
