@@ -1,15 +1,16 @@
 {
   "daily_count": 3,
   "ai_frequency": "occasional",
-  "editor_rules": "以人文社科通识为主（历史、哲学、社会学、文学、文化、政治），彻底排除心灵鸡汤、成功学、科技史和纯新闻快讯。AI 相关内容仅关注当下最新演进与实用思考。英文文章需完整逐段精翻。",
+  "editor_rules": "第一核心区为历史、地理、哲学、社会、文学。优先选择能带来真实事实、脉络梳理、考据或清晰分析框架的文章，让人读完真正增长见识；拒绝空洞抒情、概念堆砌、泛泛而谈或缺乏实质信息的浅薄内容。社会议题优先选择与个人日常状态、阅读与信息习惯、工作协作或判断力切身相关的方向，与个人生活和经验关联度低的远距离社会议题优先级较低。明确避开建筑、艺术、医学（含精神疾病、生理病理）相关文章，除非极其罕见且高度契合核心兴趣主线，否则不选。在保证质量与题材契合度的前提下，尽量兼顾中文深度文章与英文外刊精翻，避免全期单一语言。英文文章需完整逐段精翻。",
   "tomorrow_note": "",
   "sources": [
     { "name": "Aeon", "url": "https://aeon.co/feed.rss", "lang": "en", "category": "哲学与社会", "enabled": true },
-    { "name": "JSTOR Daily", "url": "https://daily.jstor.org/feed/", "lang": "en", "category": "历史与文化", "enabled": true },
-    { "name": "The Public Domain Review", "url": "https://publicdomainreview.org/rss.xml", "lang": "en", "category": "思想史与艺术", "enabled": true },
-    { "name": "The Marginalian", "url": "https://www.themarginalian.org/feed/", "lang": "en", "category": "文学与随笔", "enabled": true },
-    { "name": "The Conversation", "url": "https://theconversation.com/us/arts/articles.atom", "lang": "en", "category": "人文社科", "enabled": true },
+    { "name": "JSTOR Daily", "url": "https://daily.jstor.org/feed/", "lang": "en", "category": "历史与地理", "enabled": true },
+    { "name": "The Marginalian", "url": "https://www.themarginalian.org/feed/", "lang": "en", "category": "文学与思想", "enabled": true },
+    { "name": "The Public Domain Review", "url": "https://publicdomainreview.org/rss.xml", "lang": "en", "category": "历史与文献", "enabled": true },
+    { "name": "The Conversation · Politics & Society", "url": "https://theconversation.com/us/politics/articles.atom", "lang": "en", "category": "社会与治理", "enabled": true },
     { "name": "One Useful Thing", "url": "https://www.oneusefulthing.org/feed", "lang": "en", "category": "AI 前沿", "enabled": true },
-    { "name": "返朴", "url": "https://rsshub.app/wechat/mp/msgalbum/MzA5NDkzNjIwMg==/1336426334538874881", "lang": "zh", "category": "科学通识", "enabled": false }
+    { "name": "澎湃新闻·思想市场", "url": "https://rsshub.app/thepaper/list/25483", "lang": "zh", "category": "历史与社会", "enabled": true },
+    { "name": "返朴", "url": "https://rsshub.app/wechat/mp/msgalbum/MzA5NDkzNjIwMg==/1336426334538874881", "lang": "zh", "category": "通识与思辨", "enabled": true }
   ]
 }
