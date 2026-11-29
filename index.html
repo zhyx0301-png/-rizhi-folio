@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="日知" />
+  <title>日知 · The Folio</title>
+  <style>
+    :root {
+      --bg: #FAF9F6; --card: #F3F1EC; --text: #2C2C2C; --muted: #6E6A63;
+      --border: #E5E1D8; --accent: #7C5C3E; --hl: #EFE6D5;
+      --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      --fs: 17px;
+    }
+    [data-theme="dark"] {
+      --bg: #1B1A18; --card: #24221F; --text: #DCD8D0; --muted: #989288;
+      --border: #33302B; --accent: #C5A07D; --hl: #383128;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--text); font-family: var(--font-serif);
+      line-height: 1.85; font-size: var(--fs); transition: background .25s, color .25s;
+      padding-bottom: 80px; -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 50; background: var(--bg);
+      border-bottom: 1px solid var(--border); padding: 10px 18px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-family: var(--font-sans); font-size: 13px; color: var(--muted);
+    }
+    .topbar-actions { display: flex; gap: 14px; align-items: center; }
+    .btn-link { background: none; border: none; color: var(--muted); font-size: 13px; cursor: pointer; font-family: var(--font-sans); }
+    .btn-link:hover { color: var(--text); }
+    .container { max-width: 660px; margin: 0 auto; padding: 0 20px; }
+    .masthead { text-align: center; padding: 40px 0 28px; border-bottom: 1px solid var(--border); }
+    .masthead h1 { font-size: 28px; font-weight: 600; letter-spacing: 3px; }
+    .masthead .en { font-style: italic; font-weight: 400; color: var(--muted); font-size: 18px; letter-spacing: 1px; margin-left: 6px; }
+    .masthead .meta { font-family: var(--font-sans); font-size: 12px; color: var(--muted); margin-top: 10px; letter-spacing: 1px; }
+    .toc { padding: 20px 0; border-bottom: 1px solid var(--border); }
+    .toc-item { padding: 10px 0; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .toc-title { font-size: 16px; font-weight: 500; }
+    .toc-tag { font-family: var(--font-sans); font-size: 11px; color: var(--accent); white-space: nowrap; }
+    article { padding: 38px 0; border-bottom: 1px solid var(--border); }
+    .art-meta { font-family: var(--font-sans); font-size: 12px; color: var(--muted); margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+    .art-title { font-size: 22px; line-height: 1.45; margin-bottom: 18px; font-weight: 600; }
+    .intro-box { background: var(--card); border-left: 3px solid var(--accent); padding: 14px 16px; margin-bottom: 24px; font-size: 15px; color: var(--muted); line-height: 1.7; }
+    .para { margin-bottom: 18px; cursor: pointer; }
+    .para-en { display: none; margin-top: 8px; padding-left: 12px; border-left: 2px solid var(--border); font-size: 15px; color: var(--muted); line-height: 1.65; font-family: Georgia, serif; }
+    .para.show-en .para-en { display: block; }
+    .clues { margin-top: 28px; padding: 14px 16px; background: var(--card); border-radius: 6px; font-size: 14px; color: var(--muted); }
+    .clues-title { font-family: var(--font-sans); font-size: 12px; color: var(--accent); margin-bottom: 6px; font-weight: 600; }
+    .clues li { margin-left: 16px; margin-bottom: 4px; }
+    .art-actions { margin-top: 18px; display: flex; gap: 10px; font-family: var(--font-sans); }
+    .chip { border: 1px solid var(--border); background: none; color: var(--muted); padding: 5px 12px; border-radius: 20px; font-size: 12px; cursor: pointer; }
+    .chip.active { border-color: var(--accent); color: var(--accent); background: var(--hl); }
+    .vocab-section { padding: 36px 0; border-bottom: 1px solid var(--border); }
+    .section-head { font-family: var(--font-sans); font-size: 13px; color: var(--accent); letter-spacing: 1.5px; margin-bottom: 18px; font-weight: 600; }
+    .vocab-card { background: var(--card); border-radius: 8px; padding: 16px; margin-bottom: 14px; }
+    .vocab-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .vocab-word { font-family: Georgia, serif; font-size: 20px; font-weight: 600; }
+    .vocab-phonetic { font-family: var(--font-sans); font-size: 13px; color: var(--muted); margin-left: 8px; }
+    .vocab-meaning { font-size: 15px; margin-bottom: 8px; }
+    .vocab-ex { font-size: 14px; color: var(--muted); line-height: 1.6; border-top: 1px dashed var(--border); padding-top: 8px; }
+    .note-section { padding: 36px 0; }
+    textarea, input[type="text"], input[type="password"] {
+      width: 100%; background: var(--card); border: 1px solid var(--border); color: var(--text);
+      border-radius: 6px; padding: 12px; font-family: var(--font-sans); font-size: 14px; outline: none;
+    }
+    .btn-primary {
+      margin-top: 10px; background: var(--accent); color: #fff; border: none;
+      padding: 9px 18px; border-radius: 6px; font-family: var(--font-sans); font-size: 13px; cursor: pointer;
+    }
+    .modal-mask {
+      display: none; position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 100;
+      justify-content: center; align-items: flex-end;
+    }
+    .modal-mask.open { display: flex; }
+    .modal {
+      background: var(--bg); width: 100%; max-width: 600px; max-height: 85vh; overflow-y: auto;
+      border-radius: 16px 16px 0 0; padding: 22px 20px 36px; font-family: var(--font-sans);
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+    .tabs { display: flex; gap: 16px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+    .tab { padding-bottom: 8px; cursor: pointer; font-size: 14px; color: var(--muted); border-bottom: 2px solid transparent; }
+    .tab.active { color: var(--accent); border-color: var(--accent); font-weight: 600; }
+    .setting-row { margin-bottom: 18px; }
+    .setting-label { font-size: 13px; color: var(--muted); margin-bottom: 8px; display: block; }
+    .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+    .seg button { border: none; background: none; padding: 6px 14px; font-size: 13px; color: var(--muted); cursor: pointer; }
+    .seg button.active { background: var(--accent); color: #fff; }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: var(--text); color: var(--bg); padding: 8px 16px; border-radius: 20px;
+      font-family: var(--font-sans); font-size: 13px; display: none; z-index: 200;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span id="top-issue">日知</span>
+    <div class="topbar-actions">
+      <button class="btn-link" onclick="toggleFont()">字号</button>
+      <button class="btn-link" onclick="toggleTheme()">护眼</button>
+      <button class="btn-link" onclick="openArchive()">归档·收藏</button>
+      <button class="btn-link" onclick="openSettings()">编审</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <header class="masthead">
+      <h1>日知<span class="en">The Folio</span></h1>
+      <div class="meta" id="issue-meta">正在加载最新一期…</div>
+    </header>
+    <div class="toc" id="toc"></div>
+    <main id="articles"></main>
+    <section class="vocab-section" id="vocab-section" style="display:none;">
+      <div class="section-head">今日词笺 · 5 词</div>
+      <div id="vocab-list"></div>
+    </section>
+    <section class="note-section">
+      <div class="section-head">给明天主编的留言</div>
+      <textarea id="tomorrow-note" rows="3" placeholder="例如：明天想多看一篇欧洲史或文学随笔，AI 暂停一天…"></textarea>
+      <button class="btn-primary" onclick="saveTomorrowNote()">发送给明天的主编</button>
+    </section>
+  </div>
+
+  <!-- 归档·收藏·生词弹窗 -->
+  <div class="modal-mask" id="archive-modal" onclick="if(event.target===this)this.classList.remove('open')">
+    <div class="modal">
+      <div class="modal-head"><strong>归档 · 收藏 · 生词</strong><button class="btn-link" onclick="document.getElementById('archive-modal').classList.remove('open')">关闭</button></div>
+      <div class="tabs">
+        <div class="tab active" onclick="switchTab('issues', this)">往期归档</div>
+        <div class="tab" onclick="switchTab('favs', this)">文章收藏</div>
+        <div class="tab" onclick="switchTab('words', this)">生词夹</div>
+      </div>
+      <div id="archive-body"></div>
+    </div>
+  </div>
+
+  <!-- 编审设置弹窗 -->
+  <div class="modal-mask" id="settings-modal" onclick="if(event.target===this)this.classList.remove('open')">
+    <div class="modal">
+      <div class="modal-head"><strong>编审设置</strong><button class="btn-link" onclick="document.getElementById('settings-modal').classList.remove('open')">关闭</button></div>
+      <div class="setting-row">
+        <span class="setting-label">每日篇数</span>
+        <div class="seg" id="seg-count">
+          <button onclick="setCfg('daily_count', 2)">2 篇</button>
+          <button onclick="setCfg('daily_count', 3)">3 篇</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <span class="setting-label">AI 前沿板块</span>
+        <div class="seg" id="seg-ai">
+          <button onclick="setCfg('ai_frequency', 'off')">关闭</button>
+          <button onclick="setCfg('ai_frequency', 'occasional')">偶尔</button>
+          <button onclick="setCfg('ai_frequency', 'daily')">每天 1 篇</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <span class="setting-label">订阅源开关</span>
+        <div id="sources-list"></div>
+      </div>
+      <div class="setting-row" style="border-top:1px solid var(--border); padding-top:14px;">
+        <span class="setting-label">云端同步密钥（可选，填一次即可让手机改规则生效）</span>
+        <input type="text" id="gh-repo" placeholder="GitHub 仓库（如 yourname/rizhi-folio）" style="margin-bottom:8px;" />
+        <input type="password" id="gh-token" placeholder="GitHub Personal Access Token" />
+      </div>
+      <button class="btn-primary" onclick="saveConfigToCloud()">保存设置</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    let allIssues = [], currentIssue = null, appConfig = null;
+    const store = {
+      get: (k, d) => JSON.parse(localStorage.getItem('rizhi_' + k) || JSON.stringify(d)),
+      set: (k, v) => localStorage.setItem('rizhi_' + k, JSON.stringify(v))
+    };
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg; t.style.display = 'block';
+      setTimeout(() => t.style.display = 'none', 2200);
+    }
+    function toggleTheme() {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      store.set('theme', next);
+    }
+    const sizes = [16, 17, 19];
+    function toggleFont() {
+      const cur = store.get('fs_idx', 1);
+      const next = (cur + 1) % sizes.length;
+      document.documentElement.style.setProperty('--fs', sizes[next] + 'px');
+      store.set('fs_idx', next);
+    }
+    function speak(word) {
+      const u = new SpeechSynthesisUtterance(word);
+      u.lang = 'en-US'; speechSynthesis.speak(u);
+    }
+    async function init() {
+      if (store.get('theme', 'light') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      document.documentElement.style.setProperty('--fs', sizes[store.get('fs_idx', 1)] + 'px');
+      try {
+        const idxRes = await fetch('data/index.json?t=' + Date.now());
+        allIssues = await idxRes.json();
+        if (allIssues.length) await loadIssue(allIssues[0].date);
+        const cfgRes = await fetch('config.json?t=' + Date.now());
+        appConfig = await cfgRes.json();
+        document.getElementById('tomorrow-note').value = appConfig.tomorrow_note || '';
+      } catch (e) {
+        document.getElementById('issue-meta').textContent = '尚未出刊，请先在 GitHub Actions 运行一次脚本。';
+      }
+    }
+    async function loadIssue(date) {
+      const res = await fetch(`data/issues/${date}.json?t=` + Date.now());
+      currentIssue = await res.json();
+      document.getElementById('top-issue').textContent = `日知 · NO.${currentIssue.no}`;
+      document.getElementById('issue-meta').textContent = `NO. ${currentIssue.no} · ${currentIssue.display_date} · 本期 ${currentIssue.count} 篇`;
+      document.getElementById('toc').innerHTML = currentIssue.articles.map((a, i) => `
+        <div class="toc-item" onclick="document.getElementById('art-${i}').scrollIntoView({behavior:'smooth'})">
+          <span class="toc-title">${a.title}</span><span class="toc-tag">${a.category}</span>
+        </div>`).join('');
+      const favs = store.get('favs', []);
+      document.getElementById('articles').innerHTML = currentIssue.articles.map((a, i) => {
+        const isFav = favs.some(f => f.title === a.title);
+        return `
+        <article id="art-${i}">
+          <div class="art-meta">
+            <span>${a.category} · ${a.source} · ${a.read_time}</span>
+            ${a.lang === 'en' ? `<button class="btn-link" onclick="toggleAllEn(${i})">展开/收起原文</button>` : ''}
+          </div>
+          <h2 class="art-title">${a.title}</h2>
+          <div class="intro-box">${a.intro}</div>
+          ${a.paragraphs.map(p => `
+            <div class="para" onclick="if('${a.lang}'==='en')this.classList.toggle('show-en')">
+              <div>${p.zh}</div>
+              ${p.en ? `<div class="para-en">${p.en}</div>` : ''}
+            </div>`).join('')}
+          ${a.clues && a.clues.length ? `
+            <div class="clues"><div class="clues-title">延伸线索</div><ul>${a.clues.map(c => `<li>${c}</li>`).join('')}</ul></div>` : ''}
+          <div class="art-actions">
+            <button class="chip ${isFav ? 'active' : ''}" onclick="toggleFav(${i}, this)">${isFav ? '已收藏' : '收藏'}</button>
+            <button class="chip" onclick="this.classList.toggle('active');showToast('已记录偏好')">喜欢这类</button>
+            <button class="chip" onclick="this.classList.toggle('active');showToast('已记录偏好')">少推这类</button>
+            <a class="chip" href="${a.link}" target="_blank" style="text-decoration:none;">原文</a>
+          </div>
+        </article>`;
+      }).join('');
+      if (currentIssue.vocab && currentIssue.vocab.length) {
+        document.getElementById('vocab-section').style.display = 'block';
+        const savedWords = store.get('words', []);
+        document.getElementById('vocab-list').innerHTML = currentIssue.vocab.map((v, i) => {
+          const saved = savedWords.some(w => w.word === v.word);
+          return `
+          <div class="vocab-card">
+            <div class="vocab-top">
+              <div><span class="vocab-word">${v.word}</span><span class="vocab-phonetic">${v.phonetic}</span></div>
+              <div>
+                <button class="chip" onclick="speak('${v.word}')">发音</button>
+                <button class="chip ${saved ? 'active' : ''}" onclick="toggleWord(${i}, this)">${saved ? '已收' : '收进生词夹'}</button>
+              </div>
+            </div>
+            <div class="vocab-meaning">${v.meaning}</div>
+            <div class="vocab-ex">${v.example_en}<br/>${v.example_zh}</div>
+          </div>`;
+        }).join('');
+      }
+    }
+    function toggleAllEn(idx) {
+      const paras = document.querySelectorAll(`#art-${idx} .para`);
+      const anyClosed = Array.from(paras).some(p => !p.classList.contains('show-en'));
+      paras.forEach(p => p.classList.toggle('show-en', anyClosed));
+    }
+    function toggleFav(idx, btn) {
+      let favs = store.get('favs', []);
+      const art = currentIssue.articles[idx];
+      if (favs.some(f => f.title === art.title)) {
+        favs = favs.filter(f => f.title !== art.title); btn.classList.remove('active'); btn.textContent = '收藏';
+      } else {
+        favs.unshift({ title: art.title, source: art.source, date: currentIssue.date, link: art.link });
+        btn.classList.add('active'); btn.textContent = '已收藏';
+      }
+      store.set('favs', favs);
+    }
+    function toggleWord(idx, btn) {
+      let words = store.get('words', []);
+      const v = currentIssue.vocab[idx];
+      if (words.some(w => w.word === v.word)) {
+        words = words.filter(w => w.word !== v.word); btn.classList.remove('active'); btn.textContent = '收进生词夹';
+      } else {
+        words.unshift(v); btn.classList.add('active'); btn.textContent = '已收';
+      }
+      store.set('words', words);
+    }
+    function openArchive() {
+      document.getElementById('archive-modal').classList.add('open');
+      switchTab('issues', document.querySelector('#archive-modal .tab'));
+    }
+    function switchTab(name, el) {
+      document.querySelectorAll('#archive-modal .tab').forEach(t => t.classList.remove('active'));
+      if (el) el.classList.add('active');
+      const body = document.getElementById('archive-body');
+      if (name === 'issues') {
+        body.innerHTML = allIssues.map(i => `<div style="padding:10px 0;border-bottom:1px solid var(--border);cursor:pointer;" onclick="loadIssue('${i.date}');document.getElementById('archive-modal').classList.remove('open')"><strong>NO.${i.no}</strong> · ${i.display_date}<div style="font-size:13px;color:var(--muted);">${i.titles.join(' / ')}</div></div>`).join('') || '暂无归档';
+      } else if (name === 'favs') {
+        const favs = store.get('favs', []);
+        body.innerHTML = favs.map(f => `<div style="padding:10px 0;border-bottom:1px solid var(--border);"><a href="${f.link}" target="_blank" style="color:var(--text);text-decoration:none;font-weight:500;">${f.title}</a><div style="font-size:12px;color:var(--muted);">${f.source} · ${f.date}</div></div>`).join('') || '暂无收藏文章';
+      } else {
+        const words = store.get('words', []);
+        body.innerHTML = words.map(w => `<div style="padding:10px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;"><div><strong>${w.word}</strong> <span style="color:var(--muted);font-size:12px;">${w.phonetic}</span><div style="font-size:13px;">${w.meaning}</div></div><button class="chip" onclick="speak('${w.word}')">发音</button></div>`).join('') || '生词夹为空';
+      }
+    }
+    function openSettings() {
+      if (!appConfig) return;
+      document.getElementById('gh-repo').value = localStorage.getItem('rizhi_gh_repo') || '';
+      document.getElementById('gh-token').value = localStorage.getItem('rizhi_gh_token') || '';
+      renderSettings();
+      document.getElementById('settings-modal').classList.add('open');
+    }
+    function setCfg(k, v) { appConfig[k] = v; renderSettings(); }
+    function renderSettings() {
+      document.querySelectorAll('#seg-count button').forEach((b, i) => b.classList.toggle('active', appConfig.daily_count === (i === 0 ? 2 : 3)));
+      const aiMap = ['off', 'occasional', 'daily'];
+      document.querySelectorAll('#seg-ai button').forEach((b, i) => b.classList.toggle('active', appConfig.ai_frequency === aiMap[i]));
+      document.getElementById('sources-list').innerHTML = appConfig.sources.map((s, i) => `
+        <label style="display:flex;justify-content:space-between;padding:6px 0;font-size:14px;">
+          <span>${s.name} <small style="color:var(--muted)">(${s.category})</small></span>
+          <input type="checkbox" ${s.enabled ? 'checked' : ''} onchange="appConfig.sources[${i}].enabled=this.checked" />
+        </label>`).join('');
+    }
+    async function syncConfigToGitHub() {
+      const repo = localStorage.getItem('rizhi_gh_repo');
+      const token = localStorage.getItem('rizhi_gh_token');
+      if (!repo || !token) { showToast('已保存在本地（填写同步密钥后可同步到云端）'); return; }
+      try {
+        const url = `https://api.github.com/repos/${repo}/contents/config.json`;
+        const getRes = await fetch(url, { headers: { Authorization: `token ${token}` } });
+        const fileData = await getRes.json();
+        const content = btoa(unescape(encodeURIComponent(JSON.stringify(appConfig, null, 2))));
+        const putRes = await fetch(url, {
+          method: 'PUT',
+          headers: { Authorization: `token ${token}`, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: 'Update config from mobile', content, sha: fileData.sha })
+        });
+        if (!putRes.ok) throw new Error();
+        showToast('已同步到云端，明天出刊生效');
+      } catch (e) { showToast('云端同步失败，请检查仓库名和 Token'); }
+    }
+    function saveConfigToCloud() {
+      localStorage.setItem('rizhi_gh_repo', document.getElementById('gh-repo').value.trim());
+      localStorage.setItem('rizhi_gh_token', document.getElementById('gh-token').value.trim());
+      syncConfigToGitHub();
+      document.getElementById('settings-modal').classList.remove('open');
+    }
+    function saveTomorrowNote() {
+      if (!appConfig) return;
+      appConfig.tomorrow_note = document.getElementById('tomorrow-note').value.trim();
+      syncConfigToGitHub();
+    }
+    init();
+  </script>
+</body>
+</html>
