@@ -8,7 +8,7 @@ import trafilatura
 
 API_KEY = os.environ.get("GEMINI_API_KEY")
 
-def get_api_url():
+def get_candidate_models():
     res = requests.get(
         f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}",
         timeout=30
@@ -18,18 +18,28 @@ def get_api_url():
         m["name"] for m in res.json().get("models", [])
         if "generateContent" in m.get("supportedGenerationMethods", [])
     ]
-    flash_models = [
-        m for m in all_models
-        if "flash" in m.lower()
-        and "lite" not in m.lower()
-        and "tts" not in m.lower()
-        and "image" not in m.lower()
-    ]
-    model = flash_models[-1] if flash_models else all_models[0]
-    print(f"自动选用模型: {model}")
-    return f"https://generativelanguage.googleapis.com/v1beta/{model}:generateContent?key={API_KEY}"
 
-API_URL = get_api_url()
+    def filter_and_sort(keyword):
+        matched = [
+            m for m in all_models
+            if keyword in m.lower()
+            and "lite" not in m.lower()
+            and "tts" not in m.lower()
+            and "image" not in m.lower()
+            and "vision" not in m.lower()
+        ]
+        stable = [m for m in matched if "preview" not in m.lower() and "exp" not in m.lower()]
+        others = [m for m in matched if m not in stable]
+        return list(reversed(stable)) + list(reversed(others))
+
+    # 优先用 Pro（文笔最好），如果不行再无缝切 Flash 兜底
+    pro_models = filter_and_sort("pro")[:2]
+    flash_models = filter_and_sort("flash")[:2]
+    ordered = pro_models + flash_models
+    return ordered if ordered else all_models[:3]
+
+CANDIDATE_MODELS = get_candidate_models()
+print(f"模型优先级队列（Pro 优先，Flash 兜底）: {CANDIDATE_MODELS}")
 
 def call_gemini(prompt, expect_json=True):
     payload = {
@@ -38,10 +48,28 @@ def call_gemini(prompt, expect_json=True):
     }
     if expect_json:
         payload["generationConfig"]["responseMimeType"] = "application/json"
-    resp = requests.post(API_URL, json=payload, timeout=120)
-    resp.raise_for_status()
-    text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(text) if expect_json else text
+
+    last_err = None
+    for model in CANDIDATE_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/{model}:generateContent?key={API_KEY}"
+        for attempt in range(3):
+            try:
+                resp = requests.post(url, json=payload, timeout=180)
+                if resp.status_code in (429, 500, 503):
+                    wait_sec = 15 * (attempt + 1)
+                    print(f"模型 {model} 繁忙/限流 ({resp.status_code})，等待 {wait_sec} 秒后重试 ({attempt + 1}/3)...")
+                    time.sleep(wait_sec)
+                    continue
+                resp.raise_for_status()
+                text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
+                print(f"本次调用成功，使用模型: {model}")
+                return json.loads(text) if expect_json else text
+            except Exception as e:
+                last_err = e
+                print(f"模型 {model} 调用异常: {e}")
+                time.sleep(5)
+        print(f"模型 {model} 重试未果，自动切换下一个备选模型...")
+    raise RuntimeError(f"所有备选模型均调用失败，最后错误: {last_err}")
 
 def fetch_candidates(sources):
     candidates = []
@@ -143,7 +171,8 @@ def main():
         try:
             art_data = call_gemini(process_prompt)
             articles.append(art_data)
-            time.sleep(2)
+            # 稍微停顿 10 秒，避免触发 Pro 免费版的每分钟请求频率限制
+            time.sleep(10)
         except Exception as e:
             print(f"文章处理失败 {item['title']}: {e}")
 
