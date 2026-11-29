@@ -1,4 +1,5 @@
 import os
+import sys
 import json
 import time
 import datetime
@@ -6,9 +7,13 @@ import feedparser
 import requests
 import trafilatura
 
+# 开启实时日志输出，方便在 GitHub Actions 里直接看到进度
+sys.stdout.reconfigure(line_buffering=True)
+
 API_KEY = os.environ.get("GEMINI_API_KEY")
 
 def get_candidate_models():
+    print("正在获取可用的 Gemini 模型列表...")
     res = requests.get(
         f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}",
         timeout=30
@@ -32,14 +37,14 @@ def get_candidate_models():
         others = [m for m in matched if m not in stable]
         return list(reversed(stable)) + list(reversed(others))
 
-    # 优先用 Pro（文笔最好），如果不行再无缝切 Flash 兜底
+    # 优先用 Pro（文笔最好），不行再无缝切 Flash 兜底
     pro_models = filter_and_sort("pro")[:2]
     flash_models = filter_and_sort("flash")[:2]
     ordered = pro_models + flash_models
     return ordered if ordered else all_models[:3]
 
 CANDIDATE_MODELS = get_candidate_models()
-print(f"模型优先级队列（Pro 优先，Flash 兜底）: {CANDIDATE_MODELS}")
+print(f"模型优先级队列: {CANDIDATE_MODELS}")
 
 def call_gemini(prompt, expect_json=True):
     payload = {
@@ -50,28 +55,32 @@ def call_gemini(prompt, expect_json=True):
         payload["generationConfig"]["responseMimeType"] = "application/json"
 
     last_err = None
-    for model in CANDIDATE_MODELS:
+    for model in list(CANDIDATE_MODELS):
         url = f"https://generativelanguage.googleapis.com/v1beta/{model}:generateContent?key={API_KEY}"
-        for attempt in range(3):
+        for attempt in range(2):
             try:
-                resp = requests.post(url, json=payload, timeout=180)
+                resp = requests.post(url, json=payload, timeout=75)
                 if resp.status_code in (429, 500, 503):
-                    wait_sec = 15 * (attempt + 1)
-                    print(f"模型 {model} 繁忙/限流 ({resp.status_code})，等待 {wait_sec} 秒后重试 ({attempt + 1}/3)...")
-                    time.sleep(wait_sec)
+                    print(f"模型 {model} 繁忙/限流 ({resp.status_code})，5 秒后重试...")
+                    time.sleep(5)
                     continue
                 resp.raise_for_status()
                 text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-                print(f"本次调用成功，使用模型: {model}")
+                print(f"调用成功，使用模型: {model}")
+                # 记住当前畅通的模型，放到队列最前面，避免后续步骤重复试错
+                if model in CANDIDATE_MODELS:
+                    CANDIDATE_MODELS.remove(model)
+                    CANDIDATE_MODELS.insert(0, model)
                 return json.loads(text) if expect_json else text
             except Exception as e:
                 last_err = e
                 print(f"模型 {model} 调用异常: {e}")
-                time.sleep(5)
-        print(f"模型 {model} 重试未果，自动切换下一个备选模型...")
+                time.sleep(3)
+        print(f"模型 {model} 暂不可用，立刻切换下一个...")
     raise RuntimeError(f"所有备选模型均调用失败，最后错误: {last_err}")
 
 def fetch_candidates(sources):
+    print("正在抓取 RSS 订阅源...")
     candidates = []
     for src in sources:
         if not src.get("enabled", True):
@@ -89,6 +98,7 @@ def fetch_candidates(sources):
                 })
         except Exception as e:
             print(f"抓取失败 {src['name']}: {e}")
+    print(f"共抓取到 {len(candidates)} 篇候选文章")
     return candidates
 
 def extract_full_text(url, fallback_summary):
@@ -111,6 +121,7 @@ def main():
         raise RuntimeError("未能抓取到任何候选文章")
 
     # 1. 让 Gemini 选稿
+    print("第 1 步：正在选稿...")
     ai_freq_map = {
         "off": "彻底不选 AI 或科技类文章",
         "occasional": "AI 前沿文章仅在遇到极具洞察力、对个人工作思考有实用价值时才选最多 1 篇，否则全选人文社科",
@@ -129,15 +140,17 @@ def main():
 """
     selected = call_gemini(select_prompt)
     indices = selected.get("selected_indices", [0, 1])[:config["daily_count"]]
+    print(f"选定文章索引: {indices}")
 
     articles = []
     english_corpus = []
 
     # 2. 逐篇抓取正文并精翻/编排
-    for idx in indices:
+    for count, idx in enumerate(indices, 1):
         if idx >= len(candidates):
             continue
         item = candidates[idx]
+        print(f"第 2 步 ({count}/{len(indices)})：正在抓取并精翻《{item['title']}》...")
         raw_text = extract_full_text(item["link"], item["summary"])
         if item["lang"] == "en":
             english_corpus.append(f"【来源：{item['source']}】\n{raw_text[:4000]}")
@@ -171,14 +184,14 @@ def main():
         try:
             art_data = call_gemini(process_prompt)
             articles.append(art_data)
-            # 稍微停顿 10 秒，避免触发 Pro 免费版的每分钟请求频率限制
-            time.sleep(10)
+            time.sleep(3)
         except Exception as e:
             print(f"文章处理失败 {item['title']}: {e}")
 
     # 3. 提取今日 5 个实用高频英语词
     vocab = []
     if english_corpus:
+        print("第 3 步：正在提取今日 5 个实用词笺...")
         corpus_text = "\n\n".join(english_corpus)
         vocab_prompt = f"""
 请从以下今日英文文章中，挑选 5 个最适合中等词汇量读者积累的「外刊高频实用词」（避开冷门学术生僻词和过于基础的初中词，选在人文社科与日常表达中反复出现的好词）。
@@ -206,6 +219,7 @@ def main():
             print(f"词笺提取失败: {e}")
 
     # 4. 保存当期数据与归档索引
+    print("第 4 步：正在保存当期数据与归档...")
     tz_cn = datetime.timezone(datetime.timedelta(hours=8))
     now = datetime.datetime.now(tz_cn)
     date_str = now.strftime("%Y-%m-%d")
