@@ -15,6 +15,7 @@ KIMI_API_KEY = os.environ.get("KIMI_API_KEY")
 GEMINI_BASE = "https://" + "generativelanguage.googleapis.com/v1beta"
 KIMI_URL = "https://" + "api.moonshot.cn/v1/chat/completions"
 
+
 def parse_json_safe(text):
     text = text.strip()
     if text.startswith("```"):
@@ -25,6 +26,7 @@ def parse_json_safe(text):
             lines = lines[:-1]
         text = "\n".join(lines).strip()
     return json.loads(text)
+
 
 def get_candidate_models():
     if not GEMINI_API_KEY:
@@ -59,8 +61,10 @@ def get_candidate_models():
     ordered = pro_models + flash_models + lite_models
     return ordered if ordered else clean[:5]
 
+
 CANDIDATE_MODELS = get_candidate_models()
 print(f"Gemini 优先级队列 ({len(CANDIDATE_MODELS)}个): {CANDIDATE_MODELS}")
+
 
 def call_kimi(prompt, expect_json=True):
     if not KIMI_API_KEY:
@@ -96,6 +100,7 @@ def call_kimi(prompt, expect_json=True):
             print(f"Kimi 调用异常: {e}")
             time.sleep(3)
     raise RuntimeError(f"Kimi 兜底调用也失败了: {last_err}")
+
 
 def call_llm(prompt, expect_json=True):
     payload = {
@@ -136,27 +141,77 @@ def call_llm(prompt, expect_json=True):
     print(f"Gemini 所有模型均不可用（最后错误: {last_err}），自动切换 Kimi 兜底...")
     return call_kimi(prompt, expect_json=expect_json)
 
-def fetch_candidates(sources):
+
+def load_seen_articles(issues_dir="data/issues", current_date=None):
+    seen_links = set()
+    seen_titles = set()
+    if not os.path.isdir(issues_dir):
+        return seen_links, seen_titles
+    for fname in os.listdir(issues_dir):
+        if not fname.endswith(".json"):
+            continue
+        # 同一天重跑时，不把今天已有的文章挡掉，避免重跑时候选池变空
+        if current_date and fname == f"{current_date}.json":
+            continue
+        path = os.path.join(issues_dir, fname)
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            for art in data.get("articles", []):
+                link = (art.get("link") or "").strip()
+                title = (art.get("title") or "").strip()
+                orig_title = (art.get("orig_title") or "").strip()
+                if link:
+                    seen_links.add(link)
+                if title:
+                    seen_titles.add(title)
+                if orig_title:
+                    seen_titles.add(orig_title)
+        except Exception:
+            continue
+    return seen_links, seen_titles
+
+
+def fetch_candidates(sources, per_source_limit=15, current_date=None):
     print("正在抓取 RSS 订阅源...")
+    seen_links, seen_titles = load_seen_articles(current_date=current_date)
     candidates = []
     for src in sources:
+        src_name = src.get("name", "未命名源")
         if not src.get("enabled", True):
+            print(f"  - [{src_name}] 已禁用，跳过")
             continue
         try:
-            feed = feedparser.parse(src["url"])
-            for entry in feed.entries[:6]:
+            resp = requests.get(src["url"], timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+            resp.raise_for_status()
+            feed = feedparser.parse(resp.content)
+            raw_entries = feed.entries[:per_source_limit]
+            added = 0
+            skipped_dup = 0
+            for entry in raw_entries:
+                title = entry.get("title", "").strip()
+                link = (entry.get("link") or "").strip()
+                if (link and link in seen_links) or (title and title in seen_titles):
+                    skipped_dup += 1
+                    continue
                 candidates.append({
-                    "source": src["name"],
+                    "source": src_name,
                     "lang": src.get("lang", "en"),
                     "category": src.get("category", "通识"),
-                    "title": entry.get("title", "").strip(),
-                    "link": entry.get("link", ""),
+                    "title": title,
+                    "link": link,
                     "summary": entry.get("summary", "")[:400]
                 })
+                added += 1
+            if skipped_dup > 0:
+                print(f"  - [{src_name}] 抓取 {len(raw_entries)} 条，新增 {added} 条（跳过往期重复 {skipped_dup} 条）")
+            else:
+                print(f"  - [{src_name}] 抓取 {len(raw_entries)} 条，新增 {added} 条")
         except Exception as e:
-            print(f"抓取失败 {src['name']}: {e}")
+            print(f"  - [{src_name}] 抓取失败: {e}")
     print(f"共抓取到 {len(candidates)} 篇候选文章")
     return candidates
+
 
 def extract_full_text(url, fallback_summary):
     try:
@@ -169,23 +224,29 @@ def extract_full_text(url, fallback_summary):
         print(f"正文提取失败 {url}: {e}")
     return fallback_summary
 
+
 def main():
     with open("config.json", "r", encoding="utf-8") as f:
         config = json.load(f)
 
-    candidates = fetch_candidates(config["sources"])
+    tz_cn = datetime.timezone(datetime.timedelta(hours=8))
+    now = datetime.datetime.now(tz_cn)
+    date_str = now.strftime("%Y-%m-%d")
+    display_date = f"{now.month}月{now.day}日"
+
+    candidates = fetch_candidates(config["sources"], per_source_limit=15, current_date=date_str)
     if not candidates:
         raise RuntimeError("未能抓取到任何候选文章")
 
     print("第 1 步：正在选稿...")
     ai_freq_map = {
         "off": "彻底不选 AI 或科技类文章",
-        "occasional": "AI 前沿文章仅在遇到极具洞察力、对个人工作思考有实用价值时才选最多 1 篇，否则全选人文社科",
-        "daily": "尽量包含 1 篇 AI 前沿与实用思考文章"
+        "occasional": "AI 前沿文章仅在遇到极具洞察力、对个人工作思考有实用价值时才选最多 1 篇，否则优先从历史、地理、哲学、社会、文学中选稿",
+        "daily": "尽量包含 1 篇 AI 前沿与实用思考文章，其余篇目优先从历史、地理、哲学、社会、文学中选稿"
     }
     select_prompt = f"""
-你是《日知 · The Folio》的主编。请从以下候选文章列表中，选出最值得深度阅读的 {config['daily_count']} 篇文章。
-【固定选稿守则】：{config['editor_rules']}
+你是《日知 · The Folio》的主编。请从以下候选文章列表中，选出最值得深度阅读的 {config['daily_count']} 篇文章（仅返回 JSON 格式的索引列表，如 [0, 3, 7]）。
+【固定选稿守则】：{config.get('editor_rules', '')}
 【AI 板块频率】：{ai_freq_map.get(config.get('ai_frequency', 'occasional'))}
 【读者给今日主编的特别留言（最高优先级）】：{config.get('tomorrow_note') or '无'}
 
@@ -205,7 +266,7 @@ def main():
         if idx >= len(candidates):
             continue
         item = candidates[idx]
-        print(f"第 2 步 ({count}/{len(indices)})：正在抓取并精翻《{item['title']}》...")
+        print(f"第 2 步 ({count}/{len(indices)})：正在抓取并精翻《{item['title']}》（来源：{item['source']}）...")
         raw_text = extract_full_text(item["link"], item["summary"])
         if item["lang"] == "en":
             english_corpus.append(f"【来源：{item['source']}】\n{raw_text[:4000]}")
@@ -226,7 +287,7 @@ def main():
 严格返回 JSON：
 {{
   "title": "中文标题",
-  "category": "学科标签（2-4字，如 历史、哲学、社会观察、AI 前沿）",
+  "category": "学科标签（2-4字，如 历史、地理、哲学、社会、文学、AI 前沿）",
   "source": "{item['source']}",
   "link": "{item['link']}",
   "lang": "{item['lang']}",
@@ -238,6 +299,7 @@ def main():
 """
         try:
             art_data = call_llm(process_prompt)
+            art_data["orig_title"] = item["title"]
             articles.append(art_data)
             time.sleep(3)
         except Exception as e:
@@ -273,11 +335,6 @@ def main():
             print(f"词笺提取失败: {e}")
 
     print("第 4 步：正在保存当期数据与归档...")
-    tz_cn = datetime.timezone(datetime.timedelta(hours=8))
-    now = datetime.datetime.now(tz_cn)
-    date_str = now.strftime("%Y-%m-%d")
-    display_date = f"{now.month}月{now.day}日"
-
     os.makedirs("data/issues", exist_ok=True)
     index_path = "data/index.json"
     if os.path.exists(index_path):
@@ -286,11 +343,24 @@ def main():
     else:
         index_data = []
 
-    existing = [x for x in index_data if x["date"] == date_str]
-    issue_no = existing[0]["no"] if existing else f"{len(index_data) + 1:03d}"
+    # 按日期去重，同一天只保留一条记录
+    dedup_by_date = {}
+    for item in index_data:
+        d = item.get("date")
+        if d and d != date_str and d not in dedup_by_date:
+            dedup_by_date[d] = item
+
+    sorted_prev = sorted(dedup_by_date.values(), key=lambda x: x.get("date", ""), reverse=True)
+    # 每天固定一期，期号按总天数/日期顺序统一编排（最新一天排在最前）
+    today_entry = {
+        "no": f"{len(sorted_prev) + 1:03d}",
+        "date": date_str,
+        "display_date": display_date,
+        "titles": [a["title"] for a in articles]
+    }
 
     issue_payload = {
-        "no": issue_no,
+        "no": today_entry["no"],
         "date": date_str,
         "display_date": display_date,
         "count": len(articles),
@@ -301,22 +371,31 @@ def main():
     with open(f"data/issues/{date_str}.json", "w", encoding="utf-8") as f:
         json.dump(issue_payload, f, ensure_ascii=False, indent=2)
 
-    if not existing:
-        index_data.insert(0, {
-            "no": issue_no,
-            "date": date_str,
-            "display_date": display_date,
-            "titles": [a["title"] for a in articles]
-        })
-        with open(index_path, "w", encoding="utf-8") as f:
-            json.dump(index_data, f, ensure_ascii=False, indent=2)
+    new_index_data = [today_entry] + sorted_prev
+    # 从旧到新重编期号，保证每天只有唯一一期且期号不重复
+    for idx_pos, entry in enumerate(reversed(new_index_data), 1):
+        entry["no"] = f"{idx_pos:03d}"
+        issue_file = f"data/issues/{entry['date']}.json"
+        if os.path.exists(issue_file):
+            try:
+                with open(issue_file, "r", encoding="utf-8") as f:
+                    issue_obj = json.load(f)
+                issue_obj["no"] = entry["no"]
+                with open(issue_file, "w", encoding="utf-8") as f:
+                    json.dump(issue_obj, f, ensure_ascii=False, indent=2)
+            except Exception:
+                pass
+
+    with open(index_path, "w", encoding="utf-8") as f:
+        json.dump(new_index_data, f, ensure_ascii=False, indent=2)
 
     if config.get("tomorrow_note"):
         config["tomorrow_note"] = ""
         with open("config.json", "w", encoding="utf-8") as f:
             json.dump(config, f, ensure_ascii=False, indent=2)
 
-    print(f"成功出刊 NO.{issue_no} ({date_str})，共 {len(articles)} 篇文章，{len(vocab)} 个词笺。")
+    print(f"成功出刊 NO.{today_entry['no']} ({date_str})，共 {len(articles)} 篇文章，{len(vocab)} 个词笺。")
+
 
 if __name__ == "__main__":
     main()
