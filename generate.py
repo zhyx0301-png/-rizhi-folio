@@ -82,7 +82,7 @@ def call_kimi(prompt, expect_json=True):
     for attempt in range(2):
         try:
             print("正在调用 Kimi 兜底模型 (kimi-k3.1-pro)...")
-            resp = requests.post(KIMI_URL, headers=headers, json=payload, timeout=120)
+            resp = requests.post(KIMI_URL, headers=headers, json=payload, timeout=240)
             if resp.status_code in (429, 500, 503):
                 print(f"Kimi 繁忙 ({resp.status_code})，5 秒后重试...")
                 time.sleep(5)
@@ -110,7 +110,7 @@ def call_llm(prompt, expect_json=True):
         url = f"{GEMINI_BASE}/{model}:generateContent?key={GEMINI_API_KEY}"
         for attempt in range(2):
             try:
-                resp = requests.post(url, json=payload, timeout=75)
+                resp = requests.post(url, json=payload, timeout=240)
                 if resp.status_code == 404:
                     print(f"Gemini {model} 不存在 (404)，跳过")
                     break
