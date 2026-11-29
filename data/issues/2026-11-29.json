@@ -5,215 +5,202 @@
   "count": 3,
   "articles": [
     {
-      "title": "沉船背后的残忍生意：海权、俗例与近世打捞史",
+      "title": "珍奇柜：现代博物馆的前世今生",
       "category": "历史",
-      "source": "JSTOR Daily",
-      "link": "https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/",
+      "source": "Aeon",
+      "link": "https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums",
       "lang": "en",
-      "read_time": "约 6 分钟",
-      "intro": "在近世海贸的繁荣期，沉船不仅是航海者的噩梦，更演化为沿海领主、拾荒者与货主之间激烈争夺的财富风暴。本文从法理俗例的演变切入，梳理了“沉船特权”（droit du naufrage）如何重塑海岸文明，并揭示了被奴役的非洲潜水员在此类残酷打捞产业链中所处的特殊地位。",
+      "read_time": "约 3 分钟",
+      "intro": "珍奇柜不仅是早期欧洲精英阶层的猎奇场所，更是人类在面对全球贸易与殖民扩张带来的知识爆炸时，试图对未知世界进行分类与驯服的秩序试验场。它模糊了自然标本、艺术品与畸形奇观的界限，映照出早期现代知识体系重组的野心，亦构成了现代公共博物馆的物质与概念雏形。",
       "paragraphs": [
         {
-          "zh": "1627年，各类珍宝开始漂上法国海岸：钻石、乌木、珍贵瓷器、香料、象牙、龙涎香，以及粪石。两艘规模庞大、被称为“海上浮城”的葡萄牙商船在波尔多海岸附近失事沉没，无数奢侈货物随波涛倾泻而出。",
-          "en": "In 1627, treasures started to wash up on the beaches of France: diamonds, ebony, precious porcelain, spices, ivory, ambergris, and bezoars. Two Portuguese ships, so huge they were referred to as “floating cities,” had shipwrecked off the coast of Bordeaux, spilling luxury goods into the waves."
-        },
-        {
-          "zh": "这场灾难迅速演变为一场国际纠纷。货主们理所当然地希望收回失物，但沿海居民却声称，根据古老的“沉船特权”（droit du naufrage），凡被冲上岸的物资一律归他们所有。",
-          "en": "The disaster quickly threatened to become an international incident. The owners of the cargo (unsurprisingly) wanted their goods back—but the coast dwellers claimed that anything that washed up on shore was theirs by the ancient droit du naufrage, the “right of wreck.”"
-        },
-        {
-          "zh": "拾荒者在沙滩上捡到钻石想据为己有固然符合人性，但他们的主张背后亦有法律依据。“沉船特权”是一项历史悠久且流传甚广的俗例，它甚至塑造了沿海城镇的建筑形态：丹尼尔·笛福在游历诺福克郡时曾写道，“乡民们的谷仓、棚屋或马厩……几乎无一例外都是用旧木板、大梁、舷檐和船材建造的；那些全是沉船的残骸，是水手与商人倾家荡产后的遗存。”",
-          "en": "It’s easy to understand why a beachcomber who found a diamond in the sand might want to hold onto it, but there was a legal basis for their claims. The “right of wreck” was a long-lived and widespread custom, one that shaped the very architecture of seaside towns: in his travels through Norfolk, Daniel Defoe wrote that the “country people had scarce a barn, or a shed, or a stable…but what was built of old planks, beams, wales and timbers, &c. the wrecks of ships, and ruins of mariners and merchants’ fortunes.”"
-        },
-        {
-          "zh": "然而在法律层面，“沉船特权”远比“先到先得”复杂。在许多地方，理应拥有失物所有权的并非第一发现者，而是当地的领主。在这种观念的早期演变中，可怜的幸存者往往会被强行剥夺所有财物——约在1191年，英格兰国王理查一世就曾有此遭遇：他的舰队不幸在塞浦路斯海岸遇险，其未婚妻与妹妹被岛上的统治者俘虏，随行财物也被一扫而空。（当然，这位统治者最终落得个在后续战争中王位不保的下场。）",
-          "en": "That said, in legal terms, the right of wreck was a little more complicated than “finders keepers.” In many places, it wasn’t actually the person who stumbled on the shipwrecked goods who held the right to them; rather, they became the property of the local lord. In the earliest iterations of this idea, poor shipwreck survivors could find themselves roughly stripped of all their goods—as King Richard I of England found when his fleet was unlucky enough to wash up off the coast of Cyprus, circa 1191. His fiancée and his sister were taken as captives by the emperor of the island, who also helped himself to all the treasure they’d been traveling with. (This didn’t end well for the emperor, who lost his throne in the ensuing war.)"
-        },
-        {
-          "zh": "无论是富商还是巡游的君主，都不愿接受“海上意外即意味着丧失全部货物”的规矩；而另一边，权势显赫的领主们则极力维护这一能带来意外之财的特权。随着国际贸易的增长，沉船特权在长达数个世纪的法律博弈中被逐步重塑。法院在裁决财产权属的过程中，最终确立了一系列精准的法律术语，例如“漂流货物”（flotsam，指失事后自然浮出水面的物资）与“抛弃货物”（jetsam，指为减轻船重而主动投海的物资）。",
-          "en": "Neither wealthy merchants nor traveling kings were particularly enthusiastic about the idea that an accident at sea could mean forfeiting all their cargo. On the other hand, powerful landowners were eager to preserve their right to the occasional random windfall. As international trade increased, the right of wreck was slowly reshaped by centuries of legal wrangling. Courts battling over who could keep what ended up creating, for instance, highly specific legal definitions for terms like “flotsam” (goods that just happened to float to the surface after a wreck) and “jetsam” (goods intentionally tossed from a ship to make it lighter)."
-        },
-        {
-          "zh": "由此产生的复杂法规体系，使得每一次船难都演变成一场多方利益交织的严密谈判。通常情况下，货主有权在支付一定费用后领回财产。至于这笔费用究竟算作“赎金”还是拯救物资的“合理报酬”，则取决于立场。",
-          "en": "The resulting patchwork of rules meant that every shipwreck was a complex negotiation between competing interests. Usually, the owners of the shipwrecked goods were entitled to their property back, in exchange for some kind of fee. Whether that was a ransom or a fair reward for helping salvage the goods is a matter of perspective."
-        },
-        {
-          "zh": "1236年，英格兰国王亨利三世颁布敕令，规定若船难中有“人、狗或猫”幸存，拾得者须将失物妥善保管三个月，以便幸存者在此期间认领。然而这项规定存在致命漏洞：它极易诱使沿海居民杀人灭口——或处置掉幸存的猫狗——以顺理成章地将货物据为己有。",
-          "en": "In 1236, King Henry III of England issued an edict stating that if “man, dog, or cat” escaped the shipwreck alive, finders were obligated to hold on to the wrecked goods for three months, allowing the survivors to claim them in that time. There is a bit of an issue with that rule: it’s easy to see how it could create an incentive for shore dwellers to do away with shipwreck survivors in order to claim their goods (whether those survivors be man, dog, or cat)"
-        },
-        {
-          "zh": "关于此类暗黑行径的传说流传了数个世纪，但几乎没有确凿证据表明其普遍存在。尽管如此，人们在“救援”时的手段依然粗暴。例如在爱沙尼亚，由于法律规定领主协助拯救危船即可获得赏金，当地人便养成了无论船只是否真正遇险都蜂拥而出进行“热情救援”的习惯。",
-          "en": "Legends of these dark deeds swirled for centuries, but there’s little evidence they really happened. Still, people could be rough in their efforts to “salvage.” In Estonia, for instance, where the local lords were entitled to rewards if they helped to save ships in distress, people developed a habit of launching into enthusiastic “rescue” operations, whether or not there was any real danger."
-        },
-        {
-          "zh": "一艘载满珍品的沉船往往能引发一场狂热的哄抢。1641年“金葡萄号”（Golden Grape）沉没的记载生动地展现了当时的混乱景象：",
-          "en": "A particularly good wreck could spark a feeding frenzy. An account of the wreck of the Golden Grape in 1641 gives a sense of the chaos:"
-        },
-        {
-          "zh": "“最先赶到沙滩的人满足于砸开木桶，把亚麻袋和口袋装满葡萄干，或者脱下背心将袖子当成袋子用。但很快，各个村庄成群结队的壮丁赶了过来……有些团伙抢走了二三十桶葡萄干或同等数量的油罐，但如果不能在逃到安全地带前没被更强悍的帮派分走战利品，那就算他们走运了。”",
-          "en": "The first arrivals on the beach contented themselves with staving in barrels and filling linen bags and pockets with raisins or, stripping off their waistcoats, used the sleeves as bags. But soon bands of men appeared from the various villages… Some gangs or men took away a score or two of barrels of raisins or the same number of jars of oil, but they were lucky if they did not have to share their booty with a stronger gang before they could gain a place of safety."
-        },
-        {
-          "zh": "当然，并非所有财物都会漂打上岸，许多沉船宝藏沉入了海底。水下潜藏着巨额财富，但在潜水设备发明之前，如何获取成了难题。在近世早期，即便是欧洲水手也大多不会游泳。然而，生活在塞内冈比亚和黄金海岸沿海的非洲人却精通游泳与潜水——这使他们成为了奴隶贩子的目标，后者意识到这种独特技能可用于搜寻水下财富。正如历史学家凯文·道森（Kevin Dawson）在《水下历史：近世大西洋被奴役的打捞潜水员》中所写：",
-          "en": "Not everything washes ashore, of course; many of the treasures lost in wrecks sank under the waves. There were fortunes to be made, but in a time before diving equipment, the trouble was how to reach it. In the early modern era, for the most part, even European sailors could hardly swim. But Africans living by the sea in Senegambia and the Gold Coast were highly skilled swimmers and divers—leading them to be targeted by enslavers, who knew their specialized skills could be turned to the recovery of underwater riches. As historian Kevin Dawson writes in “History Below the Waterline: Enslaved Salvage Divers Harvesting Seaports’ Hinter-Seas in the Early Modern Atlantic”:"
-        },
-        {
-          "zh": "“被奴役的潜水员带着在非洲磨练出的精湛技艺遍布大西洋世界，使他们能够迅速从沉船（尤其是西班牙旧宝藏船）中打捞出数吨黄金、白银和其他物资。凭借世界上极少数人才具备的技术，潜水员以快速创造资本的独特能力，换取了半独立且享有特殊照顾的受剥削生活。”",
-          "en": "The African-honed expertise that enslaved underwater divers carried throughout the Atlantic world allowed them to quickly recover several tons of gold, silver, and other items from shipwrecks, especially old Spanish treasure hulks. Possessing proficiencies held by few in the world, divers exchanged their unique ability to rapidly produce capital for semi-independent lives of privileged exploitation."
-        },
-        {
-          "zh": "他们的技能不可替代，因此得以争取到优于绝大多数奴隶的待遇，甚至能分得一部分打捞物资。当然，考虑到所有繁重且危险的工作都由他们承担，这点分红终究显得微不足道。",
-          "en": "Their skills were so irreplaceable that they were able to negotiate for better treatment than most enslaved people, including a share of what they salvaged. Though, of course, a share isn’t much when you’re doing all the work."
+          "zh": "16 世纪兴起于欧洲的“珍奇柜”（Wunderkammern），兼具私人画廊、博物学者书房与马戏团奇观集锦的三重属性。在这部为华盛顿国家美术馆制作的短片中，美国视频随笔作家埃文·普查克（Evan Puschak，网名 The Nerdwriter）将这些兼收并蓄的收藏置于历史的枢纽节点予以审视——彼时，全球贸易与殖民主义使世界显得日益辽阔、繁复且难以把握。由此，他阐明了这些汇集全球动植物标本、艺术品及科学器械的奇观空间，是如何演变为现代博物馆之雏形的。",
+          "en": "The ‘cabinets of curiosities’ (or Wunderkammern) that emerged in Europe in the 16th century were part private art gallery, part naturalist’s study, part circus sideshow. In this video created for the National Gallery of Art in Washington, DC, the US video essayist Evan Puschak (aka The Nerdwriter) contextualises the rise and fall of these eclectic collections, placing them at a hinge point in history, when global trade and colonialism made the world seem ever more expansive, overwhelming and difficult to understand. In doing so, he elucidates how these spaces of extraordinary spectacle – which featured plant and animal specimens, art and scientific objects from around the world – were precursors to the museums of today."
         }
       ],
       "clues": [
-        "法理背景：欧洲中世纪至近世的“沉船特权”（Droit du naufrage）曾规定凡进入领主辖区海岸的沉船残骸皆归领主所有，后经长达数个世纪的商业法庭博弈，演变为厘清“漂流物”（flotsam）与“抛弃物”（jetsam）的现代海事救助法基础。",
-        "学术延伸：历史学家凯文·道森（Kevin Dawson）的研究揭示了近世大西洋奴隶制中鲜为人知的“技能型剥削”——精通潜水的西非人因水下打捞能力而被高价贩卖，并在残酷的奴隶制中挤压出微小的谈判空间。"
-      ]
+        "帕特里克·莫里埃斯（Patrick Mauriès）著作《珍奇柜》（Cabinets of Curiosities）：系统梳理了从文艺复兴到大发现时代欧洲私人收藏室的物质文化与审美转变。",
+        "知识分类学的范式转移：珍奇柜代表了启蒙运动前基于“奇观”（Wonder）与相似性联想的微观宇宙构想，而现代博物馆则代表了林奈式科学分类与国家理性秩序的建立。"
+      ],
+      "orig_title": "Wunderkammer"
     },
     {
-      "title": "纳博科夫谈优秀读者的修养：何为真正的“重读”",
-      "category": "文学批评",
+      "title": "马匹铸就国家：游牧、机动性与国家起源的颠覆性重构",
+      "category": "历史",
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist",
+      "lang": "en",
+      "read_time": "约 12 分钟",
+      "intro": "主流学术界长期将国家起源归因于定居农业与谷物产生的“生态牢笼”，并形成了以农耕文明为中心的解释范式。本文提出了一种颠覆性的逆向视角：决定国家与文明规模的并非谷物，而是基于牲畜驯化与游牧业的“超人类运输”能力。通过解构拉铁摩尔、卡内罗乃至詹姆斯·C·斯科特的“谷物国家论”，文章揭示了机动性才是重塑文明地理与国家建构的真正核心力量。",
+      "paragraphs": [
+        {
+          "zh": "交通运输是文明的脊梁，正因如此，控制霍尔木兹海峡才拥有撬动全球的杠杆效应。由于全球九成以上的运输以石油为动力，这种权力的真正源头不在于水道本身，而在于对全球机动性的掌控。一旦切断石油供应，几乎所有的交通、通讯与供应链都将瘫痪：城市塌陷，国家解体，社会崩溃，人口锐减，人类将重新倒退回前工业时代。而若没有运输型牲畜，人类至今恐怕仍停留在石器时代。",
+          "en": "Transportation is the backbone of civilisation, which is why controlling the Strait of Hormuz grants global leverage. Because oil fuels more than 90 per cent of global transit, the source of this power lies not in the waterway, but in the control of global mobility. Halting all oil supplies paralyses virtually all transport, communication and supply lines: cities collapse, states disintegrate, societies break down and populations die off, throwing humanity back to the pre-industrial age. Without transport animals, humanity would still be back in the Stone Age."
+        },
+        {
+          "zh": "没有交通运输，城市与国家便无从谈起，因为人口与资源无法实现聚集。缺乏交通手段，本质上意味着缺乏“超人类”（extrahuman）的运输能力，使得徒步与背负成为唯一的出行方式。这一底线决定了早期人类共同体的规模与结构。生产活动受限于能运回家的物品数量，从而划定了人类定居与拓殖的边界。生产能力与资源获取的局限保持了共同体的狭小，迫使它们不断分裂与分散。规模决定结构，小巧意味着未分化与平等。归根结底，肉体出行与负重的生理极限构成了一种天然的“不平等免疫机制”：它维持着共同体的微型、平等与自主，使其领土免遭征服。",
+          "en": "No city or state can exist without transportation, for there can be no concentration of population and resources. No transportation means no extrahuman transportation, leaving walking and carrying as the only means of transit. This baseline determined the size and structure of human communities. Production was limited to what could be carried home, circumscribing the areas where humans could settle and colonise. Production capacity and resource availability kept communities small, forcing them to split and disperse. Because size dictates structure, small meant undifferentiated and egalitarian. Ultimately, the inherent limit of the physical capability of travel and portage formed a natural immunity to inequality: it kept communities small, egalitarian and autonomous, leaving their lands beyond conquest."
+        },
+        {
+          "zh": "只要这种限制依然存在，人类共同体就始终类似于亚马逊盆地或新几内亚高地的部落。动物的驯化与船只的发明解放了人类，使远距离动员成为可能。凭借这种新获的能力，共同体不再需要强行适应眼前的即时环境；相反，它们得以建造城市并整合广袤的地域——条条大路通罗马。是交通运输——而非谷物——孕育了国家与文明，并持续维持着它们的运转。不妨让我们从当下倒推回国家的起源，审视这种权力的本质。",
+          "en": "As long as this constraint existed, communities resembled those of the Amazon Basin or the New Guinea Highlands. The domestication of animals and the invention of boats liberated humanity, making long-distance mobilisation possible. With this newfound capacity, communities no longer needed to fit their immediate environments; instead, they could build cities and integrate expansive areas – all roads lead to Rome. Transportation – not grain – is what brought the state and civilisation into existence, and what continues to maintain them. Let’s examine this power by looking from the present back to the origin of the state."
+        },
+        {
+          "zh": "谁控制了海洋，谁就控制了世界！若没有海军与空军，美国便无法拥有全球覆盖能力或向世界各地投射力量。欧洲殖民帝国亦复如是；归根结底，是战舰与炮艇塑造了它们。在更早的时期，维京人依靠长船建造帝国，阿兹特克人依靠划艇，埃及人依靠河船，而罗马人、希腊人与腓尼基人则依靠桨帆船。",
+          "en": "Whoever rules the waves rules the world! Without its navy and air force, the United States cannot command global reach or project power worldwide. The same was true of European colonial empires; ultimately, warships and gunboats forged them. In earlier periods, Vikings built their empire on longships, Aztecs on canoes, Egyptians on riverboats, and Romans, Greeks and Phoenicians on galleys."
+        },
+        {
+          "zh": "俗话说，马上得天下。在陆地上，马科动物（驴与马）铸就了国家与文明，美洲驼则对印加帝国起到了同样的作用。乌尔（Ur）的“昆加”（kunga）战车投射出两河流域城邦的军事威力，阿比多斯（Abydos）的驴骨遗存则展示出其在早期埃及王权中的关键角色。公元前第3千纪末，中亚欧亚草原的游牧民在辛塔什塔（Sintashta）将整辆马车——当时的高科技、高价值战争机器——随葬，以尊崇其君王。马车随后成为商周权力的象征；公元前1046年，周正是部署了4000乘战车才击败了商。",
+          "en": "Conquering the world on horseback is easy, as the saying goes. On land, equids – donkeys and horses – forged states and civilisations, while the llama did the same for the Inkas. Ur’s kunga chariots project the military might of Mesopotamian cities, and the Abydos donkeys demonstrate their vital role in early Egyptian kingship. By the end of the 3rd millennium BCE, Central Eurasian nomads were entombing entire horse chariots – the high-tech, high-value war machines of their time – to honour their kings in Sintashta. Horse chariots later symbolised the power of the Shang and the Zhou; the latter deployed 4,000 chariots to overwhelm the former in 1046 BCE."
+        },
+        {
+          "zh": "建立国家并不需要谷物，但必然需要超人类的交通运输",
+          "en": "Building a state does not require grain, but does demand extrahuman transportation"
+        },
+        {
+          "zh": "正如德国社会学家亚历山大·吕斯托夫（Alexander Rüstow）在20世纪50年代所言：“骑手宛如一种全新的人类物种登上了历史舞台”——宛如半人马。欧亚游牧民很早就将坐骑培育为现代家马，为彻底重塑世界的帝国时代奠定了基础。马匹主导人类历史长达近四个千年。即便对于海洋强国而言，马匹依然是征服的关键；从迦太基到大英帝国，无不依赖马匹进行内陆扩张。弗朗西斯科·皮萨罗征服印加帝国，正是马匹的力量碾压一个本质上建立在美洲驼运输之上的步行帝国的绝佳例证。马匹同样让北美洲的卡曼契人（Comanche）得以建立自己的帝国，并与欧洲列强抗衡了近一个世纪。",
+          "en": "‘The rider appears on the stage of history like a new breed of man’ – a centaur, as the German sociologist Alexander Rüstow put it in the 1950s. Eurasian nomads had long bred their mounts into the modern domestic horse, paving the way for an age of empires that would fundamentally reshape the world. Horses dominated human history for nearly four millennia. Even for maritime powers, horses remained key to conquest; from Carthage to the British, all relied on horses for inland expansion. Francisco Pizarro’s conquest of the Inkas is a prime illustration of the power of horses against an essentially pedestrian empire built on llama transportation. Horses also enabled the Comanche in North America to forge their empire and compete with European powers for nearly a century."
+        },
+        {
+          "zh": "卡曼契帝国？他们真的有建立国家所需的谷物吗？不，他们既没有谷物，也没有任何农业。养马与猎捕野牛维持了他们的生计。事实上，所有欧亚草原强国——包括蒙古人——都依赖游牧业。他们拥有最丰沛的超人类运输能力；而他们最匮乏的则是农产品。归根结底，建立国家并不需要谷物，但必然需要超人类的交通运输。",
+          "en": "The Comanche Empire? Did they actually have grain to build a state? No, they had no grain – nor any agriculture, for that matter. Horse husbandry and bison hunting sustained their livelihood. In fact, all the Eurasian steppe powers – including the Mongols – relied on pastoralism. What they enjoyed most was an abundance of extrahuman transportation; what they lacked most was agricultural produce. Ultimately, building a state does not require grain, but it does demand extrahuman transportation."
+        },
+        {
+          "zh": "看看罗马帝国与蒙古帝国的政治地理学：船只所及之处即罗马所及之处，马匹所及之处即蒙古所及之处。欧洲殖民帝国亦然；一切都可以归结为超人类运输力量的体现。驴、马以及所有其他畜群都是游牧民的创造。超人类运输使国家与文明成为可能；这就将游牧业置于国家与文明起源的核心，也将欧亚草原置于人类历史的中央。",
+          "en": "Look at the political geography of the Roman and Mongol empires: the Romans could reach where ships could reach, and the Mongols could reach where horses could reach. The same is true of European colonial empires; it all comes down to the power of extrahuman transportation. Donkeys, horses and all other herd animals are the creations of pastoralists. Extrahuman transportation made the state and civilisation possible; this places pastoralism at the origin of the state and civilisation, and the Eurasian steppe at the centre of human history."
+        },
+        {
+          "zh": "然而，“中华中心论”范式——这种以中国为核心的主导性人类历史与文明视角——在结构上抹去了超人类运输，连同游牧业、草原帝国以及领袖魅力在国家形成中的作用，从而否定了欧亚草原作为人类历史首要中心地位。这一框架塑造了我们当前对世界历史的理解，留给我们一种被困圈套、受制于毁灭与绝望的视角。只有清醒意识到这一范式，我们才能摆脱这种暗淡的眼光，更好地理解我们所生活的世界，并规划一个更明亮的未来。",
+          "en": "Yet the Sinocentric paradigm – the predominant vision of human history and civilisation with China at its centre – structurally erases extrahuman transportation and, with it, pastoralism, steppe empires and charisma from state formation, thereby negating the Eurasian steppe as the prime centre of human history. This framework shapes our current understanding of world history, leaving us with a view defined by entrapment, doom and despair. Becoming aware of this paradigm is essential if we are to break free from this bleak outlook, better comprehend the world we live in, and chart a brighter future."
+        },
+        {
+          "zh": "尽管学者们常批评世界历史存在“欧洲中心主义”偏见，但其概念框架与叙事本质上却是深刻的“中华中心论”。因为国家的起源——以及随之而来的文明诞生——正是塑造我们世界历史视角的根本问题。这一观点的最新权威迭代是詹姆斯·C·斯科特（James C Scott）的《反对谷物：最早国家的深层历史》（2017）及其《不被统治的艺术》（2009）。约拉姆·迈沙尔（Joram Mayshar）及其同事发表的《国家的起源：土地生产力还是可扣押性》则是其经济学重述。读者可能会反驳，斯科特几乎完全聚焦于两河流域，极少提及中国。然而，他的底层框架实际上重述了美国东方学家拉铁摩尔（Owen Lattimore）在影响深远的著作《中国的内亚边疆》（1940）中所确立的范式。正因如此，斯科特不仅频繁提及“黄河沿岸的黄土”，还直接引用拉铁摩尔的说法，声称“在古代中国的黄土核心区，灌溉带来了极其丰厚的回报”。",
+          "en": "While scholars critique world history for its Eurocentric bias, its conceptual framework and narrative are profoundly Sinocentric. This is because the origin of the state – and consequently the birth of civilisation – is the question that shapes our vision of world history. The latest authoritative iteration of this view is James C Scott’s Against the Grain: A Deep History of the Earliest States (2017), along with his The Art of Not Being Governed (2009). ‘The Origin of the State: Land Productivity or Appropriability’ by Joram Mayshar and colleagues is its economic restatement. Scott, readers might counter, focuses almost exclusively on Mesopotamia and rarely mentions China. Yet his underlying framework actually rearticulates the paradigm established by the American Orientalist Owen Lattimore’s influential work, Inner Asian Frontiers of China (1940). Precisely for this reason, Scott not only frequently mentions ‘the loess soils along the Yellow River’, but also, directly quoting Lattimore, claims that ‘irrigation was spectacularly rewarding in the loess core of ancient China’."
+        },
+        {
+          "zh": "拉铁摩尔旨在将中华民国对蒙古、满洲国、西藏及东突厥斯坦的主权声索合法化。为此，他提出了“谷物假说”，将国家建构与文明的起源归于黄河流域，把中国塑造为“东方文明的摇篮”。通过将弗雷德里克·杰克逊·特纳（Frederick Jackson Turner）的美国边疆假说套用在该地区，拉铁摩尔将中国构想为文明中心，而将上述领土贬降为“内亚”——一个类似于美国西部的地缘历史边疆。在此过程中，拉铁摩尔摒弃了他先前拥护的传统“征服理论”，该理论原本认为中国早期国家及其后的大多数帝国是由欧亚游牧征服者而非本土动力所塑造的。对征服理论的摒弃，是对作为催生国家力量的超人类运输与游牧业的否定，也是对定居主义与谷物农业的高光颂扬。",
+          "en": "Lattimore sought to legitimise the Republic of China’s claims over Mongolia, Manchukuo, Tibet and Eastern Turkestan. To this end, he advanced the grain thesis to locate the origins of statehood and civilisation in the Yellow River Valley, positioning China as the Cradle of the East. By mapping Frederick Jackson Turner’s American frontier thesis onto the region, Lattimore framed China as the civilised centre and reduced the aforementioned territories to ‘Inner Asia’ – a mere geohistorical frontier akin to the American West. In doing so, Lattimore abandoned the traditional conquest theory – a framework he had previously espoused – which held that both China’s early states and most of its subsequent empires were forged by Eurasian nomadic conquerors rather than indigenous dynamics. The rejection of the conquest theory was a repudiation of extrahuman transportation and pastoralism as forces that led to statehood, and an exaltation of sedentism and grain agriculture instead."
+        },
+        {
+          "zh": "该范式形成于冷战政治背景，且与考古学证据背道而驰",
+          "en": "The paradigm owes its formation to Cold War politics and is at odds with archaeological evidence"
+        },
+        {
+          "zh": "使拉铁摩尔假说在学术界固化的理论，是罗伯特·卡内罗（Robert Carneiro）发表于《科学》杂志上的“地理环境约束假设”（1970）。不仅是传统叙事，包括迈克尔·曼（Michael Mann）、贾雷德·戴蒙德（Jared Diamond）、弗朗西斯·福山（Francis Fukuyama）和尤瓦尔·赫拉利（Yuval Noah Harari）在内的诸多杰出思想家，都以不同面目普及了卡内罗的理论。甚至大卫·格雷伯（David Graeber）与大卫·温格罗（David Wengrow）最终也未能脱离这一框架。",
+          "en": "The theory that entrenched Lattimore’s thesis in academia is Robert Carneiro’s circumscription hypothesis, published in the journal Science as ‘A Theory of the Origin of the State’ (1970). Not just conventional narratives, but a wide array of prominent thinkers – including Michael Mann, Jared Diamond, Francis Fukuyama and Yuval Noah Harari – popularised Carneiro’s theory in different guises. Even David Graeber and David Wengrow ultimately remain within this framework."
+        },
+        {
+          "zh": "借鉴卡内罗的“受限农田”概念，曼在《社会权力的来源》（1986）中假定了没有“逃逸路线”的生态与社会牢笼；戴蒙德的《枪炮、病菌与钢铁》（1997）同样聚焦于“无处可逃”的区域，以隔离出产生国家崛起所需人口压力的环境条件。而福山的《政治秩序的起源》（2011）在阐述原生国家形成的首要条件时则更加直接：“人口需要在物理上受到限制，从而使其密度增加”，以及“臣民在遭受强迫时无法逃离”。当戴蒙德于2002年在《自然》杂志上写道，农业可储存的食物剩余“导致了社会分层、政治集权和常备军”时，他不过是将拉铁摩尔-卡内罗的人口压力教条合理化为一种“自催化”过程。赫拉利《人类简史》（2011）中充满疾病的“奢侈陷阱”，斯科特的《不被统治的艺术》与《反对谷物》，以及格雷伯与温格罗对人类成为“作物的奴隶”的叹息，归根结底都源于这同一个谷物假说。",
+          "en": "Drawing on Carneiro’s concept of circumscribed agricultural land, Mann’s The Sources of Social Power (1986) posits ecological and social cages with no ‘escape route’, while Diamond’s Guns, Germs, and Steel (1997) similarly focuses on regions with ‘nowhere to flee’ to isolate the environmental conditions that generate the population pressure needed for the rise of the state. Fukuyama’s The Origins of Political Order (2011), however, is far more direct in delineating the primary conditions for pristine state formation: ‘that population needs to be physically constrained so that it increases in density’ and ‘that subjects cannot run away when coerced’. When Diamond wrote in Nature in 2002 that agricultural storable food surpluses ‘led to social stratification, political centralisation and standing armies’, he was merely rationalising the Lattimore-Carneiro population-pressure dogma as an ‘autocatalytic’ process. Harari’s Sapiens (2011), with its disease-ridden ‘luxury trap’, Scott’s The Art of Not Being Governed, along with his Against the Grain, and Graeber and Wengrow’s lamentation that ours is a species ‘enslaved to its crops’ all ultimately stem from the same grain thesis."
+        },
+        {
+          "zh": "诚然，拉铁摩尔-卡内罗框架依赖于人口压力模型，认为农业与定居引发了人口过剩，迫使阶层与国家诞生。然而，卡内罗的环境约束假说要求美索不达米亚、尼罗河流域和秘鲁沿海等地区极度拥挤。然而，实证聚落调查表明，这些地区根本缺乏耗尽可耕地的人口密度，有些地区在早期国家形成过程中甚至出现了人口减少。既然不存在催化国家形成的人口压力，考古学发现便否决了卡内罗的理论。",
+          "en": "Indeed, the Lattimore-Carneiro framework relied on a population-pressure model, arguing that agriculture and sedentism triggered overpopulation, forcing the creation of hierarchies and states. However, Carneiro’s circumscription thesis required areas such as Mesopotamia, the Nile Valley and the Peruvian coast to be entirely overcrowded. Instead, empirical settlement surveys revealed that these areas lacked the demographic density to exhaust arable land, with some even experiencing depopulation during early state-formation. Because no population pressure existed to catalyse state formation, archaeological findings invalidated Carneiro’s theory."
+        },
+        {
+          "zh": "斯科特的新颖之处既不在于他关于“政治作物”的修辞，也不在于他精细聚焦的“冲积土或黄土”这一“受限生态位”，而在于他的理论魔术：动态气候约束。他那肥沃的冲积土或黄土映照了卡内罗的受限农田，只不过是在极微观的尺度上，且是由长达千年的干旱而非地理屏障所塑造的。归根结底，斯科特改写了卡内罗的资源集中模型（即一个吸引周边人口的资源丰富栖息地），但通过干旱的推力对其进行了强化。简言之，干旱在将物理地形重塑为局部牢笼的同时，将人口推向内部，这使斯科特得以将乌鲁克（Uruk）那微小的250公顷占地隔离为受限农田。斯科特的模型在此不过是一场拯救“中华中心论”范式的巧巧牌。我们将看到，这一范式的形成归因于冷战政治，且与考古学证据背道而驰。",
+          "en": "Scott’s novelty lies neither in his rhetoric of ‘political crops’, nor in his laser-focused ‘circumscribed ecological niches’ of ‘alluvial or loess soils’, but rather in his theoretical sleight of hand: dynamic climatic circumscription. His fertile alluvial or loess soils mirror Carneiro’s circumscribed agricultural land, though on a minuscule scale, engineered by a millennium-long drought rather than geographic barriers. Ultimately, Scott repurposes Carneiro’s model of resource concentration – a resource-rich habitat that draws people from surrounding regions – yet he supercharges it with the driving force of drought. In sum, drought – simultaneously reconfiguring the physical terrain into a localised cage and driving populations inward – enables Scott to isolate the minuscule, 250-hectare footprint of Uruk as the circumscribed agricultural land. Scott’s model here is a clever manoeuvre to salvage the Sinocentric paradigm. That paradigm, as we shall see, owes its formation to Cold War politics and is at odds with archaeological evidence."
+        },
+        {
+          "zh": "无论是气候上的还是地理上的，“农业牢笼”本质上都是一种反机动性的框架，在结构上从国家形成过程中抹去了游牧业。然而，这种抹杀不仅是一个概念缺陷，它更是刻在该范式的DNA之中——因为该框架从根本上就是为了反对机动性而构建的，并积极主张将其排除在外。这种抹杀表现为一种认识论上的盗窃：将牲畜驯化与游牧业的功劳归于农夫，通过极尽苛刻的定义推迟游牧业出现的时间，并依赖排他性的叙事框架。虽然最初的框架是一种出于政治动机的工具性构想，但随后的各种模型则是范式偏见的产物。",
+          "en": "Whether climatic or geographical, the agricultural cage is inherently an anti-mobility framing that structurally erases pastoralism from the formation of the state. This erasure is, however, not just a conceptual flaw; it is written into the paradigm’s DNA, as the framework is fundamentally built against mobility, and actively argues for its exclusion. The erasure takes the form of epistemic theft by way of attributing the authorship of domestication of livestock and pastoralism to farmers, delaying the date of the advent of pastoralism through hyper-restrictive definitions, and relying on exclusionary framing. While the initial framework was a politically motivated, instrumental scheme, subsequent models have resulted from paradigmatic biases."
+        },
+        {
+          "zh": "导致这种抹杀性框架的根本问题，并不是国家起源于……",
+          "en": "The question that led to this erasive framing was not the origin of the state in"
+        }
+      ],
+      "clues": [
+        "詹姆斯·C·斯科特《反对谷物》（Against the Grain）：提出了谷物可征税性与定居农耕促成国家诞生的经典假说，是本文试图解构的主流靶子。",
+        "拉铁摩尔《中国的内亚边疆》（Inner Asian Frontiers of China）：分析了东亚农耕与内亚游牧边疆的互动，本文认为其理论框架被后来的学者抽象化为忽视游牧机动性的“农业中心论”。"
+      ],
+      "orig_title": "The horse made the state"
+    },
+    {
+      "title": "纳博科夫论何为“优秀读者”",
+      "category": "文学",
       "source": "The Marginalian",
       "link": "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader/",
       "lang": "en",
-      "read_time": "约 6 分钟",
-      "intro": "纳博科夫在《文学讲稿》中打破了将阅读视为单纯信息摄入或情感代入的迷思，提出真正的阅读本质上是对文本的“重读”。他将图书与绘画作对观，强调阅读绝非肉眼的物理推演，而是心灵与艺术感官在摆脱时间束缚后的整体鉴赏。",
+      "read_time": "约 5 分钟",
+      "intro": "文本的摄入并不等同于审美的完成。弗拉基米尔·纳博科夫在大学文学课中指出，初读不过是受制于时空的体力劳动，唯有“重读”才能打破眼球移动的物理屏障，实现心灵对作品整体形态的审美汲引。本文厘清了纳博科夫对“优秀读者”的界定标准，强调想象力、记忆力与艺术感在阅读行为中的决定性地位。",
       "paragraphs": [
         {
-          "zh": "“凡欲修饬文学素养者，必始于明辨之阅读。”洛夫克拉夫特曾如此奉劝有志于写作的人。正如我们此前所指出的，阅读是一门习得的技巧与可优化的工艺，而“不读”与“阅读”本身同样是重大的智识选择。由此可见，阅读绝非仅仅是摄入文本这一单一行为，它存在着造诣的层阶。然而，究竟怎样才算是一名“优秀的读者”？",
+          "zh": "“凡欲在文学修养上臻于精妙者，必先始于明辨的阅读。”H·P·洛夫克拉夫特曾如此告诫有志于写作的新人。我们此前已然探讨过，阅读是一门后天习得的技能，一种可被优化的艺术，而“不读”与“阅读”同样是至关重要的智识选择。由此可见，阅读绝非仅仅是摄入文本的单一行为，它本身存在着造诣的深浅。然而，究其根本，究竟何谓一名“优秀的读者”？",
           "en": "“All attempts at gaining literary polish must begin with judicious reading,” H.P. Lovecraft advised aspiring writers. We’ve already seen that reading is a learned skill and an optimizable technique, and that non-reading is as important an intellectual choice as reading itself, so it follows that reading, more than the mere monolithic act of ingesting text, comes with degrees of mastery. But what, exactly, does it mean to be a good reader?"
         },
         {
-          "zh": "弗拉基米尔·纳博科夫（1899年4月22日—1977年7月2日）对文学与生活向来持有独到乃至固执的见解。事实证明，他在衡量何为“优秀读者”的标准上也同样坚持己见。在其汇编的《文学讲稿》中，纳博科夫记下了他在一次漫长的巡回讲学期间向某所“偏远省份学院”的学生提出的测验题目：",
+          "zh": "弗拉基米尔·纳博科夫（1899年4月22日—1977年7月2日）对文学与人生抱有极其独到且执着的见解。事实证明，他在界定何为优秀读者时也同样坚持己见。在其汇编成册的《文学讲稿》中，纳博科夫分享了他在一次漫长巡回演讲期间，给某所“偏远省份学院”的学生出过的一道练习题：",
           "en": "Vladimir Nabokov (April 22, 1899–July 2, 1977) was a man of wonderfully opinionated insights on literature and life. He was also, it turns out, equally opinionated in his criteria for what constitutes a good reader. In his collected Lectures on Literature (public library), Nabokov offers the following exercise, which he posed to students at a “remote provincial college” while on an extended lecture tour:"
         },
         {
-          "zh": "请从下列选项中选出四项，以回答“一个读者具备什么条件才能成为优秀的读者”：\n- 读者应当加入读书会。\n- 读者应当将自己代入男主角或女主角。\n- 读者应当侧重于社会经济视角。\n- 读者应当偏好有情节与对话的故事，而非毫无动作的文本。\n- 读者应当看过该书改编的电影。\n- 读者应当是一位初露头角的新进作家。\n- 读者应当拥有想象力。\n- 读者应当拥有记忆力。\n- 读者应当准备一本字典。\n- 读者应当具备某种艺术感官。",
+          "zh": "请从以下选项中选出四项，回答“一名读者应具备什么才能成为优秀的读者”：\n- 读者应当加入读书会。\n- 读者应当把自己代入男主角或女主角。\n- 读者应当侧重于社会经济视角。\n- 相较于缺乏情节与对话的故事，读者应当偏好充满动作与对话的作品。\n- 读者应当看过该书改编的电影。\n- 读者应当是一位初露头角的新进作家。\n- 读者应当拥有想象力。\n- 读者应当拥有记忆力。\n- 读者应当备有一本字典。\n- 读者应当具备某种艺术感。",
           "en": "Select four answers to the question what should a reader be to be a good reader:\n- The reader should belong to a book club.\n- The reader should identify himself or herself with the hero or heroine.\n- The reader should concentrate on the social-economic angle.\n- The reader should prefer a story with action and dialogue to one with none.\n- The reader should have seen the book in a movie.\n- The reader should be a budding author.\n- The reader should have imagination.\n- The reader should have memory.\n- The reader should have a dictionary.\n- The reader should have some artistic sense."
         },
         {
-          "zh": "学生们大多倾向于情感共鸣、情节动作以及社会经济或历史视角。当然，正如你所料，优秀的读者是那些兼具想象力、记忆力、字典以及某种艺术感官的人——纳博科夫补充道，只要有机缘，他便致力于在自身与他人身上培养这种感官。",
+          "zh": "当年的学生们严重倾向于情感代入、故事情节以及社会经济或历史视角。当然，正如你所猜想的那样，真正的优秀读者是那些拥有想象力、记忆力、一本字典以及某种艺术感的人——纳博科夫补充道：“只要有机会，我便打算在自己与他人身上培养这种艺术感。”",
           "en": "The students leaned heavily on emotional identification, action, and the social-economic or historical angle. Of course, as you have guessed, the good reader is one who has imagination, memory, a dictionary, and some artistic sense–which sense I propose to develop in myself and in others whenever I have the chance."
         },
         {
-          "zh": "随后，他进一步探讨了阅读中的时间维度，并阐明了“重读”的价值：",
+          "zh": "随后，他进一步思考了阅读中的时间要素，阐发了“重读”的价值：",
           "en": "He goes on to consider the element of time in reading, making a case for the value of rereading:"
         },
         {
-          "zh": "顺便一提，我使用“读者”一词时是非常宽泛的。说来奇妙，人其实无法“阅读”一本书，人只能“重读”它。一个好的读者、一个主要读者、一个积极且富于创造力的读者，必然是一位重读者。让我来告诉你原因。当我们初读一本书时，双眼费劲地自左向右移过一行又一行、一页又一页，这种针对书本的复杂生理劳作，以及在时空维度上了解图书梗概的过程，本身构成了我们与艺术鉴赏之间的阻碍。而当我们观赏一幅画作时，即使画中同样包含深度与铺展的元素，我们也不必以某种特殊方式移动视线。在初次接触画作时，时间元素并未真正介入。然而阅读一本书，我们必须花费时间去熟悉它。我们没有某种肉体器官（就像观画时的眼睛那样）能够一举吞吐全貌然后再细细品味细节。但在第二次、第三次或第四次重读时，在某种意义上，我们对待一本书的态度就如同对待一幅画。不过，切勿将肉眼这一进化的奇迹巨作与心灵——那更为骇人的成就——混为一谈。一本书，无论它是虚构作品还是科学著作（两者之间的界限并不像人们普遍认为的那样清晰），虚构作品首先诉诸的是心灵。心灵、大脑，以及脊柱顶端那一阵战栗的感知，才是（或应当是）人在阅读时所使用的唯一器官。",
+          "zh": "顺便提一句，我使用“读者”这个词是非常宽泛的。说来奇妙，人其实无法“阅读”一本书，人只能“重读”它。一个优秀的读者、一位卓越的读者、一个积极且富于创造力的读者，必然是一位重读极深的人。让我告诉你原因何在。当我们第一次阅读一本书时，双眼艰难地由左至右逐行、逐页扫描的整个过程，这种作用于书籍之上的复杂体力劳动，这种在时空维度上了解书本大意的认知过程，本身便构成了我们与审美鉴赏之间的屏障。而当我们观赏一幅画作时，即使画面同书籍一样饱含深度与演进过程，我们也不需要以特定方式移动视线。初遇一幅画时，时间因素并未真正介入。但在阅读一本书时，我们必须花时间去熟悉它。我们没有某种肉体器官（就像观画时的眼睛那样）能先将整体图景一览无遗，然后再去细细品味其局部细节。唯有在第二次、第三次或第四次重读时，我们在某种意义上对待一本书的方式，才如同对待一幅画作一般。然而，我们切莫将肉眼——这一进化的奇迹——与心灵——那一项更为奇绝的成就——混为一谈。一本书，无论它是小说还是科学著作（两者之间的界限并不像人们普遍认为的那样清晰），一部虚构作品首先诉诸的是心灵。心灵、大脑，以及脊柱顶端那一阵阵颤动，才是——或者说应当是——作用于一本书的唯一器官。",
           "en": "Incidentally, I use the word reader very loosely. Curiously enough, one cannot read a book: one can only reread it. A good reader, a major reader, an active and creative reader is a rereader. And I shall tell you why. When we read a book for the first time the very process of laboriously moving our eyes from left to right, line after line, page after page, this complicated physical work upon the book, the very process of learning in terms of space and time what the book is about, this stands between us and artistic appreciation. When we look at a painting we do not have to move our eyes in a special way even if, as in a book, the picture contains elements of depth and development. The element of time does not really enter in a first contact with a painting. In reading a book, we must have time to acquaint ourselves with it. We have no physical organ (as we have the eye in regard to a painting) that takes in the whole picture and then can enjoy its details. But at a second, or third, or fourth reading we do, in a sense, behave towards a book as we do towards a painting. However, let us not confuse the physical eye, that monstrous masterpiece of evolution, with the mind, an even more monstrous achievement. A book, no matter what it is—a work of fiction or a work of science (the boundary line between the two is not as clear as is generally believed)—a book of fiction appeals first of all to the mind. The mind, the brain, the top of the tingling spine, is, or should be, the only instrument used upon a book."
         },
         {
-          "zh": "（可辅以马克·吐温关于十四种读者类型的幽默清单，以及纳博科夫论伟大讲故事者必须具备的三种品质对比参阅。）",
+          "zh": "建议搭配参阅马克·吐温关于十四种读者类型的幽默清单，以及纳博科夫论优秀讲故事者必须具备的三种品质。",
           "en": "Complement with Mark Twain’s humorous list of the fourteen types of readers and Nabokov on the three qualities a great storyteller must have."
         }
       ],
       "clues": [
-        "纳博科夫《文学讲稿》（Lectures on Literature）：收录其在康奈尔大学等校的教学讲义，呈现了其崇尚“细节解剖”与拒绝意识形态附会的审美主义文本阅读法。",
-        "马塞尔·普鲁斯特《关于阅读》（Sur la lecture）：探讨阅读如何作为一种精神唤醒与审美沉思的仪式，可与纳博科夫“阅读诉诸心灵与脊髓战栗”的论述互为对照。"
-      ]
-    },
-    {
-      "title": "人即机器：拉·梅特里的异端思想及其现代预言",
-      "category": "思想史",
-      "source": "The Public Domain Review",
-      "link": "https://publicdomainreview.org/collection/man-a-machine",
-      "lang": "en",
-      "read_time": "约 6 分钟",
-      "intro": "1747年，法国医师拉·梅特里将笛卡尔“动物即机器”的推论彻底延伸至人类自身，出版了震动欧洲的《人是机器》。本文梳理了该书英译本的出版脉络与其激进的哲学立场，展现了一位早期唯物主义者如何以解剖学与生理学视角破除神学藩篱，并意外预言了现代认知科学的诞生。",
-      "paragraphs": [
-        {
-          "zh": "1637年，法国哲学家勒内·笛卡尔在《谈谈方法》中宣称动物不过是某种机器，由此引发轩然大波。一个多世纪后的1747年，法国医师瑞利安·奥弗鲁瓦·德·拉·梅特里（1709—1751）将这一观点进一步延伸至人类身上，结果招致了流亡的命运。",
-          "en": "In 1637, the French philosopher René Descartes caused a stir by claiming, in his Discourse on the Method, that animals are little more than machines. When, a bit over a century later, in 1747, the French physician Julien Offray de La Mettrie (1709–51) extended the argument to humans, he was driven into exile."
-        },
-        {
-          "zh": "腓特烈大帝的宫廷几十年来一直是伏尔泰等争议性法国学者的避难所。1751年，他在为担任其御医的拉·梅特里致悼词时，精辟地概括了这场风波：",
-          "en": "Frederick the Great, whose court had for decades been the refuge of controversial Frenchmen like Voltaire, was pithy about the scandal in his 1751 funeral oration for La Mettrie, who served as Frederick’s court physician:"
-        },
-        {
-          "zh": "“这部著作注定会惹怒那些因自身立场而公然敌视人类理性进步的人，它激起了莱顿所有教士对作者的围攻。加尔文派、天主教徒和路德宗信徒暂时忘却了圣餐同质论、自由意志、亡者弥撒以及教皇无误论等分歧，重新联合起来，共同迫害这位不幸同时身为法国人的哲学家。”",
-          "en": "This work, which was bound to displease men who by their position are declared enemies of the progress of human reason, roused all the priests of Leyden against its author. Calvinists, Catholics and Lutherans forgot for the time that consubstantiation, free will, mass for the dead, and the infallibility of the pope divided them: they all united again to persecute a philosopher who had the additional misfortune of being French."
-        },
-        {
-          "zh": "拉·梅特里的论证既简单又激进：倘若如笛卡尔所言，动物是一种机器，那么人类何尝不是？归根结底，我们难道不也受制于血液与体液的生理作用吗？作为军医在奥地利王位继承战争等战役中的亲历，让拉·梅特里意识到人体乃至人类自身皆有其局限。身心平衡完全依赖于肉体的健康，而意志或灵魂能发挥的作用微乎其微。“唯有身心愉悦或英勇无畏之时，我们方能思考，甚至方能成为正直之人；一切皆取决于我们这部机器的发条是如何拧紧的。”",
-          "en": "La Mettrie’s argument was as simple as it was radical: if, as Descartes argued, animals are a kind of machine, why wouldn’t man be? Are we not also ultimately ruled by the physiological effects of blood and humors? La Mettrie’s experience as a physician, including in the War of the Austrian Succession, had taught him that the human body, and thus man himself, had its limits. Both physical and mental balance were dependent on the health of the body, and the will or soul could only do so much. “We think not, nay, we are not honest men, but as we are cheerful, or brave; all depends on the manner of winding up our machine.”"
-        },
-        {
-          "zh": "对笛卡尔而言，人与野兽的根本区别在于语言能力，这表明了灵魂的存在。拉·梅特里回应道，诚然如此——但这或许只是类人猿嘴唇与舌头的机械结构问题，而非本质上的差异。尤其考虑到手语的最新发展，“猴子的生理结构与运作方式与人类如此相似，我毫不怀疑，若对其加以悉心辅导，便能教会它说话，并随之按其能力理解一种语言。届时，它不再是野蛮或残缺的人，而会成为一个完整的人，一个风度翩翩的小家伙。”",
-          "en": "For Descartes, the thing that distinguished man from beast was the ability to speak, which indicated the presence of a soul. Sure, La Mettrie answered — but that was maybe a mechanical issue of the simian mouth and tongue, not a question of fundamental difference. Especially with the recent development of sign language, “the similitude of the structure and operations in the monkey are such, that I scarce doubt, but that if we carefully tutored this animal, we might teach him to speak, and by consequence to understand, according to his capacity, a language. Then he would no longer be a wild or imperfect man; he would be a compleat man, a little polite fellow”."
-        },
-        {
-          "zh": "将人称为动物（进而称为机器）已足够忤逆，但真正的问题在于拉·梅特里企图否认上帝的存在。在据传撰写仓促的《人是机器》中，他指责笛卡尔及其他自然神论者不过是胆小鬼和偏执狂，明明亲眼目睹了自然给出的证据，却拒绝接受。即便在18世纪激进分子的避风港莱顿，这种言论也过于越界。（更糟糕的是，他习惯在出版物中挑起论战，《人是机器》几乎将矛头指向了当时的所有知名哲学家，包括洛克、莱布尼茨和马勒伯朗士；不过，弗朗西斯·培根倒是被他奉为“勋爵”）。",
-          "en": "To call man an animal (and therefore a machine) was bad enough, but the real problem was that La Mettrie was attempting to disprove the existence of God. In Man a Machine, reportedly written relatively quickly, he accused Descartes and other deists of being cowards and bigots, able to see for themselves the proofs given by nature but unwilling to accept them. Even in Leiden, a haven for eighteenth-century radicals, that was going a bit far. (It also didn’t help that he had a habit of picking fights in print, and indeed Man a Machine directs its ire against nearly every prominent philosopher, including Locke, Leibniz, and Malebranche. Francis Bacon, however, is “my lord”.)"
-        },
-        {
-          "zh": "此处展示的文本是该作法文版问世后不久出版的首个英译本。或许是基于法文匿名版末尾的一则附记，英译本将作者归为法国贵族让-巴蒂斯特·德·博耶，即达尔让斯侯爵（1704—1771）。后者同样流亡于腓特烈的宫廷，并因其风靡欧洲的色情兼哲学畅销小说《哲学家泰雷丝》（1748）而闻名。",
-          "en": "The text presented here is the first edition of the English translation of the work, which appeared soon after the French. Likely on the basis of a note in the back of the anonymous French edition, the English translation attributes the text to the French nobleman Jean-Baptiste de Boyer, the Marquis d’Argens (1704–71), a fellow exile at Frederick’s court who was known all over Europe for his best-selling pornographic-cum-philosophical novel Thérèse philosophe (1748)."
-        },
-        {
-          "zh": "一篇语气急促的序言（署名仅为“MAN”）阐明了该书的论述赌注及其讨伐的敌人：“特定的一群人，他们似乎乐于反对任何鼓励我们摆脱习俗、偏见与教育强加给人类理性的枷锁之事。”因此据学者李芙·尤肯与吉·罗里克指出，这位匿名译者让英文版变得更具论辩色彩也就不足为奇了——或许是因为当时的英国读者自诩比法国同行更为自由和开放。",
-          "en": "A breathless preface (signed only as MAN) makes clear the discursive stakes of the work, and the enemies against whom it is directed: “a particular set of men, who seem to have an interest in opposing whatever encourages us to shake off the manacles with which custom, prejudice, and education, have fettered human reason.” Perhaps unsurprisingly, then, according to Lieve Jooken and Guy Rooryck, the anonymous translator made the English edition even more polemical, perhaps because English readers flattered themselves on being infinitely more liberal and free-thinking than their French counterparts."
-        },
-        {
-          "zh": "在诸多方面，拉·梅特里的文本具有令人震惊的现代性。作为一名新亚里士多德主义唯物论者，他预言了现代类人猿语言实验；他主张特定犯罪者（尤其是产后女性）应能以精神失常为由获判无罪；他甚至像拉康那样提出想象界具有原生性，一切交流皆具象征意味；有时他的论调甚至酷似布鲁诺·拉图尔。然而在另一些时刻，他又深受时代的局限：他论及体液论与面相学，并在生育领域写道，“男性主导了一切，而女性仿佛沉浸于深沉的睡眠中，神游于某种狂喜状态。”不过，那毕竟还是1740年代。",
-          "en": "And La Mettrie’s text is, in many ways, shockingly modern. He was a neo-Aristotelian materialist who anticipated modern ape speech experiments; he argued that certain criminals, especially postpartum women, should be able to be found not guilty by reason of insanity. He even, like Lacan, suggested that the imaginary was primary, that all communication was symbolic. Sometimes he sounds like Bruno Latour. Yet at other moments, he is a man very much of his time: he writes of the humors and physiognomy and how, in the realm of reproduction, “the man does all, whilst the woman as it were enjoys a profound sleep, and is lost in a sort of extasy”. Well, it was still the 1740s."
-        },
-        {
-          "zh": "据传拉·梅特里是一位富有魅力且热情洋溢的人，但他最终因过于沉溺于享乐而在波茨坦失去了朋友——包括伏尔泰和达尔让斯。他出版的为享乐主义辩护的《享乐的艺术》（1751）成为了导火索。他迫切希望重返法国，却在一次派对上意外猝死，据传是因为食用过量的松露肉酱。在整个19世纪，他一直遭受“抹煞记录”（damnatio memoriae）的命运；而如今，他被公认为认知科学的先驱。",
-          "en": "Reportedly a charming, ebullient man, La Mettrie eventually lost friends in Potsdam — including Voltaire and d’Argens — through too much bon vivanterie. His publication of L’Art de jouir (1751), a defense of hedonism, was the last straw. He wanted desperately to go back to France, but died unexpectedly at a party, supposedly after eating too much truffle pâté. He was subject to a damnatio memoriae until well into the nineteenth century; today he is considered the forefather of cognitive science."
-        },
-        {
-          "zh": "“这就是我的体系，”他在《人是机器》的结尾写道，“或者说，如果我没有大错特错的话，这就是真理。它简明扼要：随任何人去辩驳吧。”",
-          "en": "“This is my system”, he wrote at the end of Man a Machine. “Or rather, this is the truth, if I am not much mistaken. It is short and plain: Let who will dispute it.”"
-        }
+        "弗拉基米尔·纳博科夫，《文学讲稿》（Lectures on Literature）：收录了纳博科夫在康奈尔大学等校任教时的讲义，呈现了他拒绝教条化社会学解读、主张对文本细节与艺术形式进行微观解剖的批评路径。",
+        "莫提默·J·艾德勒 & 查尔斯·范多伦，《如何阅读一本书》（How to Read a Book）：经典阅读指南，从检视阅读到分析阅读，探讨了如何克服文本表层障碍、进入高阶智识理解的过程。"
       ],
-      "clues": [
-        "抹煞记录（Damnatio Memoriae）：古罗马时期消灭反叛者存在印记的刑罚。拉·梅特里因激进的唯物论与享乐主义主张，曾长期被18及19世纪启蒙哲学主流排除在正统学术叙事之外。",
-        "笛卡尔二元论与机械唯物主义：笛卡尔主张“心物二元”，认为精神独立于肉体；拉·梅特里则将身心关系彻底拉回解剖学与生理学层面，成为从古典机制哲学向现代认知科学过渡的关键环扣。"
-      ]
+      "orig_title": "Vladimir Nabokov on What Makes a Good Reader"
     }
   ],
   "vocab": [
     {
-      "word": "windfall",
-      "phonetic": "/ˈwɪndfɔːl/",
-      "meaning": "意外之财",
-      "example_en": "On the other hand, powerful landowners were eager to preserve their right to the occasional random windfall.",
-      "example_zh": "另一方面，有权势的地主们急于保留他们偶尔获得意外之财的权利。",
-      "source": "JSTOR Daily"
+      "word": "eclectic",
+      "phonetic": "/ɪˈklektɪk/",
+      "meaning": "兼收并蓄的；博采众长的",
+      "example_en": "In this video created for the National Gallery of Art in Washington, DC, the US video essayist Evan Puschak (aka The Nerdwriter) contextualises the rise and fall of these eclectic collections, placing them at a hinge point in history, when global trade and colonialism made the world seem ever more expansive, overwhelming and difficult to understand.",
+      "example_zh": "在这段为华盛顿国家艺术馆制作的视频中，美国视频随笔作者埃文·普查克语境化地解读了这些兼收并蓄的藏品的兴衰，将其置于历史的转折点上——当时全球贸易和殖民主义让世界显得前所未有地广阔、令人目不暇接且难以理解。",
+      "source": "Aeon"
     },
     {
-      "word": "forfeit",
-      "phonetic": "/ˈfɔːrfɪt/",
-      "meaning": "（因事故或违规）丧失，被没收",
-      "example_en": "Neither wealthy merchants nor traveling kings were particularly enthusiastic about the idea that an accident at sea could mean forfeiting all their cargo.",
-      "example_zh": "无论是富商还是出行的国王，都不太愿意接受“海上意外可能意味着丧失所有货物”这一观念。",
-      "source": "JSTOR Daily"
+      "word": "precursor",
+      "phonetic": "/ˌpriːˈkɜːrsər/",
+      "meaning": "先驱；前身",
+      "example_en": "In doing so, he elucidates how these spaces of extraordinary spectacle – which featured plant and animal specimens, art and scientific objects from around the world – were precursors to the museums of today.",
+      "example_zh": "通过这种方式，他阐明了这些展示奇观的空间（展出世界各地的动植物标本、艺术品和科学物件）是如何成为现代博物馆的前身的。",
+      "source": "Aeon"
+    },
+    {
+      "word": "circumscribe",
+      "phonetic": "/ˈsɜːrkəmskraɪb/",
+      "meaning": "限制；约束",
+      "example_en": "Production was limited to what could be carried home, circumscribing the areas where humans could settle and colonise.",
+      "example_zh": "生产力仅限于能带回家中的物品数量，这限制了人类可以定居和拓展的区域。",
+      "source": "Aeon"
+    },
+    {
+      "word": "egalitarian",
+      "phonetic": "/iˌɡælɪˈteəriən/",
+      "meaning": "平等主义的；主张人人平等的",
+      "example_en": "Because size dictates structure, small meant undifferentiated and egalitarian.",
+      "example_zh": "因为规模决定结构，小规模意味着没有阶层分化与人人平等。",
+      "source": "Aeon"
     },
     {
       "word": "judicious",
       "phonetic": "/dʒuːˈdɪʃəs/",
-      "meaning": "明智的，有见识的",
-      "example_en": "“All attempts at gaining literary polish must begin with judicious reading,” H.P. Lovecraft advised aspiring writers.",
-      "example_zh": "“所有提升文学修养的尝试都必须从有见识的阅读开始，”H.P. 洛夫克拉夫特这样建议有志于写作的人。",
+      "meaning": "审慎的；有明智判断力的",
+      "example_en": "All attempts at gaining literary polish must begin with judicious reading.",
+      "example_zh": "所有提升文学润饰能力的尝试，都必须始于审慎且有鉴赏力的阅读。",
       "source": "The Marginalian"
-    },
-    {
-      "word": "laborious",
-      "phonetic": "/ləˈbɔːriəs/",
-      "meaning": "费力的，艰苦的",
-      "example_en": "When we read a book for the first time the very process of laboriously moving our eyes from left to right, line after line, page after page, this complicated physical work upon the book... stands between us and artistic appreciation.",
-      "example_zh": "当我们第一次读一本书时，双眼费力地一行又一行、一页又一页地从左向右移动，这种复杂的体力劳动阻碍了我们对艺术的鉴赏。",
-      "source": "The Marginalian"
-    },
-    {
-      "word": "pithy",
-      "phonetic": "/ˈpɪθi/",
-      "meaning": "简练的，精辟的",
-      "example_en": "Frederick the Great, whose court had for decades been the refuge of controversial Frenchmen like Voltaire, was pithy about the scandal in his 1751 funeral oration for La Mettrie...",
-      "example_zh": "腓特烈大帝在1751年为拉·梅特里致的悼词中对这场丑闻做出了精辟简练的评价，数十年来他的宫廷一直是伏尔泰等有争议的法国人的避难所……",
-      "source": "The Public Domain Review"
     }
   ]
 }
