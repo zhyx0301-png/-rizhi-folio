@@ -7,46 +7,96 @@ import feedparser
 import requests
 import trafilatura
 
-# 开启实时日志输出，方便在 GitHub Actions 里直接看到进度
 sys.stdout.reconfigure(line_buffering=True)
 
-API_KEY = os.environ.get("GEMINI_API_KEY")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
+KIMI_API_KEY = os.environ.get("KIMI_API_KEY")
+
+def parse_json_safe(text):
+    text = text.strip()
+    if text.startswith("```"):
+        lines = text.splitlines()
+        if lines[0].startswith("```"):
+            lines = lines[1:]
+        if lines and lines[-1].strip() == "```":
+            lines = lines[:-1]
+        text = "\n".join(lines).strip()
+    return json.loads(text)
 
 def get_candidate_models():
+    if not GEMINI_API_KEY:
+        return []
     print("正在获取可用的 Gemini 模型列表...")
-    res = requests.get(
-        f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}",
-        timeout=30
-    )
-    res.raise_for_status()
-    all_models = [
-        m["name"] for m in res.json().get("models", [])
-        if "generateContent" in m.get("supportedGenerationMethods", [])
-    ]
-
-    def filter_and_sort(keyword):
-        matched = [
-            m for m in all_models
-            if keyword in m.lower()
-            and "lite" not in m.lower()
-            and "tts" not in m.lower()
-            and "image" not in m.lower()
-            and "vision" not in m.lower()
+    try:
+        res = requests.get(
+            f"[https://generativelanguage.googleapis.com/v1beta/models?key=](https://generativelanguage.googleapis.com/v1beta/models?key=){GEMINI_API_KEY}",
+            timeout=30
+        )
+        res.raise_for_status()
+        all_models = [
+            m["name"] for m in res.json().get("models", [])
+            if "generateContent" in m.get("supportedGenerationMethods", [])
         ]
-        stable = [m for m in matched if "preview" not in m.lower() and "exp" not in m.lower()]
-        others = [m for m in matched if m not in stable]
+    except Exception as e:
+        print(f"获取 Gemini 模型列表失败: {e}")
+        return []
+
+    exclude = ("tts", "image", "vision", "audio", "embedding", "aqa", "robotics")
+    clean = [m for m in all_models if not any(x in m.lower() for x in exclude)]
+
+    def sort_models(lst):
+        stable = [m for m in lst if "preview" not in m.lower() and "exp" not in m.lower()]
+        others = [m for m in lst if m not in stable]
         return list(reversed(stable)) + list(reversed(others))
 
-    # 优先用 Pro（文笔最好），不行再无缝切 Flash 兜底
-    pro_models = filter_and_sort("pro")[:2]
-    flash_models = filter_and_sort("flash")[:2]
-    ordered = pro_models + flash_models
-    return ordered if ordered else all_models[:3]
+    pro_models = sort_models([m for m in clean if "pro" in m.lower()])[:2]
+    flash_models = sort_models([m for m in clean if "flash" in m.lower() and "lite" not in m.lower()])
+    lite_models = sort_models([m for m in clean if "lite" in m.lower()])
+
+    # 顺序：Gemini Pro -> 所有标准 Flash -> Lite
+    ordered = pro_models + flash_models + lite_models
+    return ordered if ordered else clean[:5]
 
 CANDIDATE_MODELS = get_candidate_models()
-print(f"模型优先级队列: {CANDIDATE_MODELS}")
+print(f"Gemini 优先级队列 ({len(CANDIDATE_MODELS)}个): {CANDIDATE_MODELS}")
 
-def call_gemini(prompt, expect_json=True):
+def call_kimi(prompt, expect_json=True):
+    if not KIMI_API_KEY:
+        raise RuntimeError("未配置 KIMI_API_KEY，无法使用 Kimi 兜底")
+
+    url = "[https://api.moonshot.cn/v1/chat/completions](https://api.moonshot.cn/v1/chat/completions)"
+    headers = {
+        "Authorization": f"Bearer {KIMI_API_KEY}",
+        "Content-Type": "application/json"
+    }
+    payload = {
+        "model": "kimi-k3.1-pro",
+        "messages": [{"role": "user", "content": prompt}],
+        "temperature": 0.4
+    }
+    if expect_json:
+        payload["response_format"] = {"type": "json_object"}
+
+    last_err = None
+    for attempt in range(2):
+        try:
+            print(f"正在调用 Kimi 兜底模型 (kimi-k3.1-pro)...")
+            resp = requests.post(url, headers=headers, json=payload, timeout=120)
+            if resp.status_code in (429, 500, 503):
+                print(f"Kimi 繁忙 ({resp.status_code})，5 秒后重试...")
+                time.sleep(5)
+                continue
+            resp.raise_for_status()
+            text = resp.json()["choices"][0]["message"]["content"]
+            print("Kimi 兜底调用成功！")
+            return parse_json_safe(text) if expect_json else text
+        except Exception as e:
+            last_err = e
+            print(f"Kimi 调用异常: {e}")
+            time.sleep(3)
+    raise RuntimeError(f"Kimi 兜底调用也失败了: {last_err}")
+
+def call_llm(prompt, expect_json=True):
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.4}
@@ -54,30 +104,38 @@ def call_gemini(prompt, expect_json=True):
     if expect_json:
         payload["generationConfig"]["responseMimeType"] = "application/json"
 
+    # 1. 先一路尝试 Gemini（Pro -> Flash -> Lite）
     last_err = None
     for model in list(CANDIDATE_MODELS):
-        url = f"https://generativelanguage.googleapis.com/v1beta/{model}:generateContent?key={API_KEY}"
+        url = f"[https://generativelanguage.googleapis.com/v1beta/](https://generativelanguage.googleapis.com/v1beta/){model}:generateContent?key={GEMINI_API_KEY}"
         for attempt in range(2):
             try:
                 resp = requests.post(url, json=payload, timeout=75)
-                if resp.status_code in (429, 500, 503):
-                    print(f"模型 {model} 繁忙/限流 ({resp.status_code})，5 秒后重试...")
+                if resp.status_code == 404:
+                    print(f"Gemini {model} 不存在 (404)，跳过")
+                    break
+                if resp.status_code == 429:
+                    print(f"Gemini {model} 限流 (429)，切换下一个...")
+                    break
+                if resp.status_code in (500, 503):
+                    print(f"Gemini {model} 繁忙 ({resp.status_code})，5 秒后重试...")
                     time.sleep(5)
                     continue
                 resp.raise_for_status()
                 text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-                print(f"调用成功，使用模型: {model}")
-                # 记住当前畅通的模型，放到队列最前面，避免后续步骤重复试错
+                print(f"调用成功，使用 Gemini 模型: {model}")
                 if model in CANDIDATE_MODELS:
                     CANDIDATE_MODELS.remove(model)
                     CANDIDATE_MODELS.insert(0, model)
-                return json.loads(text) if expect_json else text
+                return parse_json_safe(text) if expect_json else text
             except Exception as e:
                 last_err = e
-                print(f"模型 {model} 调用异常: {e}")
+                print(f"Gemini {model} 调用异常: {e}")
                 time.sleep(3)
-        print(f"模型 {model} 暂不可用，立刻切换下一个...")
-    raise RuntimeError(f"所有备选模型均调用失败，最后错误: {last_err}")
+
+    # 2. Gemini 全线（含最低配 Lite）都失败后，自动切 Kimi 兜底
+    print(f"Gemini 所有模型均不可用（最后错误: {last_err}），自动切换 Kimi 兜底...")
+    return call_kimi(prompt, expect_json=expect_json)
 
 def fetch_candidates(sources):
     print("正在抓取 RSS 订阅源...")
@@ -120,7 +178,6 @@ def main():
     if not candidates:
         raise RuntimeError("未能抓取到任何候选文章")
 
-    # 1. 让 Gemini 选稿
     print("第 1 步：正在选稿...")
     ai_freq_map = {
         "off": "彻底不选 AI 或科技类文章",
@@ -138,14 +195,13 @@ def main():
 
 请严格返回 JSON 格式：{{"selected_indices": [整数索引列表]}}
 """
-    selected = call_gemini(select_prompt)
+    selected = call_llm(select_prompt)
     indices = selected.get("selected_indices", [0, 1])[:config["daily_count"]]
     print(f"选定文章索引: {indices}")
 
     articles = []
     english_corpus = []
 
-    # 2. 逐篇抓取正文并精翻/编排
     for count, idx in enumerate(indices, 1):
         if idx >= len(candidates):
             continue
@@ -182,13 +238,12 @@ def main():
 }}
 """
         try:
-            art_data = call_gemini(process_prompt)
+            art_data = call_llm(process_prompt)
             articles.append(art_data)
             time.sleep(3)
         except Exception as e:
             print(f"文章处理失败 {item['title']}: {e}")
 
-    # 3. 提取今日 5 个实用高频英语词
     vocab = []
     if english_corpus:
         print("第 3 步：正在提取今日 5 个实用词笺...")
@@ -213,12 +268,11 @@ def main():
 }}
 """
         try:
-            vocab_res = call_gemini(vocab_prompt)
+            vocab_res = call_llm(vocab_prompt)
             vocab = vocab_res.get("words", [])[:5]
         except Exception as e:
             print(f"词笺提取失败: {e}")
 
-    # 4. 保存当期数据与归档索引
     print("第 4 步：正在保存当期数据与归档...")
     tz_cn = datetime.timezone(datetime.timedelta(hours=8))
     now = datetime.datetime.now(tz_cn)
@@ -258,7 +312,6 @@ def main():
         with open(index_path, "w", encoding="utf-8") as f:
             json.dump(index_data, f, ensure_ascii=False, indent=2)
 
-    # 5. 清空已执行的明日留言
     if config.get("tomorrow_note"):
         config["tomorrow_note"] = ""
         with open("config.json", "w", encoding="utf-8") as f:
