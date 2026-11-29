@@ -1,367 +1,1471 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-font-size="md">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- iPhone PWA 主屏幕全屏适配 -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" id="ios-status-bar" />
   <meta name="apple-mobile-web-app-title" content="日知" />
-  <title>日知 · The Folio</title>
+  <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
+
+  <!-- 极简 SVG 刊徽图标 -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF9F6' stroke='%238C3B2B' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Songti SC, Georgia, serif' font-size='32' font-weight='700' fill='%238C3B2B'%3E%E6%97%A5%3C/text%3E%3C/svg%3E"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23FAF9F6'/%3E%3Crect x='10' y='10' width='160' height='160' rx='30' fill='none' stroke='%238C3B2B' stroke-width='4'/%3E%3Ctext x='90' y='118' text-anchor='middle' font-family='Songti SC, Georgia, serif' font-size='86' font-weight='700' fill='%238C3B2B'%3E%E6%97%A5%3C/text%3E%3C/svg%3E"
+  />
+
+  <title>《日知》 · The Folio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- 优雅中英文衬线与界面字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
   <style>
     :root {
-      --bg: #FAF9F6; --card: #F3F1EC; --text: #2C2C2C; --muted: #6E6A63;
-      --border: #E5E1D8; --accent: #7C5C3E; --hl: #EFE6D5;
-      --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
-      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
-      --fs: 17px;
+      --bg-page: #FAF9F6;
+      --bg-header: rgba(250, 249, 246, 0.88);
+      --bg-card: #F3F0E8;
+      --bg-elevated: #FFFFFF;
+      --text-primary: #2C2C2C;
+      --text-secondary: #6E6A63;
+      --text-muted: #938E85;
+      --border-subtle: #E8E4DC;
+      --border-strong: #D5CFC4;
+      --accent: #8C3B2B;
+      --accent-soft: rgba(140, 59, 43, 0.08);
+      --accent-border: rgba(140, 59, 43, 0.25);
+      --highlight-bg: rgba(140, 59, 43, 0.13);
+      --para-hover: rgba(140, 59, 43, 0.035);
+      --quote-bg: rgba(140, 59, 43, 0.035);
+      --toast-bg: #2C2C2C;
+      --toast-text: #FAF9F6;
+
+      --font-serif-cn: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-serif-en: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+
+      --body-size: 18px;
+      --en-size: 15px;
     }
-    [data-theme="dark"] {
-      --bg: #1B1A18; --card: #24221F; --text: #DCD8D0; --muted: #989288;
-      --border: #33302B; --accent: #C5A07D; --hl: #383128;
+
+    html.dark {
+      --bg-page: #1A1918;
+      --bg-header: rgba(26, 25, 24, 0.88);
+      --bg-card: #262422;
+      --bg-elevated: #2F2D2A;
+      --text-primary: #E2DFD7;
+      --text-secondary: #A6A096;
+      --text-muted: #7C776F;
+      --border-subtle: #33302D;
+      --border-strong: #47433E;
+      --accent: #C77A68;
+      --accent-soft: rgba(199, 122, 104, 0.15);
+      --accent-border: rgba(199, 122, 104, 0.30);
+      --highlight-bg: rgba(199, 122, 104, 0.22);
+      --para-hover: rgba(199, 122, 104, 0.06);
+      --quote-bg: rgba(199, 122, 104, 0.06);
+      --toast-bg: #E2DFD7;
+      --toast-text: #1A1918;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html[data-font-size="sm"] { --body-size: 16px; --en-size: 14px; }
+    html[data-font-size="md"] { --body-size: 18px; --en-size: 15px; }
+    html[data-font-size="lg"] { --body-size: 20px; --en-size: 16.5px; }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
     body {
-      background: var(--bg); color: var(--text); font-family: var(--font-serif);
-      line-height: 1.85; font-size: var(--fs); transition: background .25s, color .25s;
-      padding-bottom: 80px; -webkit-font-smoothing: antialiased;
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
     }
-    .topbar {
-      position: sticky; top: 0; z-index: 50; background: var(--bg);
-      border-bottom: 1px solid var(--border); padding: 10px 18px;
-      display: flex; justify-content: space-between; align-items: center;
-      font-family: var(--font-sans); font-size: 13px; color: var(--muted);
+
+    .safe-top { padding-top: env(safe-area-inset-top, 0px); }
+    .font-serif-cn { font-family: var(--font-serif-cn); }
+    .font-serif-en { font-family: var(--font-serif-en); }
+
+    #reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background-color: var(--accent);
+      z-index: 70;
+      transition: width 0.08s linear;
     }
-    .topbar-actions { display: flex; gap: 14px; align-items: center; }
-    .btn-link { background: none; border: none; color: var(--muted); font-size: 13px; cursor: pointer; font-family: var(--font-sans); }
-    .btn-link:hover { color: var(--text); }
-    .container { max-width: 660px; margin: 0 auto; padding: 0 20px; }
-    .masthead { text-align: center; padding: 40px 0 28px; border-bottom: 1px solid var(--border); }
-    .masthead h1 { font-size: 28px; font-weight: 600; letter-spacing: 3px; }
-    .masthead .en { font-style: italic; font-weight: 400; color: var(--muted); font-size: 18px; letter-spacing: 1px; margin-left: 6px; }
-    .masthead .meta { font-family: var(--font-sans); font-size: 12px; color: var(--muted); margin-top: 10px; letter-spacing: 1px; }
-    .toc { padding: 20px 0; border-bottom: 1px solid var(--border); }
-    .toc-item { padding: 10px 0; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-    .toc-title { font-size: 16px; font-weight: 500; }
-    .toc-tag { font-family: var(--font-sans); font-size: 11px; color: var(--accent); white-space: nowrap; }
-    article { padding: 38px 0; border-bottom: 1px solid var(--border); }
-    .art-meta { font-family: var(--font-sans); font-size: 12px; color: var(--muted); margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
-    .art-title { font-size: 22px; line-height: 1.45; margin-bottom: 18px; font-weight: 600; }
-    .intro-box { background: var(--card); border-left: 3px solid var(--accent); padding: 14px 16px; margin-bottom: 24px; font-size: 15px; color: var(--muted); line-height: 1.7; }
-    .para { margin-bottom: 18px; cursor: pointer; }
-    .para-en { display: none; margin-top: 8px; padding-left: 12px; border-left: 2px solid var(--border); font-size: 15px; color: var(--muted); line-height: 1.65; font-family: Georgia, serif; }
-    .para.show-en .para-en { display: block; }
-    .clues { margin-top: 28px; padding: 14px 16px; background: var(--card); border-radius: 6px; font-size: 14px; color: var(--muted); }
-    .clues-title { font-family: var(--font-sans); font-size: 12px; color: var(--accent); margin-bottom: 6px; font-weight: 600; }
-    .clues li { margin-left: 16px; margin-bottom: 4px; }
-    .art-actions { margin-top: 18px; display: flex; gap: 10px; font-family: var(--font-sans); }
-    .chip { border: 1px solid var(--border); background: none; color: var(--muted); padding: 5px 12px; border-radius: 20px; font-size: 12px; cursor: pointer; }
-    .chip.active { border-color: var(--accent); color: var(--accent); background: var(--hl); }
-    .vocab-section { padding: 36px 0; border-bottom: 1px solid var(--border); }
-    .section-head { font-family: var(--font-sans); font-size: 13px; color: var(--accent); letter-spacing: 1.5px; margin-bottom: 18px; font-weight: 600; }
-    .vocab-card { background: var(--card); border-radius: 8px; padding: 16px; margin-bottom: 14px; }
-    .vocab-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
-    .vocab-word { font-family: Georgia, serif; font-size: 20px; font-weight: 600; }
-    .vocab-phonetic { font-family: var(--font-sans); font-size: 13px; color: var(--muted); margin-left: 8px; }
-    .vocab-meaning { font-size: 15px; margin-bottom: 8px; }
-    .vocab-ex { font-size: 14px; color: var(--muted); line-height: 1.6; border-top: 1px dashed var(--border); padding-top: 8px; }
-    .note-section { padding: 36px 0; }
-    textarea, input[type="text"], input[type="password"] {
-      width: 100%; background: var(--card); border: 1px solid var(--border); color: var(--text);
-      border-radius: 6px; padding: 12px; font-family: var(--font-sans); font-size: 14px; outline: none;
+
+    .sticky-header {
+      background-color: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-color: var(--border-subtle);
     }
-    .btn-primary {
-      margin-top: 10px; background: var(--accent); color: #fff; border: none;
-      padding: 9px 18px; border-radius: 6px; font-family: var(--font-sans); font-size: 13px; cursor: pointer;
+
+    .article-prose p.zh-para {
+      font-family: var(--font-serif-cn);
+      font-size: var(--body-size);
+      line-height: 1.85;
+      letter-spacing: 0.015em;
+      color: var(--text-primary);
+      text-align: justify;
+      text-justify: inter-ideograph;
     }
-    .modal-mask {
-      display: none; position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 100;
-      justify-content: center; align-items: flex-end;
+
+    .bilingual-block {
+      border-radius: 0.5rem;
+      transition: background-color 0.2s ease;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
     }
-    .modal-mask.open { display: flex; }
-    .modal {
-      background: var(--bg); width: 100%; max-width: 600px; max-height: 85vh; overflow-y: auto;
-      border-radius: 16px 16px 0 0; padding: 22px 20px 36px; font-family: var(--font-sans);
+
+    .bilingual-block:hover,
+    .bilingual-block[data-open="true"] {
+      background-color: var(--para-hover);
     }
-    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
-    .tabs { display: flex; gap: 16px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
-    .tab { padding-bottom: 8px; cursor: pointer; font-size: 14px; color: var(--muted); border-bottom: 2px solid transparent; }
-    .tab.active { color: var(--accent); border-color: var(--accent); font-weight: 600; }
-    .setting-row { margin-bottom: 18px; }
-    .setting-label { font-size: 13px; color: var(--muted); margin-bottom: 8px; display: block; }
-    .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
-    .seg button { border: none; background: none; padding: 6px 14px; font-size: 13px; color: var(--muted); cursor: pointer; }
-    .seg button.active { background: var(--accent); color: #fff; }
-    .toast {
-      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
-      background: var(--text); color: var(--bg); padding: 8px 16px; border-radius: 20px;
-      font-family: var(--font-sans); font-size: 13px; display: none; z-index: 200;
+
+    .en-collapse {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.26s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.22s ease;
+      opacity: 0;
     }
+
+    .bilingual-block[data-open="true"] .en-collapse {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+
+    .en-collapse-inner { overflow: hidden; }
+
+    .en-para {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: var(--en-size);
+      line-height: 1.72;
+      color: var(--text-secondary);
+      margin-top: 0.65rem;
+      padding-left: 0.9rem;
+      border-left: 2px solid var(--border-strong);
+    }
+
+    .word-highlight {
+      background-color: var(--highlight-bg);
+      color: var(--accent);
+      font-weight: 600;
+      font-style: normal;
+      padding: 0.05rem 0.3rem;
+      border-radius: 0.25rem;
+    }
+
+    @keyframes speakPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 var(--accent-soft); }
+      50% { transform: scale(1.06); box-shadow: 0 0 0 6px var(--accent-soft); }
+    }
+
+    .speaking-active {
+      animation: speakPulse 1.05s ease-in-out infinite;
+      border-color: var(--accent-border) !important;
+      background-color: var(--accent-soft) !important;
+      color: var(--accent) !important;
+    }
+
+    .modal-backdrop {
+      background-color: rgba(18, 17, 15, 0.46);
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent) !important;
+    }
+
+    .toggle-switch {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      width: 36px;
+      height: 20px;
+      border-radius: 9999px;
+      background-color: var(--border-strong);
+      transition: background-color 0.2s ease;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .toggle-switch[aria-checked="true"] { background-color: var(--accent); }
+
+    .toggle-switch-knob {
+      position: absolute;
+      left: 2px;
+      width: 16px;
+      height: 16px;
+      border-radius: 9999px;
+      background-color: #FFFFFF;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+      transition: transform 0.2s ease;
+    }
+
+    .toggle-switch[aria-checked="true"] .toggle-switch-knob { transform: translateX(16px); }
+
+    .floating-pill { transition: opacity 0.25s ease, transform 0.25s ease; }
+    .floating-pill.pill-hidden { opacity: 0; transform: translate(-50%, 14px); pointer-events: none; }
+    .floating-pill.pill-visible { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
   </style>
 </head>
-<body>
-  <div class="topbar">
-    <span id="top-issue">日知</span>
-    <div class="topbar-actions">
-      <button class="btn-link" onclick="toggleFont()">字号</button>
-      <button class="btn-link" onclick="toggleTheme()">护眼</button>
-      <button class="btn-link" onclick="openArchive()">归档·收藏</button>
-      <button class="btn-link" onclick="openSettings()">编审</button>
-    </div>
-  </div>
+<body class="min-h-screen selection:bg-[#8C3B2B]/15">
+  <div id="reading-progress" aria-hidden="true"></div>
 
-  <div class="container">
-    <header class="masthead">
-      <h1>日知<span class="en">The Folio</span></h1>
-      <div class="meta" id="issue-meta">正在加载最新一期…</div>
-    </header>
-    <div class="toc" id="toc"></div>
-    <main id="articles"></main>
-    <section class="vocab-section" id="vocab-section" style="display:none;">
-      <div class="section-head">今日词笺 · 5 词</div>
-      <div id="vocab-list"></div>
-    </section>
-    <section class="note-section">
-      <div class="section-head">给明天主编的留言</div>
-      <textarea id="tomorrow-note" rows="3" placeholder="例如：明天想多看一篇欧洲史或文学随笔，AI 暂停一天…"></textarea>
-      <button class="btn-primary" onclick="saveTomorrowNote()">发送给明天的主编</button>
-    </section>
-  </div>
+  <header class="sticky top-0 z-40 safe-top border-b sticky-header">
+    <div class="max-w-[680px] mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+      <a href="#top" class="flex items-baseline gap-1.5">
+        <span class="font-serif-cn text-base sm:text-lg font-bold tracking-wider" style="color: var(--text-primary);">
+          日知
+        </span>
+        <span class="font-serif-en italic text-xs sm:text-sm hidden sm:inline" style="color: var(--text-muted);">
+          The Folio
+        </span>
+      </a>
 
-  <!-- 归档·收藏·生词弹窗 -->
-  <div class="modal-mask" id="archive-modal" onclick="if(event.target===this)this.classList.remove('open')">
-    <div class="modal">
-      <div class="modal-head"><strong>归档 · 收藏 · 生词</strong><button class="btn-link" onclick="document.getElementById('archive-modal').classList.remove('open')">关闭</button></div>
-      <div class="tabs">
-        <div class="tab active" onclick="switchTab('issues', this)">往期归档</div>
-        <div class="tab" onclick="switchTab('favs', this)">文章收藏</div>
-        <div class="tab" onclick="switchTab('words', this)">生词夹</div>
+      <div class="flex items-center gap-1.5">
+        <div class="relative">
+          <button
+            id="font-popover-btn"
+            type="button"
+            class="px-2.5 py-1.5 rounded-lg border text-xs font-serif-cn font-semibold transition-colors cursor-pointer"
+            style="border-color: var(--border-subtle); color: var(--text-secondary);"
+            title="调节正文字号"
+            aria-expanded="false"
+            aria-controls="font-popover"
+          >
+            A
+          </button>
+          <div
+            id="font-popover"
+            class="hidden absolute right-0 mt-2 p-1 rounded-xl border shadow-lg flex items-center gap-1 z-50"
+            style="background-color: var(--bg-elevated); border-color: var(--border-subtle);"
+            role="group"
+          >
+            <button type="button" data-size-btn="sm" class="px-3 py-1.5 rounded-lg text-xs transition-colors cursor-pointer whitespace-nowrap">小</button>
+            <button type="button" data-size-btn="md" class="px-3 py-1.5 rounded-lg text-xs transition-colors cursor-pointer whitespace-nowrap">中</button>
+            <button type="button" data-size-btn="lg" class="px-3 py-1.5 rounded-lg text-xs transition-colors cursor-pointer whitespace-nowrap">大</button>
+          </div>
+        </div>
+
+        <button
+          id="theme-toggle-btn"
+          type="button"
+          class="p-2 rounded-lg border transition-colors cursor-pointer"
+          style="border-color: var(--border-subtle); color: var(--text-secondary);"
+          title="切换浅色 / 深色护眼模式"
+        >
+          <svg id="icon-moon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+          <svg id="icon-sun" class="w-3.5 h-3.5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+        </button>
+
+        <button
+          id="open-library-btn"
+          type="button"
+          class="px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors cursor-pointer"
+          style="border-color: var(--border-subtle); color: var(--text-secondary);"
+        >
+          归档·收藏
+        </button>
+
+        <button
+          id="open-editorial-btn"
+          type="button"
+          class="px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors cursor-pointer"
+          style="border-color: var(--border-subtle); color: var(--text-secondary);"
+        >
+          编审
+        </button>
       </div>
-      <div id="archive-body"></div>
     </div>
-  </div>
+  </header>
 
-  <!-- 编审设置弹窗 -->
-  <div class="modal-mask" id="settings-modal" onclick="if(event.target===this)this.classList.remove('open')">
-    <div class="modal">
-      <div class="modal-head"><strong>编审设置</strong><button class="btn-link" onclick="document.getElementById('settings-modal').classList.remove('open')">关闭</button></div>
-      <div class="setting-row">
-        <span class="setting-label">每日篇数</span>
-        <div class="seg" id="seg-count">
-          <button onclick="setCfg('daily_count', 2)">2 篇</button>
-          <button onclick="setCfg('daily_count', 3)">3 篇</button>
+  <main id="top" class="max-w-[680px] mx-auto px-5 sm:px-6 pt-12 pb-24">
+    <!-- 1. 刊头 -->
+    <section class="text-center pb-8">
+      <h1
+        class="font-serif-cn text-4xl sm:text-[44px] font-bold tracking-[0.14em]"
+        style="color: var(--text-primary);"
+      >
+        《日知》
+      </h1>
+      <p
+        class="font-serif-en italic text-xl sm:text-2xl tracking-wide mt-1"
+        style="color: var(--accent);"
+      >
+        The Folio
+      </p>
+
+      <div
+        id="issue-meta-bar"
+        class="mt-7 py-3 border-t border-b flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs tracking-wider"
+        style="border-color: var(--border-strong); color: var(--text-secondary);"
+      >
+        <span class="font-medium" style="color: var(--text-primary);">载入中...</span>
+      </div>
+    </section>
+
+    <!-- 2. 今日目录卡片 -->
+    <section class="mt-3 mb-16">
+      <div
+        class="rounded-xl p-5 sm:p-6 border"
+        style="background-color: var(--bg-card); border-color: var(--border-subtle);"
+      >
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-[11px] font-semibold tracking-[0.2em] uppercase" style="color: var(--text-muted);">
+            今日目录 · CONTENTS
+          </h2>
+          <span class="text-[11px]" style="color: var(--text-muted);">点击直达正文</span>
+        </div>
+
+        <nav id="toc-list" class="divide-y" style="border-color: var(--border-subtle);">
+          <div class="py-4 text-xs" style="color: var(--text-muted);">正在读取当期目录...</div>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 3. 正文阅读区 -->
+    <div id="articles-container" class="space-y-24"></div>
+
+    <!-- 4. 今日词笺 · 5 词 -->
+    <section id="vocab-slips" class="mt-24 pt-12 border-t scroll-mt-20" style="border-color: var(--border-strong);">
+      <div class="mb-7">
+        <div class="text-[11px] font-semibold tracking-[0.2em] uppercase mb-1.5" style="color: var(--accent);">
+          DAILY LEXICON
+        </div>
+        <h2 class="font-serif-cn text-2xl font-bold" style="color: var(--text-primary);">
+          今日词笺 · 5 词
+        </h2>
+        <p class="text-xs sm:text-sm mt-1.5 leading-relaxed" style="color: var(--text-secondary);">
+          摘自本期英文原文 · 外刊高频实用词，无须背诵，随阅随收
+        </p>
+      </div>
+
+      <div id="vocab-cards-container" class="space-y-4"></div>
+    </section>
+
+    <!-- 5. 给明天主编的留言 -->
+    <section
+      id="tomorrow-feedback"
+      class="mt-20 rounded-2xl p-6 sm:p-7 border"
+      style="background-color: var(--bg-card); border-color: var(--border-strong);"
+    >
+      <div class="mb-4">
+        <div class="text-[11px] font-semibold tracking-[0.18em] uppercase mb-1" style="color: var(--accent);">
+          NEXT ISSUE INSTRUCTION
+        </div>
+        <h2 class="font-serif-cn text-xl font-bold" style="color: var(--text-primary);">
+          给明天主编的留言
+        </h2>
+        <p class="text-xs sm:text-sm mt-1 leading-relaxed" style="color: var(--text-secondary);">
+          如果明天想换个方向、多看某个领域或暂停某类内容，随手留一句即可。
+        </p>
+      </div>
+
+      <div
+        id="queued-instruction-banner"
+        class="hidden mb-4 rounded-xl p-4 border"
+        style="background-color: var(--bg-elevated); border-color: var(--accent-border);"
+      >
+        <div class="flex items-center gap-1.5 text-xs font-semibold mb-1.5" style="color: var(--accent);">
+          <span class="inline-block w-2 h-2 rounded-full" style="background-color: var(--accent);"></span>
+          明日编审指令已锁定
+        </div>
+        <p id="queued-instruction-text" class="text-sm leading-relaxed font-serif-cn" style="color: var(--text-primary);"></p>
+        <div class="mt-3 pt-2.5 border-t flex items-center gap-4 text-xs" style="border-color: var(--border-subtle);">
+          <button id="edit-instruction-btn" type="button" class="font-medium underline underline-offset-4 cursor-pointer" style="color: var(--text-secondary);">修改</button>
+          <button id="withdraw-instruction-btn" type="button" class="font-medium cursor-pointer" style="color: var(--accent);">撤回</button>
         </div>
       </div>
-      <div class="setting-row">
-        <span class="setting-label">AI 前沿板块</span>
-        <div class="seg" id="seg-ai">
-          <button onclick="setCfg('ai_frequency', 'off')">关闭</button>
-          <button onclick="setCfg('ai_frequency', 'occasional')">偶尔</button>
-          <button onclick="setCfg('ai_frequency', 'daily')">每天 1 篇</button>
+
+      <div class="flex flex-wrap gap-2 mb-3.5" aria-label="快捷选题建议">
+        <button type="button" data-chip="明天多看历史/地理" class="px-2.5 py-1.5 rounded-lg border text-xs transition-colors cursor-pointer" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);">+ 明天多看历史/地理</button>
+        <button type="button" data-chip="想读一篇文学或书评" class="px-2.5 py-1.5 rounded-lg border text-xs transition-colors cursor-pointer" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);">+ 想读一篇文学或书评</button>
+        <button type="button" data-chip="明天暂停 AI 板块" class="px-2.5 py-1.5 rounded-lg border text-xs transition-colors cursor-pointer" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);">+ 明天暂停 AI 板块</button>
+        <button type="button" data-chip="篇幅稍微短一点" class="px-2.5 py-1.5 rounded-lg border text-xs transition-colors cursor-pointer" style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-secondary);">+ 篇幅稍微短一点</button>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-end">
+        <textarea
+          id="tomorrow-feedback-input"
+          rows="1"
+          placeholder="写一句给明天主编的建议..."
+          class="flex-1 rounded-xl px-3.5 py-2.5 text-sm leading-relaxed border resize-none overflow-hidden transition-colors"
+          style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary); min-height: 44px;"
+        ></textarea>
+        <button
+          id="send-feedback-btn"
+          type="button"
+          class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-white transition-opacity hover:opacity-90 cursor-pointer shrink-0 h-[44px]"
+          style="background-color: var(--accent);"
+        >
+          发送给明天的主编
+        </button>
+      </div>
+    </section>
+
+    <!-- 6. 极简底栏 -->
+    <footer
+      class="mt-16 pt-8 border-t flex flex-col sm:flex-row items-center justify-between gap-4 text-xs"
+      style="border-color: var(--border-subtle); color: var(--text-muted);"
+    >
+      <div class="text-center sm:text-left space-y-1">
+        <p class="font-serif-cn text-sm" style="color: var(--text-secondary);">
+          《日知》 · <span class="font-serif-en italic">The Folio</span>
+        </p>
+        <p>个人独立阅读志 · 支持 iPhone「添加到主屏幕」全屏阅读</p>
+      </div>
+
+      <a
+        href="#top"
+        class="px-4 py-2 rounded-lg border transition-opacity hover:opacity-80"
+        style="border-color: var(--border-subtle); color: var(--text-secondary);"
+      >
+        ↑ 返回刊头
+      </a>
+    </footer>
+  </main>
+
+  <!-- 弹窗 1：归档 · 收藏 · 生词 -->
+  <div
+    id="library-modal"
+    class="fixed inset-0 z-50 hidden modal-backdrop flex items-end sm:items-center justify-center sm:p-4"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div
+      class="w-full sm:max-w-lg max-h-[86vh] rounded-t-2xl sm:rounded-2xl overflow-hidden shadow-2xl border flex flex-col"
+      style="background-color: var(--bg-page); border-color: var(--border-subtle);"
+    >
+      <div class="px-6 pt-5 pb-3 border-b" style="border-color: var(--border-subtle);">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="font-serif-cn text-lg font-bold" style="color: var(--text-primary);">
+            归档 · 收藏 · 生词
+          </h2>
+          <button
+            type="button"
+            data-close-modal="library-modal"
+            class="px-3 py-1.5 rounded-lg border text-xs cursor-pointer"
+            style="border-color: var(--border-subtle); color: var(--text-secondary);"
+          >
+            关闭
+          </button>
+        </div>
+
+        <div
+          class="grid grid-cols-3 rounded-xl p-1 border text-xs font-medium"
+          style="background-color: var(--bg-card); border-color: var(--border-subtle);"
+          role="tablist"
+        >
+          <button type="button" data-library-tab="archive" role="tab" class="py-2 rounded-lg transition-colors cursor-pointer">
+            往期归档
+          </button>
+          <button type="button" data-library-tab="bookmarks" role="tab" class="py-2 rounded-lg transition-colors cursor-pointer">
+            文章收藏 (<span id="tab-bookmark-count">0</span>)
+          </button>
+          <button type="button" data-library-tab="vocab" role="tab" class="py-2 rounded-lg transition-colors cursor-pointer">
+            生词夹 (<span id="tab-vocab-count">0</span>)
+          </button>
         </div>
       </div>
-      <div class="setting-row">
-        <span class="setting-label">订阅源开关</span>
-        <div id="sources-list"></div>
+
+      <div class="p-6 overflow-y-auto flex-1">
+        <div id="panel-archive" class="space-y-6"></div>
+        <div id="panel-bookmarks" class="hidden space-y-3"></div>
+        <div id="panel-vocab" class="hidden space-y-3"></div>
       </div>
-      <div class="setting-row" style="border-top:1px solid var(--border); padding-top:14px;">
-        <span class="setting-label">云端同步密钥（可选，填一次即可让手机改规则生效）</span>
-        <input type="text" id="gh-repo" placeholder="GitHub 仓库（如 yourname/rizhi-folio）" style="margin-bottom:8px;" />
-        <input type="password" id="gh-token" placeholder="GitHub Personal Access Token" />
-      </div>
-      <button class="btn-primary" onclick="saveConfigToCloud()">保存设置</button>
     </div>
   </div>
 
-  <div class="toast" id="toast"></div>
+  <!-- 弹窗 2：极简编审设置 -->
+  <div
+    id="editorial-modal"
+    class="fixed inset-0 z-50 hidden modal-backdrop flex items-end sm:items-center justify-center sm:p-4"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div
+      class="w-full sm:max-w-lg max-h-[86vh] rounded-t-2xl sm:rounded-2xl overflow-hidden shadow-2xl border flex flex-col"
+      style="background-color: var(--bg-page); border-color: var(--border-subtle);"
+    >
+      <div class="px-6 py-4 border-b flex items-center justify-between" style="border-color: var(--border-subtle);">
+        <div>
+          <h2 class="font-serif-cn text-lg font-bold" style="color: var(--text-primary);">
+            编审设置
+          </h2>
+          <p class="text-xs mt-0.5" style="color: var(--text-muted);">
+            极简控制每日篇数、AI 板块与订阅源
+          </p>
+        </div>
+        <button
+          type="button"
+          data-close-modal="editorial-modal"
+          class="px-3 py-1.5 rounded-lg border text-xs cursor-pointer"
+          style="border-color: var(--border-subtle); color: var(--text-secondary);"
+        >
+          关闭
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto flex-1 space-y-6">
+        <section>
+          <div class="text-xs font-semibold mb-2.5" style="color: var(--text-primary);">每日篇数</div>
+          <div class="grid grid-cols-2 rounded-xl p-1 border text-xs font-medium" style="background-color: var(--bg-card); border-color: var(--border-subtle);">
+            <button type="button" data-count-option="2" class="py-2 rounded-lg transition-colors cursor-pointer">2 篇</button>
+            <button type="button" data-count-option="3" class="py-2 rounded-lg transition-colors cursor-pointer">3 篇</button>
+          </div>
+        </section>
+
+        <section>
+          <div class="text-xs font-semibold mb-2.5" style="color: var(--text-primary);">AI 前沿板块</div>
+          <div class="grid grid-cols-3 rounded-xl p-1 border text-xs font-medium" style="background-color: var(--bg-card); border-color: var(--border-subtle);">
+            <button type="button" data-ai-option="off" class="py-2 rounded-lg transition-colors cursor-pointer">关闭</button>
+            <button type="button" data-ai-option="occasional" class="py-2 rounded-lg transition-colors cursor-pointer">偶尔（默认）</button>
+            <button type="button" data-ai-option="daily" class="py-2 rounded-lg transition-colors cursor-pointer">每天 1 篇</button>
+          </div>
+        </section>
+
+        <section>
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-xs font-semibold" style="color: var(--text-primary);">订阅源管理</span>
+            <span id="sources-summary" class="text-[11px]" style="color: var(--text-muted);"></span>
+          </div>
+
+          <div id="rss-sources-list" class="space-y-2 mb-3"></div>
+
+          <div class="flex gap-2">
+            <input
+              id="new-source-input"
+              type="text"
+              placeholder="输入新订阅源名称或 RSS 链接..."
+              class="flex-1 rounded-lg px-3 py-2 text-xs border"
+              style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
+            />
+            <button
+              id="add-source-btn"
+              type="button"
+              class="px-3.5 py-2 rounded-lg text-xs font-medium text-white cursor-pointer shrink-0"
+              style="background-color: var(--accent);"
+            >
+              添加
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <div class="px-6 py-4 border-t" style="border-color: var(--border-subtle); background-color: var(--bg-page);">
+        <button
+          id="save-editorial-btn"
+          type="button"
+          class="w-full py-2.5 rounded-xl text-sm font-medium text-white transition-opacity hover:opacity-90 cursor-pointer"
+          style="background-color: var(--accent);"
+        >
+          保存设置
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 底部轻提示 Toast -->
+  <div
+    id="toast-pill"
+    class="fixed bottom-6 left-1/2 z-[80] px-4 py-2 rounded-full text-xs font-medium shadow-lg floating-pill pill-hidden max-w-[92vw] flex items-center gap-2.5"
+    style="background-color: var(--toast-bg); color: var(--toast-text);"
+    role="status"
+  >
+    <span id="toast-message"></span>
+    <button id="toast-close-btn" type="button" class="hidden opacity-75 hover:opacity-100 text-xs cursor-pointer pl-1 border-l border-current/25">✕</button>
+  </div>
 
   <script>
-    let allIssues = [], currentIssue = null, appConfig = null;
-    const store = {
-      get: (k, d) => JSON.parse(localStorage.getItem('rizhi_' + k) || JSON.stringify(d)),
-      set: (k, v) => localStorage.setItem('rizhi_' + k, JSON.stringify(v))
-    };
-    function showToast(msg) {
-      const t = document.getElementById('toast');
-      t.textContent = msg; t.style.display = 'block';
-      setTimeout(() => t.style.display = 'none', 2200);
-    }
-    function toggleTheme() {
-      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      store.set('theme', next);
-    }
-    const sizes = [16, 17, 19];
-    function toggleFont() {
-      const cur = store.get('fs_idx', 1);
-      const next = (cur + 1) % sizes.length;
-      document.documentElement.style.setProperty('--fs', sizes[next] + 'px');
-      store.set('fs_idx', next);
-    }
-    function speak(word) {
-      const u = new SpeechSynthesisUtterance(word);
-      u.lang = 'en-US'; speechSynthesis.speak(u);
-    }
-    async function init() {
-      if (store.get('theme', 'light') === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
-      document.documentElement.style.setProperty('--fs', sizes[store.get('fs_idx', 1)] + 'px');
-      try {
-        const idxRes = await fetch('data/index.json?t=' + Date.now());
-        allIssues = await idxRes.json();
-        if (allIssues.length) await loadIssue(allIssues[0].date);
-        const cfgRes = await fetch('config.json?t=' + Date.now());
-        appConfig = await cfgRes.json();
-        document.getElementById('tomorrow-note').value = appConfig.tomorrow_note || '';
-      } catch (e) {
-        document.getElementById('issue-meta').textContent = '尚未出刊，请先在 GitHub Actions 运行一次脚本。';
+    (function () {
+      'use strict';
+
+      const DEFAULT_SOURCES = [
+        { id: 's1', name: 'Aeon', url: 'https://aeon.co/feed.rss', enabled: true },
+        { id: 's2', name: 'JSTOR Daily', url: 'https://daily.jstor.org/feed/', enabled: true },
+        { id: 's3', name: 'The Public Domain Review', url: 'https://publicdomainreview.org/rss.xml', enabled: true },
+        { id: 's4', name: 'The Marginalian', url: 'https://www.themarginalian.org/feed/', enabled: true },
+        { id: 's5', name: '澎湃·思想市场', url: 'https://rsshub.app/thepaper/list/25483', enabled: true },
+        { id: 's6', name: '界面文化', url: 'https://rsshub.app/jiemian/list/130', enabled: true },
+        { id: 's7', name: 'One Useful Thing', url: 'https://www.oneusefulthing.org/feed', enabled: true }
+      ];
+
+      let currentArticlesMap = {};
+      let currentIssueLabel = '最新刊';
+      let currentIssueDateLabel = '';
+
+      function readStore(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw !== null ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
       }
-    }
-    async function loadIssue(date) {
-      const res = await fetch(`data/issues/${date}.json?t=` + Date.now());
-      currentIssue = await res.json();
-      document.getElementById('top-issue').textContent = `日知 · NO.${currentIssue.no}`;
-      document.getElementById('issue-meta').textContent = `NO. ${currentIssue.no} · ${currentIssue.display_date} · 本期 ${currentIssue.count} 篇`;
-      document.getElementById('toc').innerHTML = currentIssue.articles.map((a, i) => `
-        <div class="toc-item" onclick="document.getElementById('art-${i}').scrollIntoView({behavior:'smooth'})">
-          <span class="toc-title">${a.title}</span><span class="toc-tag">${a.category}</span>
-        </div>`).join('');
-      const favs = store.get('favs', []);
-      document.getElementById('articles').innerHTML = currentIssue.articles.map((a, i) => {
-        const isFav = favs.some(f => f.title === a.title);
-        return `
-        <article id="art-${i}">
-          <div class="art-meta">
-            <span>${a.category} · ${a.source} · ${a.read_time}</span>
-            ${a.lang === 'en' ? `<button class="btn-link" onclick="toggleAllEn(${i})">展开/收起原文</button>` : ''}
-          </div>
-          <h2 class="art-title">${a.title}</h2>
-          <div class="intro-box">${a.intro}</div>
-          ${a.paragraphs.map(p => `
-            <div class="para" onclick="if('${a.lang}'==='en')this.classList.toggle('show-en')">
-              <div>${p.zh}</div>
-              ${p.en ? `<div class="para-en">${p.en}</div>` : ''}
-            </div>`).join('')}
-          ${a.clues && a.clues.length ? `
-            <div class="clues"><div class="clues-title">延伸线索</div><ul>${a.clues.map(c => `<li>${c}</li>`).join('')}</ul></div>` : ''}
-          <div class="art-actions">
-            <button class="chip ${isFav ? 'active' : ''}" onclick="toggleFav(${i}, this)">${isFav ? '已收藏' : '收藏'}</button>
-            <button class="chip" onclick="this.classList.toggle('active');showToast('已记录偏好')">喜欢这类</button>
-            <button class="chip" onclick="this.classList.toggle('active');showToast('已记录偏好')">少推这类</button>
-            <a class="chip" href="${a.link}" target="_blank" style="text-decoration:none;">原文</a>
-          </div>
-        </article>`;
-      }).join('');
-      if (currentIssue.vocab && currentIssue.vocab.length) {
-        document.getElementById('vocab-section').style.display = 'block';
-        const savedWords = store.get('words', []);
-        document.getElementById('vocab-list').innerHTML = currentIssue.vocab.map((v, i) => {
-          const saved = savedWords.some(w => w.word === v.word);
-          return `
-          <div class="vocab-card">
-            <div class="vocab-top">
-              <div><span class="vocab-word">${v.word}</span><span class="vocab-phonetic">${v.phonetic}</span></div>
-              <div>
-                <button class="chip" onclick="speak('${v.word}')">发音</button>
-                <button class="chip ${saved ? 'active' : ''}" onclick="toggleWord(${i}, this)">${saved ? '已收' : '收进生词夹'}</button>
-              </div>
-            </div>
-            <div class="vocab-meaning">${v.meaning}</div>
-            <div class="vocab-ex">${v.example_en}<br/>${v.example_zh}</div>
-          </div>`;
-        }).join('');
+
+      function writeStore(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {}
       }
-    }
-    function toggleAllEn(idx) {
-      const paras = document.querySelectorAll(`#art-${idx} .para`);
-      const anyClosed = Array.from(paras).some(p => !p.classList.contains('show-en'));
-      paras.forEach(p => p.classList.toggle('show-en', anyClosed));
-    }
-    function toggleFav(idx, btn) {
-      let favs = store.get('favs', []);
-      const art = currentIssue.articles[idx];
-      if (favs.some(f => f.title === art.title)) {
-        favs = favs.filter(f => f.title !== art.title); btn.classList.remove('active'); btn.textContent = '收藏';
-      } else {
-        favs.unshift({ title: art.title, source: art.source, date: currentIssue.date, link: art.link });
-        btn.classList.add('active'); btn.textContent = '已收藏';
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
       }
-      store.set('favs', favs);
-    }
-    function toggleWord(idx, btn) {
-      let words = store.get('words', []);
-      const v = currentIssue.vocab[idx];
-      if (words.some(w => w.word === v.word)) {
-        words = words.filter(w => w.word !== v.word); btn.classList.remove('active'); btn.textContent = '收进生词夹';
-      } else {
-        words.unshift(v); btn.classList.add('active'); btn.textContent = '已收';
+
+      function highlightWordInSentence(sentence, targetWord) {
+        const safeSentence = escapeHtml(sentence);
+        const safeWord = String(targetWord || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        if (!safeWord) return safeSentence;
+        const regex = new RegExp('\\b(' + safeWord + ')\\b', 'gi');
+        return safeSentence.replace(regex, '<span class="word-highlight">$1</span>');
       }
-      store.set('words', words);
-    }
-    function openArchive() {
-      document.getElementById('archive-modal').classList.add('open');
-      switchTab('issues', document.querySelector('#archive-modal .tab'));
-    }
-    function switchTab(name, el) {
-      document.querySelectorAll('#archive-modal .tab').forEach(t => t.classList.remove('active'));
-      if (el) el.classList.add('active');
-      const body = document.getElementById('archive-body');
-      if (name === 'issues') {
-        body.innerHTML = allIssues.map(i => `<div style="padding:10px 0;border-bottom:1px solid var(--border);cursor:pointer;" onclick="loadIssue('${i.date}');document.getElementById('archive-modal').classList.remove('open')"><strong>NO.${i.no}</strong> · ${i.display_date}<div style="font-size:13px;color:var(--muted);">${i.titles.join(' / ')}</div></div>`).join('') || '暂无归档';
-      } else if (name === 'favs') {
-        const favs = store.get('favs', []);
-        body.innerHTML = favs.map(f => `<div style="padding:10px 0;border-bottom:1px solid var(--border);"><a href="${f.link}" target="_blank" style="color:var(--text);text-decoration:none;font-weight:500;">${f.title}</a><div style="font-size:12px;color:var(--muted);">${f.source} · ${f.date}</div></div>`).join('') || '暂无收藏文章';
-      } else {
-        const words = store.get('words', []);
-        body.innerHTML = words.map(w => `<div style="padding:10px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;"><div><strong>${w.word}</strong> <span style="color:var(--muted);font-size:12px;">${w.phonetic}</span><div style="font-size:13px;">${w.meaning}</div></div><button class="chip" onclick="speak('${w.word}')">发音</button></div>`).join('') || '生词夹为空';
+
+      const toastPill = document.getElementById('toast-pill');
+      const toastMsg = document.getElementById('toast-message');
+      const toastCloseBtn = document.getElementById('toast-close-btn');
+      let toastTimer = null;
+
+      function hideToast() {
+        toastPill.classList.remove('pill-visible');
+        toastPill.classList.add('pill-hidden');
+        clearTimeout(toastTimer);
       }
-    }
-    function openSettings() {
-      if (!appConfig) return;
-      document.getElementById('gh-repo').value = localStorage.getItem('rizhi_gh_repo') || '';
-      document.getElementById('gh-token').value = localStorage.getItem('rizhi_gh_token') || '';
-      renderSettings();
-      document.getElementById('settings-modal').classList.add('open');
-    }
-    function setCfg(k, v) { appConfig[k] = v; renderSettings(); }
-    function renderSettings() {
-      document.querySelectorAll('#seg-count button').forEach((b, i) => b.classList.toggle('active', appConfig.daily_count === (i === 0 ? 2 : 3)));
-      const aiMap = ['off', 'occasional', 'daily'];
-      document.querySelectorAll('#seg-ai button').forEach((b, i) => b.classList.toggle('active', appConfig.ai_frequency === aiMap[i]));
-      document.getElementById('sources-list').innerHTML = appConfig.sources.map((s, i) => `
-        <label style="display:flex;justify-content:space-between;padding:6px 0;font-size:14px;">
-          <span>${s.name} <small style="color:var(--muted)">(${s.category})</small></span>
-          <input type="checkbox" ${s.enabled ? 'checked' : ''} onchange="appConfig.sources[${i}].enabled=this.checked" />
-        </label>`).join('');
-    }
-    async function syncConfigToGitHub() {
-      const repo = localStorage.getItem('rizhi_gh_repo');
-      const token = localStorage.getItem('rizhi_gh_token');
-      if (!repo || !token) { showToast('已保存在本地（填写同步密钥后可同步到云端）'); return; }
-      try {
-        const url = `https://api.github.com/repos/${repo}/contents/config.json`;
-        const getRes = await fetch(url, { headers: { Authorization: `token ${token}` } });
-        const fileData = await getRes.json();
-        const content = btoa(unescape(encodeURIComponent(JSON.stringify(appConfig, null, 2))));
-        const putRes = await fetch(url, {
-          method: 'PUT',
-          headers: { Authorization: `token ${token}`, 'Content-Type': 'application/json' },
-          body: JSON.stringify({ message: 'Update config from mobile', content, sha: fileData.sha })
+
+      function showToast(message, options) {
+        const opts = options || {};
+        toastMsg.textContent = message;
+        toastCloseBtn.classList.toggle('hidden', !opts.dismissible);
+        toastPill.classList.remove('pill-hidden');
+        toastPill.classList.add('pill-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(hideToast, opts.duration || 2400);
+      }
+
+      toastCloseBtn.addEventListener('click', hideToast);
+
+      // 主题 & 字号
+      const rootEl = document.documentElement;
+      const iconMoon = document.getElementById('icon-moon');
+      const iconSun = document.getElementById('icon-sun');
+      const metaThemeColor = document.getElementById('meta-theme-color');
+      const iosStatusBar = document.getElementById('ios-status-bar');
+
+      function applyTheme(isDark) {
+        rootEl.classList.toggle('dark', isDark);
+        iconMoon.classList.toggle('hidden', isDark);
+        iconSun.classList.toggle('hidden', !isDark);
+        if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#1A1918' : '#FAF9F6');
+        if (iosStatusBar) iosStatusBar.setAttribute('content', isDark ? 'black-translucent' : 'default');
+        writeStore('rizhi_v3_theme', isDark ? 'dark' : 'light');
+      }
+
+      applyTheme(readStore('rizhi_v3_theme', 'light') === 'dark');
+
+      document.getElementById('theme-toggle-btn').addEventListener('click', function () {
+        applyTheme(!rootEl.classList.contains('dark'));
+      });
+
+      const fontPopoverBtn = document.getElementById('font-popover-btn');
+      const fontPopover = document.getElementById('font-popover');
+      const sizeBtns = document.querySelectorAll('[data-size-btn]');
+
+      function applyFontSize(size) {
+        rootEl.setAttribute('data-font-size', size);
+        sizeBtns.forEach(function (btn) {
+          const active = btn.getAttribute('data-size-btn') === size;
+          btn.style.backgroundColor = active ? 'var(--accent-soft)' : 'transparent';
+          btn.style.color = active ? 'var(--accent)' : 'var(--text-secondary)';
+          btn.style.fontWeight = active ? '600' : '400';
         });
-        if (!putRes.ok) throw new Error();
-        showToast('已同步到云端，明天出刊生效');
-      } catch (e) { showToast('云端同步失败，请检查仓库名和 Token'); }
-    }
-    function saveConfigToCloud() {
-      localStorage.setItem('rizhi_gh_repo', document.getElementById('gh-repo').value.trim());
-      localStorage.setItem('rizhi_gh_token', document.getElementById('gh-token').value.trim());
-      syncConfigToGitHub();
-      document.getElementById('settings-modal').classList.remove('open');
-    }
-    function saveTomorrowNote() {
-      if (!appConfig) return;
-      appConfig.tomorrow_note = document.getElementById('tomorrow-note').value.trim();
-      syncConfigToGitHub();
-    }
-    init();
+        writeStore('rizhi_v3_font_size', size);
+      }
+
+      applyFontSize(readStore('rizhi_v3_font_size', 'md'));
+
+      fontPopoverBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isHidden = fontPopover.classList.toggle('hidden');
+        fontPopoverBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+      });
+
+      sizeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          applyFontSize(btn.getAttribute('data-size-btn'));
+          fontPopover.classList.add('hidden');
+          fontPopoverBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.addEventListener('click', function () {
+        if (!fontPopover.classList.contains('hidden')) {
+          fontPopover.classList.add('hidden');
+          fontPopoverBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // 朗读
+      let activeSpeakBtn = null;
+      function clearSpeakingState() {
+        if (activeSpeakBtn) {
+          activeSpeakBtn.classList.remove('speaking-active');
+          activeSpeakBtn = null;
+        }
+      }
+
+      function speakWord(word, triggerBtn) {
+        if (typeof window.speechSynthesis === 'undefined' || typeof SpeechSynthesisUtterance === 'undefined') {
+          showToast('当前浏览器暂不支持语音朗读');
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          clearSpeakingState();
+          const utterance = new SpeechSynthesisUtterance(word);
+          utterance.lang = 'en-US';
+          utterance.rate = 0.92;
+          if (triggerBtn) {
+            activeSpeakBtn = triggerBtn;
+            triggerBtn.classList.add('speaking-active');
+          }
+          utterance.onend = clearSpeakingState;
+          utterance.onerror = clearSpeakingState;
+          window.speechSynthesis.speak(utterance);
+        } catch (e) {
+          clearSpeakingState();
+        }
+      }
+
+      // 收藏 / 偏好 / 生词状态
+      let bookmarkedIds = readStore('rizhi_v3_bookmarks', []);
+      let tasteSignals = readStore('rizhi_v3_taste', {});
+      let savedVocab = readStore('rizhi_v3_vocab', []);
+      if (!Array.isArray(savedVocab)) savedVocab = [];
+
+      const tabBookmarkCount = document.getElementById('tab-bookmark-count');
+      const panelBookmarks = document.getElementById('panel-bookmarks');
+      const tabVocabCount = document.getElementById('tab-vocab-count');
+      const panelVocab = document.getElementById('panel-vocab');
+
+      function isWordSaved(word) {
+        return savedVocab.some(function (item) {
+          return item.word.toLowerCase() === String(word || '').toLowerCase();
+        });
+      }
+
+      function renderVocabModalPanel() {
+        tabVocabCount.textContent = String(savedVocab.length);
+        panelVocab.innerHTML = '';
+
+        if (savedVocab.length === 0) {
+          panelVocab.innerHTML =
+            '<div class="py-12 text-center space-y-2">' +
+              '<p class="font-serif-cn text-sm" style="color: var(--text-secondary);">生词夹目前为空</p>' +
+              '<p class="text-xs" style="color: var(--text-muted);">在文末「今日词笺」中顺手点击收藏，好词就会留在这里</p>' +
+            '</div>';
+          return;
+        }
+
+        savedVocab.forEach(function (item) {
+          const row = document.createElement('div');
+          row.className = 'p-4 rounded-xl border space-y-2';
+          row.style.backgroundColor = 'var(--bg-card)';
+          row.style.borderColor = 'var(--border-subtle)';
+
+          row.innerHTML =
+            '<div class="flex items-start justify-between gap-2">' +
+              '<div class="flex items-baseline flex-wrap gap-2">' +
+                '<span class="font-serif-en text-xl font-semibold" style="color: var(--text-primary);">' + escapeHtml(item.word) + '</span>' +
+                '<span class="text-[11px] font-mono" style="color: var(--text-muted);">' + escapeHtml(item.phonetic || '') + '</span>' +
+              '</div>' +
+              '<span class="text-[11px] shrink-0" style="color: var(--text-muted);">' + escapeHtml(item.issueDate || '') + '</span>' +
+            '</div>' +
+            '<div class="font-serif-cn text-xs sm:text-sm font-medium" style="color: var(--text-primary);">' + escapeHtml(item.meaning || '') + '</div>' +
+            (item.sentenceEn
+              ? '<p class="font-serif-en italic text-xs leading-relaxed pt-1" style="color: var(--text-secondary);">' +
+                  highlightWordInSentence(item.sentenceEn, item.word) +
+                '</p>'
+              : '') +
+            '<div class="pt-2 border-t flex items-center justify-between text-[11px]" style="border-color: var(--border-subtle);">' +
+              '<span style="color: var(--text-muted);">' + escapeHtml(item.sourceLabel || '') + '</span>' +
+              '<button type="button" data-remove-vocab class="cursor-pointer hover:underline underline-offset-4" style="color: var(--text-secondary);">已掌握 / 移除</button>' +
+            '</div>';
+
+          row.querySelector('[data-remove-vocab]').addEventListener('click', function () {
+            savedVocab = savedVocab.filter(function (v) { return v.word.toLowerCase() !== item.word.toLowerCase(); });
+            writeStore('rizhi_v3_vocab', savedVocab);
+            renderVocabModalPanel();
+            if (window.__rerenderTodayVocab) window.__rerenderTodayVocab();
+            showToast('已标记掌握并移除：' + item.word);
+          });
+
+          panelVocab.appendChild(row);
+        });
+      }
+
+      function renderBookmarkStates() {
+        tabBookmarkCount.textContent = String(bookmarkedIds.length);
+
+        document.querySelectorAll('[data-bookmark-btn]').forEach(function (btn) {
+          const id = btn.getAttribute('data-bookmark-btn');
+          const active = bookmarkedIds.includes(id);
+          const svg = btn.querySelector('svg');
+          const label = btn.querySelector('span');
+          if (active) {
+            btn.style.backgroundColor = 'var(--accent-soft)';
+            btn.style.borderColor = 'var(--accent-border)';
+            btn.style.color = 'var(--accent)';
+            if (svg) svg.setAttribute('fill', 'currentColor');
+            if (label) label.textContent = '已收藏';
+          } else {
+            btn.style.backgroundColor = 'transparent';
+            btn.style.borderColor = 'var(--border-subtle)';
+            btn.style.color = 'var(--text-secondary)';
+            if (svg) svg.setAttribute('fill', 'none');
+            if (label) label.textContent = '收藏';
+          }
+        });
+
+        panelBookmarks.innerHTML = '';
+        if (bookmarkedIds.length === 0) {
+          panelBookmarks.innerHTML =
+            '<div class="py-12 text-center space-y-2">' +
+              '<p class="font-serif-cn text-sm" style="color: var(--text-secondary);">暂无收藏文章</p>' +
+              '<p class="text-xs" style="color: var(--text-muted);">读到打动你的文章时，点文末「收藏」即可收入这里</p>' +
+            '</div>';
+          return;
+        }
+
+        bookmarkedIds.forEach(function (id) {
+          const meta = currentArticlesMap[id];
+          if (!meta) return;
+          const card = document.createElement('div');
+          card.className = 'p-4 rounded-xl border space-y-2';
+          card.style.backgroundColor = 'var(--bg-card)';
+          card.style.borderColor = 'var(--border-subtle)';
+
+          card.innerHTML =
+            '<div class="flex items-center justify-between gap-2 text-[11px]">' +
+              '<span class="px-2 py-0.5 rounded font-medium" style="background-color: var(--accent-soft); color: var(--accent);">' + escapeHtml(meta.category) + '</span>' +
+              '<span style="color: var(--text-muted);">' + escapeHtml(meta.source) + '</span>' +
+            '</div>' +
+            '<div class="font-serif-cn text-sm font-semibold leading-snug" style="color: var(--text-primary);">' + escapeHtml(meta.title) + '</div>' +
+            '<div class="pt-1 flex items-center justify-between text-xs">' +
+              '<a href="' + meta.anchor + '" data-jump-article class="underline underline-offset-4" style="color: var(--accent);">前往阅读</a>' +
+              '<button type="button" data-remove-bookmark class="cursor-pointer" style="color: var(--text-muted);">移除收藏</button>' +
+            '</div>';
+
+          card.querySelector('[data-jump-article]').addEventListener('click', function () {
+            closeModal('library-modal');
+          });
+          card.querySelector('[data-remove-bookmark]').addEventListener('click', function () {
+            bookmarkedIds = bookmarkedIds.filter(function (item) { return item !== id; });
+            writeStore('rizhi_v3_bookmarks', bookmarkedIds);
+            renderBookmarkStates();
+            showToast('已移出文章收藏');
+          });
+          panelBookmarks.appendChild(card);
+        });
+      }
+
+      function renderTasteStates() {
+        document.querySelectorAll('[data-taste-btn]').forEach(function (btn) {
+          const id = btn.getAttribute('data-taste-btn');
+          const type = btn.getAttribute('data-taste-type');
+          const active = tasteSignals[id] === type;
+          btn.style.backgroundColor = active ? 'var(--accent-soft)' : 'transparent';
+          btn.style.borderColor = active ? 'var(--accent-border)' : 'var(--border-subtle)';
+          btn.style.color = active ? 'var(--accent)' : 'var(--text-secondary)';
+        });
+      }
+
+      function bindArticleInteractions() {
+        function syncToggleAllLabel(articleId) {
+          const articleEl = document.getElementById(articleId);
+          const toggleAllBtn = document.querySelector('[data-toggle-all="' + articleId + '"]');
+          if (!articleEl || !toggleAllBtn) return;
+          const blocks = articleEl.querySelectorAll('.bilingual-block');
+          if (!blocks.length) return;
+          const allOpen = Array.from(blocks).every(function (b) { return b.getAttribute('data-open') === 'true'; });
+          toggleAllBtn.setAttribute('data-expanded', allOpen ? 'true' : 'false');
+          toggleAllBtn.textContent = allOpen ? '收起原文' : '展开全部原文';
+        }
+
+        document.querySelectorAll('.bilingual-block').forEach(function (block) {
+          block.addEventListener('click', function () {
+            const sel = window.getSelection ? window.getSelection().toString() : '';
+            if (sel && sel.length > 0) return;
+            const isOpen = block.getAttribute('data-open') === 'true';
+            block.setAttribute('data-open', isOpen ? 'false' : 'true');
+            const parentArticle = block.closest('article');
+            if (parentArticle) syncToggleAllLabel(parentArticle.id);
+          });
+        });
+
+        document.querySelectorAll('[data-toggle-all]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const articleId = btn.getAttribute('data-toggle-all');
+            const articleEl = document.getElementById(articleId);
+            if (!articleEl) return;
+            const nextOpen = btn.getAttribute('data-expanded') !== 'true';
+            articleEl.querySelectorAll('.bilingual-block').forEach(function (b) {
+              b.setAttribute('data-open', nextOpen ? 'true' : 'false');
+            });
+            syncToggleAllLabel(articleId);
+          });
+        });
+
+        document.querySelectorAll('[data-bookmark-btn]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const id = btn.getAttribute('data-bookmark-btn');
+            if (bookmarkedIds.includes(id)) {
+              bookmarkedIds = bookmarkedIds.filter(function (item) { return item !== id; });
+              showToast('已取消收藏');
+            } else {
+              bookmarkedIds.unshift(id);
+              showToast('已收入文章收藏');
+            }
+            writeStore('rizhi_v3_bookmarks', bookmarkedIds);
+            renderBookmarkStates();
+          });
+        });
+
+        document.querySelectorAll('[data-taste-btn]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const id = btn.getAttribute('data-taste-btn');
+            const type = btn.getAttribute('data-taste-type');
+            if (tasteSignals[id] === type) {
+              delete tasteSignals[id];
+              showToast('已取消偏好标记');
+            } else {
+              tasteSignals[id] = type;
+              showToast('已记录偏好，将用于校准明日选稿');
+            }
+            writeStore('rizhi_v3_taste', tasteSignals);
+            renderTasteStates();
+          });
+        });
+
+        renderBookmarkStates();
+        renderTasteStates();
+      }
+
+      function renderTodayVocabList(vocabList) {
+        const container = document.getElementById('vocab-cards-container');
+        container.innerHTML = '';
+
+        if (!vocabList || vocabList.length === 0) {
+          container.innerHTML = '<div class="p-5 rounded-xl border text-xs" style="background-color: var(--bg-card); border-color: var(--border-subtle); color: var(--text-muted);">本期暂无词笺条目</div>';
+          return;
+        }
+
+        vocabList.forEach(function (item) {
+          const wordText = item.word || '';
+          const saved = isWordSaved(wordText);
+          const card = document.createElement('div');
+          card.className = 'rounded-xl p-5 border transition-colors';
+          card.style.backgroundColor = 'var(--bg-card)';
+          card.style.borderColor = 'var(--border-subtle)';
+
+          card.innerHTML =
+            '<div class="flex flex-wrap items-start justify-between gap-3 mb-2.5">' +
+              '<div class="flex items-baseline flex-wrap gap-x-2.5 gap-y-1">' +
+                '<span class="font-serif-en text-2xl font-semibold tracking-tight" style="color: var(--text-primary);">' + escapeHtml(wordText) + '</span>' +
+                '<span class="text-xs font-mono" style="color: var(--text-muted);">' + escapeHtml(item.phonetic || '') + '</span>' +
+                '<button type="button" data-speak-word="' + escapeHtml(wordText) + '" class="inline-flex items-center justify-center w-7 h-7 rounded-full border transition-colors cursor-pointer align-middle" style="border-color: var(--border-strong); color: var(--text-secondary); background-color: var(--bg-elevated);" title="点击朗读发音">' +
+                  '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">' +
+                    '<path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5z" />' +
+                    '<path stroke-linecap="round" stroke-linejoin="round" d="M15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" />' +
+                  '</svg>' +
+                '</button>' +
+              '</div>' +
+              '<span class="text-[11px] px-2 py-0.5 rounded" style="background-color: var(--bg-elevated); color: var(--text-muted); border: 1px solid var(--border-subtle);">' + escapeHtml(item.source || currentIssueLabel) + '</span>' +
+            '</div>' +
+            '<div class="font-serif-cn text-sm sm:text-[15px] font-medium mb-3.5" style="color: var(--text-primary);">' + escapeHtml(item.meaning || '') + '</div>' +
+            '<div class="rounded-lg p-3.5 mb-3.5 border-l-2 space-y-1.5" style="background-color: var(--bg-elevated); border-left-color: var(--accent);">' +
+              '<p class="font-serif-en italic text-[15px] leading-relaxed" style="color: var(--text-primary);">' + highlightWordInSentence(item.example_en || '', wordText) + '</p>' +
+              '<p class="font-serif-cn text-xs sm:text-[13px] leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(item.example_zh || '') + '</p>' +
+            '</div>' +
+            '<div class="flex items-center justify-end">' +
+              '<button type="button" data-save-word="' + escapeHtml(wordText) + '" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs font-medium transition-colors cursor-pointer" style="' +
+                (saved
+                  ? 'background-color: var(--accent-soft); border-color: var(--accent-border); color: var(--accent);'
+                  : 'background-color: transparent; border-color: var(--border-strong); color: var(--text-secondary);') +
+              '">' +
+                '<span>' + (saved ? '已收入生词夹' : '收进生词夹') + '</span>' +
+              '</button>' +
+            '</div>';
+
+          card.querySelector('[data-speak-word]').addEventListener('click', function (e) {
+            speakWord(wordText, e.currentTarget);
+          });
+
+          card.querySelector('[data-save-word]').addEventListener('click', function () {
+            if (isWordSaved(wordText)) {
+              savedVocab = savedVocab.filter(function (v) { return v.word.toLowerCase() !== wordText.toLowerCase(); });
+              showToast('已从生词夹移除：' + wordText);
+            } else {
+              savedVocab.unshift({
+                word: wordText,
+                phonetic: item.phonetic || '',
+                meaning: item.meaning || '',
+                sourceLabel: item.source || currentIssueLabel,
+                issueDate: currentIssueDateLabel,
+                sentenceEn: item.example_en || '',
+                sentenceZh: item.example_zh || ''
+              });
+              showToast('已收入生词夹：' + wordText);
+            }
+            writeStore('rizhi_v3_vocab', savedVocab);
+            renderTodayVocabList(vocabList);
+            renderVocabModalPanel();
+          });
+
+          container.appendChild(card);
+        });
+      }
+
+      async function loadIssue(issueMeta) {
+        const res = await fetch('data/issues/' + issueMeta.date + '.json?t=' + Date.now());
+        if (!res.ok) throw new Error('issue not found');
+        const data = await res.json();
+
+        const articles = data.articles || [];
+        currentIssueLabel = 'NO. ' + (data.no || issueMeta.no || '001');
+        currentIssueDateLabel = data.display_date || issueMeta.display_date || issueMeta.date;
+
+        document.getElementById('issue-meta-bar').innerHTML =
+          '<span class="font-medium" style="color: var(--text-primary);">' + escapeHtml(currentIssueLabel) + '</span>' +
+          '<span style="color: var(--border-strong);">·</span>' +
+          '<span>' + escapeHtml(currentIssueDateLabel) + '</span>' +
+          '<span style="color: var(--border-strong);">·</span>' +
+          '<span>本期 ' + escapeHtml(articles.length) + ' 篇</span>';
+
+        const tocEl = document.getElementById('toc-list');
+        tocEl.innerHTML = '';
+        currentArticlesMap = {};
+
+        articles.forEach(function (art, idx) {
+          const num = idx + 1;
+          const artId = 'art-' + (data.no || '001') + '-' + num;
+          const anchor = '#article-' + num;
+          currentArticlesMap[artId] = {
+            id: artId,
+            anchor: anchor,
+            category: art.category || '通识',
+            source: art.source || '',
+            title: art.title || ''
+          };
+
+          const a = document.createElement('a');
+          a.href = anchor;
+          a.className = 'block py-3.5 first:pt-0.5 last:pb-0.5 group';
+          a.innerHTML =
+            '<div class="flex flex-wrap items-center gap-2 mb-1.5">' +
+              '<span class="text-[11px] font-medium px-2 py-0.5 rounded" style="background-color: var(--accent-soft); color: var(--accent);">' + escapeHtml(art.category || '通识') + '</span>' +
+              '<span class="text-xs" style="color: var(--text-muted);">' + escapeHtml(art.source || '') + (art.read_time ? ' · ' + escapeHtml(art.read_time) : '') + '</span>' +
+            '</div>' +
+            '<div class="font-serif-cn text-base sm:text-[17px] font-semibold leading-snug mb-1 group-hover:underline decoration-1 underline-offset-4" style="color: var(--text-primary);">' +
+              escapeHtml(art.title || '') +
+            '</div>' +
+            (art.intro
+              ? '<p class="text-xs sm:text-[13px] leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(art.intro) + '</p>'
+              : '');
+          tocEl.appendChild(a);
+        });
+
+        const articlesContainer = document.getElementById('articles-container');
+        articlesContainer.innerHTML = '';
+
+        articles.forEach(function (art, idx) {
+          const num = idx + 1;
+          const artId = 'art-' + (data.no || '001') + '-' + num;
+          const hasEn = art.lang === 'en';
+
+          const parasHtml = (art.paragraphs || []).map(function (p) {
+            const zh = escapeHtml(p.zh || '');
+            const en = escapeHtml(p.en || '');
+            if (hasEn && en) {
+              return (
+                '<div class="bilingual-block px-2 -mx-2 py-1.5" data-open="false" role="button" tabindex="0">' +
+                  '<p class="zh-para">' + zh + '</p>' +
+                  '<div class="en-collapse"><div class="en-collapse-inner"><p class="en-para">' + en + '</p></div></div>' +
+                '</div>'
+              );
+            }
+            return '<p class="zh-para">' + zh + '</p>';
+          }).join('');
+
+          const cluesHtml = (art.clues && art.clues.length)
+            ? '<div class="rounded-xl p-4 sm:p-5 border" style="background-color: var(--bg-card); border-color: var(--border-subtle);">' +
+                '<div class="text-[11px] font-semibold tracking-[0.18em] uppercase mb-2" style="color: var(--accent);">延伸线索 · FURTHER LEADS</div>' +
+                '<div class="space-y-1.5 text-xs sm:text-[13px] leading-relaxed font-serif-cn" style="color: var(--text-secondary);">' +
+                  art.clues.map(function (c) { return '<p>' + escapeHtml(c) + '</p>'; }).join('') +
+                '</div>' +
+              '</div>'
+            : '';
+
+          const articleEl = document.createElement('article');
+          articleEl.id = 'article-' + num;
+          articleEl.className = 'scroll-mt-20';
+          articleEl.innerHTML =
+            '<header class="mb-7">' +
+              '<div class="flex flex-wrap items-center gap-2 text-xs mb-3.5">' +
+                '<span class="font-medium px-2 py-0.5 rounded" style="background-color: var(--accent-soft); color: var(--accent);">' + escapeHtml(art.category || '通识') + '</span>' +
+                '<span style="color: var(--text-muted);">' + escapeHtml(art.source || '') + '</span>' +
+                (art.read_time ? '<span style="color: var(--border-strong);">·</span><span style="color: var(--text-muted);">' + escapeHtml(art.read_time) + '</span>' : '') +
+              '</div>' +
+              '<h2 class="font-serif-cn text-2xl sm:text-[28px] font-bold leading-snug" style="color: var(--text-primary);">' + escapeHtml(art.title || '') + '</h2>' +
+              (hasEn
+                ? '<div class="mt-3.5 pt-3 border-t flex flex-wrap items-center justify-between gap-2 text-xs" style="border-color: var(--border-subtle); color: var(--text-muted);">' +
+                    '<span>轻点段落可看原文</span>' +
+                    '<button type="button" data-toggle-all="article-' + num + '" data-expanded="false" class="underline underline-offset-4 decoration-dotted hover:opacity-80 cursor-pointer" style="color: var(--text-secondary);">展开全部原文</button>' +
+                  '</div>'
+                : '') +
+            '</header>' +
+            (art.intro
+              ? '<aside class="rounded-xl p-4 sm:p-5 mb-8 border" style="background-color: var(--bg-card); border-color: var(--border-subtle);">' +
+                  '<div class="text-[11px] font-semibold tracking-[0.18em] uppercase mb-2" style="color: var(--accent);">主编导读 · EDITOR\'S NOTE</div>' +
+                  '<p class="text-sm leading-relaxed" style="color: var(--text-secondary);">' + escapeHtml(art.intro) + '</p>' +
+                '</aside>'
+              : '') +
+            '<div class="article-prose space-y-4">' + parasHtml + '</div>' +
+            '<footer class="mt-10 pt-6 border-t space-y-5" style="border-color: var(--border-subtle);">' +
+              cluesHtml +
+              '<div class="flex flex-wrap items-center gap-2">' +
+                '<button type="button" data-bookmark-btn="' + artId + '" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs font-medium transition-colors cursor-pointer" style="border-color: var(--border-subtle); color: var(--text-secondary);"><span>收藏</span></button>' +
+                '<button type="button" data-taste-btn="' + artId + '" data-taste-type="like" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs font-medium transition-colors cursor-pointer" style="border-color: var(--border-subtle); color: var(--text-secondary);"><span>喜欢这类</span></button>' +
+                '<button type="button" data-taste-btn="' + artId + '" data-taste-type="less" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs font-medium transition-colors cursor-pointer" style="border-color: var(--border-subtle); color: var(--text-secondary);"><span>少推这类</span></button>' +
+              '</div>' +
+            '</footer>';
+
+          articlesContainer.appendChild(articleEl);
+
+          if (num < articles.length) {
+            const divider = document.createElement('div');
+            divider.className = 'flex items-center justify-center gap-4';
+            divider.innerHTML = '<span class="h-px w-14" style="background-color: var(--border-strong);"></span><span class="font-serif-cn text-xs" style="color: var(--text-muted);">§</span><span class="h-px w-14" style="background-color: var(--border-strong);"></span>';
+            articlesContainer.appendChild(divider);
+          }
+        });
+
+        bindArticleInteractions();
+        window.__rerenderTodayVocab = function () { renderTodayVocabList(data.vocab || []); };
+        renderTodayVocabList(data.vocab || []);
+      }
+
+      async function initFeed() {
+        try {
+          const res = await fetch('data/index.json?t=' + Date.now());
+          if (!res.ok) throw new Error('index not found');
+          const indexList = await res.json();
+          if (!Array.isArray(indexList) || indexList.length === 0) throw new Error('empty index');
+
+          renderArchivePanel(indexList);
+          await loadIssue(indexList[0]);
+        } catch (e) {
+          document.getElementById('issue-meta-bar').innerHTML = '<span>等待首期内容发布</span>';
+          document.getElementById('toc-list').innerHTML = '<div class="py-4 text-xs" style="color: var(--text-muted);">暂未检测到已发布的期刊数据</div>';
+          renderTodayVocabList([]);
+        }
+      }
+
+      function renderArchivePanel(indexList) {
+        const panelArchive = document.getElementById('panel-archive');
+        panelArchive.innerHTML = '';
+
+        indexList.forEach(function (issueObj) {
+          const group = document.createElement('div');
+          group.className = 'space-y-2.5';
+          group.innerHTML =
+            '<div class="flex items-center justify-between text-xs">' +
+              '<span class="font-semibold tracking-wider" style="color: var(--text-primary);">NO. ' + escapeHtml(issueObj.no || '') + '</span>' +
+              '<span style="color: var(--text-muted);">' + escapeHtml(issueObj.display_date || issueObj.date || '') + '</span>' +
+            '</div>';
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'w-full text-left p-3.5 rounded-xl border transition-colors cursor-pointer block';
+          btn.style.backgroundColor = 'var(--bg-card)';
+          btn.style.borderColor = 'var(--border-subtle)';
+          btn.innerHTML =
+            '<div class="font-serif-cn text-sm font-semibold leading-snug" style="color: var(--text-primary);">' +
+              escapeHtml((issueObj.titles || []).join(' · ') || '阅读本期') +
+            '</div>' +
+            '<div class="mt-1.5 text-xs" style="color: var(--accent);">点击切换阅读此期 →</div>';
+
+          btn.addEventListener('click', async function () {
+            await loadIssue(issueObj);
+            closeModal('library-modal');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            showToast('已切换至 NO. ' + (issueObj.no || ''));
+          });
+
+          group.appendChild(btn);
+          panelArchive.appendChild(group);
+        });
+      }
+
+      // 明日留言
+      const feedbackInput = document.getElementById('tomorrow-feedback-input');
+      const queuedBanner = document.getElementById('queued-instruction-banner');
+      const queuedText = document.getElementById('queued-instruction-text');
+
+      function autoResizeTextarea(el) {
+        el.style.height = 'auto';
+        el.style.height = Math.min(140, Math.max(44, el.scrollHeight)) + 'px';
+      }
+
+      feedbackInput.addEventListener('input', function () { autoResizeTextarea(feedbackInput); });
+
+      function renderTomorrowInstruction() {
+        const saved = readStore('rizhi_v3_tomorrow_note', '');
+        if (saved && saved.trim()) {
+          queuedText.textContent = saved;
+          queuedBanner.classList.remove('hidden');
+        } else {
+          queuedBanner.classList.add('hidden');
+        }
+      }
+
+      renderTomorrowInstruction();
+
+      document.querySelectorAll('[data-chip]').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const phrase = chip.getAttribute('data-chip');
+          const cur = feedbackInput.value.trim();
+          if (cur.includes(phrase)) return;
+          feedbackInput.value = cur ? cur + '；' + phrase : phrase;
+          autoResizeTextarea(feedbackInput);
+          feedbackInput.focus();
+        });
+      });
+
+      document.getElementById('send-feedback-btn').addEventListener('click', function () {
+        const val = feedbackInput.value.trim();
+        if (!val) {
+          showToast('先写一句给明天主编的建议吧');
+          feedbackInput.focus();
+          return;
+        }
+        writeStore('rizhi_v3_tomorrow_note', val);
+        feedbackInput.value = '';
+        autoResizeTextarea(feedbackInput);
+        renderTomorrowInstruction();
+        showToast('明日编审指令已锁定');
+      });
+
+      document.getElementById('edit-instruction-btn').addEventListener('click', function () {
+        feedbackInput.value = readStore('rizhi_v3_tomorrow_note', '');
+        autoResizeTextarea(feedbackInput);
+        feedbackInput.focus();
+      });
+
+      document.getElementById('withdraw-instruction-btn').addEventListener('click', function () {
+        writeStore('rizhi_v3_tomorrow_note', '');
+        renderTomorrowInstruction();
+        showToast('已撤回明日编审指令');
+      });
+
+      // 编审设置
+      let editorialConfig = readStore('rizhi_v3_editorial', {
+        dailyCount: 3,
+        aiMode: 'occasional',
+        sources: DEFAULT_SOURCES
+      });
+
+      const countBtns = document.querySelectorAll('[data-count-option]');
+      const aiBtns = document.querySelectorAll('[data-ai-option]');
+      const rssListEl = document.getElementById('rss-sources-list');
+      const sourcesSummaryEl = document.getElementById('sources-summary');
+
+      function syncSegmentedStyles() {
+        countBtns.forEach(function (btn) {
+          const active = Number(btn.getAttribute('data-count-option')) === Number(editorialConfig.dailyCount);
+          btn.style.backgroundColor = active ? 'var(--bg-elevated)' : 'transparent';
+          btn.style.color = active ? 'var(--text-primary)' : 'var(--text-muted)';
+        });
+        aiBtns.forEach(function (btn) {
+          const active = btn.getAttribute('data-ai-option') === editorialConfig.aiMode;
+          btn.style.backgroundColor = active ? 'var(--bg-elevated)' : 'transparent';
+          btn.style.color = active ? 'var(--text-primary)' : 'var(--text-muted)';
+        });
+      }
+
+      function renderRssSources() {
+        rssListEl.innerHTML = '';
+        const activeCount = editorialConfig.sources.filter(function (s) { return s.enabled; }).length;
+        sourcesSummaryEl.textContent = '已启用 ' + activeCount + ' / ' + editorialConfig.sources.length;
+
+        editorialConfig.sources.forEach(function (src) {
+          const row = document.createElement('div');
+          row.className = 'px-3.5 py-2.5 rounded-xl border flex items-center justify-between gap-3';
+          row.style.backgroundColor = 'var(--bg-card)';
+          row.style.borderColor = 'var(--border-subtle)';
+          row.style.opacity = src.enabled ? '1' : '0.58';
+
+          row.innerHTML =
+            '<div class="min-w-0 flex-1">' +
+              '<div class="text-xs font-medium truncate" style="color: var(--text-primary);">' + escapeHtml(src.name) + '</div>' +
+              '<div class="text-[11px] truncate" style="color: var(--text-muted);">' + escapeHtml(src.url) + '</div>' +
+            '</div>';
+
+          const toggle = document.createElement('button');
+          toggle.type = 'button';
+          toggle.className = 'toggle-switch';
+          toggle.setAttribute('role', 'switch');
+          toggle.setAttribute('aria-checked', src.enabled ? 'true' : 'false');
+          toggle.innerHTML = '<span class="toggle-switch-knob"></span>';
+          toggle.addEventListener('click', function () {
+            src.enabled = !src.enabled;
+            renderRssSources();
+          });
+
+          row.appendChild(toggle);
+          rssListEl.appendChild(row);
+        });
+      }
+
+      countBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          editorialConfig.dailyCount = Number(btn.getAttribute('data-count-option'));
+          syncSegmentedStyles();
+        });
+      });
+
+      aiBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          editorialConfig.aiMode = btn.getAttribute('data-ai-option');
+          syncSegmentedStyles();
+        });
+      });
+
+      document.getElementById('add-source-btn').addEventListener('click', function () {
+        const inputEl = document.getElementById('new-source-input');
+        const raw = inputEl.value.trim();
+        if (!raw) {
+          showToast('请输入订阅源名称或 RSS 链接');
+          return;
+        }
+        const isUrl = /^https?:\/\//i.test(raw);
+        const name = isUrl ? raw.replace(/^https?:\/\/(www\.)?/i, '').split('/')[0] : raw;
+        const url = isUrl ? raw : 'https://rsshub.app/custom/' + encodeURIComponent(raw);
+        editorialConfig.sources.unshift({ id: 's-' + Date.now(), name: name, url: url, enabled: true });
+        inputEl.value = '';
+        renderRssSources();
+        showToast('已添加订阅源：' + name);
+      });
+
+      document.getElementById('save-editorial-btn').addEventListener('click', function () {
+        writeStore('rizhi_v3_editorial', editorialConfig);
+        closeModal('editorial-modal');
+        showToast('编审设置已保存');
+      });
+
+      // 弹窗切换
+      const libraryTabBtns = document.querySelectorAll('[data-library-tab]');
+      function switchLibraryTab(tabName) {
+        libraryTabBtns.forEach(function (btn) {
+          const active = btn.getAttribute('data-library-tab') === tabName;
+          btn.style.backgroundColor = active ? 'var(--bg-elevated)' : 'transparent';
+          btn.style.color = active ? 'var(--text-primary)' : 'var(--text-muted)';
+        });
+        document.getElementById('panel-archive').classList.toggle('hidden', tabName !== 'archive');
+        document.getElementById('panel-bookmarks').classList.toggle('hidden', tabName !== 'bookmarks');
+        document.getElementById('panel-vocab').classList.toggle('hidden', tabName !== 'vocab');
+      }
+
+      libraryTabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () { switchLibraryTab(btn.getAttribute('data-library-tab')); });
+      });
+
+      function openModal(id) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal(id) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      document.getElementById('open-library-btn').addEventListener('click', function () {
+        renderBookmarkStates();
+        renderVocabModalPanel();
+        switchLibraryTab('archive');
+        openModal('library-modal');
+      });
+
+      document.getElementById('open-editorial-btn').addEventListener('click', function () {
+        syncSegmentedStyles();
+        renderRssSources();
+        openModal('editorial-modal');
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () { closeModal(btn.getAttribute('data-close-modal')); });
+      });
+
+      ['library-modal', 'editorial-modal'].forEach(function (id) {
+        const modal = document.getElementById(id);
+        modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(id); });
+      });
+
+      // 阅读进度条
+      const progressBar = document.getElementById('reading-progress');
+      function updateProgressBar() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        progressBar.style.width = pct + '%';
+      }
+      window.addEventListener('scroll', updateProgressBar, { passive: true });
+
+      initFeed();
+    })();
   </script>
 </body>
 </html>
