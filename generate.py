@@ -18,7 +18,8 @@ KIMI_API_KEY = os.environ.get("KIMI_API_KEY")
 GEMINI_BASE = "https://" + "generativelanguage.googleapis.com/v1beta"
 KIMI_URL = "https://" + "api.moonshot.cn/v1/chat/completions"
 
-MIN_ARTICLE_CHARS = 800
+# 提高正文最小字符门槛，过滤掉“珍奇柜”等短图志/残缺短文
+MIN_ARTICLE_CHARS = 1500
 
 DEFAULT_HEADERS = {
     "User-Agent": (
@@ -183,6 +184,20 @@ def call_llm(prompt, expect_json=True):
 
     print(f"Gemini 所有模型均不可用（最后错误: {last_err}），自动切换 Kimi 兜底...")
     return call_kimi(prompt, expect_json=expect_json)
+
+
+def has_valid_issue_today(date_str, issues_dir="data/issues"):
+    """检查当天是否已经生成过包含有效文章的期数。"""
+    issue_path = os.path.join(issues_dir, f"{date_str}.json")
+    if not os.path.exists(issue_path):
+        return False
+    try:
+        with open(issue_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        articles = data.get("articles") or []
+        return len(articles) > 0
+    except Exception:
+        return False
 
 
 def load_seen_articles(issues_dir="data/issues", current_date=None):
@@ -362,33 +377,39 @@ def fetch_candidates(sources, per_source_limit=15, current_date=None):
 
 
 def extract_full_text(url, min_chars=MIN_ARTICLE_CHARS):
-    """提取全文；若正文过短（疑似残缺短文或摘要页），返回 None。"""
+    """提取全文；若正文过短或自然段过少（疑似珍奇柜短图志/摘要页），返回 None。"""
     text = None
     try:
         downloaded = trafilatura.fetch_url(url)
         if downloaded:
             extracted = trafilatura.extract(downloaded, include_comments=False, include_tables=False)
-            if extracted and len(extracted.strip()) >= min_chars:
-                return extracted.strip()[:12000]
-            if extracted and len(extracted.strip()) > len(text or ""):
+            if extracted:
                 text = extracted.strip()
     except Exception as e:
         print(f"正文提取失败 {url}: {e}")
 
-    try:
-        resp = requests.get(url, timeout=20, headers=DEFAULT_HEADERS)
-        resp.raise_for_status()
-        extracted = trafilatura.extract(resp.text, include_comments=False, include_tables=False)
-        if extracted and len(extracted.strip()) >= min_chars:
-            return extracted.strip()[:12000]
-        if extracted and len(extracted.strip()) > len(text or ""):
-            text = extracted.strip()
-    except Exception as e:
-        print(f"带请求头抓取正文失败 {url}: {e}")
+    if not text or len(text) < min_chars:
+        try:
+            resp = requests.get(url, timeout=20, headers=DEFAULT_HEADERS)
+            resp.raise_for_status()
+            extracted = trafilatura.extract(resp.text, include_comments=False, include_tables=False)
+            if extracted and len(extracted.strip()) > len(text or ""):
+                text = extracted.strip()
+        except Exception as e:
+            print(f"带请求头抓取正文失败 {url}: {e}")
 
-    actual_len = len(text or "")
-    print(f"正文长度不足 {min_chars} 字（实际 {actual_len} 字），判定为残缺或过短条目并跳过：{url}")
-    return None
+    clean_text = (text or "").strip()
+    actual_len = len(clean_text)
+    paragraphs = [p for p in clean_text.splitlines() if len(p.strip()) > 30]
+
+    if actual_len < min_chars or len(paragraphs) < 3:
+        print(
+            f"正文不符合深度长文标准（长度 {actual_len}/{min_chars} 字，有效段落 {len(paragraphs)} 段），"
+            f"跳过：{url}"
+        )
+        return None
+
+    return clean_text[:12000]
 
 
 def main():
@@ -400,19 +421,29 @@ def main():
     date_str = now.strftime("%Y-%m-%d")
     display_date = f"{now.month}月{now.day}日"
 
+    event_name = os.environ.get("GITHUB_EVENT_NAME", "workflow_dispatch")
+    if event_name == "schedule" and has_valid_issue_today(date_str):
+        print(f"定时触发：今天 ({date_str}) 已存在有效出刊，跳过重复生成。")
+        return
+    print(f"触发方式：{event_name}，开始生成 {date_str} 期数...")
+
     candidates = fetch_candidates(config["sources"], per_source_limit=15, current_date=date_str)
     if not candidates:
         raise RuntimeError("未能抓取到任何候选文章")
 
-    print("第 1 步：正在选稿...")
+    daily_count = config.get("daily_count", 3)
+    pool_size = min(len(candidates), daily_count + 5)
+
+    print("第 1 步：正在选稿（含顺延备选池）...")
     ai_freq_map = {
         "off": "彻底不选 AI 或科技类文章",
         "occasional": "AI 前沿文章仅在遇到极具洞察力、对个人工作思考有实用价值时才选最多 1 篇，否则优先从历史、地理、哲学、社会、文学中选稿",
         "daily": "尽量包含 1 篇 AI 前沿与实用思考文章，其余篇目优先从历史、地理、哲学、社会、文学中选稿"
     }
     select_prompt = f"""
-你是《日知 · The Folio》的主编。请从以下候选文章列表中，选出最值得深度阅读的 {config['daily_count']} 篇文章（仅返回 JSON 格式的索引列表，如 [0, 3, 7]）。
+你是《日知 · The Folio》的主编。请从以下候选文章列表中，按优先级从高到低选出 {pool_size} 篇最值得深度阅读的长文索引（前 {daily_count} 篇为首选，其余作为遇到短文/残缺稿时的顺延替补）。
 【固定选稿守则】：{config.get('editor_rules', '')}
+【短篇排除规则】：明确排除简短图志、文物图注、展览预告，以及 The Public Domain Review 中“珍奇柜（Curator's Choice）”这类只有一两段说明的短篇条目，只选有完整论述脉络的深度文章。
 【AI 板块频率】：{ai_freq_map.get(config.get('ai_frequency', 'occasional'))}
 【读者给今日主编的特别留言（最高优先级）】：{config.get('tomorrow_note') or '无'}
 
@@ -422,20 +453,32 @@ def main():
 请严格返回 JSON 格式：{{"selected_indices": [整数索引列表]}}
 """
     selected = call_llm(select_prompt)
-    indices = selected.get("selected_indices", [0, 1])[:config["daily_count"]]
-    print(f"选定文章索引: {indices}")
+    raw_indices = selected.get("selected_indices", list(range(pool_size)))
+    # 去重并保留顺序，同时兜底补足未入列的候选以防万一
+    indices = []
+    for idx in raw_indices + list(range(len(candidates))):
+        if isinstance(idx, int) and 0 <= idx < len(candidates) and idx not in indices:
+            indices.append(idx)
+        if len(indices) >= pool_size + 3:
+            break
+    print(f"选定文章候选序列: {indices}")
 
     articles = []
     english_corpus = []
 
-    for count, idx in enumerate(indices, 1):
-        if idx >= len(candidates):
-            continue
+    for idx in indices:
+        if len(articles) >= daily_count:
+            break
         item = candidates[idx]
-        print(f"第 2 步 ({count}/{len(indices)})：正在抓取并精翻《{item['title']}》（来源：{item['source']}）...")
+        # 标题/链接层面的快速过滤：避开 Public Domain Review 的短图志栏目
+        if "publicdomainreview.org/collection/" in item["link"].lower():
+            print(f"跳过图志短条目：《{item['title']}》")
+            continue
+
+        print(f"第 2 步 (已成稿 {len(articles)}/{daily_count})：正在抓取并精翻《{item['title']}》（来源：{item['source']}）...")
         raw_text = extract_full_text(item["link"], min_chars=MIN_ARTICLE_CHARS)
         if not raw_text:
-            print(f"跳过残缺/过短文章：《{item['title']}》")
+            print(f"跳过残缺/过短文章，顺延下一篇：《{item['title']}》")
             continue
 
         if item["lang"] == "en":
@@ -469,11 +512,18 @@ def main():
 """
         try:
             art_data = call_llm(process_prompt)
+            # 二次校验：防止模型把多段压缩成 1 段
+            if len(art_data.get("paragraphs") or []) < 2:
+                print(f"生成结果段落过少（不足 2 段），跳过并顺延：《{item['title']}》")
+                continue
             art_data["orig_title"] = item["title"]
             articles.append(art_data)
             time.sleep(3)
         except Exception as e:
             print(f"文章处理失败 {item['title']}: {e}")
+
+    if not articles:
+        raise RuntimeError("所有候选文章均未通过正文长度或处理校验，本次未出刊。")
 
     vocab = []
     if english_corpus:
