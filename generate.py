@@ -18,7 +18,6 @@ KIMI_API_KEY = os.environ.get("KIMI_API_KEY")
 GEMINI_BASE = "https://" + "generativelanguage.googleapis.com/v1beta"
 KIMI_URL = "https://" + "api.moonshot.cn/v1/chat/completions"
 
-# 提高正文最小字符门槛，过滤掉“珍奇柜”等短图志/残缺短文
 MIN_ARTICLE_CHARS = 1500
 
 DEFAULT_HEADERS = {
@@ -60,6 +59,13 @@ class _LinkExtractor(HTMLParser):
             self._chunks = []
 
 
+def normalize_json_obj(data):
+    """若模型返回的是单元素列表 [{...}]，自动解包为 dict。"""
+    if isinstance(data, list) and len(data) > 0 and isinstance(data[0], dict):
+        return data[0]
+    return data
+
+
 def parse_json_safe(text):
     text = text.strip()
     if text.startswith("```"):
@@ -69,7 +75,7 @@ def parse_json_safe(text):
         if lines and lines[-1].strip() == "```":
             lines = lines[:-1]
         text = "\n".join(lines).strip()
-    return json.loads(text)
+    return normalize_json_obj(json.loads(text))
 
 
 def get_candidate_models():
@@ -453,8 +459,7 @@ def main():
 请严格返回 JSON 格式：{{"selected_indices": [整数索引列表]}}
 """
     selected = call_llm(select_prompt)
-    raw_indices = selected.get("selected_indices", list(range(pool_size)))
-    # 去重并保留顺序，同时兜底补足未入列的候选以防万一
+    raw_indices = selected.get("selected_indices", list(range(pool_size))) if isinstance(selected, dict) else list(range(pool_size))
     indices = []
     for idx in raw_indices + list(range(len(candidates))):
         if isinstance(idx, int) and 0 <= idx < len(candidates) and idx not in indices:
@@ -470,7 +475,6 @@ def main():
         if len(articles) >= daily_count:
             break
         item = candidates[idx]
-        # 标题/链接层面的快速过滤：避开 Public Domain Review 的短图志栏目
         if "publicdomainreview.org/collection/" in item["link"].lower():
             print(f"跳过图志短条目：《{item['title']}》")
             continue
@@ -485,7 +489,7 @@ def main():
             english_corpus.append(f"【来源：{item['source']}】\n{raw_text[:4000]}")
 
         process_prompt = f"""
-你是人文期刊《日知 · The Folio》的资深译者与编辑。请处理以下文章，输出规范的 JSON。
+你是人文期刊《日知 · The Folio》的资深译者与编辑。请处理以下文章，输出规范的 JSON 对象（注意最外层必须是 JSON 对象 {{...}}，不要包在数组里）。
 文章来源：{item['source']} | 原语言：{item['lang']} | 原标题：{item['title']}
 原文内容：
 {raw_text}
@@ -512,13 +516,23 @@ def main():
 """
         try:
             art_data = call_llm(process_prompt)
-            # 二次校验：防止模型把多段压缩成 1 段
+            if not isinstance(art_data, dict):
+                print(f"生成结果格式异常（非对象），跳过并顺延：《{item['title']}》")
+                continue
             if len(art_data.get("paragraphs") or []) < 2:
                 print(f"生成结果段落过少（不足 2 段），跳过并顺延：《{item['title']}》")
                 continue
+            art_data.setdefault("title", item["title"])
+            art_data.setdefault("category", item["category"])
+            art_data.setdefault("source", item["source"])
+            art_data.setdefault("link", item["link"])
+            art_data.setdefault("lang", item["lang"])
+            art_data.setdefault("read_time", "约 8 分钟")
+            art_data.setdefault("intro", "")
+            art_data.setdefault("clues", [])
             art_data["orig_title"] = item["title"]
             articles.append(art_data)
-            time.sleep(3)
+            time.sleep(6)
         except Exception as e:
             print(f"文章处理失败 {item['title']}: {e}")
 
@@ -550,7 +564,8 @@ def main():
 """
         try:
             vocab_res = call_llm(vocab_prompt)
-            vocab = vocab_res.get("words", [])[:5]
+            if isinstance(vocab_res, dict):
+                vocab = (vocab_res.get("words") or [])[:5]
         except Exception as e:
             print(f"词笺提取失败: {e}")
 
