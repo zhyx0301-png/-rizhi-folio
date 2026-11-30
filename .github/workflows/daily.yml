@@ -1,16 +1,18 @@
-name: Daily Rizhi Folio
+name: Daily Issue Generation
 
 on:
   schedule:
-    # 每天北京时间早上 6:30 自动出刊 (UTC 22:30)
-    - cron: '30 22 * * *'
+    # 第一枪：北京时间 06:17 (UTC 22:17)，错开整点/半点队列高峰
+    - cron: '17 22 * * *'
+    # 第二枪兜底：北京时间 07:13 (UTC 23:13)，若首轮被队列跳过或异常则自动补跑
+    - cron: '13 23 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -19,20 +21,28 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install feedparser requests trafilatura
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests feedparser trafilatura
 
-      - name: Run daily editor script
+      - name: Generate daily issue
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: python generate.py
 
-      - name: Commit and push new issue
+      - name: Commit and push updated issue
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "Rizhi Editor"
-          git add .
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Publish daily issue" && git push)
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ config.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: publish daily issue $(TZ=Asia/Shanghai date +%Y-%m-%d)"
+            git push
+          fi
