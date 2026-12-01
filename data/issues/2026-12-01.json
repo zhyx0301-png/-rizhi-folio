@@ -1,0 +1,430 @@
+{
+  "no": "003",
+  "date": "2026-12-01",
+  "display_date": "12月1日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "The Conversation · Politics & Society",
+      "link": "https://theconversation.com/the-stunning-transformation-of-the-southern-democratic-party-in-one-lifetime-296566",
+      "lang": "en",
+      "orig_title": "The stunning transformation of the Southern Democratic Party, in one lifetime",
+      "title": "南方民主党的百年巨变：从种族隔离堡垒到多元选民联盟",
+      "category": "政治学",
+      "intro": "2026年美国大选中，斯科特·科洛姆（Scott Colom）当选密西西比州联邦参议员，标志着该州民主党政治生态的彻底重构。本文回顾了密西西比州民主党如何从历史上依靠剥夺黑人投票权维持统治，演变为如今依赖多元选民联盟的现代政党。",
+      "clues": [
+        "V.O. Key, Southern Politics in State and Nation",
+        "1965年《投票权法案》对美国南方政治版图的影响"
+      ],
+      "read_time": "约 7 分钟",
+      "paragraphs": [
+        {
+          "en": "Two of the biggest surprises of the 2026 election cycle were Democratic U.S. Senate victories in the Deep South. In addition to Annie Andrews’ victory in South Carolina, Scott Colom won a close contest in Mississippi, a place that historian James Cobb called “The Most Southern Place on Earth.”",
+          "zh": "2026年选举周期中最令人意外的两大事件，是民主党在“深南地区”赢得了美国参议院席位。除了Annie Andrews在南卡罗来纳州获胜外，Scott Colom也在密西西比州的一场势均力敌的较量中胜出，而历史学家James Cobb曾将该地称为“地球上最南方的地方”。"
+        },
+        {
+          "en": "Colom is not Mississippi’s first Black U.S. senator. Two Black Republicans represented the state during Reconstruction, when state legislatures still selected U.S. senators. But Colom is the state’s first popularly elected Black U.S. senator. He is also the first Democrat that Mississippians have sent to the Senate since 1982.",
+          "zh": "科洛姆并不是密西西比州的第一位黑人美国参议员。在重建时期，当州议会还负责选举美国参议员时，曾有两名黑人共和党人代表该州。但科洛姆是该州第一位通过普选产生的黑人美国参议员。他也是自1982年以来密西西比州选出的第一位民主党参议员。"
+        },
+        {
+          "en": "It is tempting to read this change using a familiar political science term: party realignment. But as political scientists who study political campaigns and Southern politics, we see an equally important transformation in the electorate – the people who can cast votes.",
+          "zh": "我们很容易用一个熟悉的政治学术语来解读这种变化：政党重组。但作为研究政治竞选和南方政治的政治学者，我们看到了选民——那些拥有投票权的人——群体中同样重要的一场转变。"
+        },
+        {
+          "en": "Simply put, the Democratic Party in the South was transformed from a party that defended white supremacy and Black disenfranchisement into one in which Black voters became a central constituency. The Democrats who held Mississippi’s Senate seats for the majority of the 20th century were chosen by an electorate built to exclude Black citizens. Colom was elected by a dramatically different electorate and represents a very different Democratic Party.",
+          "zh": "简而言之，南方的民主党已经从一个捍卫白人至上主义和剥夺黑人选举权的政党，转型为黑人选民成为其核心选民群体的政党。在20世纪的大部分时间里，代表密西西比州参议院席位的民主党人都是由旨在排挤黑人公民的选民群体选出的。而科洛姆是由一个截然不同的选民群体选出的，并且代表了一个非常不同的民主党。"
+        },
+        {
+          "en": "To understand the magnitude of the change in Mississippi, it helps to look at the Democrats who came before Colom, what they stood for, and the political power they wielded.",
+          "zh": "为了理解密西西比州这一巨变的规模，我们有必要回顾一下在科洛姆之前主政的民主党人、他们的政治立场以及他们所掌握的政治权力。"
+        },
+        {
+          "en": "Reconstruction and its end",
+          "zh": "重建及其终结"
+        },
+        {
+          "en": "For a brief period after the Civil War, Black Mississippians exercised real political power. They were a majority of the state’s population and, with the right to vote, helped elect the state Legislature that sent Hiram Revels to the U.S. Senate in 1870 and Blanche Bruce in 1875, both of them Black.",
+          "zh": "南北战争结束后的短时期内，密西西比州的黑人曾行使过真正的政治权力。他们占该州人口的多数，在拥有投票权后，协助选出了州议会，该议会于1870年将希勒姆·雷维尔斯送入美国参议院，1875年又将布兰奇·布鲁斯送入参议院，两人皆为黑人。"
+        },
+        {
+          "en": "That period did not last. White Democrats regained control of Mississippi government in the 1870s, aided by political violence, intimidation and electoral fraud. In 1890, the state adopted a new constitution that used poll taxes, literacy tests and other restrictions to systematically disfranchise Black voters. Two years after the new constitution took effect, the percentage of Black men registered to vote had fallen to just 5.4 percent.",
+          "zh": "这一时期并未持续多久。在政治暴力、恐吓和选举欺诈的助推下，白人民主党人在19世纪70年代重新夺回了密西西比州政府的控制权。1890年，该州通过了一部新宪法，利用人头税、文化测试和其他限制手段，系统性地剥夺了黑人群体的选举权。新宪法生效两年后，登记投票的黑人男性比例骤降至仅5.4%。"
+        },
+        {
+          "en": "The result fundamentally changed Mississippi politics. For the next several generations, the Democratic Party dominated a political system in which most Black Mississippians had little meaningful voice. Republican electoral victories were rare. One newspaper in 1963 claimed that the election of Lewis McAllister to the state House was the party’s first win in 43 years. Without a competitive general election, winning the Democratic primary often meant winning office, and the politicians who emerged from a one-party system made possible by Black disenfranchisement became some of the most powerful political figures in the state’s history.",
+          "zh": "这一结果从根本上改变了密西西比州的政治格局。在接下来的好几个世代中，民主党主导了整个政治体制，而大多数黑人密西西比人在其中几乎没有什么实质性的发言权。共和党人在选举中获胜的情况极为罕见。1963年，曾有一家报纸称，刘易斯·麦卡利斯特（Lewis McAllister）当选州众议员是该党43年来的首次胜利。由于缺乏竞争激烈的普选，赢得民主党初选通常就意味着赢得公职；因剥夺黑人选举权而产生的一党制，造就了该州历史上最具权势的一些政治人物。"
+        },
+        {
+          "en": "What happened in Mississippi reflected a broader pattern across the South. In 1949, political scientist V.O. Key published his seminal study of the region, “Southern Politics in State and Nation.” Key argued that the solid Democratic South rested on systematic disenfranchisement of Black voters.",
+          "zh": "密西西比州发生的事情反映了美国南部更广泛的政治格局。1949年，政治学家V·O·凯（V.O. Key）出版了他对该地区具有开创性的研究著作《州与国家政治中的南部》（“Southern Politics in State and Nation”）。凯认为，全盘支持民主党的南部建立在系统性剥夺黑人选民投票权的基础之上。"
+        },
+        {
+          "en": "The one-party system helped keep Black Southerners out of political power while allowing white Southern politicians to present a unified front against efforts to dismantle segregation and expand Black voting rights, particularly when those efforts came from the federal government. Mississippi was among the clearest examples of that system.",
+          "zh": "一党制将南方黑人排除在政治权力之外，同时让南方白人政客能够一致对外，共同抵制废除种族隔离和扩大黑人投票权的努力，尤其是当这些努力来自联邦政府的时候。密西西比州就是这种制度最明显的例证之一。"
+        },
+        {
+          "en": "Segregation and political power",
+          "zh": "种族隔离与政治权力"
+        },
+        {
+          "en": "Before Colom, the last Democrat elected to the U.S. Senate from Mississippi was John Stennis in 1982. He first won election in 1947, filling the seat of Theodore Bilbo, who had won reelection in 1946 after a campaign in which he urged white Mississippians to keep Black voters away from the polls. Stennis won a 1947 special election with 52,068 votes in a state of 2.2 million people. He held that seat for 41 years.",
+          "zh": "在科洛姆之前，上一位从密西西比州当选美国联邦参议员的民主党人是于1982年当选的约翰·斯坦尼斯。他于1947年首次当选，接替了西奥多·比尔بو（Theodore Bilbo）的席位。比尔博在1946年的竞选期间曾煽动密西西比州的白人阻止黑人选民前往投票站，并于当年赢得连任。在全州220万人口中，斯坦尼斯在1947年的一场特别选举中以52,068票胜出。他在该席位上任职长达41年。"
+        },
+        {
+          "en": "Throughout much of his career, Stennis was an ardent segregationist. In 1956, he was one of 101 members of Congress from the South who signed what was called the “Southern Manifesto.” In that statement, these lawmakers denounced the Supreme Court’s decision in Brown v. Board of Education, in which the justices ruled that the “separate but equal” standards of racial segregation were unconstitutional; Stennis and the other signatories pledged resistance to school desegregation.",
+          "zh": "在斯泰尼斯（Stennis）的大部分政治生涯中，他都是一个坚热的种族隔离主义者。1956年，他是签署所谓《南方宣言》（Southern Manifesto）的101名南方国会议员之一。在这份声明中，这些议员谴责了最高法院对“布朗诉教育委员会案”（Brown v. Board of Education）的裁决——在该裁决中，法官们裁定种族隔离的“别而平等”（separate but equal）标准违宪；斯泰尼斯和其他签署人则誓言要抵制学校取消种族隔离。"
+        },
+        {
+          "en": "Later in his Senate career, Stennis was the only Southern Democrat who voted to oppose the creation of a national holiday honoring Dr. Martin Luther King, Jr.",
+          "zh": "在后来的参议员生涯中，斯坦尼斯是唯一一位投票反对设立纪念小马丁·路德·金博士全国假日的南方民主党人。"
+        },
+        {
+          "en": "Stennis’ Senate colleague for much of his tenure, Mississippi Democrat James Eastland, was an equally staunch defender of segregation. A cotton planter from the Mississippi Delta, he was appointed to the Senate in 1941 and won the seat outright in 1942. He remained in the Senate until 1978.",
+          "zh": "在斯坦尼斯任职的大部分时间里，他在参议院的同僚、同为密西西比州民主党人的詹姆斯·东兰德（James Eastland），同样是种族隔离制度的坚定捍卫者。他来自密西西比三角洲，是一名植棉农场主，于1941年被任命为参议员，并在1942年的选举中直接赢得该席位。他在参议院一直任职到1978年。"
+        },
+        {
+          "en": "The day after the Supreme Court handed down its 1954 decision in Brown v. Board of Education, Eastland was quoted saying, “the South will not abide by nor obey this legislative decision by a political court.”",
+          "zh": "在最高法院就“布朗诉教育委员会案”做出1954年裁决的第二天，东地被引述称：“南方既不会遵守也不会服从这个由政治法院作出的立法裁决。”"
+        },
+        {
+          "en": "Recent attention has understandably focused on Stennis, the last Democrat to represent Mississippi in the Senate. When Colom takes office, he will occupy the Senate seat once held by Eastland and Democrat James Vardaman, who said that “if it is necessary every Negro in the state will be lynched; it will be done to maintain white supremacy.”",
+          "zh": "近期的关注点理所当然地集中在斯坦尼斯（Stennis）身上，他是最后一位代表密西西比州进入参议院的民主党人。当科洛姆（Colom）就职时，他将接替曾经由伊斯特兰（Eastland）和民主党人詹姆斯·瓦达曼（James Vardaman）所持有的参议院席位。瓦达曼曾扬言：“如果有必要，州内每一个黑人都将被私刑处死；为了维护白人至上，这是必须做的。”"
+        },
+        {
+          "en": "One-party rule also gave Mississippi’s senators unusual power. With little electoral competition, they could remain in office for decades. In a Senate where seniority mattered, longevity translated into influence.",
+          "zh": "一党执政也赋予了密西西比州的参议员们非同寻常的权力。由于几乎没有选举竞争，他们可以在任期内连任数十年。在一个看重资历的参议院里，任职时间越长，影响力就越大。"
+        },
+        {
+          "en": "Eastland, for example, chaired the Senate Judiciary Committee for more than two decades, giving him enormous influence over civil rights legislation. During his chairmanship of the powerful committee, that committee became known as “the graveyard of civil rights legislation,” according to the Senate’s website.",
+          "zh": "例如，伊斯特兰（Eastland）曾担任参议院司法委员会主席二十多年，这使他在民权立法方面拥有巨大的影响力。据参议院网站记载，在他执掌这一重要委员会期间，该委员会被称为“民权立法的坟墓”。"
+        },
+        {
+          "en": "A new Southern coalition",
+          "zh": "一个新的南方联盟"
+        },
+        {
+          "en": "The Voting Rights Act of 1965 helped dismantle the electoral system that had sustained these men in office. Before it, fewer than 10% of Black Mississippians were even registered to vote. Within a few short years, a majority were.",
+          "zh": "1965年的《投票权法案》有助于瓦解那个使这些人得以长期在任的选举制度。在此之前，密西西比州黑人选民的登记率甚至不足10%。而在短短几年内，这一比例便超过了半数。"
+        },
+        {
+          "en": "Black voters increasingly aligned with the Democratic Party as its national leaders embraced civil rights, even while many Democratic officeholders in Mississippi continued to defend segregation. That meant Black voters sometimes supported incumbent white segregationists. The party’s voters changed faster than many of its candidates did.",
+          "zh": "随着民主党全国领导层拥抱民权运动，黑人选民日益向该党靠拢，尽管当时密西西比州的许多民主党在职官员仍在捍卫种族隔离制度。这意味着黑人选民有时会支持现任的白人种族隔离主义者。该党选民思想转变的速度，比其许多候选人要快得多。"
+        },
+        {
+          "en": "The 1978 election for the seat Colom will hold illustrates how complicated that transition could be. After Eastland retired, Charles Evers, brother of slain civil rights leader Medgar Evers, ran as an independent and drew nearly a quarter of the vote. His candidacy split the traditionally Democratic vote, helping Republican Thad Cochran win with a mere plurality.",
+          "zh": "科隆（Colom）即将担任的席位在1978年的选举，生动地说明了这一过渡过程可能有多么复杂。在伊斯特兰（Eastland）退休后，遇害民权领袖梅德加·埃弗斯（Medgar Evers）的兄弟查尔斯·埃弗斯（Charles Evers）以独立候选人身份参选，并获得了近四分之一的选票。他的参选分流了传统的民主党选票，帮助共和党人萨德·科克伦（Thad Cochran）以相对多数的微弱优势胜出。"
+        },
+        {
+          "en": "By the 21st century, white Mississippians overwhelmingly supported Republican candidates, and Republican dominance had replaced the old Democratic dominance in most statewide elections.",
+          "zh": "到了21世纪，密西西比州的白人绝大多数支持共和党候选人，共和党在多数全州选举中已取代了昔日民主党的统治地位。"
+        },
+        {
+          "en": "That pattern made Colom’s victory all the more striking. He won with overwhelming support from Black voters while also attracting enough white voters to build a winning statewide coalition.",
+          "zh": "这一模式使得科洛姆（Colom）的胜利显得格外引人注目。他不仅赢得了黑人选民的压倒性支持，还吸引了足够的白人选民，从而构建起了一个足以在全州范围内获胜的联盟。"
+        },
+        {
+          "en": "The contrast with Mississippi’s old Democratic coalition could hardly be sharper. The Democratic Party of Vardaman, Bilbo, Eastland and Stennis maintained its power in part by keeping Black Mississippians away from the ballot box with violence and Jim Crow laws.",
+          "zh": "这与密西西比州旧有的民主党联盟形成了极其鲜明的对比。瓦达曼（Vardaman）、比尔博（Bilbo）、伊斯特兰（Eastland）和斯坦尼斯（Stennis）时期的民主党，其维持权力的方式之一，便是通过暴力手段和“吉姆·克劳法”（Jim Crow laws）将黑人选民拒之于投票箱外。"
+        },
+        {
+          "en": "When Colom is sworn in, Revels’ old seat will, for the first time, be held by a Black senator directly elected by Mississippi voters.",
+          "zh": "当科洛姆（Colom）宣誓就职时，里维尔斯（Revels）曾经的席位将首次由密西西比州选民直接选举产生的黑人参议员担任。"
+        }
+      ]
+    },
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+      "lang": "en",
+      "orig_title": "Striving blind and raw",
+      "title": "艰难而纯粹的求索：叔本华与他的影响",
+      "category": "哲学",
+      "intro": "本文回顾了亚瑟·叔本华巨著《作为意志和表象的世界》从无人问津到声名大噪的出版传奇，并探究了这部哲学杰作如何深刻启发了尼采、维特根斯坦等后世思想家，成为反叛与独立思考的灯塔。",
+      "clues": [
+        "亚瑟·叔本华与哲学悲观主义",
+        "尼采与维特根斯坦的思想渊源"
+      ],
+      "read_time": "约 17 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "请听这篇文章。"
+        },
+        {
+          "en": "24 minute listen",
+          "zh": "收听时长 24 分钟"
+        },
+        {
+          "en": "It was the autumn of 1865 and Friedrich Nietzsche, aged 21, had recently moved to Leipzig to study classical philology, a subject at which he had always excelled. He was living under a dark cloud of post-adolescent despair, ‘a state of helpless indecision, alone with certain painful experiences and disappointments, without fundamental principles, without hope and without a single pleasant memory’ – an ideal time to fall upon Arthur Schopenhauer, the grandmaster of philosophical pessimism. He drifted into a second-hand bookshop and began to leaf through the pages of an unfamiliar tome: Die Welt als Wille und Vorstellung. A demon seemed to whisper in his ear: ‘Take this book home with you,’ and he did. ‘I threw myself onto the sofa with the newly won treasure and began to let that energetic and gloomy genius operate upon me.’ ‘I am one of those readers of Schopenhauer,’ Nietzsche later wrote of himself, ‘who when they have read one page of him know for certain they will go on to read all the pages and will pay heed to every word he ever said.’ I am one of those readers, too.",
+          "zh": "那是1865年的秋天，21岁的弗里德里希·尼采刚搬到莱比锡攻读古典语文学，这向来是他擅长的学科。当时他正笼罩在青春期后的阴霾中，“处于一种无助的优柔寡断状态，独自面对某些痛苦的经历和失望，没有基本原则，没有希望，也没有任何一段愉快的记忆”——这正是邂逅哲学悲观主义大师亚瑟·叔本华的绝佳时机。他信步走进一家旧书店，开始翻阅一本陌生的巨著：《作为意志和表象的世界》（Die Welt als Wille und Vorstellung）。仿佛有个恶魔在他耳边低语：“把这本书带回家吧。”他照做了。“我带着这份新得的宝藏扑向沙发，开始让那位充满活力而又阴郁的天才对我施加影响。”尼采后来这样评价自己：“我是叔本华的读者之一，读过他的一页书后，我就确信自己会读完他所有的作品，并会留意他所说的每一个字。”我也是这样的读者。"
+        },
+        {
+          "en": "Schopenhauer fanatics, like me, tend to have a strong first impression of The World as Will and Representation. I can’t have been older than 18 when I bought my first copy. It was from Hodges Figgis bookshop in Dublin, while we were visiting my mother’s family in Ireland. It wasn’t, in fact, my first encounter with Schopenhauer. I had already found and read his Prize Essay on the Freedom of the Will (1839); I was attracted to the title by my fledgling philosophical anxieties about the possibility of free will in a causally determined universe. I found his work lucid, insightful, entertaining and, despite his reputation for doom and gloom, much more inviting than the books by Kant, Heidegger and Sartre that I had been sorely failing to decode. In The World as Will and Representation, Schopenhauer put the same winning qualities to work propounding his ambitious metaphysical system. Though I knew next to nothing about Nietzsche yet, I remember having the exact same thought as he did: I wanted to read everything Schopenhauer ever wrote. Having now accumulated several more copies of The World as Will and Representation, my first copy – tattered, timeworn, barely holding itself together – sits on my bookshelf like a wise elder among his tribe.",
+          "zh": "像我这样的叔本华狂热分子，往往对《作为意志和表象的世界》有着强烈的第一印象。我买第一本时肯定还没满18岁。那是在都柏林的霍奇斯·菲吉斯（Hodges Figgis）书店买的，当时我们正在爱尔兰探望我母亲的家人。事实上，那并不是我第一次接触叔本华。我此前已经找到并读过他的《论意志的自由》（1839年），当时我正为“在一个因果决定的宇宙中自由意志是否可能”这一哲学萌芽期的焦虑所困，是被这个书名所吸引的。我发现他的作品清晰透彻、见解深刻、妙趣横生，而且尽管他以悲观厌世著称，但比起我之前苦苦钻研却一无所获的康德、海德格尔和萨特的著作，他的书要平易近人得多。在《作为意志和表象的世界》中，叔本华将这些迷人的特质运用于阐述他那宏大的形而上学体系。虽然那时我对尼采几乎一无所知，但我记得自己当时的想法和他如出一辙：我想读遍叔本华写过的所有作品。如今，我又陆续收藏了几本《作为意志和表象的世界》，而我最初的那一本——破烂不堪、饱经风霜、几乎散架——正静静地伫立在我的书架上，宛如族群中一位睿智的长者。"
+        },
+        {
+          "en": "And yet, The World as Will and Representation was not an immediate success. The first edition was published in December 1818, the year that Schopenhauer turned 30, with a print run of up to 800 copies. Ten years later, he wrote to his publisher, F A Brockhaus, to check on his sales. Brockhaus estimated that around 150 copies remained in stock, but a considerable number had already been pulped in the intervening decade. ‘I only know that sales, both then and now, have been very insignificant,’ Brockhaus concluded. A second edition appeared 26 years after the first, featuring a new second volume. Brockhaus agreed to publish 500 copies of the revised first volume and 750 copies of the newly added second. After another two years, Schopenhauer wrote again to ask about sales. ‘I can only tell you, to my regret,’ Brockhaus replied, ‘that I have made a poor profit, and I hope you will spare me further discussion of the matter.’ Brockhaus rejected Schopenhauer’s next work, Parerga and Paralipomena, encouraging him to self-publish instead.",
+          "zh": "然而，《作为意志和表象的世界》并未立即获得成功。该书第一版于1818年12月出版，那一年叔本华刚好30岁，印量高达800册。十年后，他致信出版商F. A. 布罗克豪斯（F A Brockhaus）询问销售情况。布罗克豪斯估算库存中还剩约150册，但在此期间已有相当数量的存书被送去化浆销毁了。布罗克豪斯总结道：“我只知道，无论当时还是现在，销量都非常惨淡。”第一版问世26年后，该书推出了第二版，并增补了第二卷。布罗克豪斯同意修订后的第一卷印制500册，新增加的第二卷印制750册。又过了两年，叔本华再次写信询问销量。布罗克豪斯回复道：“我很遗憾地告诉你，我获利甚微，希望你不要再跟我讨论此事了。”随后，布罗克豪斯拒绝了叔本华的下一部作品《附录与补遗》（Parerga and Paralipomena），并建议他自行出版。"
+        },
+        {
+          "en": "By 1859, however, things were looking up for Schopenhauer. A positive reception of Parerga and Paralipomena, published by A W Hayn in November 1851, sparked a critical reappraisal of his back catalogue. There was competition for the rights to his collected works. Brockhaus published a third and final edition of The World as Will and Representation with an initial print run of 2,250 copies, double the amount he was ever offered for any of his previous books. Schopenhauer was 71 by then and died the next year.",
+          "zh": "然而到了1859年，叔本华的境遇开始好转。1851年11月由A·W·海恩（A W Hayn）出版的《附录与补遗》（Parerga and Paralipomena）所获得的好评，引发了对他过往著作的重新评价。出版商们竞相争夺他全集的版权。布罗克豪斯（Brockhaus）出版了《作为意志和表象的世界》的第三版，即最终版，首印量达2250册，这是他此前任何著作所获印量报价的两倍。当时叔本华已71岁，并于次年去世。"
+        },
+        {
+          "en": "Five years later, a copy of The World as Will and Representation would find its way into Nietzsche’s hands. From then until the mid-20th century, Schopenhauer’s selling power only increased. In 1938, the Schopenhauer scholar Hans Zint asked the popular German publishers Reclam how many copies of his books had been sold from its affordable Universal-Bibliothek series. Between 750,000 and 800,000 copies was their estimate. The most popular title, accounting for 125,000 sales, was Volume 1 of The World as Will and Representation.",
+          "zh": "五年后，尼采偶然得到了一本《作为意志和表象的世界》。从那时起到20世纪中叶，叔本华著作的销量节节攀升。1938年，叔本华研究学者汉斯·津特（Hans Zint）询问德国大众出版社雷克拉姆（Reclam），其平价的“世界文库”（Universal-Bibliothek）系列丛书中，叔本华的作品卖出了多少本。出版社估计销量在75万到80万册之间。其中最受欢迎的是《作为意志和表象的世界》第一卷，销量高达12.5万册。"
+        },
+        {
+          "en": "If you include the second volume, The World as Will and Representation is more than 1,000 pages long. Yet it begins with a modest claim: ‘It aims to convey a single thought,’ Schopenhauer says. Ironically, in saying this, he conveys two thoughts at once. One of them is a simple thought about content. The World as Will and Representation, despite its scale and grandeur, despite the decades of work and rework, is the elaboration of one main idea.",
+          "zh": "如果算上第二卷，《作为意志和表象的世界》全书超过1000页。然而，它的开篇却提出了一个谦逊的主张：叔本华说：“它旨在传达一个单一的思想。”具有讽刺意味的是，他在说这句话时，同时传达了两个思想。其中之一是关于内容的一个简单想法。尽管《作为意志和表象的世界》规模宏大、气势磅礴，尽管历经了数十年的修订与打磨，它终究只是对一个核心理念的阐发。"
+        },
+        {
+          "en": "The other, more complicated thought is about structure. With a work of this length, Schopenhauer must convey numerous thoughts. Every page is, in fact, crammed with thought after thought. But they are not unrelated thoughts thrown together in one place, like assorted items of luggage in a cargo hold. They are unified by the book’s one main idea. Schopenhauer’s contributions to the various branches of philosophy – metaphysics, epistemology, aesthetics, ethics, as well as the philosophy of nature, science, history, psychology, politics, religion and more – are all the unfolding, he says, of the same single thought.",
+          "zh": "另一个更为复杂的考量是关于结构。对于一部篇幅如此宏大的著作，叔本华必须传达大量的思想。事实上，每一页都塞满了层出不穷的见解。但这些思想并非像货舱里堆放的杂乱行李那样，仅仅是毫无关联地凑在一起。它们被书中唯一的核心理念统一了起来。正如叔本华所言，他对哲学各个分支——形而上学、认识论、美学、伦理学，以及自然哲学、科学、历史、心理学、政治学、宗教学等——的贡献，全都是这一单一思想的展开。"
+        },
+        {
+          "en": "Schopenhauer even suggests that, in its pure form, his ‘single thought’ does not have the linear structure of a book at all: ‘a book must have a first line and a last, and to this extent will always be very different from an organism, however similar they might be in content: as a result, form and matter are in contradiction here.’ A book is a sequence of thoughts, usually appearing in a set order, whereas the components of his single thought are more like the limbs and organs of a live animal: all hanging together at once.",
+          "zh": "叔本华甚至认为，以其纯粹的形式来看，他的“单一思想”根本不具备书本那种线性的结构：“一本书必须有第一行和最后一行，从这一点来看，它与有机体永远大相径庭，无论它们在内容上多么相似：因此，形式与内容在这里是相互矛盾的。”书是一系列思想的序列，通常以固定的顺序呈现，而他那“单一思想”的各个组成部分则更像活体动物的肢体与器官：所有部分同时有机地结合在一起。"
+        },
+        {
+          "en": "What, then, is Schopenhauer’s all-important ‘single thought’? The clue is in the title: The World as Will and Representation. The world, according to Schopenhauer, knows itself in two aspects, ‘representation’ and ‘will’. These are Schopenhauer’s terms for framing his answer to the age-old question, studied by philosophers from before Plato through to Kant, about the relationship between appearance and reality. ‘Representation’ is Schopenhauer’s word for how the world appears to us, and ‘will’ is his word for what lies beyond appearances.",
+          "zh": "那么，叔本华那至关重要的“单一思想”究竟是什么？线索就在书名《作为意志和表象的世界》中。在叔本华看来，世界以“表象”和“意志”这两个侧面来认识自身。这是叔本华用来构建他对那个古老问题之回答的术语，这个问题从柏拉图之前一直到康德，都是哲学家们研究的对象，即现象与实在之间的关系。“表象”是叔本华用来描述世界如何呈现在我们面前的词，而“意志”则是他用来指代现象背后之本质的词。"
+        },
+        {
+          "en": "There is a secret passageway to the inner essence of things – and it lies within us",
+          "zh": "有一条通往事物内在本质的秘密通道——它就存在于我们内心。"
+        },
+        {
+          "en": "Immanuel Kant (1724-1804) exerted a strong influence on Schopenhauer’s understanding of representation. Kant had defended a position known as transcendental idealism, according to which we do not perceive things as they are in themselves, but only as representations. As Schopenhauer put it, with his preference for the concrete over the abstract, we are ‘not acquainted with either the sun or the earth, but rather only with an eye that sees a sun, with a hand that feels an earth’. Accordingly, to Kant at least, transcendental idealism was as much a doctrine about the limits of our knowledge. We cannot know about the world as it is in itself, but only as it appears to us in our representation.",
+          "zh": "伊曼努尔·康德（1724-1804）对叔本华的表象理解产生了深远影响。康德曾捍卫过一种被称为“先验唯心主义”的立场，根据这一立场，我们感知到的事物并非其自在之物，而仅仅是表象。正如叔本华所言，出于他对具体胜于抽象的偏好，我们“既不认识太阳，也不认识地球，而只认识一只看见太阳的眼睛，一只感知地球的手”。因此，至少对康德而言，先验唯心主义同样也是一种关于我们知识局限性的学说。我们无法认识自在之世界，而只能认识在表象中呈现给我们的世界。"
+        },
+        {
+          "en": "Schopenhauer, however, was unsatisfied with merely establishing that the world is our representation. ‘We want to know the meaning of those representations,’ he insisted, ‘we ask if this world is nothing more than representation; in which case it would have to pass over us like an insubstantial dream or a ghostly phantasm, not worth our notice; or in fact whether it is something else, something more, and if so, what this could be.’ The world already appears to us as though there were more to it than mere representation. But what the world is besides representation is a classic philosophical mystery.",
+          "zh": "然而，叔本华并不满足于仅仅确立“世界是我们的表象”这一观点。他坚持认为：“我们想要知道这些表象的意义；我们追问，这个世界是否仅仅是表象？如果是这样，它就必须像一场虚幻的梦或鬼魅般的幻影一样从我们身边掠过，不值得我们关注；或者，它实际上是否还有其他含义，某种更多的东西？如果是，那又会是什么呢？”世界在我们眼中似乎确实不仅仅是表象。但除了表象之外，世界究竟是什么，这始终是一个经典的哲学谜题。"
+        },
+        {
+          "en": "Schopenhauer claimed to have found a novel approach to solving this mystery, or rather a mistake common to all previous approaches: ‘we can never reach the essence of things from the outside: no matter how much we look, we find nothing but images and names. We are like someone who walks around a castle, looking in vain for an entrance and occasionally sketching the façade. And yet this is the path that all philosophers before me have taken.’ According to this analogy, there is a secret passageway to the inner essence of things – and it lies within us.",
+          "zh": "叔本华声称自己找到了一种解决这一谜题的新方法，或者更确切地说，他发现了一个所有前人方法中共同存在的错误：“我们永远无法从外部触及事物的本质：无论我们如何观察，所见不过是表象与名称。我们就像是在城堡周围徘徊的人，徒劳地寻找入口，偶尔勾勒一下外墙。然而，这正是所有先于我的哲学家们所走过的道路。”根据这一类比，通往事物内在本质有一条秘密通道——而它就存在于我们自身之中。"
+        },
+        {
+          "en": "Philosophers before Schopenhauer, in his view, when they attempted to get beyond representation, mistakenly did so through representation. None of them had fully exploited the fact that our own bodies appear to us as representations and yet we also appear to ourselves as something other than representation. Rather than study other representations, we should begin our metaphysical journey by studying our own peculiar experience of ourselves: ‘This and this alone gives him the key to his own appearance, reveals to him the meaning and shows him the inner workings of his essence, his deeds, his movements.’ Our experience of ourselves as representation, on the one hand, and yet as something else, on the other, is Schopenhauer’s Rosetta Stone for solving the mystery of what lies beyond representation.",
+          "zh": "在叔本华看来，他之前的哲学家们在试图超越表象时，错误地通过表象本身来实现这一目标。他们没有充分利用这样一个事实：我们自己的身体既以表象的形式呈现在我们面前，而我们同时又向自己展现为表象之外的其他东西。我们不应该去研究其他的表象，而应当从研究我们自身那奇特的自我体验开始我们的形而上学之旅：“这一点以及这一点单独一点，为他打开了通往自身现象的钥匙，向他揭示了意义，并向他展示了其本质、他的行为以及他的动作的内在运作机制。”我们在这一方面将自己体验为表象，而在另一方面又体验为其他东西，这正是叔本华用来解开表象背后之谜的“罗塞塔石碑”。"
+        },
+        {
+          "en": "All that is left is a blind, raw striving to remain in existence",
+          "zh": "剩下的只有一种盲目而原始的、力求生存下去的挣扎。"
+        },
+        {
+          "en": "To our experience of ourselves as something other than representation, Schopenhauer gives the name will. The term, in his usage, denotes the unique knowledge we have of our own inner essence. For every other object in the world, we only ever experience it as representation: we sense its movements or actions in time and space, and make inferences about their inner meaning. But in our own case, Schopenhauer observes, we also experience ourselves as will: we are not limited to perceiving our body and behaviours from the outside, but also have privileged insight into what lies behind them.",
+          "zh": "对于我们自身并非仅仅是表象的这种体验，叔本华将其命名为“意志”。在他对这个词的使用中，它指的是我们对自身内在本质所拥有的独特认知。对于世上的所有其他对象，我们体验到的永远只是表象：我们感知它们在时空中移动或行动，并对其内在含义做出推论。但叔本华指出，就我们自身而言，我们同时也将自己体验为意志：我们不仅限于从外部感知我们的身体和行为，还能对它们背后的东西有特权的洞察。"
+        },
+        {
+          "en": "His next bold step is to propose an extended concept of the will, which not only applies to our inner experience of ourselves, but also to the inner essence of all objects of outer experience. This step depends upon us accepting an analogy between our experience of ourselves and our experience of the outside world. ‘When it comes to objects other than our own body,’ Schopenhauer writes, ‘we will judge them on the analogy with our body, assuming that, since they are on the one hand representations just like the body and are in this respect homogeneous with it, then on the other hand, what remains after disregarding their existence as representation of a subject must have the same inner essence as what we call will.’",
+          "zh": "他接下来的大胆举措，是提出了一种扩展的意志概念：这不仅适用于我们对自身的内在体验，也适用于所有外部经验对象的内在本质。这一步依赖于我们接受这样一种类比，即我们在自身体验与外部世界体验之间存在某种类比。叔本华写道：“当谈到我们自己的身体以外的客体时，我们将根据与我们身体的类比来判断它们，假设它们一方面像身体一样纯粹是表象，并在这一方面与身体同质；另一方面，如果撇开它们作为主体表象的存在不谈，那么所剩下的东西必然具有与我们所谓的意志相同的内在本质。”"
+        },
+        {
+          "en": "Schopenhauer’s metaphysics therefore rests on a kind of metaphor. Aristotle defined metaphor as giving something a name that does not properly belong to it. In expanding the concept of will, Schopenhauer gives the name ‘will’ to the inner essence of things beyond ourselves. These things, strictly speaking, do not have a will, unless they are fellow humans or nonhuman animals. But, by Schopenhauer’s analogy, we can interpret their inner essence as being related to their outward appearance in the same way that the inner animations of the human will are related to the outward activities of the human body.",
+          "zh": "叔本华的形而上学因此建立在某种隐喻之上。亚里士多德将隐喻定义为给事物赋予一个并不恰当的名称。在扩展“意志”这一概念时，叔本华将“意志”之名赋予了我们自身之外万物的内在本质。严格来说，这些事物并不具备意志，除非它们是同类人类或非人类动物。但在叔本华的类比中，我们可以这样解读它们的内在本质与其外在表象之间的关系：这正如人类意志的内在驱动与人类身体的外在活动之间的关系一样。"
+        },
+        {
+          "en": "As the concept of will expands to include all items of existence, certain higher forms of its expression fall away, until all that is left is a blind, raw striving to remain in existence. To assist with its survival, the human will is equipped with abstract, deliberative reasoning, which is not evident to the same degree in other forms of animal life, although all animals, on Schopenhauer’s definition, respond to external motives of which they are conscious. Plants do not respond to motives, but they are at least responsive to stimuli, unconscious sensitivities to the external world that are distinct from brute causes. Insensate objects, by definition, do not have any sensitivities, but they do possess manifold causal properties. These characteristics that define the broadest classifications and levels of existence – deliberation, motivation, stimulation and causation – are all species of what, in ourselves, we know as will.",
+          "zh": "随着意志的概念扩展到包含所有的存在物，它某些较高形式的表现形式便会逐渐消退，直到最后剩下的只有一种盲目而原始的、力求生存的挣扎。为了协助其生存，人类的意志被赋予了抽象的、深思熟虑的理性，这在其他形式的动物生命中并没有达到同等明显的程度，尽管按照叔本华的定义，所有动物都会对它们有意识的外部动机作出反应。植物对动机没有反应，但它们至少对刺激有反应——这是对外部世界的一种无意识的敏感性，有别于纯粹的机械因果作用。无感觉的物体按定义没有任何敏感性，但它们确实具有多重的因果属性。这些定义了存在的最广泛分类和层级的特征——审慎、动机、刺激和因果作用——全都是我们在自身中所认识的意志的各种形式。"
+        },
+        {
+          "en": "Schopenhauer proceeded to give a comprehensive interpretation of the natural world in terms of his expanded concept of the will. His most striking observations in The World as Will and Representation, however, concern the specific ordeal of being human.",
+          "zh": "叔本华进而根据其扩充后的“意志”概念，对自然世界做出了全面的诠释。然而，他在《作为意志和表象的世界》中最引人注目的观察，却关乎人类作为一个具体存在所经历的磨难。"
+        },
+        {
+          "en": "Because of our advanced cognitive faculties, human beings are exquisitely sensitive to the restlessness of the will. We are propelled through life by an unabating parade of desires. States of longing and striving are seemingly endless, while satisfaction is short-lived. If satisfaction is ever prolonged, it quickly tips into boredom. ‘Life swings back and forth like a pendulum between pain and boredom,’ says Schopenhauer; ‘in fact, these are the ingredients out of which it is ultimately composed.’ Life is suffering, according to Schopenhauer, a motto that in his German has an almost waltzing rhythm: Das Leben ist Leiden.",
+          "zh": "凭借高度发达的认知能力，人类对意志的躁动有着敏锐至极的感知。我们被一连串永不停息的欲望驱动着穿梭于生命之中。渴望与奋斗的状态似乎无穷无尽，而满足感却分外短暂。如果满足感稍有延长，便会迅速滑向无聊。“人生如钟摆，在痛苦与无聊之间来回摆动，”叔本华说，“事实上，这也是构成人生的最终原料。”在叔本华看来，人生就是受苦，这句格言用德语说出来甚至带有一种华尔兹般的韵律：Das Leben ist Leiden。"
+        },
+        {
+          "en": "Schopenhauer’s aesthetics and ethics, taking up a good half of The World as Will and Representation, are couched in terms of will and representation, and set against the background of his pessimism about the human condition. In aesthetic and moral experience, Schopenhauer saw a potential escape hatch from life under the will.",
+          "zh": "叔本华的美学与伦理学占据了《作为意愿和表象的世界》的大半篇幅，它们以意愿和表象的术语来表达，并以他对人类境况的悲观主义为背景。在审美的和道德的体验中，叔本华看到了摆脱受意愿支配的生活的一种潜在逃生口。"
+        },
+        {
+          "en": "In aesthetic experience, the perceiver temporarily engages in ‘will-less’ perception of the object. Ordinarily, when we turn our minds toward an object of perception, we do so with an intended use for it. When we encounter natural or artistic beauty, by contrast, we temporarily engage in pure perception and contemplation, without any special purpose in mind. In doing so, our perceptions become less distorted and more objective, transforming us into an ‘untarnished mirror of the world’. But it also affords us a brief state of peace and tranquillity: ‘For that moment,’ Schopenhauer writes, ‘we are freed from the terrible pressure of the will.’",
+          "zh": "在审美体验中，感知者会暂时对客体展开“无意志”的感知。通常情况下，当我们把心思转向感知对象时，都是出于某种特定的使用目的。相比之下，当我们遇到自然美或艺术美时，会暂时投入到纯粹的感知和沉思中，心中没有任何特殊目的。在此过程中，我们的感知会变得更少扭曲、更加客观，从而将我们转化为“世界上一面无瑕的镜子”。但这同时也为我们带来了短暂的平和与宁静：“在那一刻，”叔本华写道，“我们从意志可怕的压迫中解放了出来。”"
+        },
+        {
+          "en": "The sole basis of morality is the selfless incentive to alleviate the causes of suffering in others",
+          "zh": "道德的唯一基础，是旨在消除他人苦难根源的无私动机。"
+        },
+        {
+          "en": "Things appear different when they are perceived by a will-less subject. Instead of the particular thing that could be used to satisfy the will, we see the object’s essential and universal features. If I am thirsty, for example, I will be delighted and grateful to perceive a stream of fresh spring water, but only because I see it as a way to quench my thirst. Once my thirst is quenched – or if, by some miracle, I am capable of putting my thirst aside – then I might be able to appreciate the pure beauty of flowing water: ‘the fact that it obeys gravity, and behaves as an inelastic, completely mobile, formless, transparent fluid,’ to use Schopenhauer’s well-chosen words. Great works of art facilitate the same sort of elevated perception, according to Schopenhauer, and perhaps do it better because there isn’t a chance that a person could actually quench their thirst on even the most masterful painting of water.",
+          "zh": "当事物被一个无意志的主体所感知时，情况就会变得不同。我们看到的不再是那个可用于满足意志的特定事物，而是该客体的本质和普遍特征。例如，如果我感到口渴，我会为看到一股清凉的泉水而感到高兴和感激，但这仅仅是因为我把它看作是解渴的途径。一旦我的口渴得到缓解——或者如果奇迹般地，我能够将口渴抛诸脑后——那么我或许就能欣赏到流动之水的纯粹之美：“它服从重力，表现为一种非弹性、完全可流动、无定形、透明的流体，”用叔本华精心挑选的话来说。按照叔本华的观点，伟大的艺术作品能促进同等崇高的感知，而且或许做得更好，因为一个人绝无可能通过哪怕是水的最精湛画作来真正解渴。"
+        },
+        {
+          "en": "Similarly, Schopenhauer interpreted peak moral experiences in terms of will-lessness. In shorter texts outside of The World as Will and Representation, such as The Two Fundamental Problems of Ethics (1841), he developed a moral philosophy of compassion, according to which the sole basis of morality is the selfless incentive to alleviate the causes of suffering in others. But in The World as Will and Representation, Schopenhauer focused on an even more radical form of will-lessness.",
+          "zh": "同样地，叔本华从无意志的状态来解释巅峰的道德体验。在《作为意志和表象的世界》之外较短的文本中，例如《伦理学的两个基本问题》（1841年），他发展了一种同情的道德哲学，根据这一哲学，道德的唯一基础是减轻他人痛苦之根源的无私动机。但在《作为意志和表象的世界》中，叔本华则聚焦于一种更为激进的无意志形式。"
+        },
+        {
+          "en": "For some, clear-eyed, objective perception of the world produces not aesthetic delight, but moral resignation. ‘Complete cognition of the essence of the world,’ Schopenhauer writes, ‘acts as a tranquilliser of the will.’ These exceptional individuals are the ethical exemplars whose detached acknowledgement of their own suffering, and sympathy for the suffering of others, is often held up by world religions as the model of virtue, embodied in figures such as the Buddha and Jesus Christ. They have broken free from the will, on Schopenhauer’s interpretation, not by forgetting it in aesthetic reverie, but by mortifying it with ascetic practices of self-denial.",
+          "zh": "对有些人来说，对世界清醒、客观的认知带来的不是审美的愉悦，而是道德上的顺从。叔本华写道：“对世界本质的完全认知，起到了意志镇静剂的作用。”这些杰出的人物是道德的表率，他们超然地承认自身的痛苦，并对他人的痛苦抱有同情，这往往被世界各大宗教奉为美德的典范，具体体现为佛陀和耶稣基督等人物。按照叔本华的解释，他们摆脱意志的束缚，并非通过在审美的遐思中遗忘它，而是通过克己苦行的实践来克制它。"
+        },
+        {
+          "en": "Here, as The World as Will and Representation nears its conclusion, it becomes aware of its limits. Schopenhauer had promised to interpret the meaning of the world in terms of will. The ascetic saint represents a living challenge to his method. Everything else in the world strives to satisfy and preserve itself, but ascetics appear to do the opposite. They deny the will and eventually, in the most extreme cases, wither away and die.",
+          "zh": "在此，《作为意志和表象的世界》临近尾声，它意识到了自身的局限性。叔本华曾承诺从意志的角度来诠释世界的含义。然而，苦行圣徒对他的方法构成了现实的挑战。世间的一切都在努力满足和保护自身，而苦行者却反其道而行之。他们否定意志，最终在最极端的情况下枯萎而亡。"
+        },
+        {
+          "en": "For this reason, The World as Will and Representation concludes on a note of mysticism. ‘For everyone who is still filled with the will,’ Schopenhauer writes in its final lines, ‘what remains after it is completely abolished is certainly nothing. But conversely, for those in whom the will has turned and negated itself, this world of ours which is so very real with all its suns and galaxies is – nothing.’ We have no reference point for understanding it in the ascetic’s way of life, which seems entirely opposed to ours. All we can see, from the outside, is that ending the cycle of desire seems to have filled them with an unworldly bliss and serenity.",
+          "zh": "正因如此，《作为意志和表象的世界》以神秘主义的调子结束。“对于每一个仍然充溢着意志的人，”叔本华在书的最后几行写道，“当意志被彻底消灭之后，所剩下的当然是什么也没有。但反过来，对于那些意志已经转变并否定了自身的人来说，我们这个极其真实的、拥有一切太阳和星系的现实世界——却是无。”对于苦行者的生活方式，我们没有任何参照点去理解它，因为这看起来与我们的生活方式截然相反。从外部我们所能看到的只是，终结欲望的循环似乎让他们充满了超凡脱俗的极乐与宁静。"
+        },
+        {
+          "en": "When Zint produced the evidence that Schopenhauer’s work eventually sold hundreds of thousands of copies, his aim was to show how far it had reached beyond academic philosophy. Why did The World as Will and Representation become so popular?",
+          "zh": "当津特（Zint）出示证据，证明叔本华的著作最终售出了数十万册时，他的目的是展示这部作品的影响力如何远远超出了学院哲学的范畴。《作为意愿和表象的世界》为什么会变得如此受欢迎？"
+        },
+        {
+          "en": "One answer is a matter of style. Almost as a protest against the difficult and dense texts of his contemporaries, Schopenhauer took pride in his own lucid manner of writing. As many of the quotations above demonstrate, he had a talent for constructing memorable examples, ingenious analogies, and colourful anecdotes to illustrate his points, which not only ornament his prose but also invite the reader to grasp his meaning.",
+          "zh": "一个答案关乎文风。叔本华几乎是以此来抗议同时代人那些晦涩难懂的文本，并以自己清晰明了的写作风格为傲。正如上述许多引文所展示的那样，他擅长构建令人难忘的例子、巧妙的类比和生动的轶事来阐明观点，这些不仅修饰了他的散文，也引导读者领会其深意。"
+        },
+        {
+          "en": "As Zint also points out, Schopenhauer ‘held as much appeal for masters of the brush, the stylus, and the chisel as for masters of the pen.’ His work was embraced by artists of all kinds. There are a couple of reasons why. Firstly, The World as Will and Representation itself is constructed like a fine work of art. The novelist Thomas Mann once described it as ‘a great symphony in four parts’, referring to the fourfold division of its first volume. The musicality of Schopenhauer’s composition also endeared it to the composer Richard Wagner. But we can interpret Mann’s remark as an observation about scope as well as style. The World as Will and Representation is not only pleasing to read but also grandly all-encompassing, the philosophical equivalent of Wagner’s concept of the Gesamtkunstwerk: the complete work of art. In addition, it helped that the respect between Schopenhauer and artists was mutual. Art to Schopenhauer, as we know, was virtually a form of salvation, albeit only a temporary one.",
+          "zh": "正如津特（Zint）所指出的，叔本华“对画笔、刻刀和凿子的大师们，正如对笔杆子的大师们一样，具有极大的吸引力”。他的作品受到了各类艺术家的推崇，原因有二。首先，《作为意志和表象的世界》本身就像一件精美的艺术品一样构建而成。小说家托马斯·曼（Thomas Mann）曾将其描述为“一部四乐章的宏伟交响曲”，指的是其第一卷的四部结构。叔本华著作的音乐性也使作曲家理查德·瓦格纳（Richard Wagner）对其青睐有加。但我们也可以将曼的评价理解为对该书广度与风格的观察。《作为意志和表象的世界》不仅读来令人愉悦，而且气势恢宏、包罗万象，在哲学上等同于瓦格纳的“总体艺术”（Gesamtkunstwerk）概念，即一种完整的艺术作品。此外，叔本华与艺术家之间的相互尊重也起到了推动作用。众所周知，对叔本华而言，艺术实际上是一种救赎，尽管只是暂时的救赎。"
+        },
+        {
+          "en": "As for the philosophers whom Schopenhauer inspired, these tended to be, like him, popular outsiders. R J Hollingdale, the translator of Nietzsche and Schopenhauer, argued that Schopenhauer set the example of the ‘hero as outsider’ for Nietzsche later to follow. ‘Like Schopenhauer he philosophised outside and in hostile independence of the academic world,’ writes Hollingdale of Nietzsche. The Marxist critical theorist Georg Lukács, also thinking of Nietzsche, said that Schopenhauer ‘became a model for Germany’s later “rebel” bourgeois intellectuals,’ though he did not mean this as praise.",
+          "zh": "至于那些受叔本华启发的哲学家，他们往往像他一样，是颇受欢迎的“局外人”。尼采和叔本华的译者R·J·霍林代尔（R J Hollingdale）认为，叔本华树立了“作为局外人的英雄”这一榜样，后来为尼采所追随。霍林代尔在谈及尼采时写道：“像叔本华一样，他在学术界之外进行哲学思考，并保持着一种敌对的独立性。”马克思主义批判理论家格奥尔格·卢卡奇（Georg Lukács）在想到尼采时也曾说，叔本华“成为了后来德国‘反叛’资产阶级知识分子的典范”，尽管他这么说并非出于赞美。"
+        },
+        {
+          "en": "He was a good model of doing your own thing and letting your audience find you",
+          "zh": "他是一个很好的榜样，诠释了如何坚持做自己，并让受众自然而然地发现你。"
+        },
+        {
+          "en": "Take another one of the best-known philosophers to have made an intensive study of The World as Will and Representation. As the scion of an Austrian steel magnate, Ludwig Wittgenstein had all the makings of an establishment insider. But he, like many of his siblings, found various ways to rebel against the comfort he was born into. Among these ways was a compulsion to torment himself, and others, with philosophical problems. As a point of pride, Wittgenstein had not been formally trained in philosophy. According to Ray Monk’s biography, Wittgenstein was directed to Schopenhauer’s work as a schoolboy by his older sister Gretl, when he was experiencing a crisis of conscience and faith.",
+          "zh": "再来看看另一位对《作为意志和表象的世界》进行过深入研究的著名哲学家。作为奥地利钢铁大亨的后裔，路德维希·维特根斯坦（Ludwig Wittgenstein）本具备了成为体制内精英的一切条件。但他和他的许多兄弟姐妹一样，以各种方式反抗着自己与生俱来的优越生活。其中一种方式，就是强迫自己——同时也折磨他人——去钻研哲学难题。维特根斯坦引以为傲的一点是，他从未受过正规的哲学训练。据雷·蒙克（Ray Monk）的传记记载，维特根斯坦在学生时代正经历良心与信仰危机时，是他的姐姐格雷特（Gretl）引导他去阅读叔本华著作的。"
+        },
+        {
+          "en": "Wittgenstein’s only book-length publication, Tractatus Logico-Philosophicus (1921), blended elements of transcendental idealism and religious mysticism in the model of The World as Will and Representation. Many of its numbered propositions are phrased in Schopenhauerian terminology. Proposition 5.631, for instance, envisages a work of philosophy with a title clearly modelled on The World as Will and Representation, which reflects on similar themes of the body, the will, and the subject: ‘If I wrote a book called The World as I Found It,’ Wittgenstein wrote, ‘I should have to include a report on my body, and should have to say which parts were subordinate to my will, and which were not, etc, this being a method of isolating the subject, or rather of showing that in an important sense there is no subject; for it alone could not be mentioned in that book.’ To explain his general reluctance to write such books, according to Monk, ‘Wittgenstein used to quote with approval Schopenhauer’s dictum that a book on philosophy, with a beginning and an end, is a sort of contradiction’ – a dictum found, as we know, on the opening page of The World as Will and Representation.",
+          "zh": "维特根斯坦生前出版的唯一一部书稿《逻辑哲学论》（1921）融合了先验唯心主义和宗教神秘主义的元素，其范式源自《作为意志和表象的世界》。书中许多带编号的命题都采用了叔本华式的术语。例如，命题5.631设想了一部哲学著作，其标题显然模仿了《作为意志和表象的世界》，并反思了关于身体、意志和主体等相似的主题。维特根斯坦写道：“如果我写一本名为《我所发现的世界》的书，我就必须在其中加入一份关于我身体的报告，并说明哪些部分从属于我的意志，哪些部分不从属于我的意志，等等。这是一种孤立主体的方法，或者更确切地说，是为了表明在某种重要意义上并不存在主体；因为主体本身无法在那本书中被提及。”据蒙克所述，为了解释他为何普遍不愿撰写此类书籍，维特根斯坦“常引用叔本华的一句格言并表示赞同，即一本有始有终的哲学书，本身就是一种矛盾”——众所周知，这句格言就出现在《作为意志和表象的世界》的首页。"
+        },
+        {
+          "en": "One thing Schopenhauer seems to have passed on to both Wittgenstein and Nietzsche, then, is a deep aversion to writing conventional books. Wittgenstein struggled at first to find a publisher for the eccentric and enigmatic Tractatus, including an initial rejection from Reclam, the same publisher that, by then, was selling Schopenhauer’s works by the thousand. Nietzsche certainly put out more books than Wittgenstein ever did, but he also claimed that ‘my ambition is to say in 10 sentences what other people say in a book.’ Both of them preferred compression to elaboration. Instead of conforming to the usual linear structure of a book, as Schopenhauer had reluctantly done in The World as Will and Representation, Nietzsche and Wittgenstein arranged their insights into constellations of aphorisms.",
+          "zh": "由此看来，叔本华似乎传给维特根斯坦和尼采的一个共同点，便是对撰写常规书籍的深深排斥。维特根斯坦起初曾努力为古怪而晦涩的《逻辑哲学论》寻找出版商，其中甚至遭到雷克拉姆（Reclam）的初拒——而当时，正是这家出版商在以成千上万册的数量销售叔本华的作品。尼采出版的书籍固然比维特根斯坦要多，但他声称：“我的野心是用10句话去说别人用一本书去说的话。”两人都更偏爱凝练而非详述。尼采和维特根斯坦没有顺从书籍通常的线性结构（叔本华在《作为意志和表象的世界》中曾勉强遵循过这一点），而是将他们的真知灼见编排成了一组组格言。"
+        },
+        {
+          "en": "It wasn’t just Schopenhauer’s sensitivity to literary form that made a lasting impression on Nietzsche and Wittgenstein. He was also a good model of doing your own thing and letting your audience find you. It takes a certain level of self-assurance, after all, to write these sorts of books. There is always the strong chance that no one will read them. ‘But who says that I even want to be read these days?’ wrote Nietzsche, characteristically taking it to the extreme. Schopenhauer was never quite so indifferent to the prospect of having readership; he did want to be read, but he was willing to wait. He waited and waited – and waited – until one day The World as Will and Representation was being bought and sold in bookshops from Leipzig to Dublin and beyond.",
+          "zh": "对叔本华文学形式的敏感，并非尼采和维特根斯坦对其留下深刻印象的唯一原因。他同样是特立独行、静待读者发掘的绝佳典范。毕竟，撰写这类书籍需要相当程度的自信，因为总是极有可能无人问津。“但谁又说过，我如今甚至还渴望被人阅读呢？”尼采写道，其言论一如既往地走向极端。叔本华对拥有读者这件事从未如此淡然；他的确渴望被阅读，但他愿意等待。他等了又等——等了又等——直到有一天，《作为意愿和表象的世界》开始在从莱比锡到都柏林乃至更远的书店里被争相买卖。"
+        }
+      ]
+    },
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/the-1891-new-orleans-lynching-that-shocked-the-world/",
+      "lang": "en",
+      "orig_title": "The 1891 New Orleans Lynching That Shocked the World",
+      "title": "震惊世界的1891年新奥尔良惨案：意大利移民与美国反私刑运动的兴起",
+      "category": "历史",
+      "intro": "1891年3月14日，美国新奥尔良发生了历史上规模最大的私刑事件，十一名意大利移民遭到暴徒杀害。这一惨案引发了外交危机，不仅促使意大利与美国断交，也意外地为黑人废除私刑运动提供了国际契机。",
+      "clues": [
+        "艾达·B·韦尔斯与英国反私刑运动的跨大西洋动员",
+        "西奥多·罗斯福总统对美国私刑态度的转变"
+      ],
+      "read_time": "约 4 分钟",
+      "paragraphs": [
+        {
+          "en": "The largest lynching in American history took place on March 14, 1891, in New Orleans. Eleven men were murdered by a mob estimated to be twenty thousand strong. Unlike the vast majority of American lynchings, however, these victims were not Black Americans. They were Italian immigrants. And that made a difference.",
+          "zh": "美国历史上规模最大的一次蓄意私刑发生于1891年3月14日的新奥尔良。十一人被一个估计多达两万人的暴徒团伙杀害。然而，与绝大多数美国私刑不同的是，这些受害者并非美国黑人。他们是意大利移民。而这就造成了截然不同的结果。"
+        },
+        {
+          "en": "Scholars Charles Sequin and Sabrina Nardin argue that this mass lynching was a key factor in the rise of the anti-lynching movement. Before this, “lynch law” was considered as American as apple pie. In the South in particular, lynching became a grisly celebration of the terrorism of white supremacy. In other parts of the country, such barbarism was considered a local matter, a “colorful Southern folkway,” nothing to concern oneself about.",
+          "zh": "学者查尔斯·塞金（Charles Sequin）和萨布丽娜·纳尔丁（Sabrina Nardin）认为，这场大规模暴动私刑是反私刑运动兴起的一个关键因素。在此之前，“私刑法”被认为像苹果派一样地道的美式传统。尤其是在南方，私刑成了白人至上主义恐怖行径的一场血腥庆典。而在该国的其他地区，这种野蛮行径被视为地方事务、一种“多姿多彩的南方民俗”，根本不值得大惊小怪。"
+        },
+        {
+          "en": "“White newspapers, both northern and southern, framed lynchings as crime stories in which mobs of ‘determined civilians’ were agents of direct democratic justice, unmediated by slow and ineffectual courts. Newspapers framed lynching victims as depraved criminal ‘brutes,’ and presidents and lawmakers tended to ignore lynching altogether.”",
+          "zh": "“无论北方还是南方的白人报纸，都将私刑渲染为犯罪新闻，其中由‘坚定的平民’组成的暴民被描绘成直接民主正义的执行者，这种正义无需通过迟缓且无效的法庭进行调解。报纸将私刑受害者描绘成堕落的犯罪‘野蛮人’，而总统和议员们则往往对私刑置若罔闻。”"
+        },
+        {
+          "en": "Between 1883 and early 1891, 631 Black Americans were lynched. Most of these cases were completely ignored by the press. The eight Black Americans lynched in Barnwell County, South Carolina during the month of December 1889, for instance, received no mention at all in the national papers. Meanwhile, The New York Times kept recycling the headline “Brutal Negro Lynched,” using it for eleven separate lynchings in the years preceding the New Orleans massacre.",
+          "zh": "1883年至1891年初，有631名美国黑人遭私刑杀害。这些事件大多被新闻界彻底忽视。例如，1889年12月一个月内，南卡罗来纳州巴恩韦尔县就有8名美国黑人遭私刑杀害，全国性报纸对此却只字未提。与此同时，《纽约时报》却不断重复使用“残忍的黑人遭私刑杀害”（Brutal Negro Lynched）这一标题，在引发新奥尔良大屠杀之前的几年里，该标题被使用了十一次。"
+        },
+        {
+          "en": "But after New Orleans, lynching increasingly came to be seen as uncivilized by white Americans, at least outside the South. This was because, unlike the many Black targets of lynching, the Italian immigrant community in the US had institutional support: the Italian embassy. Three of the New Orleans Eleven were still subjects of the king of Italy. Lynching became an international relations crisis—and that got white people’s attention.",
+          "zh": "但在新奥尔良事件之后，白人美国人越来越觉得私刑是不文明的行为，至少在南方以外地区是如此。这是因为，与许多遭受私刑的黑人目标不同，美国国内的意大利移民群体拥有体制上的后盾：意大利大使馆。新奥尔良十一人案中有三人依然是意大利国王的子民。私刑演变成了一场国际关系危机——这引起了白人群体的注意。"
+        },
+        {
+          "en": "The incident, write Seguin and Nardin, “brought direct and immediate political pressure on American policy elites from the Italian embassy” and “generated international condemnation of lynching in the United States from other European states.”",
+          "zh": "塞甘（Seguin）和纳尔丁（Nardin）写道，这起事件“给美国政策精英带来了来自意大利大使馆直接且迫切的政治压力”，并“引发了其他欧洲国家对美国暴动私刑的国际谴责”。"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "更多探索"
+        },
+        {
+          "en": "How White Women Organized Against Lynching",
+          "zh": "白人女性是如何组织起来反对私刑的"
+        },
+        {
+          "en": "Unsatisfied with the US response to demands for an indemnity and prosecution of the lynchers (a New Orleans grand jury refused to bring charges), Italy broke diplomatic relations with the US. The crisis lasted a year, ending only when the US paid an indemnity to families of the victims and Benjamin Harrison became the first American president to condemn lynching (at least of Italian nationals).",
+          "zh": "由于美国对赔偿和起诉暴徒（新奥尔良大陪审团拒绝提起诉讼）的要求反应迟钝，意大利与美国断绝了外交关系。这场危机持续了一年之久，直到美国向受害者家属支付了赔偿金，且本杰明·哈里森成为第一位谴责私刑（至少是对意大利国民私刑）的美国总统，危机才告结束。"
+        },
+        {
+          "en": "For Black Americans in the budding anti-lynching movement, the massacre of the New Orleans Eleven created an unprecedented opportunity. The murders, wrote John Mitchell, editor of the Richmond Planet “called the attention of the civilized world to the horrors of lynch-law.”",
+          "zh": "对于处在萌芽期反抗反林奇运动中的美国黑人来说，新奥尔良十一人惨案创造了一个前所未有的机遇。《里士满星球报》主编约翰·米切尔写道，这些谋杀案“将文明世界的注意力吸引到了林奇法恐怖行径上”。"
+        },
+        {
+          "en": "Ida B. Wells is often credited with beginning the anti-lynching crusade, jump-starting it during her tours of Scotland and England in 1893 and 1894, which inspired the small but influential British Anti-Lynching Committee. Before she arrived, the British press rarely covered the lynching of Black Americans. But as Seguin and Nardin show, they had already covered the New Orleans Eleven extensively. Wells’s audiences were thus primed, and she skillfully exploited British concern about American lynching to include Black Americans. After Wells’s trip, the British media started publicizing what Wells called “color-line murder” in a real way.",
+          "zh": "艾达·B·韦尔斯通常被认为是反私刑运动的开创者。她在1893至1894年间苏格兰和英格兰的巡回演讲中极大地推动了这一运动，催生了规模虽小却影响深远的英国反私刑委员会。在她到达之前，英国媒体很少报道针对美国黑人的私刑。但正如塞甘和纳尔丁所表明的那样，他们此前已经对“新奥尔良十一人”进行了广泛报道。因此，韦尔斯的听众已经有了心理准备，她巧妙地利用英国人对美国私刑的关注，将话题引向了美国黑人。韦尔斯此行之后，英国媒体开始真正大肆宣传韦尔斯所称的“种族界限谋杀”。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周通讯"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填字段"
+        },
+        {
+          "en": "Theodore Roosevelt had initially called the New Orleans mob action “a rather good thing” in a letter to his sister. But as president, he had to worry about international affairs as well as (white) Southern politics. After an anti-Jewish pogrom in Russia in April 1903, Roosevelt’s White House was initially silent lest the Tsar counter-denounce American lynching. When a Wilmington, Delaware, crowd burnt George White to death on June 22, 1903, media around the world likened it to the Russian pogrom. Later that year, Roosevelt finally became the first American president to condemn the lynching of Blacks—and then in the 1904 State of the Union address he called lynching the US’s “worst crime.”",
+          "zh": "西奥多·罗斯福最初在写给姐姐的一封信中，曾称新奥尔良的暴民行径是“一件相当不错的事”。但作为总统，他既得顾及国际事务，也必须兼顾（白人占统治地位的）南方政治。1903年4月俄罗斯发生反犹大屠杀后，罗斯福的白宫最初保持沉默，唯恐沙皇反过来谴责美国的私刑。1903年6月22日，特拉华州威尔明顿的一场暴民骚乱将乔治·怀特活活烧死，世界各地的媒体将其比作俄国的反犹大屠杀。同年晚些时候，罗斯福终于成为第一位谴责针对黑人私刑的美国总统——随后在1904年的国情咨文中，他将私刑称作美国“最严重的罪行”。"
+        },
+        {
+          "en": "He didn’t back his words up, but it was, at the least, a start. Yet as Seguin and Nardin suggest, if it had not been for the international furor caused by the lynching of the New Orleans Eleven, (non-Southern) white elites likely wouldn’t have been moved to take notice of the racial pogroms in their own country.",
+          "zh": "他虽然没有兑现承诺，但这至少是一个开端。然而，正如塞甘（Seguin）和纳尔丁（Nardin）所指出的那样，要不是新奥尔良十一人惨遭私刑处决在国际上引发了轩然大波，（南方以外的）白人精英阶层恐怕根本不会去关注他们自己国家里的种族大屠杀。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "magnitude",
+      "phonetic": "/ˈmæɡnɪtuːd/",
+      "meaning": "巨大，重大",
+      "example_en": "To understand the magnitude of the change in Mississippi, it helps to look at the Democrats who came before Colom...",
+      "example_zh": "为了理解密西西比州这一变化的巨大程度，了解科洛姆之前的民主党人会有所帮助……",
+      "source": "The Conversation · Politics & Society"
+    },
+    {
+      "word": "wield",
+      "phonetic": "/wiːld/",
+      "meaning": "行使，施加（权力等）",
+      "example_en": "...it helps to look at the Democrats who came before Colom, what they stood for, and the political power they wielded.",
+      "example_zh": "……了解科洛姆之前的民主党人、他们的主张以及他们所行使的政治权力是很有帮助的。",
+      "source": "The Conversation · Politics & Society"
+    },
+    {
+      "word": "seminal",
+      "phonetic": "/ˈsemɪnl/",
+      "meaning": "开创性的，具有重大影响的",
+      "example_en": "In 1949, political scientist V.O. Key published his seminal study of the region, “Southern Politics in State and Nation.”",
+      "example_zh": "1949年，政治学家V.O. 凯出版了他对该地区的开创性研究著作《州与国家中的南部政治》。",
+      "source": "The Conversation · Politics & Society"
+    },
+    {
+      "word": "intervening",
+      "phonetic": "/ˌɪntəˈviːnɪŋ/",
+      "meaning": "期间的，介于中间的",
+      "example_en": "Brockhaus estimated that around 150 copies remained in stock, but a considerable number had already been pulped in the intervening decade.",
+      "example_zh": "布罗克豪斯估计大约有150册库存，但在随后的十年里，相当一部分已经被化浆销毁了。",
+      "source": "Aeon"
+    },
+    {
+      "word": "condemnation",
+      "phonetic": "/ˌkɒndemˈneɪʃn/",
+      "meaning": "谴责，指责",
+      "example_en": "...and “generated international condemnation of lynching in the United States from other European states.”",
+      "example_zh": "……并“引发了其他欧洲国家对美国行私刑行为的国际谴责。”",
+      "source": "JSTOR Daily"
+    }
+  ]
+}
