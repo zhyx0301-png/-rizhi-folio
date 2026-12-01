@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
+<title>同步编审设置 · 日知</title>
+<style>
+:root{color-scheme:light dark}body{max-width:34rem;margin:10vh auto;padding:0 1.4rem;font:16px/1.65 system-ui}h1{font-family:serif}label,input{display:block}label{margin:1.2rem 0}input{width:100%;box-sizing:border-box;padding:.6rem;font:inherit}button{font:inherit;padding:.45rem 1rem;cursor:pointer}a{color:inherit}p{overflow-wrap:anywhere}
+</style>
+<main>
+<a href="index.html">← 返回日知</a>
+<h1>同步编审设置</h1>
+<p id="summary"></p>
+<form id="sync-form">
+<label>出刊仓库（所有者/仓库名）<input id="repo" required pattern="[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+" placeholder="owner/repository"></label>
+<label>GitHub 访问令牌<input id="token" required type="password" autocomplete="off"></label>
+<p>请使用仅限出刊仓库、具有 Contents 读写权限的令牌。提交后将更新默认分支的 config.json。令牌仅用于本次请求。</p>
+<button id="submit">确认写入出刊配置</button>
+</form>
+<p id="status" role="status"></p>
+</main>
+<script src="sync.js"></script>
+</html>

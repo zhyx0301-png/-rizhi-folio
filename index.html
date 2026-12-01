@@ -336,6 +336,8 @@
       >
         <span class="font-medium" style="color: var(--text-primary);">载入中...</span>
       </div>
+      <button id="resume-reading" type="button" hidden
+        class="mt-3 text-sm underline underline-offset-4 cursor-pointer" style="color: var(--accent);"></button>
     </section>
 
     <!-- 2. 今日目录卡片 -->
@@ -402,7 +404,7 @@
       >
         <div class="flex items-center gap-1.5 text-xs font-semibold mb-1.5" style="color: var(--accent);">
           <span class="inline-block w-2 h-2 rounded-full" style="background-color: var(--accent);"></span>
-          明日编审指令已锁定
+          明日编审留言
         </div>
         <p id="queued-instruction-text" class="text-sm leading-relaxed font-serif-cn" style="color: var(--text-primary);"></p>
         <div class="mt-3 pt-2.5 border-t flex items-center gap-4 text-xs" style="border-color: var(--border-subtle);">
@@ -570,10 +572,13 @@
             <input
               id="new-source-input"
               type="text"
-              placeholder="输入新订阅源名称或 RSS 链接..."
+              placeholder="输入新订阅源 RSS 链接..."
               class="flex-1 rounded-lg px-3 py-2 text-xs border"
               style="background-color: var(--bg-elevated); border-color: var(--border-subtle); color: var(--text-primary);"
             />
+            <select id="new-source-lang" aria-label="订阅源语言" class="rounded-lg px-2 text-xs border" style="background-color: var(--bg-elevated); color: var(--text-primary);">
+              <option value="en">英文</option><option value="zh">中文</option>
+            </select>
             <button
               id="add-source-btn"
               type="button"
@@ -593,7 +598,7 @@
           class="w-full py-2.5 rounded-xl text-sm font-medium text-white transition-opacity hover:opacity-90 cursor-pointer"
           style="background-color: var(--accent);"
         >
-          保存设置
+          同步到出刊配置
         </button>
       </div>
     </div>
@@ -614,16 +619,14 @@
     (function () {
       'use strict';
 
-      const DEFAULT_SOURCES = [
-        { id: 's1', name: 'Aeon', url: 'https://aeon.co/feed.rss', enabled: true },
-        { id: 's2', name: 'JSTOR Daily', url: 'https://daily.jstor.org/feed/', enabled: true },
-        { id: 's3', name: 'The Marginalian', url: 'https://www.themarginalian.org/feed/', enabled: true },
-        { id: 's4', name: 'The Public Domain Review', url: 'https://publicdomainreview.org/rss.xml', enabled: true },
-        { id: 's5', name: 'The Conversation · Politics & Society', url: 'https://theconversation.com/us/politics/articles.atom', enabled: true },
-        { id: 's6', name: 'One Useful Thing', url: 'https://www.oneusefulthing.org/feed', enabled: true },
-        { id: 's7', name: '澎湃新闻·思想市场', url: 'https://www.thepaper.cn/channel_25950', enabled: true },
-        { id: 's8', name: 'Mind Hacks', url: 'https://mindhacks.cn/feed/', enabled: true }
-      ];
+      let archiveIndex = [];
+      let currentDate = '';
+      const bookmarkMeta = readStore('rizhi_bookmark_details', {});
+      const tasteDetails = readStore('rizhi_taste_details', {});
+
+      function articleKey(date, art) {
+        return date + '/' + encodeURIComponent(art.link || art.orig_title || art.title);
+      }
 
       let currentArticlesMap = {};
       let currentIssueLabel = '最新刊';
@@ -877,8 +880,12 @@
         }
 
         bookmarkedIds.forEach(function (id) {
-          const meta = currentArticlesMap[id];
-          if (!meta) return;
+          const old = /^art-(\d+)-(\d+)$/.exec(id);
+          const issue = old && archiveIndex.find(item => Number(item.no) === Number(old[1]));
+          const meta = currentArticlesMap[id] || bookmarkMeta[id] || {
+            title: issue?.titles?.[Number(old?.[2]) - 1] || '历史收藏（原期刊暂不可用）',
+            date: issue?.date, anchor: '#article-' + (old?.[2] || 1)
+          };
           const card = document.createElement('div');
           card.className = 'p-4 rounded-xl border space-y-2';
           card.style.backgroundColor = 'var(--bg-card)';
@@ -895,8 +902,15 @@
               '<button type="button" data-remove-bookmark class="cursor-pointer" style="color: var(--text-muted);">移除收藏</button>' +
             '</div>';
 
-          card.querySelector('[data-jump-article]').addEventListener('click', function () {
-            closeModal('library-modal');
+          card.querySelector('[data-jump-article]').addEventListener('click', async function (event) {
+            event.preventDefault();
+            try {
+              if (currentDate !== meta.date) await loadIssue({date: meta.date});
+              const target = currentArticlesMap[id] || (old && Object.values(currentArticlesMap).find(x => x.anchor === meta.anchor));
+              if (!target) throw new Error();
+              closeModal('library-modal');
+              document.querySelector(target.anchor).scrollIntoView();
+            } catch { showToast('原期刊或收藏文章暂不可用'); }
           });
           card.querySelector('[data-remove-bookmark]').addEventListener('click', function () {
             bookmarkedIds = bookmarkedIds.filter(function (item) { return item !== id; });
@@ -963,6 +977,8 @@
               showToast('已取消收藏');
             } else {
               bookmarkedIds.unshift(id);
+              bookmarkMeta[id] = currentArticlesMap[id];
+              writeStore('rizhi_bookmark_details', bookmarkMeta);
               showToast('已收入文章收藏');
             }
             writeStore('rizhi_v3_bookmarks', bookmarkedIds);
@@ -979,7 +995,9 @@
               showToast('已取消偏好标记');
             } else {
               tasteSignals[id] = type;
-              showToast('已记录偏好，将用于校准明日选稿');
+              tasteDetails[id] = currentArticlesMap[id].category;
+              writeStore('rizhi_taste_details', tasteDetails);
+              showToast('已记录偏好，可在编审设置中同步');
             }
             writeStore('rizhi_v3_taste', tasteSignals);
             renderTasteStates();
@@ -1070,7 +1088,11 @@
         if (!res.ok) throw new Error('issue not found');
         const data = await res.json();
 
-        const articles = data.articles || [];
+        const articles = data.articles;
+        if (!Array.isArray(articles) || !articles.length || articles.some(a => !a || !Array.isArray(a.paragraphs) || a.paragraphs.some(p => !p || typeof p.zh !== 'string') || (a.clues && !Array.isArray(a.clues)))) throw new Error('期刊正文格式异常');
+        clearTimeout(readingTimer);
+        readingTimer = undefined;
+        currentDate = issueMeta.date;
         currentIssueLabel = 'NO. ' + (data.no || issueMeta.no || '001');
         currentIssueDateLabel = data.display_date || issueMeta.display_date || issueMeta.date;
 
@@ -1087,16 +1109,30 @@
 
         articles.forEach(function (art, idx) {
           const num = idx + 1;
-          const artId = 'art-' + (data.no || '001') + '-' + num;
+          const artId = articleKey(currentDate, art);
           const anchor = '#article-' + num;
           currentArticlesMap[artId] = {
-            id: artId,
+            id: artId, date: currentDate,
             anchor: anchor,
             category: art.category || '通识',
             source: art.source || '',
             title: art.title || ''
           };
 
+          const legacyId = 'art-' + (data.no || issueMeta.no) + '-' + num;
+          if (bookmarkedIds.includes(legacyId)) {
+            bookmarkedIds = bookmarkedIds.map(id => id === legacyId ? artId : id);
+            bookmarkMeta[artId] = currentArticlesMap[artId];
+            writeStore('rizhi_bookmark_details', bookmarkMeta);
+            writeStore('rizhi_v3_bookmarks', bookmarkedIds);
+          }
+          if (tasteSignals[legacyId]) {
+            tasteSignals[artId] = tasteSignals[legacyId];
+            delete tasteSignals[legacyId];
+            tasteDetails[artId] = currentArticlesMap[artId].category;
+            writeStore('rizhi_v3_taste', tasteSignals);
+            writeStore('rizhi_taste_details', tasteDetails);
+          }
           const a = document.createElement('a');
           a.href = anchor;
           a.className = 'block py-3.5 first:pt-0.5 last:pb-0.5 group';
@@ -1119,8 +1155,8 @@
 
         articles.forEach(function (art, idx) {
           const num = idx + 1;
-          const artId = 'art-' + (data.no || '001') + '-' + num;
-          const hasEn = art.lang === 'en';
+          const artId = articleKey(currentDate, art);
+          const hasEn = art.lang === 'en' && (art.paragraphs || []).some(p => p.en);
 
           const parasHtml = (art.paragraphs || []).map(function (p) {
             const zh = escapeHtml(p.zh || '');
@@ -1147,6 +1183,7 @@
 
           const articleEl = document.createElement('article');
           articleEl.id = 'article-' + num;
+          articleEl.dataset.readingKey = artId;
           articleEl.className = 'scroll-mt-20';
           articleEl.innerHTML =
             '<header class="mb-7">' +
@@ -1179,6 +1216,15 @@
               '</div>' +
             '</footer>';
 
+          if (/^https?:\/\//i.test(art.link || '')) {
+            const original = document.createElement('a');
+            original.href = art.link;
+            original.textContent = '阅读原文';
+            original.className = 'text-xs underline underline-offset-4';
+            original.target = '_blank';
+            original.rel = 'noopener noreferrer';
+            articleEl.querySelector('footer').appendChild(original);
+          }
           articlesContainer.appendChild(articleEl);
 
           if (num < articles.length) {
@@ -1189,6 +1235,7 @@
           }
         });
 
+        readingParagraphs = Array.from(articlesContainer.querySelectorAll('.article-prose > *'));
         bindArticleInteractions();
         window.__rerenderTodayVocab = function () { renderTodayVocabList(data.vocab || []); };
         renderTodayVocabList(data.vocab || []);
@@ -1197,15 +1244,21 @@
       async function initFeed() {
         try {
           const res = await fetch('data/index.json?t=' + Date.now());
-          if (!res.ok) throw new Error('index not found');
+          if (!res.ok) throw new Error('期刊目录读取失败（HTTP ' + res.status + '）');
           const indexList = await res.json();
-          if (!Array.isArray(indexList) || indexList.length === 0) throw new Error('empty index');
-
+          if (!Array.isArray(indexList)) throw new Error('期刊目录格式异常');
+          archiveIndex = indexList;
           renderArchivePanel(indexList);
+          if (!indexList.length) {
+            document.getElementById('issue-meta-bar').textContent = '等待首期内容发布';
+            document.getElementById('toc-list').textContent = '暂无已发布期刊';
+            renderTodayVocabList([]);
+            return;
+          }
           await loadIssue(indexList[0]);
         } catch (e) {
-          document.getElementById('issue-meta-bar').innerHTML = '<span>等待首期内容发布</span>';
-          document.getElementById('toc-list').innerHTML = '<div class="py-4 text-xs" style="color: var(--text-muted);">暂未检测到已发布的期刊数据</div>';
+          document.getElementById('issue-meta-bar').textContent = archiveIndex.length ? '最新一期加载失败' : '期刊目录加载失败';
+          document.getElementById('toc-list').textContent = archiveIndex.length ? '请刷新重试，或从归档打开往期。' : '请检查网络及期刊目录后刷新。';
           renderTodayVocabList([]);
         }
       }
@@ -1235,7 +1288,8 @@
             '<div class="mt-1.5 text-xs" style="color: var(--accent);">点击切换阅读此期 →</div>';
 
           btn.addEventListener('click', async function () {
-            await loadIssue(issueObj);
+            try { await loadIssue(issueObj); }
+            catch { showToast('该期加载失败，请重试'); return; }
             closeModal('library-modal');
             window.scrollTo({ top: 0, behavior: 'smooth' });
             showToast('已切换至 NO. ' + (issueObj.no || ''));
@@ -1259,7 +1313,7 @@
       feedbackInput.addEventListener('input', function () { autoResizeTextarea(feedbackInput); });
 
       function renderTomorrowInstruction() {
-        const saved = readStore('rizhi_v3_tomorrow_note', '');
+        const saved = readStore('rizhi_v3_tomorrow_note', publishedConfig?.tomorrow_note || '');
         if (saved && saved.trim()) {
           queuedText.textContent = saved;
           queuedBanner.classList.remove('hidden');
@@ -1268,6 +1322,7 @@
         }
       }
 
+      let publishedConfig = null;
       renderTomorrowInstruction();
 
       document.querySelectorAll('[data-chip]').forEach(function (chip) {
@@ -1292,11 +1347,11 @@
         feedbackInput.value = '';
         autoResizeTextarea(feedbackInput);
         renderTomorrowInstruction();
-        showToast('明日编审指令已锁定');
+        showToast('留言已暂存，请在编审设置中同步');
       });
 
       document.getElementById('edit-instruction-btn').addEventListener('click', function () {
-        feedbackInput.value = readStore('rizhi_v3_tomorrow_note', '');
+        feedbackInput.value = readStore('rizhi_v3_tomorrow_note', publishedConfig?.tomorrow_note || '');
         autoResizeTextarea(feedbackInput);
         feedbackInput.focus();
       });
@@ -1304,15 +1359,27 @@
       document.getElementById('withdraw-instruction-btn').addEventListener('click', function () {
         writeStore('rizhi_v3_tomorrow_note', '');
         renderTomorrowInstruction();
-        showToast('已撤回明日编审指令');
+        showToast('撤回已暂存，请在编审设置中同步');
       });
 
       // 编审设置
-      let editorialConfig = readStore('rizhi_v3_editorial', {
-        dailyCount: 3,
-        aiMode: 'occasional',
-        sources: DEFAULT_SOURCES
-      });
+      let editorialConfig;
+      const configReady = fetch('config.json', {cache: 'no-store'}).then(async response => {
+        if (!response.ok) throw new Error();
+        publishedConfig = await response.json();
+        const draft = readStore('rizhi_v3_editorial', null);
+        const sources = publishedConfig.sources.map(source => {
+          const old = draft?.sources?.find(item => item.url === source.url);
+          return {...source, enabled: old ? old.enabled : source.enabled};
+        });
+        for (const item of draft?.sources || []) {
+          if (!sources.some(src => src.url === item.url)) sources.push({...item});
+        }
+        editorialConfig = {dailyCount: draft?.dailyCount ?? publishedConfig.daily_count,
+          aiMode: draft?.aiMode ?? publishedConfig.ai_frequency, sources};
+        renderTomorrowInstruction();
+        return true;
+      }).catch(() => false);
 
       const countBtns = document.querySelectorAll('[data-count-option]');
       const aiBtns = document.querySelectorAll('[data-ai-option]');
@@ -1389,8 +1456,10 @@
         }
         const isUrl = /^https?:\/\//i.test(raw);
         const name = isUrl ? raw.replace(/^https?:\/\/(www\.)?/i, '').split('/')[0] : raw;
-        const url = isUrl ? raw : 'https://rsshub.app/custom/' + encodeURIComponent(raw);
-        editorialConfig.sources.unshift({ id: 's-' + Date.now(), name: name, url: url, enabled: true });
+        if (!isUrl) { showToast('请输入完整的 RSS 链接'); return; }
+        const url = raw;
+        if (editorialConfig.sources.some(source => source.url === url)) { showToast('该订阅源已存在'); return; }
+        editorialConfig.sources.unshift({name, url, lang: document.getElementById('new-source-lang').value, category: '通识', enabled: true});
         inputEl.value = '';
         renderRssSources();
         showToast('已添加订阅源：' + name);
@@ -1398,8 +1467,17 @@
 
       document.getElementById('save-editorial-btn').addEventListener('click', function () {
         writeStore('rizhi_v3_editorial', editorialConfig);
-        closeModal('editorial-modal');
-        showToast('编审设置已保存');
+        const preferences = {};
+        for (const [id, signal] of Object.entries(tasteSignals)) {
+          const category = tasteDetails[id];
+          if (category) preferences[category] = (preferences[category] || 0) + (signal === 'like' ? 1 : -1);
+        }
+        const next = {...publishedConfig, daily_count: editorialConfig.dailyCount,
+          ai_frequency: editorialConfig.aiMode, sources: editorialConfig.sources,
+          tomorrow_note: readStore('rizhi_v3_tomorrow_note', publishedConfig.tomorrow_note || '')};
+        if (Object.keys(tasteDetails).length) next.taste_preferences = preferences;
+        sessionStorage.setItem('folio_config_sync', JSON.stringify({base: publishedConfig, next}));
+        location.assign('sync.html');
       });
 
       // 弹窗切换
@@ -1440,7 +1518,8 @@
         openModal('library-modal');
       });
 
-      document.getElementById('open-editorial-btn').addEventListener('click', function () {
+      document.getElementById('open-editorial-btn').addEventListener('click', async function () {
+        if (!await configReady) { showToast('出刊配置读取失败，请刷新重试'); return; }
         syncSegmentedStyles();
         renderRssSources();
         openModal('editorial-modal');
@@ -1465,7 +1544,77 @@
       }
       window.addEventListener('scroll', updateProgressBar, { passive: true });
 
-      initFeed();
+      const resumeButton = document.getElementById('resume-reading');
+      let readingParagraphs = [];
+      let readingTimer;
+      let lastRead = readStore('folio_last_read', null);
+      function renderResume() {
+        resumeButton.hidden = !lastRead;
+        if (lastRead) resumeButton.textContent = '继续读《' + lastRead.title + '》 · 第 ' + (lastRead.index + 1) + ' 段';
+      }
+
+      function saveReadingPosition() {
+        // 正文以外的滚动保留此前的阅读位置。
+        const line = Math.min(window.innerHeight * 0.35, 260);
+        let lo = 0, hi = readingParagraphs.length;
+        while (lo < hi) {
+          const mid = Math.floor((lo + hi) / 2);
+          if (readingParagraphs[mid].getBoundingClientRect().bottom <= line) lo = mid + 1;
+          else hi = mid;
+        }
+        const para = readingParagraphs[lo];
+        if (!para || para.getBoundingClientRect().top > line + 24) return;
+        const key = para.closest('article').dataset.readingKey;
+        const index = Array.prototype.indexOf.call(para.parentElement.children, para);
+        if (lastRead?.key === key && lastRead.index === index) return;
+        const zh = para.querySelector('.zh-para') || para;
+        lastRead = {date: currentDate, key, index, title: currentArticlesMap[key].title,
+                    excerpt: zh.textContent.slice(0, 96)};
+        writeStore('folio_last_read', lastRead);
+        renderResume();
+      }
+      function flushReadingPosition() {
+        if (readingTimer === undefined) return;
+        clearTimeout(readingTimer);
+        readingTimer = undefined;
+        saveReadingPosition();
+      }
+      window.addEventListener('scroll', () => {
+        clearTimeout(readingTimer);
+        readingTimer = setTimeout(flushReadingPosition, 180);
+      }, {passive: true});
+      window.addEventListener('pagehide', flushReadingPosition);
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) flushReadingPosition();
+      });
+
+      resumeButton.addEventListener('click', async () => {
+        const saved = lastRead;
+        if (!saved) return;
+        resumeButton.disabled = true;
+        try {
+          if (currentDate !== saved.date) await loadIssue({date: saved.date});
+          const article = currentArticlesMap[saved.key];
+          if (!article) {
+            lastRead = null;
+            writeStore('folio_last_read', null);
+            renderResume();
+            showToast('本期已更新，原文章已移出');
+            return;
+          }
+          const paras = document.querySelector(article.anchor).querySelectorAll('.article-prose > *');
+          const matches = p => p && (p.querySelector('.zh-para') || p).textContent.startsWith(saved.excerpt);
+          const target = matches(paras[saved.index]) ? paras[saved.index] :
+            Array.from(paras).find(matches) || paras[Math.min(saved.index, paras.length - 1)];
+          if (target) {
+            const offset = Math.min(window.innerHeight * 0.35, 260);
+            window.scrollBy({top: target.getBoundingClientRect().top - offset, behavior: 'instant'});
+          }
+        } catch { showToast('上次阅读的期刊加载失败，请重试'); }
+        finally { resumeButton.disabled = false; }
+      });
+
+      initFeed().then(renderResume);
     })();
   </script>
 </body>

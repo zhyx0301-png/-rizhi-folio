@@ -4,6 +4,9 @@ import sys
 import json
 import time
 import datetime
+import hashlib
+import tempfile
+from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urljoin
 import feedparser
@@ -192,20 +195,6 @@ def call_llm(prompt, expect_json=True):
     return call_kimi(prompt, expect_json=expect_json)
 
 
-def has_valid_issue_today(date_str, issues_dir="data/issues"):
-    """检查当天是否已经生成过包含有效文章的期数。"""
-    issue_path = os.path.join(issues_dir, f"{date_str}.json")
-    if not os.path.exists(issue_path):
-        return False
-    try:
-        with open(issue_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        articles = data.get("articles") or []
-        return len(articles) > 0
-    except Exception:
-        return False
-
-
 def load_seen_articles(issues_dir="data/issues", current_date=None):
     seen_links = set()
     seen_titles = set()
@@ -241,9 +230,9 @@ def fetch_thepaper_entries(src_url, limit=15):
     if src_url and "rsshub.app" not in src_url:
         candidate_urls.append(src_url)
     candidate_urls.extend([
-        "[https://www.thepaper.cn/channel_25950](https://www.thepaper.cn/channel_25950)",
-        "[https://m.thepaper.cn/channel_25950](https://m.thepaper.cn/channel_25950)",
-        "[https://www.thepaper.cn/](https://www.thepaper.cn/)",
+        "https://www.thepaper.cn/channel_25950",
+        "https://m.thepaper.cn/channel_25950",
+        "https://www.thepaper.cn/",
     ])
 
     session = requests.Session()
@@ -294,7 +283,7 @@ def fetch_thepaper_entries(src_url, limit=15):
             if not found:
                 for match in re.finditer(r"newsDetail_forward_(\d+)", html_text):
                     cid = match.group(1)
-                    full_link = f"[https://www.thepaper.cn/newsDetail_forward](https://www.thepaper.cn/newsDetail_forward)_{cid}"
+                    full_link = f"https://www.thepaper.cn/newsDetail_forward_{cid}"
                     if full_link in seen_href:
                         continue
                     seen_href.add(full_link)
@@ -415,7 +404,64 @@ def extract_full_text(url, min_chars=MIN_ARTICLE_CHARS):
         )
         return None
 
-    return clean_text[:12000]
+    return clean_text
+
+
+TRANSLATION_CACHE = Path(".folio-translations")
+TRANSLATION_PROMPT = ("逐段完整翻译为自然中文，保留所有细节。返回 JSON 对象，"
+                      "translations 为按原顺序排列的译文字符串数组，每项对应一段。原文：")
+
+
+def translate_batch(batch):
+    prompt = TRANSLATION_PROMPT + json.dumps(batch, ensure_ascii=False)
+    key = hashlib.sha256(prompt.encode("utf-8")).hexdigest()
+    path = TRANSLATION_CACHE / (key + ".json")
+
+    def valid(values):
+        return (isinstance(values, list) and len(values) == len(batch)
+                and all(isinstance(v, str) and v.strip() for v in values))
+
+    try:
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        if valid(saved):
+            return saved
+    except (FileNotFoundError, UnicodeError, ValueError):
+        pass
+
+    response = call_llm(prompt)
+    values = response.get("translations") if isinstance(response, dict) else None
+    if not valid(values):
+        raise ValueError("译文段落不完整")
+
+    TRANSLATION_CACHE.mkdir(exist_ok=True)
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=TRANSLATION_CACHE,
+                                     delete=False) as temp:
+        json.dump(values, temp, ensure_ascii=False)
+    os.replace(temp.name, path)
+    return values
+
+
+def prepare_paragraphs(raw_text, lang):
+    lines = [line.strip() for line in raw_text.splitlines() if line.strip()]
+    if lang != "en":
+        return [{"zh": line, "en": ""} for line in lines]
+
+    translated = []
+    batch = []
+    size = 0
+    def append_batch():
+        translated.extend({"en": en, "zh": zh} for en, zh in zip(batch, translate_batch(batch)))
+
+    for line in lines:
+        if batch and size + len(line) > 6000:
+            append_batch()
+            batch = []
+            size = 0
+        batch.append(line)
+        size += len(line)
+    if batch:
+        append_batch()
+    return translated
 
 
 def main():
@@ -428,16 +474,23 @@ def main():
     display_date = f"{now.month}月{now.day}日"
 
     event_name = os.environ.get("GITHUB_EVENT_NAME", "workflow_dispatch")
-    if event_name == "schedule" and has_valid_issue_today(date_str):
-        print(f"定时触发：今天 ({date_str}) 已存在有效出刊，跳过重复生成。")
+    daily_count = config.get("daily_count", 3)
+    issue_path = f"data/issues/{date_str}.json"
+    previous = {}
+    if event_name == "schedule" and os.path.exists(issue_path):
+        with open(issue_path, encoding="utf-8") as f:
+            previous = json.load(f)
+    articles = list(previous.get("articles", []))
+    initial_count = len(articles)
+    if initial_count >= daily_count:
+        print("本期已足额，跳过重复生成。")
         return
-    print(f"触发方式：{event_name}，开始生成 {date_str} 期数...")
-
-    candidates = fetch_candidates(config["sources"], per_source_limit=15, current_date=date_str)
+    print(f"开始生成 {date_str} 期数，已有 {initial_count} 篇。")
+    candidates = fetch_candidates(config["sources"], per_source_limit=15,
+                                  current_date=None if previous else date_str)
     if not candidates:
         raise RuntimeError("未能抓取到任何候选文章")
 
-    daily_count = config.get("daily_count", 3)
     pool_size = min(len(candidates), daily_count + 5)
 
     print("第 1 步：正在选稿（含顺延备选池）...")
@@ -451,6 +504,7 @@ def main():
 【固定选稿守则】：{config.get('editor_rules', '')}
 【短篇排除规则】：明确排除简短图志、文物图注、展览预告，以及 The Public Domain Review 中“珍奇柜（Curator's Choice）”这类只有一两段说明的短篇条目，只选有完整论述脉络的深度文章。
 【AI 板块频率】：{ai_freq_map.get(config.get('ai_frequency', 'occasional'))}
+【读者对主题的偏好】：{json.dumps(config.get("taste_preferences", {}), ensure_ascii=False)}
 【读者给今日主编的特别留言（最高优先级）】：{config.get('tomorrow_note') or '无'}
 
 候选列表（JSON）：
@@ -468,13 +522,14 @@ def main():
             break
     print(f"选定文章候选序列: {indices}")
 
-    articles = []
-    english_corpus = []
+    accepted_links = {a.get("link") for a in articles}
 
     for idx in indices:
         if len(articles) >= daily_count:
             break
         item = candidates[idx]
+        if not item["link"] or item["link"] in accepted_links:
+            continue
         if "publicdomainreview.org/collection/" in item["link"].lower():
             print(f"跳过图志短条目：《{item['title']}》")
             continue
@@ -485,61 +540,39 @@ def main():
             print(f"跳过残缺/过短文章，顺延下一篇：《{item['title']}》")
             continue
 
-        if item["lang"] == "en":
-            english_corpus.append(f"【来源：{item['source']}】\n{raw_text[:4000]}")
-
-        process_prompt = f"""
-你是人文期刊《日知 · The Folio》的资深译者与编辑。请处理以下文章，输出规范的 JSON 对象（注意最外层必须是 JSON 对象 {{...}}，不要包在数组里）。
-文章来源：{item['source']} | 原语言：{item['lang']} | 原标题：{item['title']}
-原文内容：
-{raw_text}
-
-要求：
-1. 如果是英文文章，请将完整正文按自然段逐段精翻为流畅、克制、有纸质期刊质感的中文，同时保留对应的英文原段（paragraphs 数组中每项包含 "zh" 和 "en"）。
-2. 如果是中文文章，整理好自然段（"en" 留空字符串 ""）。
-3. 撰写 2-3 句话的「主编导读」（intro），点明文章核心问题与阅读价值，不要鸡汤。
-4. 提供 1-2 条只读的「延伸线索」（clues），例如相关书籍、历史背景或对照视角，不提问、不布置作业。
-5. 估算中文阅读时长（如 "约 10 分钟"）。
-
-严格返回 JSON：
-{{
-  "title": "中文标题",
-  "category": "学科标签（2-4字，如 历史、地理、哲学、社会、文学、AI 前沿）",
-  "source": "{item['source']}",
-  "link": "{item['link']}",
-  "lang": "{item['lang']}",
-  "read_time": "约 X 分钟",
-  "intro": "主编导读内容",
-  "paragraphs": [{{"zh": "中文段落", "en": "对应英文原段（中文文章留空）"}}],
-  "clues": ["延伸线索1", "延伸线索2"]
-}}
-"""
         try:
-            art_data = call_llm(process_prompt)
-            if not isinstance(art_data, dict):
-                print(f"生成结果格式异常（非对象），跳过并顺延：《{item['title']}》")
-                continue
-            if len(art_data.get("paragraphs") or []) < 2:
-                print(f"生成结果段落过少（不足 2 段），跳过并顺延：《{item['title']}》")
-                continue
-            art_data.setdefault("title", item["title"])
-            art_data.setdefault("category", item["category"])
-            art_data.setdefault("source", item["source"])
-            art_data.setdefault("link", item["link"])
-            art_data.setdefault("lang", item["lang"])
-            art_data.setdefault("read_time", "约 8 分钟")
-            art_data.setdefault("intro", "")
-            art_data.setdefault("clues", [])
-            art_data["orig_title"] = item["title"]
-            articles.append(art_data)
+            paragraphs = prepare_paragraphs(raw_text, item["lang"])
+            excerpt = raw_text if len(raw_text) <= 10000 else raw_text[:5000] + "\n…\n" + raw_text[-5000:]
+            metadata = call_llm(
+                "你是《日知》的中文编辑。请根据标题及正文摘录返回 JSON 对象，包含中文标题 title、"
+                "学科 category、两三句导读 intro 和一至两项延伸线索 clues（字符串数组）。\n"
+                + item["title"] + "\n" + excerpt
+            )
+            if not isinstance(metadata, dict):
+                raise ValueError("导读格式错误")
+            clues = metadata.get("clues")
+            articles.append({
+                **{k: item[k] for k in ("source", "link", "lang")},
+                "orig_title": item["title"], "title": metadata.get("title") or item["title"],
+                "category": metadata.get("category") or item["category"],
+                "intro": metadata.get("intro") or "",
+                "clues": clues if isinstance(clues, list) else [],
+                "read_time": f"约 {max(1, round(sum(len(p['zh']) for p in paragraphs) / 450))} 分钟",
+                "paragraphs": paragraphs,
+            })
+            accepted_links.add(item["link"])
             time.sleep(6)
         except Exception as e:
             print(f"文章处理失败 {item['title']}: {e}")
 
-    if not articles:
+    if len(articles) == initial_count:
         raise RuntimeError("所有候选文章均未通过正文长度或处理校验，本次未出刊。")
 
-    vocab = []
+    english_corpus = [
+        "【来源：" + a["source"] + "】\n" + "\n".join(p["en"] for p in a["paragraphs"] if p.get("en"))[:4000]
+        for a in articles if a.get("lang") == "en"
+    ]
+    vocab = previous.get("vocab", [])
     if english_corpus:
         print("第 3 步：正在提取今日 5 个实用词笺...")
         corpus_text = "\n\n".join(english_corpus)
@@ -621,7 +654,7 @@ def main():
     with open(index_path, "w", encoding="utf-8") as f:
         json.dump(new_index_data, f, ensure_ascii=False, indent=2)
 
-    if config.get("tomorrow_note"):
+    if len(articles) >= daily_count and config.get("tomorrow_note"):
         config["tomorrow_note"] = ""
         with open("config.json", "w", encoding="utf-8") as f:
             json.dump(config, f, ensure_ascii=False, indent=2)
