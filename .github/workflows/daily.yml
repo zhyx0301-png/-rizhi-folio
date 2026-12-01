@@ -8,6 +8,10 @@ on:
     - cron: '13 23 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: daily-issue
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -28,12 +32,33 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests feedparser trafilatura
 
+      - name: Restore recent translations
+        uses: actions/cache/restore@v4
+        with:
+          path: .folio-translations
+          key: folio-translations-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: folio-translations-v1-
+
       - name: Generate daily issue
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: python generate.py
+
+      - name: Trim old translations
+        if: always()
+        run: |
+          if [ -d .folio-translations ]; then
+            find .folio-translations -type f -mtime +7 -delete
+          fi
+
+      - name: Save completed translation batches
+        if: ${{ !cancelled() && hashFiles('.folio-translations/*.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .folio-translations
+          key: folio-translations-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Commit and push updated issue
         run: |
