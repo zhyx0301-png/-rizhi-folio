@@ -168,6 +168,38 @@ def retry_after_seconds(response):
         return 0
 
 
+def log_gemini_quota(model, response):
+    try:
+        body = response.json()
+    except ValueError:
+        body = {}
+    error = body.get("error") if isinstance(body, dict) else None
+    details = error.get("details") if isinstance(error, dict) else None
+    found = False
+    for detail in details if isinstance(details, list) else []:
+        if not isinstance(detail, dict):
+            continue
+        kind = detail.get("@type", "")
+        if kind == "type.googleapis.com/google.rpc.RetryInfo":
+            print(f"{model} Google 建议重试间隔：{detail.get('retryDelay', '未提供')}")
+        if kind != "type.googleapis.com/google.rpc.QuotaFailure":
+            continue
+        for violation in detail.get("violations") or []:
+            if not isinstance(violation, dict):
+                continue
+            quota_id = violation.get("quotaId") or ""
+            metric = violation.get("quotaMetric") or ""
+            name = re.sub(r"[^a-z0-9]", "", (quota_id + " " + metric).lower())
+            period = "每日" if "perday" in name else "每分钟" if "perminute" in name else ""
+            unit = "token 数" if "token" in name else "请求数" if "request" in name else ""
+            label = period + unit if period else "限额周期未知"
+            limit = violation.get("quotaValue", "未提供")
+            print(f"{model} 配额原因：{label}；限额值={limit}；quotaId={quota_id or '未提供'}；指标={metric or '未提供'}")
+            found = True
+    if not found:
+        print(f"{model} 配额原因未知（响应中无具体配额条目）")
+
+
 def request_gemini(model, payload):
     url = f"{GEMINI_BASE}/{model}:generateContent"
     preferred = ("pro" in model.split("/")[-1].split("-") or
@@ -201,6 +233,8 @@ def call_llm(prompt, expect_json=True):
                 print(f"{model} 返回 404，本次出刊不再尝试")
                 continue
             if resp.status_code == 429 or 500 <= resp.status_code < 600:
+                if resp.status_code == 429:
+                    log_gemini_quota(model, resp)
                 wait = 120 if resp.status_code == 429 else 60
                 wait = max(wait, retry_after_seconds(resp))
                 MODEL_COOLDOWN[model] = time.monotonic() + wait
@@ -439,28 +473,63 @@ def extract_full_text(url, min_chars=MIN_ARTICLE_CHARS):
 TRANSLATION_CACHE = Path(".folio-translations")
 
 
-def translate_paragraph(original):
+SHORT_PARAGRAPH_CHARS = 600
+MAX_PARAGRAPHS_PER_REQUEST = 3
+
+
+def translation_path(original):
     key = hashlib.sha256(original.encode("utf-8")).hexdigest()
-    path = TRANSLATION_CACHE / (key + ".json")
+    return TRANSLATION_CACHE / (key + ".json")
+
+
+def cached_translation(original):
     try:
-        saved = json.loads(path.read_text(encoding="utf-8"))
+        saved = json.loads(translation_path(original).read_text(encoding="utf-8"))
         if isinstance(saved, str) and saved.strip():
             return saved
     except (FileNotFoundError, ValueError):
         pass
+    return None
 
-    prompt = ("请将下面这一段英文完整译为自然、准确的中文，保留人名、数字和引文。"
-              "只返回该段译文。\n\n" + original)
-    translation = call_llm(prompt, expect_json=False)
-    if not isinstance(translation, str) or not translation.strip():
-        raise ValueError("模型返回了空译文")
-    translation = translation.strip()
+
+def save_translation(original, translation):
     TRANSLATION_CACHE.mkdir(exist_ok=True)
     with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=TRANSLATION_CACHE,
                                      delete=False) as temp:
         json.dump(translation, temp, ensure_ascii=False)
-    os.replace(temp.name, path)
-    return translation
+    os.replace(temp.name, translation_path(original))
+
+
+def translate_group(group):
+    result = [cached_translation(original) for original in group]
+    missing = {str(i + 1): original for i, original in enumerate(group) if result[i] is None}
+    answers = {}
+    if len(missing) > 1:
+        prompt = ("将下列英文逐段完整译为自然、准确的中文，保留人名、数字和引文。"
+                  "返回 JSON 对象，以输入中的段号为键，对应一段中文译文为值。"
+                  "保留每个段号，不合并段落。\n" + json.dumps(missing, ensure_ascii=False))
+        response = call_llm(prompt)
+        if isinstance(response, dict):
+            answers = response
+
+    # 先保存所有可对应的译文，再补缺段，以便补译中断后仍可续跑。
+    for key, original in missing.items():
+        value = answers.get(key)
+        if isinstance(value, str) and value.strip():
+            result[int(key) - 1] = value.strip()
+            save_translation(original, value.strip())
+
+    for index, original in enumerate(group):
+        if result[index] is not None:
+            continue
+        prompt = ("请将下面这一段英文完整译为自然、准确的中文，保留人名、数字和引文。"
+                  "只返回该段译文。\n\n" + original)
+        value = call_llm(prompt, expect_json=False)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError("模型返回了空译文")
+        result[index] = value.strip()
+        save_translation(original, value.strip())
+    return [{"en": original, "zh": zh} for original, zh in zip(group, result)]
 
 
 def prepare_paragraphs(raw_text, lang):
@@ -469,9 +538,16 @@ def prepare_paragraphs(raw_text, lang):
         return [{"zh": line, "en": ""} for line in paragraphs]
 
     translated = []
-    for index, original in enumerate(paragraphs, 1):
-        print(f"处理英文段落 {index}/{len(paragraphs)}")
-        translated.append({"en": original, "zh": translate_paragraph(original)})
+    start = 0
+    while start < len(paragraphs):
+        end = start + 1
+        if len(paragraphs[start]) <= SHORT_PARAGRAPH_CHARS:
+            while (end < min(start + MAX_PARAGRAPHS_PER_REQUEST, len(paragraphs))
+                   and len(paragraphs[end]) <= SHORT_PARAGRAPH_CHARS):
+                end += 1
+        print(f"处理英文段落 {start + 1}–{end}/{len(paragraphs)}")
+        translated.extend(translate_group(paragraphs[start:end]))
+        start = end
     return translated
 
 
