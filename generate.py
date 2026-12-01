@@ -115,6 +115,7 @@ def get_candidate_models():
     return ordered if ordered else clean[:5]
 
 
+MODEL_COOLDOWN = {}
 CANDIDATE_MODELS = get_candidate_models()
 print(f"Gemini 优先级队列 ({len(CANDIDATE_MODELS)}个): {CANDIDATE_MODELS}")
 
@@ -163,35 +164,40 @@ def call_llm(prompt, expect_json=True):
     if expect_json:
         payload["generationConfig"]["responseMimeType"] = "application/json"
 
-    last_err = None
     for model in list(CANDIDATE_MODELS):
-        url = f"{GEMINI_BASE}/{model}:generateContent?key={GEMINI_API_KEY}"
-        for attempt in range(2):
-            try:
-                resp = requests.post(url, json=payload, timeout=240)
-                if resp.status_code == 404:
-                    print(f"Gemini {model} 不存在 (404)，跳过")
-                    break
-                if resp.status_code == 429:
-                    print(f"Gemini {model} 限流 (429)，切换下一个...")
-                    break
-                if resp.status_code in (500, 503):
-                    print(f"Gemini {model} 繁忙 ({resp.status_code})，5 秒后重试...")
-                    time.sleep(5)
-                    continue
-                resp.raise_for_status()
-                text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-                print(f"调用成功，使用 Gemini 模型: {model}")
-                if model in CANDIDATE_MODELS:
-                    CANDIDATE_MODELS.remove(model)
-                    CANDIDATE_MODELS.insert(0, model)
-                return parse_json_safe(text) if expect_json else text
-            except Exception as e:
-                last_err = e
-                print(f"Gemini {model} 调用异常: {e}")
-                time.sleep(3)
+        if time.monotonic() < MODEL_COOLDOWN.get(model, 0):
+            continue
+        url = f"{GEMINI_BASE}/{model}:generateContent"
+        try:
+            resp = requests.post(url, headers={"x-goog-api-key": GEMINI_API_KEY},
+                                 json=payload, timeout=(10, 240))
+            if resp.status_code == 404:
+                CANDIDATE_MODELS.remove(model)
+                print(f"{model} 返回 404，本次出刊不再尝试")
+                continue
+            if resp.status_code == 429 or 500 <= resp.status_code < 600:
+                wait = 120 if resp.status_code == 429 else 60
+                retry_after = resp.headers.get("Retry-After", "")
+                if retry_after.isdigit():
+                    wait = max(wait, int(retry_after))
+                MODEL_COOLDOWN[model] = time.monotonic() + wait
+                print(f"{model} 返回 {resp.status_code}，暂停 {wait} 秒，立即切换模型")
+                continue
+            resp.raise_for_status()
+            parts = resp.json()["candidates"][0]["content"]["parts"]
+            text = "".join(part.get("text", "") for part in parts if not part.get("thought"))
+            if not text.strip():
+                raise ValueError("模型返回了空内容")
+            result = parse_json_safe(text) if expect_json else text
+        except Exception as e:
+            MODEL_COOLDOWN[model] = time.monotonic() + 60
+            print(f"{model} 调用失败（{type(e).__name__}），立即切换模型")
+            continue
 
-    print(f"Gemini 所有模型均不可用（最后错误: {last_err}），自动切换 Kimi 兜底...")
+        print(f"收到有效返回，使用 Gemini 模型：{model}")
+        return result
+
+    print("当前无可用 Gemini 模型，尝试已配置的备用服务")
     return call_kimi(prompt, expect_json=expect_json)
 
 
@@ -408,59 +414,41 @@ def extract_full_text(url, min_chars=MIN_ARTICLE_CHARS):
 
 
 TRANSLATION_CACHE = Path(".folio-translations")
-TRANSLATION_PROMPT = ("逐段完整翻译为自然中文，保留所有细节。返回 JSON 对象，"
-                      "translations 为按原顺序排列的译文字符串数组，每项对应一段。原文：")
 
 
-def translate_batch(batch):
-    prompt = TRANSLATION_PROMPT + json.dumps(batch, ensure_ascii=False)
-    key = hashlib.sha256(prompt.encode("utf-8")).hexdigest()
+def translate_paragraph(original):
+    key = hashlib.sha256(original.encode("utf-8")).hexdigest()
     path = TRANSLATION_CACHE / (key + ".json")
-
-    def valid(values):
-        return (isinstance(values, list) and len(values) == len(batch)
-                and all(isinstance(v, str) and v.strip() for v in values))
-
     try:
         saved = json.loads(path.read_text(encoding="utf-8"))
-        if valid(saved):
+        if isinstance(saved, str) and saved.strip():
             return saved
-    except (FileNotFoundError, UnicodeError, ValueError):
+    except (FileNotFoundError, ValueError):
         pass
 
-    response = call_llm(prompt)
-    values = response.get("translations") if isinstance(response, dict) else None
-    if not valid(values):
-        raise ValueError("译文段落不完整")
-
+    prompt = ("请将下面这一段英文完整译为自然、准确的中文，保留人名、数字和引文。"
+              "只返回该段译文。\n\n" + original)
+    translation = call_llm(prompt, expect_json=False)
+    if not isinstance(translation, str) or not translation.strip():
+        raise ValueError("模型返回了空译文")
+    translation = translation.strip()
     TRANSLATION_CACHE.mkdir(exist_ok=True)
     with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=TRANSLATION_CACHE,
                                      delete=False) as temp:
-        json.dump(values, temp, ensure_ascii=False)
+        json.dump(translation, temp, ensure_ascii=False)
     os.replace(temp.name, path)
-    return values
+    return translation
 
 
 def prepare_paragraphs(raw_text, lang):
-    lines = [line.strip() for line in raw_text.splitlines() if line.strip()]
+    paragraphs = [line.strip() for line in raw_text.splitlines() if line.strip()]
     if lang != "en":
-        return [{"zh": line, "en": ""} for line in lines]
+        return [{"zh": line, "en": ""} for line in paragraphs]
 
     translated = []
-    batch = []
-    size = 0
-    def append_batch():
-        translated.extend({"en": en, "zh": zh} for en, zh in zip(batch, translate_batch(batch)))
-
-    for line in lines:
-        if batch and size + len(line) > 6000:
-            append_batch()
-            batch = []
-            size = 0
-        batch.append(line)
-        size += len(line)
-    if batch:
-        append_batch()
+    for index, original in enumerate(paragraphs, 1):
+        print(f"处理英文段落 {index}/{len(paragraphs)}")
+        translated.append({"en": original, "zh": translate_paragraph(original)})
     return translated
 
 
