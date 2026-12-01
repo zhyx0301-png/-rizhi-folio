@@ -7,6 +7,8 @@ import datetime
 import hashlib
 import tempfile
 from pathlib import Path
+from email.utils import parsedate_to_datetime
+import math
 from html.parser import HTMLParser
 from urllib.parse import urljoin
 import feedparser
@@ -156,6 +158,31 @@ def call_kimi(prompt, expect_json=True):
     raise RuntimeError(f"Kimi 兜底调用也失败了: {last_err}")
 
 
+def retry_after_seconds(response):
+    value = response.headers.get("Retry-After", "").strip()
+    if value.isdigit():
+        return int(value)
+    try:
+        return max(0, math.ceil(parsedate_to_datetime(value).timestamp() - time.time()))
+    except (TypeError, ValueError, OverflowError):
+        return 0
+
+
+def request_gemini(model, payload):
+    url = f"{GEMINI_BASE}/{model}:generateContent"
+    preferred = ("pro" in model.split("/")[-1].split("-") or
+                 re.fullmatch(r"models/gemini-3\.[5-8]-flash(?:-preview(?:-[\w-]+)?)?", model))
+    delays = (5, 15) if preferred else ()
+    for attempt in range(len(delays) + 1):
+        response = requests.post(url, headers={"x-goog-api-key": GEMINI_API_KEY},
+                                 json=payload, timeout=(10, 240))
+        if response.status_code != 503 or attempt == len(delays):
+            return response
+        delay = max(delays[attempt], retry_after_seconds(response))
+        print(f"{model} 返回 503，{delay} 秒后重试同一模型（第 {attempt + 1}/2 次重试）")
+        time.sleep(delay)
+
+
 def call_llm(prompt, expect_json=True):
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
@@ -167,19 +194,15 @@ def call_llm(prompt, expect_json=True):
     for model in list(CANDIDATE_MODELS):
         if time.monotonic() < MODEL_COOLDOWN.get(model, 0):
             continue
-        url = f"{GEMINI_BASE}/{model}:generateContent"
         try:
-            resp = requests.post(url, headers={"x-goog-api-key": GEMINI_API_KEY},
-                                 json=payload, timeout=(10, 240))
+            resp = request_gemini(model, payload)
             if resp.status_code == 404:
                 CANDIDATE_MODELS.remove(model)
                 print(f"{model} 返回 404，本次出刊不再尝试")
                 continue
             if resp.status_code == 429 or 500 <= resp.status_code < 600:
                 wait = 120 if resp.status_code == 429 else 60
-                retry_after = resp.headers.get("Retry-After", "")
-                if retry_after.isdigit():
-                    wait = max(wait, int(retry_after))
+                wait = max(wait, retry_after_seconds(resp))
                 MODEL_COOLDOWN[model] = time.monotonic() + wait
                 print(f"{model} 返回 {resp.status_code}，暂停 {wait} 秒，立即切换模型")
                 continue
