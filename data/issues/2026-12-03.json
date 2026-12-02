@@ -1,0 +1,386 @@
+{
+  "no": "004",
+  "date": "2026-12-03",
+  "display_date": "12月3日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "lang": "en",
+      "orig_title": "What was coding?",
+      "title": "什么是编程？",
+      "category": "计算机与人工智能",
+      "intro": "随着人工智能代理能够自主编写软件并调试复杂任务，传统的编写代码方式正在经历颠覆。本文回顾了从物理硬件重组、打孔卡片到高级编程语言的漫长演变，探讨了在AI时代人类与机器交互的新角色。",
+      "clues": [
+        "AI代理与软件开发的未来：探索人类从“编写者”转变为“赞助人”的模式",
+        "计算机编程简史：从ENIAC的物理电缆到现代自然语言指令"
+      ],
+      "read_time": "约 16 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "请听这篇文章。"
+        },
+        {
+          "en": "21 minute listen",
+          "zh": "收听时长 21 分钟"
+        },
+        {
+          "en": "Several months ago, I discovered some intriguing doodles on my 10-year-old son’s schoolwork. On these papers, he had sketched an idea for a computer game. It was sort of like an arcade game with a bit of Pokémon sprinkled in. This game was strange and, if I’m being honest, only sort of game-like, but he was excited about it. Through chatting with him, we came up with a clear description and dumped it into an AI tool. Out popped something playable. So playable in fact that my son would request to play his game regularly when he got home from school.",
+          "zh": "几个月前，我在我 10 岁儿子的作业上发现了一些有趣的涂鸦。在这些纸上，他画出了一款电脑游戏的构思。这有点像带有几分宝可梦元素的街机游戏。说实话，这个游戏很古怪，甚至只能算勉强像个游戏，但他却对此兴奋不已。通过与他交流，我们整理出了一份清晰的描述，并将其输入到一款 AI 工具中。结果生成了一个真的可以玩的游戏。事实上，它的可玩性相当高，以至于我儿子放学回家后，经常吵着要玩他自己的这款游戏。"
+        },
+        {
+          "en": "My son is far from the only one turning to AI to build their ideas. Many professional software developers are now barely even writing anything we might have considered computer code anymore. Instead, they are instructing their coding agents: AI entities capable of autonomously writing software, debugging and adding features. Such agents go far beyond chatbots; they are more like team-members, capable of working on complex, multi-stage tasks with minimal supervision. A survey of more than 30,000 technologists published in October 2026 found that about two-thirds use AI coding assistants at work.",
+          "zh": "我儿子绝不是唯一一个借助AI来实现创意的人。如今，许多专业软件开发者甚至几乎不再编写任何我们过去所认为的计算机代码了。取而代之的是，他们向自己的编程智能体下达指令——这些AI实体能够自主编写软件、调试排错并添加新功能。这类智能体远不止是聊天机器人，它们更像是团队成员，只需极少的监督便能胜任复杂的多阶段任务。2026年10月发布的一项针对30,000多名技术人员的调查发现，约有三分之二的人在工作中使用AI编程助手。"
+        },
+        {
+          "en": "It is a wild time. But it is also wildly destabilising.",
+          "zh": "这是一个狂野的时代，但它同时也在带来剧烈的动荡。"
+        },
+        {
+          "en": "When my book The Magic of Code (2025) came out – focusing on the fundamental technical aspects of computation as well as its wonder and humanity – these advances were still relatively early in their impact. Yet since then, it feels like AI has irrevocably altered how humans build software and instruct machines.",
+          "zh": "当我的著作《代码的魔法》（2025）出版时——该书聚焦于计算的基本技术层面，以及它的神奇与人文色彩——这些技术进展的影响尚处于相对早期。然而自那时起，AI 似乎已经不可逆转地改变了人类构建软件和向机器下达指令的方式。"
+        },
+        {
+          "en": "Does anyone still need to program a computer as we might have once imagined it? Expertise in languages like Python or JavaScript could become irrelevant, and having deep knowledge of certain programming frameworks now seems like the equivalent of knowing the arcane details of the 19th-century Linotype machine.",
+          "zh": "是否还会有人需要按照我们曾经设想的方式去为计算机编写程序？精通 Python 或 JavaScript 等语言可能会变得无关紧要，而深入掌握某些编程框架，如今看来就如同了解 19 世纪林诺排字机（Linotype）那些晦涩难懂的细节一样。"
+        },
+        {
+          "en": "In the face of this changing world, there have been a variety of emotional responses to the shifting nature of generating code, from excitement to despair and worry (sometimes in the same person). But, in truth, the act of programming has never been static. While the specific activities that make up this work have changed, programming is far more than just lines of text in the particular syntax of a specific language you might have learned. It is ultimately the process of taking ideas and transmitting these from your mind into the computer, and ensuring that there is as small a gap as possible between what you want the machine to do, and what it actually does. So, if we want to imagine where programming goes from here, it helps to know where it has already been.",
+          "zh": "面对这个日新月异的世界，人们对代码生成方式的演变产生了各种各样的情绪反应，从兴奋到绝望和担忧（有时甚至交织在同一个人身上）。然而事实上，编程这一行为从来都不是一成不变的。虽然构成这项工作的具体内容有所改变，但编程远不止是用你可能学过的某种语言的特定语法写出的一行行文本。归根结底，它是一个将想法从你的脑海中传递给计算机，并确保你想让机器做的事与它实际做的事之间差距尽可能小的过程。因此，如果我们想设想编程今后将走向何方，了解它一路走来的历程将大有裨益。"
+        },
+        {
+          "en": "In the nearly century-long history of modern computation, programming predates what we might think of as coding. Early efforts to instruct machines involved profoundly physical activities such as flipping switches or plugging in cables. One of the first modern digital computers, the ENIAC – built in the 1940s – involved rewiring the entire device for each task. Each program consisted not of text on a screen but in part was the physical configuration of wires and cables. Later, there were periods of programming that involved feeding machines with punched cards or paper tape with a precise series of holes, and thinking in binary numbers. (Heaven help you if you dropped your cards.) Even the era of personal computers could be tangible. The Altair 8800, launched in 1974, was one of the first personal computers, but if you didn’t have any add-ons for it – even a basic keyboard or a screen – you had to be content programming it by entering commands through switches on its front.",
+          "zh": "在近一个世纪的现代计算史中，编程的出现比我们如今所理解的“写代码”还要早。早期向机器发出指令的工作包含极具实体感的操作，比如拨动开关或插拔线缆。作为最早的现代数字计算机之一，20世纪40年代建造的 ENIAC 每执行一项新任务，都需要重新连接整台设备的线路。当时的每个程序并非屏幕上的文本，而在很大程度上是导线与线缆的物理布线结构。后来，编程经历过向机器喂入带有精确孔洞序列的打孔卡或纸带的时期，人们还需要用二进制数来进行思考。（要是你不小心把卡片撒了一地，那可就只能祈求老天保佑了。）甚至在个人计算机时代初期，编程也依然带有这种实物操作感。于 1974 年问世的 Altair 8800 是最早的个人计算机之一，但如果你没有为其配备任何扩展外设——哪怕是最基础的键盘或屏幕——你就只能满足于通过操作机身正面的开关输入指令来进行编程。"
+        },
+        {
+          "en": "By the time I was programming, much of these physical features were not part of this experience. Programming for me involved writing text using a keyboard: editing text files on a screen written in sophisticated programming languages, such as Python. These languages are considered ‘higher-level’ than lower-level assembly code, which is one step above the raw ones and zeros instructing computer chips. At the risk of simplifying, higher-level languages are human-readable and can be converted into assembly code, but allow the programmer to ignore details of the machine they are working with. Higher-level code can also be compiled – converted into these machine instructions – for different computers. Nevertheless, these languages are still quite precise, blending logical operators and specific keywords with rules and recipes that a programmer develops. They are also extremely unforgiving: a wrong character or a missing symbol can render a program unreadable or deeply incorrect.",
+          "zh": "当我开始编程时，许多此类物理特性已不再是这种体验的一部分。对我而言，编程意味着使用键盘编写文本：在屏幕上用 Python 等精密的编程语言编辑文本文件。这些语言被认为比底层的汇编代码更“高级”，而汇编代码则仅比指导计算机芯片运行的原始 1 和 0 高出一个层级。冒着简化概念的风险来说，高级语言可供人类阅读，并且可以被转换为汇编代码，同时它还允许程序员忽略所操作机器的具体细节。针对不同的计算机，高级代码还可以被编译——即转化为这些机器指令。尽管如此，这些语言依然极其精准，将逻辑运算符、特定的关键字与程序员制定的规则及步骤融为一体。它们也极为严苛：输错一个字符或遗漏一个符号，都可能导致程序无法读取或出现严重错误。"
+        },
+        {
+          "en": "I have moved on. And future generations will move on as well",
+          "zh": "我已经迈向了新阶段。而后代也同样会继续前行。"
+        },
+        {
+          "en": "Since the first of these high-level languages, there has been a procession of them, with some languages becoming obsolete as more sophisticated ones emerged – designed to better handle the computer’s memory, or to work with aspects of the web, for example. Within this efflorescence, some have been transitional, others vital, and some lasting far longer than anyone anticipated, from C and Fortran to Python and Perl.",
+          "zh": "自第一种高级语言问世以来，各种语言便接踵而至。随着更先进语言的涌现——例如旨在更好地管理计算机内存或处理网络事务的语言——一些旧语言逐渐被淘汰。在这场百花齐放的繁荣发展中，有些语言起到了过渡作用，有些至关重要，还有一些的生命力则远超所有人的预想，从 C 和 Fortran 到 Python 和 Perl 莫不如此。"
+        },
+        {
+          "en": "When I look back on this long history, I see many towering feats of programming, ones where I can squint and sort of understand, but also ones that I would never want to replicate. Did I ever program the way the early mages of machine code or other programming approaches did? No, and I’m a little bit afraid to even try the kinds of techniques that luminaries like Steve Wozniak or John Carmack used back in the day. Will new computer science students learn programming how I did? Also no, and that’s OK too. In fact, I’m even unwilling to return to Java and C++, the programming languages I learned early on in my education. I have moved on. And future generations will move on as well. One of the early developers of modern computer architecture, John von Neumann – sometimes described as the smartest human being to have ever lived – is said to have been confused by the need for anything more abstract than binary itself: ‘Why would you want more than machine language?’ he reportedly said in 1954. He could not anticipate the usefulness – at least for us mortals – of abstracting away details.",
+          "zh": "当回首这段漫长的历史，我看到了许多伟大的编程壮举，其中有些我眯起眼睛勉强能看懂个大概，但也有许多是我绝不想去复刻的。我曾像早期机器码的“法师”或其他编程方式的先驱那样写过代码吗？没有，而且对于像 Steve Wozniak 或 John Carmack 这类巨擘当年所使用的技术，我甚至连尝试都有些心存畏惧。计算机科学的新生会像我当年那样学习编程吗？也不会，但这也没什么不好。事实上，我甚至不愿意重回 Java 和 C++，这两门编程语言是我在接受教育的早期所学的。我已迈向新的阶段，而未来的世代也同样会继续前行。现代计算机体系结构的早期开发者之一 John von Neumann——有时被描述为有史以来最聪明的人类——据传曾对除了二进制本身之外还需要任何更抽象事物感到困惑：“除了机器语言，你为什么还需要别的？”据报道他在 1954 年曾这样说过。他未能预料到抽象掉细节的实用性——至少对我们这些凡夫俗子来说是如此。"
+        },
+        {
+          "en": "AI removes the need for programmers to perform many tasks that were previously manual, but this is not the first time this has happened in computing history. In an essay on AI’s impact on coding for The New York Times Magazine in March 2026, the journalist Clive Thompson interviewed a longtime software developer, Rachel Gollub, who drew an analogy with methodologies that removed the need to manage the memory of the computer itself. When newer languages came onto the scene that didn’t require memory management, such as JavaScript in 1995, some older programmers were aghast and deemed this to be not ‘real coding’. But as Thompson explains: ‘Memory management is crucial in only a subset of coding tasks today, such as with devices that don’t have much computing power. The vast majority of the software industry has moved on.’",
+          "zh": "人工智能免去了程序员执行许多以往需要手动操作的任务，但这在计算机历史上并非首次发生。在2026年3月发表于《纽约时报杂志》的一篇关于人工智能对编程影响的文章中，记者Clive Thompson采访了一位资深软件开发者Rachel Gollub，后者将其与过去免除计算机自身内存管理需求的技术方法进行了类比。当1995年出现如JavaScript这样无需内存管理的新型编程语言时，一些老一辈程序员大为震惊，认为这根本不是“真正的编程”。但正如Thompson所解释的：“如今，内存管理仅在一小部分编程任务中至关重要，比如在计算能力较低的设备上。软件行业的绝大多数领域早已向前迈进。”"
+        },
+        {
+          "en": "So if that’s a longer view of the history of programming, where might we be headed next? I am hesitant to offer too much in the way of prediction, but some possible futures are beginning to emerge. Of course, this is sometimes easier to state than to actually internalise. I saw a hint of this in how I thought about the software world of Star Trek.",
+          "zh": "那么，如果这是对编程历史更长远的回顾，我们接下来可能会走向何方？我不太想做过多的预测，但一些可能的未来已开始显现。当然，这一点有时说起来容易，真正内化于心却很难。我从自己对《星际迷航》（Star Trek）中软件世界的思考中，就隐约体察到了这一点。"
+        },
+        {
+          "en": "The TV series Star Trek: the Next Generation (1987-94), my main touchstone of the franchise, premiered when I was in kindergarten. I had a Star Trek: TNG-themed lunchbox as well as several action figures. If you ask (and maybe you shouldn’t?), I can go deep on the geopolitics of the galaxy and the post-scarcity society of the United Federation of Planets. Yet while my love of Star Trek runs deep, when watching the show, and especially after I first learned how to code, I often felt that its portrayal of computer programming seemed wrong. You just speak to the computer, telling it what you want to do, and it does it. This didn’t seem like the hard work of writing software; it was just some loosey-goosey conversation. Want to analyse some information? The ship’s computer will do that for you. Want an entertaining experience on the Holodeck of the Enterprise that mimics 1940s San Francisco? Simple as speaking that out loud.",
+          "zh": "电视剧《星际迷航：下一代》（1987-94）是我了解这一系列作品的最主要基准，它首播时我还在上幼儿园。我曾有一个《星际迷航：下一代》主题的饭盒，还有好几个可动人偶。如果你问起（不过也许你不该问？），我可以对银河系的地缘政治以及星际联邦的后稀缺社会侃侃而谈。然而，尽管我对《星际迷航》的热爱十分深沉，但在看剧时——尤其是在我第一次学会写代码之后——我常常觉得剧中对计算机编程的描绘似乎有些不对劲。你只需要对计算机说话，告诉它你想做什么，它就会照做。这看起来一点都不像是编写软件这种硬核繁重的工作，不过是些随心所欲的闲聊罢了。想分析某些信息？飞船的计算机就能帮你搞定。想在“企业号”的全息甲板上体验模拟20世纪40年代旧金山的娱乐项目？只要大声说出来就行，就这么简单。"
+        },
+        {
+          "en": "There could be a downside to this natural language process in Star Trek, where a user would get something unanticipated, such as when a crew member inadvertently asks for a character in a Sherlock Holmes holodeck story who can defeat the android Data instead of Holmes, and suddenly there’s an AI hologram Moriarty capable of controlling the ship. Nevertheless, this didn’t seem like programming. It was just too easy.",
+          "zh": "在《星际迷航》（Star Trek）中，这种自然语言处理方式可能会带来弊端：用户可能会得到意想不到的结果。例如，一名船员无意中要求在歇洛克·福尔摩斯的全息模拟故事中生成一个能够击败仿生人 Data（而非福尔摩斯）的角色，结果突然出现了一个能够控制整艘飞船的 AI 全息莫里亚蒂（Moriarty）。尽管如此，这看起来依然不像编程，因为它实在太简单了。"
+        },
+        {
+          "en": "The growth of AI coding suggests I was wrong. I didn’t realise that programming could be both working with the nitty-gritty of text and also conjuring up entire programs from conversations, even in plain English. Centuries ahead, the Star Trek characters may not be typing code, but they are still instructing machines to build software.",
+          "zh": "AI 编程的发展表明我错了。我当时没有意识到，编程既可以是精细钻研文本细节，也可以是仅凭对话——甚至只是日常英语——就能凭空构想出整个程序。在几个世纪之后，《星际迷航》中的角色或许不再敲击代码，但他们依然在指示机器来构建软件。"
+        },
+        {
+          "en": "Some programmers still find value in writing code themselves, line by line",
+          "zh": "一些程序员依然认为，由自己一行行亲自编写代码是有价值的。"
+        },
+        {
+          "en": "And yet, I still find it hard to always internalise this future, for alongside what remains unchanged, there is so much instability. I sometimes wonder if the Star Trek future is more of a wish than a reality when it comes to programming, for at some point in AI sophistication and power, perhaps we will just be abdicating the decision-making and the act of choosing what we really want the software to be, and eventually that might not be programming at all.",
+          "zh": "然而，我仍然觉得很难时刻将这种未来内化于心，因为在那些保持不变的事物之外，还存在着如此多的不稳定因素。有时我会想，在编程领域，《星际迷航》式的未来是否更像是一种愿望而非现实；因为当人工智能的复杂度和能力发展到一定程度时，也许我们就会彻底放弃决策权，不再去选择自己究竟希望软件成为什么样子，而到那个时候，这可能根本就不能算作编程了。"
+        },
+        {
+          "en": "As AI has spread into software creation, some programmers agree. At least for now, they find value in writing code themselves, line by line. Alongside the AI agentic future, then, this might suggest a more artisanal path, one that likely involves agreement with a sentence in the classic computer science textbook Structure and Interpretation of Computer Programs (first published in 1984), also known as the Wizard Book due to the very medieval image on its cover: ‘Thus, programs must be written for people to read, and only incidentally for machines to execute.’",
+          "zh": "随着人工智能渗透到软件开发中，一些程序员表示赞同。至少就目前而言，他们觉得一行行亲自编写代码依然富有价值。因此，在 AI 智能体主导的未来之外，这或许指明了一条更具工匠色彩的道路。这条道路很可能认同经典计算机科学教材《计算机程序的构造和解释》（Structure and Interpretation of Computer Programs，首版于 1984 年，因封面上极具中世纪风格的画像又被称为“巫师书”）中的一句话：“因此，程序必须是为了给人读而编写的，顺便供机器执行。”"
+        },
+        {
+          "en": "The programmer Les Orchard recently described this divide as one between the ‘craft-lovers’ and the ‘make-it-go people’:",
+          "zh": "程序员莱斯·奥查德（Les Orchard）最近将这种分歧描述为“手艺爱好者”与“能跑就行派”之间的分歧："
+        },
+        {
+          "en": "Before AI, both camps were doing the same thing every day. Writing code by hand. Using the same editors, the same languages, the same pull request workflows. The craft-lovers and the make-it-go people sat next to each other, shipped the same products, looked indistinguishable. The motivation behind the work was invisible because the process was identical.",
+          "zh": "在 AI 出现之前，这两个阵营每天都在做着同样的事情：手写代码，使用相同的编辑器、相同的语言、相同的 pull request 工作流。注重手艺的人与追求“能跑就行”的人并肩而坐，交付着相同的产品，表面上毫无二致。因为工作流程完全相同，隐藏在工作背后的动机也就无从察觉。"
+        },
+        {
+          "en": "AI has exposed this divide and the nature of their grief and excitement.",
+          "zh": "AI 揭示了这种分歧，也暴露了他们各自悲伤与兴奋的本质。"
+        },
+        {
+          "en": "This in some ways reminds me of the distinction in moral philosophy between consequentialism and virtue ethics. What is morally good? To paint with a broad brush, consequentialists say that we have to pay attention to the consequences of our choices, so, for example, we might be required to do whatever results in the most good for the most people (as per utilitarianism). On the other hand, virtue ethics involves cultivating various virtues that are inherently valuable: it is good to tell the truth, for instance, because honesty is a virtue worth developing.",
+          "zh": "这在某种程度上让我想起了道德哲学中后果主义（consequentialism）与德性伦理学（virtue ethics）的区别。什么是道德上的善？概括地说，后果主义者主张我们必须关注选择所带来的后果，例如，我们可能被要求去做出能为最多人带来最大福祉的事（如功利主义所主张的）。另一方面，德性伦理学则主张培养各种本身就具有价值的美德：例如，说真话是好事，因为诚实是一种值得培养的美德。"
+        },
+        {
+          "en": "Programmers who have adopted these new AI-enhanced kinds of programming seem much more consequentialist. Can I make more software better and faster, they ask themselves. If so, then let AI rip. But the holdouts, or the ones who at least find value in hand-coding from time to time, have a more virtue-ethics kind of approach. They find inherent value in specific activities involved in software creation: learning and understanding how code operates, the finer details of an algorithm or programming library, or even the management of computer memory.",
+          "zh": "采用了这些新型 AI 增强编程方式的程序员似乎更偏向结果主义。他们问自己：我能否更好、更快地做出更多软件？如果可以，那就让 AI 放手去做吧。但那些坚守者，或者至少认为偶尔纯手写代码仍有价值的人，则采取了一种更偏向美德伦理学的方法。他们能在软件创作所涉及的特定活动中找到内在价值：学习并理解代码如何运行、算法或编程库的微妙细节，甚至是计算机内存的管理。"
+        },
+        {
+          "en": "I myself like tinkering with lines of code sometimes, but other times (OK, perhaps most of the time) it can be quite maddening, and I might want to have AI help out or just plain Do The Thing. Some programmers will wish to go full vibe-coding, others remain entirely artisan and hand-coded, and many a complex and ever-changing AI-enhanced process is somewhere in between. To paraphrase a line from the discussion in the Jewish Talmud of a legal dispute adjudicated by a heavenly voice, whether agentic coding or C++, these are all the words of the living compiler. They are all programming.",
+          "zh": "我自己有时也喜欢折腾几行代码，但其他时候（好吧，也许大部分时候）这会让人相当抓狂，我可能希望有 AI 来帮忙，或者干脆直接“把事办妥”。有些程序员希望全盘接受“氛围编程”（vibe-coding），另一些人则保持完全的匠人精神和纯手写代码，而许多复杂且瞬息万变的 AI 增强流程则介于两者之间。套用犹太典籍《塔木德》中关于天音裁决法律争端讨论的一句话：无论是智能体编程（agentic coding）还是 C++，这些都是“活生生的编译器之言”。它们全都是编程。"
+        },
+        {
+          "en": "Using text to program felt like the magical process of coercing the world around me",
+          "zh": "用文本来进行编程，感觉就像是一个迫使我周围的世界顺从我的神奇过程。"
+        },
+        {
+          "en": "No matter where a programmer might fall on this continuum, it is OK for them to mourn the loss of something that they have learned, that they are an expert in, and that they even enjoy doing. For example, as much as debugging – the process of getting rid of errors in your code and narrowing the gap between how you want software to work and what it actually does – is a pain, there is something in the delight and satisfaction of figuring something out. The finer details of debugging are an art form, and outsourcing some of that to machines might mean the death of off-by-one errors or missing semicolons, or other problems that were once common. Whether it’s the art of debugging, or honing an algorithm, or just playing with the fiddly details of code, there can be a certain amount of sadness for a programmer over what they might not spend time doing any longer. If a programmer were to lament all of this to me (or if I were to simply admit this to myself), I would respond by saying: ‘Live with the loss for a bit. And then get excited about how this is all still part of the process of programming.’",
+          "zh": "无论程序员在这个连续体中处于什么位置，他们为自己曾经学过、精通乃至乐在其中的东西的消逝而感到伤感，都是很正常的。例如，尽管调试代码——即消除代码中的错误，缩小你期望软件如何运行与它实际如何运行之间差距的过程——是一件痛苦的事，但解开难题时所带来的欣喜与满足感却别具魅力。调试的微妙细节堪称一门艺术，而将其中一部分工作外包给机器，可能意味着“差一错误”、遗漏分号或曾经屡见不鲜的其他问题将不复存在。无论是调试的艺术、打磨算法，还是仅仅琢磨代码中那些繁琐的细节，程序员都可能会因为自己可能不再花时间去做这些事而感到一丝伤感。如果有程序员向我倾诉这一切（或者如果我只是向自己承认这一点），我会回应道：‘先感受一会儿这种失落吧。然后再去为这一切依然属于编程过程的一部分而感到兴奋。’"
+        },
+        {
+          "en": "I myself mourn the magical part of software creation. I feel the loss of a time when coding, with its precise text, could generate amazing visualisations on a screen, yet was still finicky enough to require the attention to detail and complexity that a trained programmer could be proud of. Even in Harry Potter you still had to spend several years at Hogwarts to learn the proper work of wizardry. I came of age when using text to program felt like the magical process of coercing the world around me, but still required effort and time. Sometimes it failed, and other times I was able to construct an entire digital cosmos. It was craft and work and sorcery.",
+          "zh": "就我个人而言，我深深怀念着软件创作中那份如魔法般的奇妙。我感叹于那个时代的逝去：那时的编程凭借精准严谨的文本，就能在屏幕上呈现出令人惊叹的视觉效果，然而它又足够繁复讲究，需要受过专业训练的程序员付出引以为傲的专注与细致。即使在《哈利·波特》的世界里，你依然必须在霍格沃茨苦读数年，才能掌握正统的魔法之道。在我成长的那个时代，用文本来编写程序就像是在施展掌控周围世界的魔法，但它依然需要付出切实的努力与时间。有时尝试会以失败告终，而有时，我却能构建出一整座数字宇宙。那既是手艺，也是劳动，更是奇妙的巫术。"
+        },
+        {
+          "en": "Ultimately, I believe we can learn how to think about the changes in programming – both in the loss programmers might feel and this longer view of software creation – through looking at the Talmud and a curious tale found within it. This story tells of Moses in conversation with God. In the midst of this chat, Moses is transported forward more than 1,000 years into his future and plopped into the back of the study hall of a rabbi that God has just told Moses about. As he listens to this rabbi – Rabbi Akiva – speak about Jewish law, Moses is utterly confused. This is surprising because Moses is supposed to have had a direct connection to God and received the Torah itself from the heavens. How could he not know what is going on in an explication of Jewish knowledge? Finally though, Rabbi Akiva explains the source of his insights to his classroom: it was transmitted by Moses from God at Sinai. And at that moment, Moses is soothed. Why so? Because he can recognise that there has been a clear tradition from him to this rabbi far-off in his own future. This tale demonstrates to me that even when something might seem novel, if it is linked to what has come before it – even if you don’t understand this new thing – this tradition can provide a sense of continuity, a recognition that this is all part of a single process and approach from old to new.",
+          "zh": "最终，我相信我们可以通过塔木德以及其中一则奇特的故事，来学会如何看待编程的变化——无论是程序员可能感受到的失落感，还是关于软件创作的更长远的视角。这个故事讲述了摩西与上帝的对话。在对话进行中，摩西被传送到了他一千多年后的未来，直接落在了上帝刚刚向他提起的一位拉比的讲经堂后方。当他听着这位拉比——阿基瓦拉比（Rabbi Akiva）——讲论犹太律法时，摩西感到彻底迷糊了。这很令人惊讶，因为摩西本应与上帝有直接的联系，并且从天上亲自领受了托拉。他怎么会听不懂对犹太知识的阐释呢？不过最后，阿基瓦拉比向课堂解释了他这些见解的来源：它们是由摩西在西奈山从上帝那里传授下来的。就在那一刻，摩西释怀了。为什么会这样？因为他能够认出，从他自己到这位远在未来的拉比之间，存在着清晰的传承。这个故事向我表明，即便某事看起来可能很新奇，但只要它与过去的事物相连——哪怕你并不理解这个新事物——这种传统也能提供一种连续感，让人认识到这一切其实都是从旧到新单一进程与方法的一部分。"
+        },
+        {
+          "en": "Whether focusing on the ever-changing nature of programming or not, we are all part of a tradition. We cannot exist absent culture, what our ancestors have done, and the choices made in the past. In programming, not only has code always changed, but it has allowed us to get further and further away from the persnickety weirdness of the silicon and metal of our machines. If programmers don’t have that historical sense, not only will programming feel like something without any foundation, but they will be unable to understand how it has always been changing.",
+          "zh": "无论我们是否将目光聚焦于编程那千变万化的本质，我们所有人都是传统的一部分。脱离了文化、先辈的业绩以及过去所做出的选择，我们便无法存在。在编程领域中，代码不仅一直在变，而且它还让我们得以一步步远离机器中硅与金属那些挑剔而古怪的特性。如果程序员缺乏这种历史感，编程不仅会变成一种毫无根基的事物，而且他们也将无法理解编程是如何一直在演变着的。"
+        },
+        {
+          "en": "For example, we can see hints of our current moment in computing history in the idea of ‘end-user programming’, as well as the larger quest for democratising software development and customised programs. This was a decades-long desire for users to be able to modify their software, or even create their own tools, and not leave this to the software developer elite. As part of this, over the years we have been given spreadsheets and their programmable functionality, and there was even HyperCard, a Macintosh authoring environment back in the day that allowed – among other things – the user to drag buttons around on the screen and make them do things, but also incorporated a complete programming language under the hood (HyperCard was my on-ramp to programming). Our current moment of AI-facilitated software generation feels like part of this tradition. But without this longer perspective, we are doomed to an eternal present embodied by the computing luminary Alan Kay’s tongue-in-cheek definition of technology as anything that was invented after you were born.",
+          "zh": "例如，我们可以在“终端用户编程”这一理念中，以及在对软件开发民主化和定制化程序的不懈追求中，看到我们当今计算历史发展阶段的蛛丝马迹。几十年来，人们一直渴望让用户能够修改自己的软件，甚至创建自己的工具，而不必将这一切完全留给软件开发精英。作为这一进程的一部分，多年来我们见证了电子表格及其可编程功能的出现，甚至还曾有过 HyperCard——这是一款昔日的 Macintosh 创作环境，它除了允许用户在屏幕上拖拽按钮并为其赋予功能之外，其底层还内置了一门完整的编程语言（HyperCard 就是我踏上编程之路的引路者）。我们如今所处的这个由人工智能赋能软件生成的时代，感觉正是这一传统的一部分。然而，如果缺乏这种更长远的视角，我们就注定只能活在一个永恒的当下，正如计算机界泰斗阿兰·凯（Alan Kay）半开玩笑地对技术的定义那样：“技术就是任何在你出生之后才被发明出来的事物。”"
+        },
+        {
+          "en": "Of all the possible AI-mediated futures ahead, I believe a response to one of the newest AI models might point us in the direction in which we are actually going. Ethan Mollick, associate professor at the Wharton School of the University of Pennsylvania, had been using Anthropic’s Fable version of Claude to construct entire pieces of software with minimal direction and involvement, creating a variety of games as well as novel maps based on travel times. Mollick found this method of programming to be less software developer or even software wizard, and more the role of the ‘patron’; as he recently wrote in his Substack: ‘I describe what I want, I pay for it, and I judge the result. The conjuring happens somewhere I cannot watch, in hundreds of small choices I never get a vote on. The work has shifted from process to outcome. I no longer steer; I commission.’",
+          "zh": "在所有可能的由人工智能主导的未来中，我相信对其中一个最新人工智能模型的反应，或许能为我们指明实际前进的方向。宾夕法尼亚大学沃顿商学院副教授伊森·莫利克（Ethan Mollick）一直在使用Anthropic的Claude（Fable版本），在只需极少指导和参与的情况下构建完整的软件，创作了各种游戏以及基于旅行时间的创新地图。莫利克发现，这种编程方法与其说是软件开发人员，甚至不如说是软件奇才，反而更像是“赞助人”的角色；正如他最近在Substack上写的那样：“我描述我想要的东西，我为此付费，然后我来评判结果。魔法在某个我无法观看的地方发生，在数百个我永远无法投票的小决定中。工作已经从过程转向了结果。我不再掌舵；我只是在委托。”"
+        },
+        {
+          "en": "Of course, this patron-style version of the programming future needn’t be the only one. For example, Steve Krouse, a programmer who has thought deeply about the future of software and AI, points towards a less agentic path built around tight feedback loops and a more involved approach for software creation.",
+          "zh": "当然，这种“赞助人风格”的编程未来并非唯一的选择。例如，深入思考过软件和人工智能未来的程序员史蒂夫·克劳斯（Steve Krouse）指出了一条较少依赖智能代理的道路，该道路围绕着紧密的反馈循环以及更具参与感的软件创作方式。"
+        },
+        {
+          "en": "The programming experts will be able to do even more than is currently possible, making feats of software once unimaginable into realities",
+          "zh": "编程专家将能够实现比目前更多的功能，将曾经无法想象的软件壮举变为现实。"
+        },
+        {
+          "en": "Whatever the future looks like, there appears to be space for design, for taste and for programming expertise – without the abdication of all decisions to the machine. As the programmer and AI commentator Simon Willison put it: ‘When I look at my conversations with the agents, it’s very clear to me that this is moon language for the vast majority of human beings.’",
+          "zh": "无论未来如何，设计、审美品味和编程专业知识似乎依然有其生存的空间——而无需将所有决策拱手让给机器。正如程序员兼人工智能评论员西蒙·威利森（Simon Willison）所说：“当我回顾自己与智能代理的对话时，我非常清楚，对于绝大多数人类来说，这就像是外星语。”"
+        },
+        {
+          "en": "Perhaps in time, though, the type of expertise needed to thrive as a programmer will evolve. If my 10-year-old can imagine a game and make it real, without knowing any languages, this suggests that a wider, different population of people could be instructing tomorrow’s machines. And, alongside this, the programming experts will be able to do even more than is currently possible, making feats of software that were once unimaginable into realities. (This even fits with the conversational programming of the Star Trek world, which also has elite developers, such as Lewis Zimmerman and his Emergency Medical Hologram, or Noonien Soong who creates Data.)",
+          "zh": "或许假以时日，程序员要获得成功所需的专业技能将会不断演变。如果我10岁的孩子不用学习任何编程语言，就能构思出一款游戏并将其变为现实，这就表明，更广泛、不同群体的人将能够指挥明天的机器。与此同时，编程专家们将能够做的事情会比现在更多，从而把曾经无法想象的软件壮举变成现实。（这甚至与《星际迷航》世界中的对话式编程不谋而合，其中同样有顶尖的开发者，比如创造了紧急医疗全息图的刘易斯·齐默尔曼，或是创造了“数据”的努尼恩·宋。）"
+        },
+        {
+          "en": "The long view of programming – spanning switches, punchcards, languages and now AI – suggests that change is inevitable. The pioneering computer scientist Alan Perlis once noted the following: ‘Is it possible that software is not like anything else, that it is meant to be discarded: that the whole point is to always see it as a soap bubble?’ Maybe this is true not just for each piece of software we make but for the nature of programming itself. What code is and how programs are written are evanescent phenomena. It is always the same but also always different, temporary and transient. Perhaps the book that coders should devote themselves to in order to truly understand the long sweep of programming is not the Wizard Book then, but Ecclesiastes. As Ecclesiastes might have noted, ‘one form of coding goes and another form comes, but programming remains forever.’",
+          "zh": "审视编程发展的漫长历程——从开关、打孔卡、编程语言到如今的人工智能——变革是不可避免的。先驱计算机科学家艾伦·佩利斯（Alan Perlis）曾指出：“软件会不会不同于其他任何事物，它是注定要被抛弃的：其全部意义就在于永远把它看作一个肥皂泡？”也许不仅我们制作的每一个软件如此，编程本身的性质也是如此。代码是什么以及程序如何编写，都是稍纵即逝的现象。它总是一成不变，却又总是千变万化，既短暂又无常。那么，为了真正理解编程的漫长演变，程序员们应该研读的书籍或许不应是《魔法书》，而是《传道书》。正如《传道书》可能会指出的那样：“这一种编码方式离去，那一种编码方式到来，唯有编程永远长存。”"
+        }
+      ]
+    },
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/making-fashion-for-the-soviet-citizen/",
+      "lang": "en",
+      "orig_title": "Making Fashion for the Soviet Citizen",
+      "title": "为苏联公民制作时尚",
+      "category": "历史",
+      "intro": "在苏联的头几十年里，时尚曾被视为资产阶级的矫揉造作。然而到了二十世纪下半叶，苏联开始扶持自己的时装屋，试图开发出具有鲜明苏联特色的服装风格。",
+      "clues": [
+        "苏联计划经济对轻工业与服装制造业的影响",
+        "冷战时期苏联的时装秀与文化外交"
+      ],
+      "read_time": "约 2 分钟",
+      "paragraphs": [
+        {
+          "en": "In the early years of the Soviet Union, Communist authorities generally viewed fashion as a bourgeois affectation. But, as historian Olha Korniienko writes, that changed in the second half of the twentieth century, when the USSR cultivated fashion houses that sought to develop distinctly Soviet styles.",
+          "zh": "在苏联统治的早期，共产主义当局通常将时尚视为资产阶级的矫揉造作。但正如历史学家奥尔哈·科尔尼延科（Olha Korniienko）所写的那样，这种情况在20世纪下半叶发生了变化，当时苏联培植了一些旨在发展出鲜明苏联风格的时装屋。"
+        },
+        {
+          "en": "Korniienko writes that the first of these fashion houses opened in Moscow in 1934 but soon shut down due to World War II and didn’t reopen again until 1944. It expanded in the postwar years as clothing and shoe factories were also just getting back on their feet.",
+          "zh": "科尔尼延科写道，这些时装屋中的第一家于1934年在莫斯科开业，但不久因第二次世界大战而关门，直到1944年才重新开业。随着服装和鞋类工厂也在逐渐恢复元气，它在战后几年里不断扩张。"
+        },
+        {
+          "en": "Over the next few years, a dozen more fashion houses opened across the Soviet republics, and that number eventually grew to thirty-eight by 1977. Some of these institutions designed clothes of all kinds, while others were devoted to specific kinds of products, such as hosiery or women’s outerwear. The original location in Moscow became the All-Union Fashion House, a clearinghouse for developing and sharing ideas across the other houses.",
+          "zh": "在接下来的几年里，苏联各加盟共和国又增设了十几家时装屋，到1977年，这一数字最终增长到38家。其中一些机构设计各种服装，而另一些则专注于特定类别的产品，例如长筒袜或女性外套。最初位于莫斯科的那家时装屋成为了全苏时装屋，这是一个在其他时装屋之间开发和分享创意的集散中心。"
+        },
+        {
+          "en": "Korniienko writes that fashion house employees were instructed to use inexpensive materials, even when making samples for international exhibitions. But designers had space to explore creative ideas. They took group trips to culturally and historically significant locations for inspiration, and some designers got a free “creative day” once a week to visit museums or libraries or spend time outdoors.",
+          "zh": "科尔尼延科写道，时装公司员工被指示使用廉价材料，即便在制作国际展览的样衣时也是如此。但设计师们拥有探索创意的空间。他们结伴前往具有文化和历史意义的地点寻找灵感，一些设计师每周还能获得一个免费的“创作日”，去参观博物馆、图书馆或在大自然中度过。"
+        },
+        {
+          "en": "Authorities also encouraged designers to study folk traditions, viewing aesthetic principles that emerged “organically” as necessarily harmonious. Designers from Lviv, Ukraine, for example, traveled to villages in the Carpathian Mountains alongside scholars of folk art to study the materials and styles used by artisans in the region. They also drew on patriotic motifs, for example, using material from military overcoats in women’s clothes.",
+          "zh": "当局还鼓励设计师研究民间传统，认为“自然”涌现的美学原则必然是和谐的。例如，来自乌克兰利沃夫的设计师与民间艺术学者一起前往喀尔巴阡山脉的村庄，研究该地区工匠所使用的材料和风格。他们还借鉴了爱国主义图案，例如在女装中采用军用大衣的面料。"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "更多探索"
+        },
+        {
+          "en": "The USSR’s “Invisible Cuisine”",
+          "zh": "苏联的“隐形美食”"
+        },
+        {
+          "en": "However, Korniienko writes, the designers’ visions didn’t always translate to the streets. The Soviet Union focused much of its capital on heavy industry, which sometimes resulted in insufficient materials, equipment, and labor in light industries such as garment-making. And, under the metrics of the planned economy, factories were judged more on the quantity than on the quality of their products, which encouraged cutting corners to reach goals.",
+          "zh": "然而，科尔尼延科写道，设计师们的构想并不总能付诸街头实践。苏联将大量资金投入重工业，这有时导致服装等轻工业的材料、设备和劳动力不足。此外，在计划经济的衡量标准下，工厂主要根据产品的数量而非质量来接受考核，这助长了为达成目标而偷工减料的行为。"
+        },
+        {
+          "en": "Beyond designing clothes, the fashion houses were also tasked with helping to create the “new Soviet person,” who would harmonize individual and social needs. The institutions published magazines and booklets explaining Soviet fashion as simple, modest, convenient, and tasteful.",
+          "zh": "除了设计服装，这些时装屋还肩负着帮助塑造“新苏联人”的任务，他们将协调个人与社会的需求。这些机构出版了杂志和小册子，将苏联时尚解释为简单、朴素、便捷和有品位的。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周通讯"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填字段"
+        },
+        {
+          "en": "Korniienko writes that fashion houses also communicated with the public domestically and with peers in other countries using fashion shows. They opened exhibition halls and hired models, who were chosen not just for their looks but also for their standing as good Communist Party members with language skills that would allow them to represent their country internationally.",
+          "zh": "科尔尼延科写道，时装屋还通过时装秀与国内公众以及其他国家的同行进行交流。他们开设展厅并聘用模特，这些模特的选择不仅看重外表，还看重其作为优秀共产党员的政治站位，以及能够代表国家走出国门的外语能力。"
+        },
+        {
+          "en": "Fashion shows were also often held at factories, universities, and other public locations. They included talks by art critics and designers who explained the appropriate situation for each item of clothing and how to style it.",
+          "zh": "时装秀也经常在工厂、大学和其他公共场所举行。活动中包括艺术评论家和设计师的讲座，他们会解释每件服装的适宜场合以及如何进行搭配。"
+        }
+      ]
+    },
+    {
+      "source": "The Public Domain Review",
+      "link": "https://publicdomainreview.org/essay/wonderful-weather",
+      "lang": "en",
+      "orig_title": "Wonderful Weather: Floods and Foreboding in 17th-Century Britain",
+      "title": "奇妙天气：17世纪英国的洪水与预兆",
+      "category": "历史与文化",
+      "intro": "本文探讨了17世纪英国对异常天气与灾难的文化解读。以1607年布里斯托尔海峡的大洪水为例，当时的人们常将极端天气视为上帝对人类道德沦丧的惩罚，催生了早期现代印刷业中对奇闻异事和小册子的狂热追捧。",
+      "clues": [
+        "小冰期时期的气候变化与英国早期现代印刷业的发展",
+        "17世纪英国宗教改革后社会对天灾与神圣天意的普遍观念"
+      ],
+      "read_time": "约 9 分钟",
+      "paragraphs": [
+        {
+          "en": "Wonderful Weather Floods and Foreboding in 17th-Century Britain",
+          "zh": "美妙的天气：17世纪英国的洪涝与预兆"
+        },
+        {
+          "en": "When the Bristol Channel flooded in 1607, it was not just one of the worst natural disasters in British history, it was also a sign, for many, that they had strayed from the path of God. Erik Crnkovich examines the overlap of miraculous weather and the early modern printing industry, which cultivated a thirst for all things occult, exotic, and odd.",
+          "zh": "当1607年布里斯托尔湾发生洪灾时，这不仅是英国历史上最严重的自然灾害之一，在许多人看来，这也是他们偏离上帝之道的迹象。埃里克·克恩科维奇（Erik Crnkovich）探讨了奇迹般的天气与早期的现代印刷业之间的交集，正是这种印刷业培养了人们对所有神秘、异域和奇异事物的渴望。"
+        },
+        {
+          "en": "October 28, 2026",
+          "zh": "2026年10月28日"
+        },
+        {
+          "en": "When the Bristol Channel flooded on January 30, 1607, pamphlets describing it as God’s warning to a wayward people likewise flooded out of London’s booming presses. Rare weather events of all sorts are ironically commonplace in seventeenth-century news — a century otherwise tempestuous in its frequent, often literal, chopping and changing in church and state. In fact, the two are reflections of each other. True, British weather was consistently inconsistent during the Little Ice Age, a period of prolonged cold and wet that would not end for another two centuries. But the headlines reporting “prodigious” thunderstorms, “miraculous” apparitions, and “terrible” earthquakes were often followed by interpretations of them as moral weathervanes — divine providence, a sign to repent and return to the proverbial straight and narrow.",
+          "zh": "1607年1月30日布里斯托尔海峡遭遇洪水时，将这场灾难描述为上帝对误入歧途的人们的警告的小册子，也如潮水般从伦敦蓬勃发展的印刷厂里涌出。在17世纪的新闻中，各种罕见的天气事件具有讽فاض性地屡见不鲜——在这个世纪里，教会和国家的动荡频繁且往往是字面意义上的剧烈更迭。事实上，这两者是彼此的映照。诚然，在小冰期期间，英国的天气一直阴晴不定、反常多变，这段持续寒冷潮湿的时期还要再过两个世纪才会结束。然而，报道“惊人”雷暴、“奇迹”显现和“可怕”地震的头条新闻之后，往往伴随着对这些现象的道德解读——将其视为神圣的天意，是让人忏悔并重回传统正道的信号。"
+        },
+        {
+          "en": "It is perhaps little surprise, then, that the pamphleteer William Jones rushed to the presses when a storm surge inundated 518 square kilometres surrounding the Bristol Channel. Present scholarship counts 2,000 recorded deaths, making it one of Britain’s worst natural disasters and, according to Jones, a judgement from God.1",
+          "zh": "因此，当一次风暴潮淹没布里斯托尔湾周围518平方公里的土地时，小册子作家威廉·琼斯（William Jones）匆忙付诸印刷，这或许也就不足为奇了。目前的学术研究统计记录在案的死亡人数为2,000人，这使其成为英国最严重的自然灾害之一，在琼斯看来，这也是来自上帝的审判。1"
+        },
+        {
+          "en": "Many are the dumb warnings of Destruction, which the Almighty God hath lately scourged this our Kingdom with; And many more are the threatening Tokens, of his heavy wrath extended toward us: All which in bleeding hearts, may enforce us to put on the true garment of Repentance.2",
+          "zh": "全能的上帝最近用这些灾难惩罚了我们的王国，这是毁灭带来的诸多沉默警告；他那沉重的愤怒向我们延伸，更是带来了更多充满威胁的征兆：所有这一切，都让我们这些流血的心不得不穿上真正悔改的外衣。2"
+        },
+        {
+          "en": "Like many disaster narratives, Jones starts his account with the truism that the morning of the flood was just like any other: the skies were clear and sunny, ploughmen cut their furrows, shepherds led their flocks to pasture, farmers set about their morning rounds in the yards when, suddenly, “mighty Hills of water” appeared on the horizon, “tumbling one over another”.3 The waters swept away buildings and bridges, inundated granaries and warehouses, and flooded the streets of Bristol; across the countryside, the carcasses of wild animals, drowned cattle, sheep, chickens, and (oddly) ducks dotted the flood waters. Some people managed to flee, some drowned; others sought refuge in trees and church steeples where they endured hunger and cold for days before rescue.",
+          "zh": "就像许多灾难叙述一样，琼斯在记述的开头便借用了那个老生常谈的说法：洪水爆发的那个早晨和往常没有任何区别：天空晴朗，阳光明媚，农夫在犁地，牧羊人赶着羊群去吃草，农场主们在院子里开始清晨的巡视，突然间，地平线上出现了“巍峨的水山”，“翻滚着交叠在一起”。3 洪水冲走了房屋和桥梁，淹没了粮仓和仓库，浸灌了布里斯托尔的街道；在乡野各处，野生动物的尸体、淹死的牛、羊、鸡以及（奇怪的是）鸭子点缀在洪水之中。有些人设法逃生，有些人溺水身亡；还有些人寻求避难于树木和教堂尖顶之上，在获救前忍饥挨饿了数日。"
+        },
+        {
+          "en": "A Protestant, Jones lays some of the blame on the “late Papistical Conspiracy of Traitors”, but the sinfulness is generally all-encompassing.4 This is less than surprising. The weight of morality in England was more immediate after the Reformation: clerical and saintly intermediaries between Creator and creation had been removed, innate sinfulness emphasised, and God positioned as a strict schoolmaster meting out punishment and reward. While prodigious events were acknowledged as natural, therefore, they were still thought of as induced by human immorality. Pamphleteers routinely draw on cardinal transgressions, such as adultery and blasphemy, but also charge specific places with specific penchants (Cork, usury; Tiverton, miserliness; Banbury, breaking the Sabbath). This waywardness required God to intervene, to exercise “special” providence to steer humankind along the path of “general” providence, the predetermined course set in stone at creation. Natural phenomena were often interpreted as signs of divine intervention in seventeenth-century print, particularly when preternatural in effect and prodigious in scale.5",
+          "zh": "身为新教徒的琼斯将部分责任归咎于“近来天主教徒的叛国阴谋”，但罪恶感总体上是无所不包的。4这并不令人意外。宗教改革后，英国的道德分量变得更加直接：造物主与受造物之间那些神职人员与圣徒的中介被取消了，人生来具有罪性这一点得到了强调，上帝则被定位为一位赏罚分明的严厉私塾先生。因此，尽管奇异事件被承认是自然的，但人们仍然认为是由人类的的不道德行为所引发的。小册子作者们例行公事般地利用通奸和亵渎神明等大罪，同时也指责特定地方有着特定的嗜好（科克好高利贷；蒂弗顿好吝啬；班伯里破坏安息日）。这种任性妄为需要上帝进行干预，行使“特殊”的天意，以引导人类沿着“一般”天意——即创世时一成不变的既定路线——前行。在十七世纪的印刷品中，自然现象经常被解释为神圣干预的迹象，特别是当其具有超自然的效果和惊人的规模时。5"
+        },
+        {
+          "en": "Jones emphasises the flood’s apocalyptically topsy-turvy nature: the land is turned to water, the rich are made poor, the fertile is laden with salt, and scholars are left dumbfounded. Yet the “merciless” waters also provide a stage for miraculous, divine acts of mercy. In Monmouthshire, a milkmaid stranded on a high bank is eventually saved, “through God’s good help”, when some large troughs are lashed together and two muscly men punt to the rescue.6 Moreover, Jones asks us to “mark what befell, at this time, of the strangeness of other creatures”: because, as the tide rose around the bank, the milkmaid found her haven “also covered over, with wild beasts” — dogs, cats, foxes, and rodents — “that thither to seek for succour” and yet, predator and prey mingled, “in this danger of life, they not once offered to express their natural envy: But in a gentle sort, they freely enjoyed the liberty of life.”7",
+          "zh": "琼斯强调了这场洪水具有末日般的颠倒乾坤的性质：陆地化为泽国，富人沦为赤贫，肥沃的土地布满盐碱，学者们也瞠目结舌。然而，这“残酷无情”的洪水也为展现奇迹般的、神圣的仁慈行为提供了舞台。在蒙茅斯郡，一名被困在高岸上的挤奶女工最终“借助上帝的恩助”得救了：几只大槽被绑在一起，两个壮汉撑着篙前去救援。6 此外，琼斯要求我们“注意此时其他生物的奇异遭遇”：因为随着潮水漫上河岸，挤奶女工发现她的避难所“也被野兽——狗、猫、狐狸和啮齿动物——所覆盖，它们到此寻求庇护”，然而，捕食者与猎物混杂在一起，“在这生死危机关头，它们一次也没有显露出天生的敌意：而是以温和的方式，自由地享受着生命的生趣。”7"
+        },
+        {
+          "en": "In a different account of the flood, A True Report of Certain Wonderful Overflowings of Water (1607), an anonymous author illustrates the miraculous with “tragi-comical” stories that are more eyebrow-raising than hair-raising. The author reports, for instance, that a man planning to travel to a local town to “be merry” had his horse saddled and at the ready when “the wind came about, the point of his compass was changed, his voyage by land was to be made by water, or else not at all.” Instead of fleeing on horseback (as some do in Jones’ account), the man abandons his steed and retreats up his roof, sitting “astride” its ridge. The anonymous author then gleefully describes how the roof is lifted off the house by the flood and begins to float — so “Neptune” could see “how well he could ride” — eventually, lo and behold, taking him to “the very town, where in the morning he meant to take up his inn.”8",
+          "zh": "在另一份关于洪水的记载《关于某些水患奇观的真实报告》（1607年）中，一位匿名作者用带有“悲喜剧”色彩的故事来阐述奇迹，这些故事与其说令人毛骨悚然，不如说让人匪夷所思。例如，作者报道说，有个男人正打算骑马去当地的一个城镇“寻欢作乐”，他的马也已备好鞍、随时待命，然而“风向突变，罗盘指针转了个个儿，他原本打算的陆上之行，若不是改走水路，就根本去不成了”。这名男子没有像琼斯文中所写的那样骑马逃生，而是弃马爬上了屋顶，跨坐在屋脊上。随后，这位匿名作者幸灾乐祸地描述了屋顶是如何被洪水从房体上托起并开始漂浮的——好让“海神”看看“他的骑术究竟有多好”——最终，说时迟那时快，屋顶竟载着他来到了“那个他原本打算在早晨去投宿的小镇”8。"
+        },
+        {
+          "en": "It is difficult to know how much credence a contemporary reader placed in these reports. But that there was wariness of spurious news is evidenced, if anything, by the lengths to which their writers went to assert their credibility. Some are, granted, no more than lip service: the author of the “tragi-comical” accounts above simply says they include “none but those that are true”.9 While a third account of the Bristol flood, entitled Lamentable Newes Out of Monmouthshire (1607), makes a more concerted effort, the author saying they initially refused to write on the disaster because “of the usual unfaithfulness of men ordinarily in reporting of such accidents”.10 More strident authors list the names and addresses of eyewitnesses. To prove his account of a miraculous rain shower of wheat, the author William Averell lists, among others, a clothier “Master William Geffreyes dwelling in Ipswich” and “John Bull, servant to Justice Germaye”.11 A True Relation of the Wonderful Apparition of a Cross in the Moon name-drops none other than the Lord Chancellor of Ireland.12 Generally, the higher up the social ladder a witness was, the more credible they were thought to be.",
+          "zh": "我们很难知道当代的读者对这些报道究竟信了几分。不过，当时的读者对虚假新闻确实心存戒备，这一点从作者们为了标榜自身可信度而采取的种种极端做法中就能得到证明。当然，有些做法不过是敷衍了事：上述那些“悲喜剧”风格报道的作者仅仅声称其中内容“无一虚言”。9 而关于布里斯托尔洪水的第三篇报道题为《蒙茅斯郡灾异纪实》（1607），则做出了更为煞费苦心的努力，作者称其起初拒绝撰写这场灾难，是因为“人们在报道此类事故时通常不够真实”。10 更有底气的作者则会列出目击者的姓名和住址。为了证实他关于一场小麦奇迹之雨的记述，作者威廉·阿弗雷尔（William Averell）列举了诸位见证人，其中包括一位名叫“居住在伊普斯威奇的呢绒商威廉·杰弗里斯师傅”以及“杰尔迈法官的仆人约翰·布尔”。11 《月现奇十字真纪》（*A True Relation of the Wonderful Apparition of a Cross in the Moon*）更是搬出了爱尔兰大法官的大名。12 通常而言，目击者的社会阶层越高，其言论就被认为越可信。"
+        },
+        {
+          "en": "The pamphlets were immensely popular, questions about their veracity notwithstanding. Overall, the sixteenth and seventeenth centuries witnessed an “early modern vogue for the preternatural”, to quote historian of science Lorraine Daston, a passion for anything whiffing of oddities, the occult, witchcraft, or exotic news from beyond the horizon.13 The skies above Britain were no different. This fascination was partly academic: unusual natural phenomena of all sorts stood out in the prevailing scientific paradigm of Francis Bacon as providing a better window into the natural world than simply observing its smooth, quotidian ticking over. But there was also a millenarian culture of moral crisis — tensions between Catholics and Protestants, Roundheads and Cavaliers, Puritans and everyone — that left the public searching for omens. The apogee of the pamphlet and broadside, “true” and “certain” reports of marvels, wonders, and prodigies of all sorts flooded the market, sold from shops around St Paul’s Cathedral, London, huckstered outside of theatres and alehouses, or carried by peddlers into the countryside.14",
+          "zh": "这些小册子极受欢迎，尽管其真实性备受质疑。总的来说，正如科学史学家洛林·达斯顿（Lorraine Daston）所言，十六和十七世纪迎来了“前自然事物的早期现代风尚”，人们对任何带有奇异色彩、神秘主义、巫术或地平线外异国新闻的事物都充满狂热。13 英国上空的情况也不例外。这种痴迷部分具有学术性质：在弗朗西斯·培根盛行的科学范式中，各类罕见的自然现象脱颖而出，相比于简单观察自然界平稳日常的运转，它们为人们窥探自然世界提供了一个更好的窗口。但当时也存在一种充满道德危机感的千禧年主义文化——天主教徒与新教徒、圆颅党与保王党、清教徒与其他所有人之间的紧张关系——这使得公众不断寻找各种预兆。随着小册子和单页印刷品走向鼎盛，各种有关奇迹、奇观和奇事的“真实”与“确凿”报告充斥了市场，它们在伦敦圣保罗大教堂周边的店铺出售，在剧院和酒馆门外叫卖，或者由小贩带到乡间。14"
+        },
+        {
+          "en": "Not all prodigies, however, were immediately accepted as true signs from on high.15 Jones argues for the providential nature of the flood in Gods Warning by underscoring its preternatural quality — how animals that would usually fight like cats and dogs did not “express their natural envy”. But other pamphleteers employ historical analogy or theological argumentation to assert that the lightning, hail, or winds they report are more than just bad weather. The author of A True Report, for example, pairs his description with an account of a flood that happened in 1570, “that comparing the one with the other, God’s justice and mercy may both be seen”.16 A similar approach is taken by Averell in his report of the rain shower of wheat, prefacing a laundry list of sundry omens, ranging from “the noise and sound of trumpets from the skies” to “showers of blood.”17 In Lamentable Newes, readers eager to learn about the “great many” who were “utterly undone” advertised on the title page may have been disappointed to first wade through eleven pages of theological exegesis on God’s power, tracking from Adam and Eve through to Noah and the flood.",
+          "zh": "然而，并非所有的神异现象都被立刻接纳为来自上天的真实预兆。15 琼斯（Jones）在《神的警告》（Gods Warning）中强调了这场洪水的超自然特质——原本像猫狗一样厮杀的动物居然没有“表露其天生的敌意”，以此来论证洪水的神意性质。但其他小册子作家则通过历史类比或神学论证，断言他们所报道的闪电、冰雹或狂风绝不仅仅是恶劣天气。例如，《真实报道》（A True Report）的作者将他的描述与一场发生在1570年的洪水结合起来，“通过将两者进行对比，人们既能看到上帝的公义，也能看到祂的仁慈”。16 阿韦雷尔（Averell）在报道小麦雨时也采取了类似的方法，他在长篇累牍地罗列各种异象——从“天空中传来号角的声响”到“血雨”——之前先作了序言。17 在《令人悲叹的新闻》（Lamentable Newes）中，那些被封面宣传吸引、急于了解“许多”人如何“彻底破产”的读者，可能不得不先硬着头皮读完十一页关于上帝权能的神学阐释，这些阐释从亚当夏娃一直追溯到挪亚方舟。"
+        },
+        {
+          "en": "Separating the showers of wheat from the showers of chaff had real importance at a time when there was widespread acceptance of omens as a true sign of divine judgement. The church and state, as those primarily responsible for upholding a moral society, faced roundabout critique in claims that God was signalling displeasure. A typical response to poor weather, throughout the period, was to order penitent self-humiliation, prayer, and fasting in church and at home as a plea for divine mercy.18 But the politics of weather could be particularly pointed when they correlated with specific events, as when a violent thunderstorm shook London immediately after the coronation of Charles II. Breaking an extended period of consistently pleasant weather, the storm’s timing was striking enough for the diarist Samuel Pepys, otherwise a sceptic of omens, to admit that it was “strange”. In a case of seventeenth-century spin, Charles’ supporters tried to frame the storm as celebratory.19 Prodigious storms seem to have been more likely to confirm existing biases than lead to groundswells in public sentiment or piety.",
+          "zh": "在人们普遍认为天兆是神明裁判的真实迹象的时期，将麦粒之雨与谷壳之雨区分开来具有现实的重要性。教会和国家作为维护道德社会的主要责任者，面对着一种迂回的批评，因为有言论称上帝在发出不满的信号。在整个这一时期，面对恶劣天气，典型的反应是下令在教堂和家中进行忏悔式的自我羞辱、祈祷和禁食，以此恳求神的怜悯。18然而，天气的政治寓意可能尤为尖锐，当它们与特定事件相关联时更是如此，例如查理二世加冕后不久，一场剧烈的雷雨震撼了伦敦。这场风暴打破了长期持续的晴好天气，其发生的时机极为引人注目，以至于一向对天兆持怀疑态度的日记作家塞缪尔·皮佩斯也承认这“很奇怪”。在十七世纪的一次舆论包装中，查理的支持者试图将这场风暴塑造成一种庆祝的象征。19这些异乎寻常的风暴似乎更容易印证现有的偏见，而不是引发公众情绪或虔诚之心的巨大浪潮。"
+        },
+        {
+          "en": "As it stands, Jones’ account is comparatively light on theological argumentation or political point-scoring; his is an argument for moral reform that relies more on rhetoric, drama, and, unsurprisingly, fearmongering. In concluding his account, he turns to a description of the area around Barnstaple, Devon, and heightens the drama by bringing the reader into the present tense:",
+          "zh": "就目前而言，琼斯的叙述相对缺乏神学论证或政治得分点；他的论点主张道德改革，更多地依赖修辞、戏剧性，不出所料，还有贩卖恐慌。在叙述的结尾，他转向对德文郡巴恩斯特珀尔周边地区的描述，并通过将读者带入现在时态来增强戏剧效果："
+        },
+        {
+          "en": "There is little now remaining there, to be seen, but huge Waters like to the main Ocean: The tops of Churches and Steeples like to the tops of Rocks in the Sea, Great Reeks of fodder for cattle, are floating like Ships upon the Waters, and dead Beasts swimming thereon.",
+          "zh": "如今那里几乎没什么可看的了，只见汪洋大泽宛如浩瀚无垠的海洋：教堂和尖塔的顶端犹如海中的礁石，堆积如山的牲畜饲料像船只一样在水面上漂浮，死去的野兽在其上游动。"
+        },
+        {
+          "en": "This “merciless Water breaking into the bosom of the firm Land”, he continues, “hath proved a fearful punishment” to all creatures great and small. A punishment so great, Jones writes, that it could have easily been mistaken for end times had God not promised Noah to never destroy the Earth again with water, conveying this promise with the sign of the rainbow.20",
+          "zh": "他接着写道，这“无情的海水冲入坚实陆地的怀抱”，“对所有大大小小的生灵来说，都已被证明是一种可怕的惩罚”。琼斯写道，这种惩罚如此巨大，以至于如果不是上帝曾向挪亚承诺不再用洪水毁灭地球，并以彩虹作为这一承诺的标志，人们很容易把它误认为是世界末日。20"
+        },
+        {
+          "en": "Erik Crnkovich is currently a doctoral candidate in social anthropology at Durham University, where he studies life in Britain.",
+          "zh": "埃里克·克恩科维奇（Erik Crnkovich）目前是杜伦大学社会人类学专业的博士研究生，他在该校研究英国的生活。"
+        },
+        {
+          "en": "Enjoyed this piece? We need your help to keep publishing.",
+          "zh": "喜欢这篇文章吗？我们需要您的帮助来维持出版。"
+        },
+        {
+          "en": "The PDR is a non-profit project kept alive by reader donations – no ads, no paywalls, just the generosity of our community. It’s a really exciting model, but we need your help to keep it thriving. Visit our support page to become a Friend and receive our themed postcard packs. Or give a one-off donation. Already a supporter? A huge thank you for making all this possible.",
+          "zh": "PDR 是一个依靠读者捐赠维持的非营利项目——没有广告，没有付费墙，只有我们社区的慷慨支持。这是一个非常令人兴奋的模式，但我们需要您的帮助来维持它的蓬勃发展。访问我们的支持页面成为“之友”，即可获赠我们的主题明信片套装。或者进行一次性捐赠。已经是支持者了？非常感谢您让这一切成为可能。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "autonomously",
+      "phonetic": "/ɔːˈtɒnəməsli/",
+      "meaning": "独立地，自主地",
+      "example_en": "Instead, they are instructing their coding agents: AI entities capable of autonomously writing software, debugging and adding features.",
+      "example_zh": "相反，他们在指导自己的编程代理：能够自主编写软件、调试和添加功能的AI实体。",
+      "source": "Aeon"
+    },
+    {
+      "word": "irrevocably",
+      "phonetic": "/ɪˈrevəkəbli/",
+      "meaning": "不可挽回地，彻底地",
+      "example_en": "Yet since then, it feels like AI has irrevocably altered how humans build software and instruct machines.",
+      "example_zh": "然而自那以后，感觉AI已经彻底改变了人类构建软件和指挥机器的方式。",
+      "source": "Aeon"
+    },
+    {
+      "word": "insufficient",
+      "phonetic": "/ˌɪnsəˈfɪʃnt/",
+      "meaning": "不足的，不够的",
+      "example_en": "The Soviet Union focused much of its capital on heavy industry, which sometimes resulted in insufficient materials, equipment, and labor in light industries such as garment-making.",
+      "example_zh": "苏联将大部分资金集中在重工业上，这有时会导致服装制作等轻工业的材料、设备和劳动力不足。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "harmonize",
+      "phonetic": "/ˈhɑːmənaɪz/",
+      "meaning": "使和谐，协调",
+      "example_en": "Beyond designing clothes, the fashion houses were also tasked with helping to create the “new Soviet person,” who would harmonize individual and social needs.",
+      "example_zh": "除了设计服装外，这些时装屋还肩负着帮助塑造“新苏联人”的任务，他们将使个人需求与社会需求相协调。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "inundate",
+      "phonetic": "/ˈɪnʌndeɪt/",
+      "meaning": "淹没，泛滥",
+      "example_en": "It is perhaps little surprise, then, that the pamphleteer William Jones rushed to the presses when a storm surge inundated 518 square kilometres surrounding the Bristol Channel.",
+      "example_zh": "因此，当风暴潮淹没了布里斯托尔海峡周围518平方公里的土地时，小册子作家威廉·琼斯急忙付印出版，也就不足为奇了。",
+      "source": "The Public Domain Review"
+    }
+  ]
+}
