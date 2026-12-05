@@ -1,0 +1,502 @@
+{
+  "no": "006",
+  "date": "2026-12-05",
+  "display_date": "12月5日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/how-to-evaluate-online-sources-with-lateral-reading/",
+      "lang": "en",
+      "orig_title": "How to Evaluate Online Sources with Lateral Reading",
+      "title": "走出信息迷宫：用“横向阅读”快速核查网络信源",
+      "category": "信息素养与传播学",
+      "intro": "面对鱼龙混杂的网络资讯，仅停留在原网页浏览作者简介或“关于我们”的纵向阅读极易被误导。斯坦福学者倡导的“横向阅读”策略，主张像专业事实核查员一样跳出原网页，在多标签页中检索第三方独立信源对该机构或作者的评价。这种由外而内审视信源资质与潜在偏见的方法，不仅能高效过滤劣质信息，更能为后续的深度学术研究打下可信基础。",
+      "clues": [
+        "阅读山姆·温伯格（Sam Wineburg）等人的经典研究《横向阅读：评估数字信息时少读多学》（Lateral Reading: Reading Less and Learning More），了解专业核查员与普通学生的网页浏览行为差异。",
+        "尝试将横向阅读与学术数据库（如 JSTOR）检索相结合，通过追踪作者其他论著与同行引用，进行更深层次的主题知识背景建构。"
+      ],
+      "read_time": "约 3 分钟",
+      "paragraphs": [
+        {
+          "en": "It’s easier than ever to find information online across a multitude of platforms, but how do you know which sources to trust? If you’re conducting research and come across information from an unfamiliar source, it’s important to evaluate the credibility of both the source and the author. If you’re unfamiliar with the subject, you may also want to learn more about it to better understand the information and put it in context.",
+          "zh": "如今，在众多网络平台上查找信息比以往任何时候都更加容易，但你该如何确定哪些信息源是值得信赖的呢？如果你正在开展研究，并接触到了来自陌生渠道的信息，评估该信息源和作者的可信度就显得至关重要。如果你对该主题并不熟悉，可能还需要进一步了解相关背景，以便更好地理解这些信息并将其置于具体语境中。"
+        },
+        {
+          "en": "To evaluate the credibility of an online source, some might examine the source’s website by looking at the “About” section or checking the author’s bio. Staying on a source’s website to gather more information is called vertical reading, and does not always give you the whole picture. For example, a biased source might not openly acknowledge its biases or leanings, and it likely won’t tell you what information it’s leaving out.",
+          "zh": "为了评估网络信息源的可信度，有些人可能会通过查看该网站的“关于”（About）栏目或查阅作者简介来进行考察。这种停留在单一信息源网站上收集更多信息的做法被称为“垂直阅读”，但它往往无法让你了解全貌。例如，带有偏见的信息源可能不会公开承认其偏见或倾向，而且很可能不会告诉你它遗漏了哪些信息。"
+        },
+        {
+          "en": "An alternative is to use an evaluation strategy called lateral reading. Introduced by Sam Wineburg and Sarah McGrew in their 2017 study “Lateral Reading: Reading Less and Learning More When Evaluating Digital Information,” lateral reading is based on fact-checking and involves evaluating the credibility of a source by looking beyond the source itself.",
+          "zh": "另一种替代方法是采用一种名为“横向阅读”的评估策略。横向阅读由 Sam Wineburg 和 Sarah McGrew 在其 2017 年的研究“Lateral Reading: Reading Less and Learning More When Evaluating Digital Information”中提出，它基于事实核查，主张通过跳出信息源本身来评估其可信度。"
+        },
+        {
+          "en": "How to Read Laterally",
+          "zh": "如何进行横向阅读"
+        },
+        {
+          "en": "At its core, lateral reading helps you evaluate a source by examining what others say about it.",
+          "zh": "横向阅读的核心在于，通过考察他人对某一信息源的评价，来帮助你对其进行评估。"
+        },
+        {
+          "en": "When examining an unfamiliar source, open a new tab in your browser (laterally to the original tab) and search for the source’s title or author. This allows you to see what other sources have said about it.",
+          "zh": "在核查一个陌生信息源时，可以在浏览器中打开一个新标签页（与原标签页并排），搜索该信息源的标题或作者。这样你便能查看其他来源对它的评价。"
+        },
+        {
+          "en": "Can you find independent sources that verify the legitimacy or trustworthiness of the original source? What do they say about the source’s accuracy or potential biases? Can you find information about the author’s credentials or other publications?",
+          "zh": "你能否找到能够证实原始信源合法性或可信度的独立信源？它们对该信源的准确性或潜在偏见有何评价？你能否找到关于作者资历或其他出版物的信息？"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "更多探索"
+        },
+        {
+          "en": "Teaching Students to Follow an Idea",
+          "zh": "教学生追踪一个观点"
+        },
+        {
+          "en": "If there isn’t much information available about the original source or author, it’s wise to do more investigating. Look for potential criticisms as well as claims of legitimacy. Don’t look only for confirmation.",
+          "zh": "如果关于原始出处或作者的信息不多，进行更深入的调查是明智的做法。既要关注潜在的批评质疑，也要查看证实其可信度的依据。切勿只寻找能印证自身看法的信息。"
+        },
+        {
+          "en": "Reading laterally can be quicker than reading an entire article. As such, it’s a worthwhile investment of your time. Before committing to reading an article from an unfamiliar source, evaluate its credibility to determine whether it offers reliable information.",
+          "zh": "横向阅读可能比通读整篇文章更快捷。因此，花时间进行横向阅读是完全值得的。在决定花时间阅读一篇来自陌生来源的文章之前，应先评估其可信度，以确定它是否提供了可靠的信息。"
+        },
+        {
+          "en": "Build Subject Knowledge with JSTOR",
+          "zh": "借助 JSTOR 积累学科知识"
+        },
+        {
+          "en": "When you’re ready to dive deeper into a subject, you can explore scholarly research on JSTOR. Doing so can help you better understand the topic and place it in a broader context. You can also use JSTOR to investigate claims made in the original source and find other research by the author.",
+          "zh": "当你准备深入探究某个主题时，可以在 JSTOR 上查阅学术研究。这样做有助于你更好地理解该主题，并将其置于更广泛的背景之中。你还可以利用 JSTOR 核实原始资料中提出的论点，并查找该作者的其他研究成果。"
+        },
+        {
+          "en": "To locate relevant information on JSTOR, you can search using keywords drawn from the original source. For more information on how to do this, read “How to Search JSTOR with Keywords.” You can also search JSTOR for specific authors, studies, or articles mentioned in the original source.",
+          "zh": "若要在 JSTOR 上查找相关信息，你可以使用从原始资料中提取的关键词进行搜索。关于具体操作方法的更多信息，请阅读“How to Search JSTOR with Keywords.”。你还可以在 JSTOR 上搜索原始资料中提及的特定作者、研究或文章。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周通讯"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填字段"
+        },
+        {
+          "en": "When searching, remember to evaluate the information presented critically. Consider the publication, the author’s expertise, and the findings themselves. Consult the bibliography to understand where the information came from.",
+          "zh": "在检索时，切记要批判性地评估所呈现的信息。综合考量出版物、作者的专业背景以及研究结论本身。查阅参考文献，了解信息的来源出处。"
+        },
+        {
+          "en": "As more information circulates online, it’s important for researchers to look at sources with a critical eye. Practicing lateral reading helps you investigate and evaluate the credibility of the sources and authors you encounter. Using what you’ve learned to guide your searches on JSTOR can help you discover more scholarly sources and develop a deeper understanding of the subject you’re researching.",
+          "zh": "随着网络上流传的信息日益增多，研究人员以批判的眼光审视信息源显得尤为重要。践行横向阅读有助于你核实并评估所接触信源及作者的可信度。运用所学知识指导你在 JSTOR 上的检索，能够帮助你发现更多学术资源，并对正在研究的课题建立更深入的理解。"
+        }
+      ]
+    },
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
+      "lang": "en",
+      "orig_title": "The pretendian wars",
+      "title": "“假原住民”战争：当族群身份沦为被盗用的特权",
+      "category": "人类学 / 文化研究",
+      "intro": "在美加等国，越来越多毫无原住民血统与生活经验的人，通过虚构家族叙事进行“自我原住民化”，以掠夺本属于原住民的学术席位、艺术资助和道德豁免权。这种被称为“冒牌印第安人”（Pretendian）的族群欺诈，不仅是对被殖民历史的二度抹杀，更暴露出现代社会中将身份视作个人私有财产、脱离真实亲族关系的认知谬误。真正的原住民身份并非空洞的血统标签或主观宣称，而根植于深厚的社区血亲联结与主权政治归属之中。",
+      "clues": [
+        "《印第安工艺品法案》（Indian Arts and Crafts Act）：美国鲜少从法律层面对族群欺诈设立护栏的典范与争议。",
+        "新印第安主义（Neo-Indianism）与文化挪用：全球范围内将原住民仪式商品化并作为新纪元运动消费的现象。"
+      ],
+      "read_time": "约 23 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "请听这篇文章。"
+        },
+        {
+          "en": "28 minute listen",
+          "zh": "收听时长 28 分钟"
+        },
+        {
+          "en": "What does it mean to belong to an ethnic community or group? And who gets to decide? From an Indigenous American perspective, people are ‘Indigenous’ because they have family and clan-based ties to the community. When those ties don’t exist, stories fill the gap. But what if those stories are unverifiable? Or what if people take on ‘identities’ based on ‘knowledge’ that turns out not to be true, what then? How do they benefit from those narratives, whether true or not? Self-indigenisation based on self-identification describes people who claim to ‘be’ Indigenous, even when there is ample evidence that they have no Indigenous ancestry or lived experience as Indigenous people. It is a growing phenomenon in the United States and Canada as well as in other countries. Explaining why people pretend to be Indigenous when they aren’t is complicated, especially in light of the fact that the United Nations accepts self-identification as one criterion for indigeneity. However, in places where self-indigenisation has become egregious, it usually comes down to the fact that they perceive benefits, both material and psychological. The way it plays out varies from place to place, but there are commonalities across difference.",
+          "zh": "属于某个族裔社群或群体意味着什么？又由谁来决定？从美洲原住民的视角来看，人们之所以是“原住民”，是因为他们与该社群存在基于家庭和氏族的纽带。当这些纽带不存在时，故事便填补了这一空缺。但如果这些故事无法考证呢？或者，如果人们基于最终被证实不属实的“认知”而获取了“身份”，那又该如何？无论这些叙述是真是假，他们又是如何从中获益的？基于自我认同的“自我原住民化”，描述的是那些即使有充分证据表明自己毫无原住民血统或原住民生活经历，却仍声称自己“是”原住民的人。在美国、加拿大以及其他国家，这都是一个日益蔓延的现象。要解释人们为何在并非原住民的情况下冒充原住民是十分复杂的，尤其是考虑到联合国已将自我认同接纳为判定原住民身份的一项标准。然而，在自我原住民化已变得极其恶劣的地方，归根结底往往是因为他们察觉到了物质和心理两方面的利益。其具体表现方式因地而异，但在差异之中亦存在着共通之处。"
+        },
+        {
+          "en": "I am an Indigenous studies scholar in the US, and I study and wrote a book about self-indigenisation. I am an American Indian person, someone who comes from a long line of people who have been colonised. So mine is in part an insider perspective. As Native people, our experiences and cultures are unambiguous to us, if not always well known to others. They are well recorded in our families’ oral histories and usually in mountains of documentation, given that Indians are arguably the most documented ethnic group in the history of the US. Beginning with the earliest European settlers, missionaries and colonists kept track of the lives of Indigenous people for reasons including religious conversion, treaty negotiations, and census enumeration.",
+          "zh": "我是美国的一位原住民研究学者，我研究自我原住民化（self-indigenisation）并就此写过一本书。我是一名美洲印第安人，来自一个世代遭受殖民的族群。因此，我的视角在一定程度上属于局内人视角。作为原住民，即便外界并不总是了解我们的经历和文化，但对我们自身而言，它们是清晰确凿的。鉴于印第安人可以说是美国历史上留存记录最多的族群，这些经历与文化不仅完整地保存在我们家族的口述史中，通常也留存在堆积如山的文献档案里。从最早的欧洲定居者开始，传教士和殖民者就出于宗教归信、条约谈判和人口普查等原因，持续记录着原住民的生活。"
+        },
+        {
+          "en": "Anthropologists also, of course, study Indigenous people. The kinds of knowledge produced from external perspectives can vary widely from that which Indigenous people produce about themselves. Sometimes they conflict, but on occasion anthropologists’ research has helped tribes to recover lost knowledge. Both have their place. Anthropologists who study Indigenous cultural identity use the term ethnogenesis to describe how the identities of ethnic communities are formed or understood, and how they can change over time. Even Indigenous studies researchers recognise that, contrary to popular thought, Indigenous communities don’t remain static and unchanged over vast expanses of time. A popular tendency to misconceive of Indigenous people as gripped in terms of ‘authentic cultures’ doesn’t account for historical processes, including colonisation. History has imposed seismic changes on all Indigenous peoples, especially those who were in the way of foreign invasion and conquest. Expectations of cultural authenticity, then, can be a trap that doesn’t allow for peoples to experience history, to change with changing times.",
+          "zh": "当然，人类学家也研究原住民。从外部视角产生的知识，可能与原住民对自身的认知大相径庭。两者有时会发生冲突，但人类学家的研究偶尔也帮助了部落找回失落的知识。两者各有其价值。研究原住民文化认同的人类学家使用“ethnogenesis”（族群形成）一词来描述族群社群的认同是如何形成或被理解的，以及它们如何随着时间的推移而改变。即便是原住民研究领域的学者也承认，与普遍的看法相反，原住民社群在漫长的岁月中并非静止不变。大众往往倾向于误将原住民视为受困于‘authentic cultures’（真实文化）之中，这种倾向忽略了包括殖民化在内的历史进程。历史给所有原住民都带来了天翻地覆的剧变，尤其是那些直接阻挡在外来入侵与征服道路上的群体。因此，对文化真实性的期待可能会成为一种陷阱，它不允许这些民族去经历历史，去与时俱进。"
+        },
+        {
+          "en": "In our modern world, there are of course many ways that cultures have evolved, both Indigenous and non-Indigenous. This blending of cultures through intermarriage has resulted in a blurring of lines that has made it difficult to make distinctions based on social constructions of race and ethnicity. Around the world, the questions are about what Indigeneity is and who decides, and how those questions are answered will vary. Laws and custom vary by country, and people will also make their own determinations. That said, there is also the very real phenomenon of ethnic fraud, the wrongful claiming of Indigeneity by people without any demonstrable connection to a historical Indigenous community. In extreme examples, these claims are based on flagrant lying.",
+          "zh": "在当今世界，无论是原住民文化还是非原住民文化，其演变方式自然都多种多样。因通婚而产生的文化交融模糊了彼此的界线，使得人们很难再基于种族和族裔的社会建构来进行区分。在世界各地，核心问题都在于何为原住民身份以及由谁来判定，而对这些问题的解答也各不相同。各国的法律与习俗因地而异，人们也会做出自己的判断。话虽如此，“族裔欺诈”也是一种切实存在的现象，即某些与历史上的原住民社群没有任何可证实联系的人，错误地声称自己拥有原住民身份。在极端的案例中，此类说法完全是公然撒谎。"
+        },
+        {
+          "en": "Some anthropologists have identified a phenomenon they refer to as neo-Indianism. It was first named by Jacques Galinier and Antoinette Molinié, whose book The Neo-Indians: A Religion for the Third Millennium (translated from French by Lucy Lyall Grant, 2013) examined the rise of a new kind of Indigenism in Latin America where New Age rituals were invented for tourist consumption at Teotihuacan in Mexico, Cuzco in Peru, and other archaeological sites. Misrepresented as traditional Indigenous religion, the general public was unaware of the ruse even as it became a global industry. Similarly, there are growing instances of fake Aboriginal individuals in Australia. The same is happening in Aotearoa (New Zealand) among the Māori. Nowhere, however, is the problem of ethnic fraud more prevalent than in the US and Canada, where it is called ‘pretendianism’.",
+          "zh": "一些人类学家发现了一种他们称之为“新印第安主义”（neo-Indianism）的现象。这一概念最早由 Jacques Galinier 和 Antoinette Molinié 命名，他们的著作《The Neo-Indians: A Religion for the Third Millennium》（由 Lucy Lyall Grant 于 2013 年从法语译出）探讨了拉丁美洲一种新型原住民主义的兴起——在墨西哥的特奥蒂瓦坎（Teotihuacan）、秘鲁的库斯科（Cuzco）以及其他考古遗址，人们捏造出“新时代”（New Age）仪式以供游客消费。这些仪式被伪称作传统的原住民宗教，尽管它已演变为一项全球性产业，普通公众却对这一骗局浑然不知。同样，在澳大利亚，假冒原住民的案例也越来越多。在奥特亚罗瓦（Aotearoa，新西兰）的毛利人（Māori）群体中，类似情况也屡见不鲜。然而，族裔欺诈问题在任何地方都不如在美国和加拿大那样普遍，在那里，这种现象被称为‘pretendianism’。"
+        },
+        {
+          "en": "The Boy Scouts of America blatantly relied on playing Indian to build its movement under the guise of ‘honouring’ Native people",
+          "zh": "美国童军公然依靠扮演印第安人来壮大其运动，表面上却打着‘致敬’原住民的旗号。"
+        },
+        {
+          "en": "Pretendianism is sometimes known by the more benign-sounding term cultural appropriation, which describes an array of offensive behaviours, such as sports mascots or events with inappropriate names and imagery, Halloween costumes, or the flagrant, unauthorised use of Native spirituality and culture, such as pipe ceremonies and sweat lodges, just to name a few. In Germany, for example, there is an entire subculture dedicated to the fetishisation of Native Americans, which perpetuates harmful, inaccurate stereotypes. If we understand Nativeness conceptualised as a spectrum, then cultural appropriation, ethnic fraud and pretendianism can be understood as existing on the extreme end, at which claims to Indigeneity are objectively illegitimate.",
+          "zh": "假冒原住民现象（Pretendianism）有时也被冠以听起来更为温和的词——“文化挪用”。该词描述了一系列冒犯性行为，仅举几例，便包括使用不当名称与形象的体育吉祥物或赛事、万圣节装扮，以及对原住民精神信仰和文化（如烟斗仪式和汗蒸房仪式）公然且未经授权的利用。例如在德国，就存在一种专门盲目痴迷美洲原住民的亚文化，它持续助长着有害且不实的刻板印象。如果我们将原住民身份概念化为一个连续谱，那么文化挪用、族裔造假以及假冒原住民现象便可被视作处于该谱系的极端位置，在这一极端上，对原住民身份的主张在客观上是完全不具合法性的。"
+        },
+        {
+          "en": "The noted American Indian studies scholar Philip J Deloria coined the term ‘playing Indian’ with his seminal 1998 book of the same name, in which he traced a history of Americans’ penchant for adopting the dress and cultures of Native Americans for a variety of reasons, ranging from frivolous to serious and even politically motivated. The Boy Scouts of America, an extremely popular hobbyist club for children that romanticised America’s frontier days, blatantly relied on playing Indian in the early 20th century to build its movement under the guise of ‘honouring’ Native people. More than a century earlier, the 1773 Boston Tea Party, in which colonists costumed in Indian garb, was clearly a political incident that contributed to the incitement of a revolution. Many, many examples can be given of how the cultures of Native Americans are claimed for reasons that most Native people find offensive.",
+          "zh": "著名美洲原住民研究学者 Philip J Deloria 在其 1998 年具有开创性的同名著作中创造了‘playing Indian’这一术语。在书中，他追溯了美国人热衷于采纳美洲原住民服饰与文化的历史，其动机各异，从轻佻嬉戏到严肃审慎，甚至带有政治意图。美国童军（The Boy Scouts of America）作为一个将美国拓荒时代浪漫化、极受儿童欢迎的兴趣社团，在 20 世纪初打着‘honouring’原住民的幌子，公然依靠‘playing Indian’来壮大其运动。一个多世纪前，在 1773 年的波士顿倾茶事件中，殖民者乔装成印第安人打扮，这显然是一起推动煽动革命的政治事件。关于美洲原住民文化如何出于让大多数原住民感到被冒犯的原因而被挪用，还可以列举出许许多多的例子。"
+        },
+        {
+          "en": "Pretendianism takes cultural appropriation to the next level when it goes beyond playing Indian to becoming Indian. People ‘become’ Indian when they claim to ‘be’ Indian with no connection to a tribal community, or little to no evidence of Native ancestry. It often begins with an individual who at some point in life transforms their identity claims from white (but sometimes other races or ethnicities) into Native American, based on family folklore or nothing at all, hence ‘race-shifting’, the term used in Australia. When those people have children and raise them with that mythology, pretendianism becomes generational. Amid many legitimate tribes who wrongfully lack political recognition by the US federal government, there are also hundreds of fake tribes that sprouted up in the 20th century. The majority of them claim to be Cherokee, but there are numerous others claiming to be Chumash, Shawnee, and more.",
+          "zh": "当假冒印第安人现象（Pretendianism）超越了“扮演印第安人”而演变为“成为印第安人”时，它便将文化挪用推向了新的层面。一个人如果与任何部落社群毫无关联，且几乎或完全没有任何原住民血统的证据，却声称自己“是”印第安人，便“成为”了印第安人。这种现象通常始于某些个体在人生的某一阶段，仅凭家族传说甚至毫无根据，就将自己的身份主张从白人（有时也是其他种族或族裔）转变为美洲原住民，澳大利亚将这一过程称为‘race-shifting’（种族转换）。当这些人有了子女，并在这种神话叙事中将他们抚养成人时，假冒印第安人现象就演变为了代际传承。在许多本应获得却未能得到美国联邦政府政治承认的合法部落之中，还有数百个在20世纪如雨后春笋般冒出来的虚假部落。其中绝大多数自称是Cherokee（切诺基人），但也有大量部落自称是Chumash（丘马什人）、Shawnee（肖尼人）等等。"
+        },
+        {
+          "en": "The work of Darryl Leroux shows how in Canada pretendianism is most prevalent in the east with a proliferation of ‘Abenaki’ groups. Faux Abenakis are also a problem in the state of Vermont, with four groups whom the state politically recognises but who have virtually no documentation to back up their claims of Abenaki descent. There are also dubious Metis and Inuit groups in Canada.",
+          "zh": "Darryl Leroux 的研究表明，在加拿大，“假冒印第安人”（pretendianism）现象在东部最为普遍，‘Abenaki’群体大量激增。虚假的阿贝纳基人在佛蒙特州也是一个问题，该州在政治层面上承认了四个群体，但他们几乎没有任何文件来支持其拥有阿贝纳基人血统的主张。在加拿大，同样存在着身份存疑的梅蒂人（Metis）和因纽特人（Inuit）群体。"
+        },
+        {
+          "en": "Grey Owl turned out to be Archie Belaney, a British-born white man with no Indigenous ancestry",
+          "zh": "Grey Owl 最终被证实是 Archie Belaney，一个出生于英国、毫无原住民血统的白人男性。"
+        },
+        {
+          "en": "There are many pretendians whose names or faces you may recognise, emerging predominantly from the film industry. Perhaps most familiar is Iron Eyes Cody, who became best known as the ‘Crying Indian’ in the 1971 anti-littering commercial. Cody was not just an American actor who played Native American characters, he was an imposter of the highest order with a detailed but wildly false story about being Cherokee and Cree, which he wrote about in a 1980 autobiography. In 1996, a New Orleans Times-Picayune article revealed his true identity as the son of Italian immigrants. Born Espera Oscar de Corti, his film career began in the 1920s and spanned eight decades, with more than 200 film credits.",
+          "zh": "你可能会认出许多“假冒印第安人”（pretendians）的名字或面孔，他们主要出自电影界。其中人们最熟悉的或许是铁眼·科迪（Iron Eyes Cody），他因在1971年的反乱扔垃圾广告中饰演“哭泣的印第安人”（‘Crying Indian’）而广为人知。科迪不仅是一位扮演美洲原住民角色的美国演员，更是一个顶级的冒充者；他在1980年的自传中，为自己编造了一段关于拥有切罗基人（Cherokee）和克里人（Cree）血统的故事，内容看似详尽，实则荒谬绝伦。1996年，《新奥尔良时报采风报》（New Orleans Times-Picayune）的一篇文章揭露了他的真实身份：他其实是意大利移民的儿子。他本名埃斯佩拉·奥斯卡·德·科蒂（Espera Oscar de Corti），电影生涯始于1920年代，跨越了长达8个年代，参演作品超过200部。"
+        },
+        {
+          "en": "In Canada, the early 20th-century ‘Apache’ conservationist Grey Owl turned out to be Archie Belaney, a British-born white man with no Indigenous ancestry. Both Belaney and Cody married Native women, which doubtless helped legitimise their false claims. The same was true for James Young Deer, a silent-film actor, director and producer who rose to fame working for the Pathé Frères film company. Young Deer falsely claimed to be Winnebago/Ho-Chunk, and married the actual Ho-Chunk actress Lilian St Cyr.",
+          "zh": "在加拿大，20世纪初那位自称“阿帕奇”的自然保护主义者“灰枭”（Grey Owl）其实是阿奇·贝拉尼（Archie Belaney）——一个毫无原住民血统的英国裔白人。贝拉尼和科迪都娶了原住民女性为妻，这无疑让他们的虚假身份主张显得更加合理。默片演员、导演兼制片人詹姆斯·扬·迪尔（James Young Deer）也是如此，他在百代兄弟（Pathé Frères）电影公司工作期间声名鹊起。扬·迪尔谎称自己是温尼贝戈族/霍昌克族人（Winnebago/Ho-Chunk），并娶了真正的霍昌克族女演员莉莲·圣西尔（Lilian St Cyr）。"
+        },
+        {
+          "en": "More recent exposures include Sacheen Littlefeather and Buffy Sainte-Marie. Littlefeather is best known as the ‘Native American’ woman who rejected an Oscar on behalf of Marlon Brando at the 1973 Academy Awards, ironically in the name of accurate representation of Native people in the film industry. I knew her for a decade before she died in 2022, and I document this story in detail in my book. A year after Littlefeather’s death, a bombshell story broke in the Canadian media that the rock-and-roll legend Buffy Sainte-Marie – who had risen to fame for her fiery Indian activism upon which her music was based – had fabricated a story about being born to a Piapot Cree family, adopted out, and raised by a white family. The evidence was overwhelmingly convincing that none of it was true.",
+          "zh": "最近被揭露的案例包括萨欣·小羽毛（Sacheen Littlefeather）和巴菲·圣玛丽（Buffy Sainte-Marie）。小羽毛最为人熟知的事迹，是在1973年奥斯卡颁奖典礼上代表马龙·白兰度（Marlon Brando）拒绝领奖，讽刺的是，她当时正是以“在电影业中准确呈现原住民形象”的名义这样做的。在他于2022年去世前的十年里，我便与她相识，并在我的书中详细记录了这个故事。在小羽毛去世一年后，加拿大媒体爆出了一则轰动性新闻：摇滚传奇人物巴菲·圣玛丽——她曾因激进的印第安人维权运动及其以此为基石的音乐而声名鹊起——竟然编造了自己的身世，声称自己出生于一个皮亚波特克里族（Piapot Cree）家庭，后被送养并由一个白人家庭抚养长大。然而，压倒性的确凿证据表明，这一切全然不实。"
+        },
+        {
+          "en": "There are many other examples of high-profile people who long claimed Native identities but with thin or non-existent evidence. In Canada, they include the celebrated author Joseph Boyden, the influential children’s rights lawyer Mary Ellen Turpel-LaFond, the prominent academic Carrie Bourassa, and the filmmaker Michelle Latimer, to name a few. In some of these cases, awards and honorary doctorates have been rescinded after investigations revealed their façades. In the US, one example stands out for the attention it received in the political arena. In a dramatic misstep, the Massachusetts senator Elizabeth Warren in 2018 released the results of a DNA test in response to a challenge by the president Donald Trump about her claims to being Cherokee. The test showed that there was ‘strong evidence’ that she had a Native American ancestor six to 10 generations in the past. The Cherokee Nation, however, responded as it had for many years about her claims, that it had no record of Warren’s kinship to them, and that DNA does not always translate to Native identity or tribal belonging.",
+          "zh": "还有许多其他知名人士长期声称自己具有原住民身份，但相关证据却非常薄弱甚至完全不存在。在加拿大，仅举几例，就包括著名作家 Joseph Boyden、富有影响力的儿童权益律师 Mary Ellen Turpel-LaFond、知名学者 Carrie Bourassa 以及电影制片人 Michelle Latimer。在其中一些案例中，调查揭穿了他们的伪装，导致其获得的奖项和荣誉博士学位被撤销。在美国，有一个例子因其在政坛引发的关注而尤为突出。2018年，马萨诸塞州参议员 Elizabeth Warren 犯下了一个戏剧性的失误：为了回应总统 Donald Trump 对其切罗基人身份声称的质疑，她公布了一项 DNA 检测结果。该检测显示，有“有力证据”表明她在 6 到 10 代之前有一位美洲原住民祖先。然而，切罗基部落的回应与多年来对其声称的态度如出一辙，即部落没有任何关于 Warren 与其存在亲属关系的记录，而且 DNA 并不总是能转化为原住民身份或部落归属。"
+        },
+        {
+          "en": "Pretendianism tends to be concentrated in entertainment, academia, publishing, government contracting, environmentalism and, increasingly, social media. In the US, the high-profile academics Ward Churchill and Andrea Smith, who lost their tenured professorships, have sparked intense debates about what it means to claim Native American identities with little or no evidence of connection to a tribal heritage. In another high-profile case, the University of California Berkeley professor Elizabeth Hoover drew the ire of Native American scholars after confessing that she had been wrongly claiming to be Mohawk throughout her career.",
+          "zh": "假冒原住民身份的现象往往集中在娱乐界、学术界、出版业、政府承包领域、环保领域以及日益兴起的社交媒体中。在美国，知名学者 Ward Churchill 和 Andrea Smith 在失去终身教授职位后，引发了关于在几乎没有或完全没有证据表明与部落血统存在联系的情况下，声称拥有美国原住民身份究竟意味着什么的激烈讨论。在另一起备受瞩目的事件中，加利福尼亚大学伯克利分校教授 Elizabeth Hoover 承认自己在整个职业生涯中一直错误地自称是莫霍克人（Mohawk），此举引发了美国原住民学者的强烈不满。"
+        },
+        {
+          "en": "It’s safe to say that, in the US and Canada, no other non-white ethnicity is as commonly falsely claimed as the Indigenous identity. Explaining why is not as simple, however, and researchers continue to offer compelling and sometimes provocative answers. There is no single explanation, and even in the cases of Canada and the US, both former British colonies and neighbouring North American countries, there are different factors and nuances. And there is likely more than one point of origin, historically and geographically, which would mean a potential variety of reasons for why people ‘became’ Indian at certain moments in time.",
+          "zh": "可以肯定地说，在美国和加拿大，没有任何其他非白人族裔像原住民身份那样被如此频繁地虚假冒领。然而，解释其中的原因并不简单，研究人员仍在不断提出令人信服且有时颇具争议的答案。这其中并没有单一的解释，即使是在加拿大和美国这两个同为前英国殖民地且相邻的北美国家，也存在着不同的因素与细微差异。此外，无论是在历史还是地理层面，其源头可能都不止一个，这意味着人们在特定的历史时刻“变成”印第安人，可能有着多种多样的潜在原因。"
+        },
+        {
+          "en": "That said, there is an explanation that fits within the long history of the US’s colonialism and American Indian policy. This perspective can help us understand the motivations of those who fraudulently become ‘Indian’ and the social landscape of various eras. It shows us that, for example, pretendianism is not just a matter of personal and individual pathology – it’s systemic, which explains why it is continually perpetuated.",
+          "zh": "话虽如此，有一个解释符合美国殖民主义与美洲印第安人政策的长久历史。这一视角能帮助我们理解那些假冒“印第安人”者的动机以及不同时代的社会面貌。例如，它向我们表明，假冒印第安人现象（Pretendianism）不仅仅是个人的病态行为——它更是系统性的，这也解释了为何这一现象会不断延续。"
+        },
+        {
+          "en": "One point of pretendianism’s origin is in the late 19th century, when the US, under the ideology of manifest destiny, was engaged in the violent dispossession of Native Americans. With the 1887 passage of the General Allotment Act came the brutality of boarding schools, family separation, forced religious conversion, and the allotment of Native lands. The boarding schools were tools of forced assimilation. Land allotment accomplished these objectives by confining Native Americans to reservations, and encouraging a sedentary life of farming and industry.",
+          "zh": "假冒印第安人现象的源头之一可以追溯到19世纪末，当时美国在“昭昭天命”意识形态的驱动下，正在暴力剥夺美洲原住民的资产与土地。随着1887年《通用分配法案》的通过，迎来了寄宿学校的残酷手段、家庭分离、强迫宗教改宗以及原住民土地的分拆分配。寄宿学校是强迫同化的工具，而土地分配则通过将美洲原住民限制在保留地内，并鼓励他们过上定居的农耕和工业生活来实现这些目标。"
+        },
+        {
+          "en": "Native people could earn money based purely on performing being Indian and the skills associated with it",
+          "zh": "原住民纯粹可以通过表演“扮演印第安人”以及展示与之相关的技能来赚钱。"
+        },
+        {
+          "en": "All aspects of assimilation meant to move Native Americans into a cash-based capitalist economy. Boarding schools and land allotment forced a shift in their fundamental way of life, one in which everything is commodified, a concept previously unknown in Native life.",
+          "zh": "同化政策的方方面面，旨在将美洲原住民推向以现金为基础的资本主义经济。寄宿学校和土地分配制度迫使他们的根本生活方式发生了转变，进入了一种万物皆可商品化的生活，而这一概念在原住民以往的生活中是完全陌生的。"
+        },
+        {
+          "en": "By the 1920s, federal policymakers had recognised that assimilation was a catastrophic failure because it produced widespread poverty and all manner of social ills in reservation communities. Farming and ranching often proved to be unviable on many reservations. But there was one way that Native people could earn a lucrative living in the late 19th century: performing in the Wild West shows that were sweeping the country. The majority of Native Americans who were recruited to Buffalo Bill Cody’s Wild West show and others were veterans of the Plains Indian wars. For decades, the US had been fighting wars of aggression against Plains and other tribes in the west to force them on to reservations, thus freeing up vast tracts of land for settlers. Militarily defeated and succumbing to the US’s policy of Americanisation, many Indians went from prisoner-of-war camps to the Wild West shows. For the first time, Native people could earn money based purely on performing being Indian and the skills associated with it. This is the historical moment when Nativeness became a commodity, a way to make money from who one was, ethnically.",
+          "zh": "到了20世纪20年代，联邦决策者已经认识到同化政策是一场灾难性的失败，因为它在保留地社区造成了普遍的贫困和各类社会弊病。在许多保留地上，农耕和畜牧往往被证明是无法维系的。但在19世纪末，原住民有一种能够赚取丰厚收入的途径：参加当时风靡全国的“狂野西部”（Wild West）表演。被招募到布法罗·比尔·科迪（Buffalo Bill Cody）的“狂野西部”表演及其他同类节目中的美洲原住民，大多数都是平原印第安战争的老兵。几十年来，美国一直在向平原部落及西部的其他部落发动侵略战争，强迫他们迁入保留地，从而为定居者腾出大片土地。在军事上战败并屈服于美国的“美国化”政策后，许多印第安人从战俘营走进了“狂野西部”的表演场。原住民第一次可以仅仅依靠扮演“印第安人”以及展示与之相关的技能来赚钱。正是在这一历史时刻，“原住民身份”成为了一种商品，一种从自身的族裔身份中谋取经济利益的方式。"
+        },
+        {
+          "en": "The US film industry has deep roots in the Wild West shows. Westerns were a prominent thematic genre of the early films, at a time when the US was contemplating the closing of the frontier. No longer a military threat, Native peoples became highly romanticised as Americans lamented the ‘vanishing Red Man’ in film. It was a natural progression, then, when the Show Indians became Movie Indians. It wasn’t long before people of other races and ethnicities began passing themselves off as Native Americans to obtain roles. The War Paint Club was the first Native American advocacy group, formed in 1926 to combat problems like fair representation and Native American roles for Native Americans in the industry.",
+          "zh": "美国电影业与狂野西部秀有着深厚的渊源。在早期电影中，西部片是一个重要的主题类型，当时美国正值思考边疆拓荒时代走向终结之际。随着原住民不再构成军事威胁，美国人在电影中哀叹“正在消失的红人”，原住民形象也被高度浪漫化。因此，从“表演秀印第安人”演变为“电影印第安人”便成了一个顺理成章的过程。没过多久，其他种族和族裔的人也开始冒充美洲原住民来获取角色。战妆俱乐部（The War Paint Club）成立于1926年，是第一个美洲原住民权益倡导组织，旨在解决该行业中如公正的形象代表性以及由美洲原住民亲自饰演原住民角色等问题。"
+        },
+        {
+          "en": "In this way, Southern California became ground zero for the normalisation of Native ethnic fraud. Throughout the 20th century, other circumstances arose expanding opportunities to falsely claim Native American heritage based on no more than a family rumour, or simply the desire to profit financially. They included loose land-claims processes; changes in census rules that allowed for self-identification, and the reduction of the negative stigma of being Native American. In addition, a US government federal relocation programme in the 1950s led to urban Native American population centres where people with false claims could blend in as Native without community accountability; and a budding New Age industry that capitalised on all things Native American. California was the centre for all of these.",
+          "zh": "就这样，南加州成为了美洲原住民身份造假常态化的发源地。纵观整个20世纪，其他一些因素的出现进一步扩大了虚报美洲原住民血统的机会——而这些虚报仅仅是基于家族传言，或者单纯出于谋取经济利益的欲望。这些因素包括宽松的土地申索程序、允许自主申报身份的人口普查规则变更，以及针对美洲原住民的负面污名逐渐减少。此外，美国政府在20世纪50年代推行的联邦重新安置计划催生了城市美洲原住民人口聚居区，造假者得以混入其中充当原住民，而无需接受社区层面的追责；同时，一个利用美洲原住民相关的一切进行牟利的萌芽期“新时代”（New Age）产业也应运而生。而加利福尼亚州正是这一切的核心。"
+        },
+        {
+          "en": "People are often mystified when they learn about the pretendian phenomenon; why would someone want to claim a heritage they weren’t born into? Identity commodification, coincident with the growth of Hollywood, gives us a conceptual tool to understand its historical particularity. Over the previous century, the opportunities for material gain associated with this ethnic fraud have only grown, and they show up in several specific spheres: film and entertainment, academia, publishing, government contracting, and environmental activism.",
+          "zh": "当人们得知“假冒原住民”（pretendian）现象时，往往感到百思不得其解：为什么会有人想要伪称自己生来并不具备的族裔传统？随着好莱坞的发展而同步出现的“身份商品化”，为我们理解这一现象的历史特殊性提供了一个概念工具。在过去的一个世纪里，与这种族裔欺诈相关的物质利益机会与日俱增，并体现在几个特定领域：电影与娱乐、学术界、出版业、政府承包以及环保主义活动。"
+        },
+        {
+          "en": "It’s not difficult to see why film and entertainment would attract opportunists looking to capitalise on an ethnically ambiguous appearance, paired with a convincing story. Iron Eyes Cody and Buffy Sainte-Marie were of Italian ancestry, and performativity is a key aspect of pretendianism. The ability to pass as Native American can be a door-opener, especially in casting rooms, but in other spaces as well. Yet, even when one does not ‘look’ stereotypically Native, a good story can compensate.",
+          "zh": "不难看出，电影与娱乐业为何会吸引那些企图利用模棱两可的族裔外貌并搭配令人信服的故事来谋取利益的投机者。Iron Eyes Cody 和 Buffy Sainte-Marie 都有意大利血统，而表演性正是假冒原住民现象的一个核心特征。能够被误认为或伪装成美洲原住民往往是一块敲门砖，尤其是在试镜室里，但在其他场合亦是如此。然而，即便某人的外貌看起来并不符合刻板印象中的原住民形象，一个精彩的故事也能弥补这一不足。"
+        },
+        {
+          "en": "Fraudulently obtaining government contracts not only siphons away resources, it sows distrust and suspicion",
+          "zh": "通过欺诈手段获取政府合同不仅会抽走资源，还会播下不信任与怀疑的种子。"
+        },
+        {
+          "en": "Stories help how many academics and authors deliver a compelling performance, regardless of whether they can pass as Native based on looks. In higher education, the ability to use words convincingly gives a leg up in competitive job markets, sometimes at the expense of actual, verifiably Native people. In academia, there is always caution about violating anti-discrimination laws, so hiring committees steer clear of asking about a person’s Native heritage, even when entire careers are built on identity claims. Such was the case with Elizabeth Hoover, whose environmental research in Mohawk communities was facilitated by her supposed Mohawk heritage.",
+          "zh": "许多学者和作家正是借助讲故事展现出了极具说服力的形象，而无论他们在外貌上是否能被认作原住民。在高等教育领域，用言辞打动人的能力能在竞争激烈的求职市场中让人占尽优势，有时甚至是以牺牲那些身份真实且可验证的原住民为代价的。学术界一向对触犯反歧视法律持极为谨慎的态度，因此即便某些人的整个职业生涯都建立在某种身份宣称之上，招聘委员会也会刻意避开询问其原住民血统。伊丽莎白·胡佛（Elizabeth Hoover）的情况正是如此，正是她自称的莫霍克血统，为其在莫霍克族社区开展环境研究提供了便利。"
+        },
+        {
+          "en": "In the publishing world, a gifted storyteller can cash in on the experiences of Native people. There are many books on the market by authors who co-opt Native culture, Native aesthetics, even Native trauma as though they are their own. In Canada, Boyden won many top Canadian book awards, honorary degrees and prestigious teaching appointments for his novels and short stories about Native life, based on his supposed lived experience. But Boyden was another fraudster, not a First Nations person, and is one of many examples of people who absorbed valuable resources meant for legitimate Indigenous people. Thanks to deep investigative journalism, his lack of Indigenous heritage was exposed in 2016. Boyden has since unconvincingly defended himself as having a small amount of Indigenous ancestry.",
+          "zh": "在出版界，一个极具天赋的讲故事者可以利用原住民的经历来谋取私利。市面上充斥着大量此类书籍，其作者将原住民文化、审美乃至创伤据为己有，装得好像那是他们自己的切身经历一般。在加拿大，Boyden凭借据称是基于自身亲身经历创作的关于原住民生活的长篇和短篇小说，赢得了许多加拿大顶级图书奖项、荣誉学位以及声望显赫的教职。然而，Boyden不过是又一个骗子，他并非第一民族人，也是众多侵占了本属于真正原住民的宝贵资源的人中的一个典型。得益于深入的调查报道，他缺乏原住民血统的事实于2016年被揭露。此后，Boyden虽然辩称自己有一点点原住民血统，但这种说法苍白无力，难以令人信服。"
+        },
+        {
+          "en": "Native identity fraud also occurs in government contracting. In 2019, the Los Angeles Times conducted an investigation revealing that, since 2000, more than $300 million had gone to 12 companies claiming membership in three fake Cherokee tribes under federal, state and municipal programmes for minority businesses. One of the businesses turned out to be owned by the brother-in-law of the then-Congressional representative for California, Kevin McCarthy. Fraudulently obtaining government contracts does a double harm. It not only siphons away resources, it sows distrust and suspicion toward legitimate tribally affiliated businesses.",
+          "zh": "原住民身份欺诈也发生在政府承包领域。2019年，《洛杉矶时报》（Los Angeles Times）进行的一项调查揭露，自2000年以来，在扶持少数族裔企业的联邦、州及市政项目下，有超过3亿美元流向了12家声称隶属于三个虚假切罗基（Cherokee）部落的公司。其中一家企业后来被证实属于时任加利福尼亚州国会议员凯文·麦卡锡（Kevin McCarthy）的姐夫/妹夫。通过欺诈手段获取政府合同会造成双重危害：它不仅侵吞了资源，还引发了对合法部落关联企业的怀疑与不信任。"
+        },
+        {
+          "en": "Since the rise of the environmental movement in the 1970s, there has been a marked surge in Native American cultural appropriation, including patterns of Native becoming. During the US presidency of Joe Biden, we saw an elevation in influence of Indigenous cultural knowledge related to climate change resilience strategies up to the highest levels of policymaking, including the White House. The Bipartisan Infrastructure Law, the Inflation Reduction Act and other legislation that privileged green energy, environmental justice and Indigenous knowledge in climate resilience projects brought material benefits to Native communities through unprecedented levels of funding for environmental and energy projects. But fraud dilutes its effectiveness.",
+          "zh": "自20世纪70年代环保运动兴起以来，美洲原住民文化挪用现象出现了显著激增，其中包括试图“成为原住民”的模式。在乔·拜登（Joe Biden）担任美国总统期间，与气候变化韧性策略相关的原住民文化知识的影响力提升至包括白宫在内的最高决策层。《两党基础设施法》、《通胀削减法》以及其他在气候韧性项目中优先考量绿色能源、环境正义和原住民知识的法案，通过向环境和能源项目提供前所未有的资金支持，给原住民社区带来了实实在在的利益。然而，欺诈行为削弱了这些举措的成效。"
+        },
+        {
+          "en": "The surge in funding coincided with a proliferation of Indigenous conservation and environmental nonprofit organisations. In many cases, Indigenous conservation groups were led by legitimately Indigenous people. But when grant programmes are opened up to groups who are not federally recognised tribes, there tends to be far less scrutiny about who the leaders are of an ‘Indigenous led’ group. The same is true in the philanthropy world. Private funders are often ill-equipped to make those kinds of determinations and sometimes fear that enquiring about them is rude or even illegal. Too often, the result has been the distribution of grants (in the environmental sector and beyond) to people or groups posing as Native, but with no verifiable Native American heritage.",
+          "zh": "资金的激增伴随着原住民保护及环保非营利组织的大量涌现。在许多情况下，原住民保护组织确实是由真正的原住民所领导的。但当资助项目面向未经联邦承认的部落群体开放时，对于一个“原住民领导”的组织其领导人究竟是谁，审查往往要宽松得多。慈善界的情况亦是如此。私人资助方往往缺乏做出此类认定的能力，有时还会担心对此进行询问是不礼貌甚至违法的。其结果往往是，资助金（在环保领域及其他领域）被发放给了那些冒充原住民、但实际上没有任何可查证的美洲原住民血统的人或团体。"
+        },
+        {
+          "en": "There are other ways that posing as an Native American can be lucrative. Again in California, for example, where there is a proliferation of groups that call themselves ‘tribes’. Some are more legit than others, and there is no law prohibiting a group from calling itself a tribe. One group known as the Northern Chumash Tribal Council (NCTC) near San Luis Obispo, for instance, began as a ‘cultural monitoring’ group, overseeing the development of sensitive sites where there might be Native American human remains or other burial items. Contracts for cultural monitoring can command hundreds of thousands of dollars and, while laws allow only the ‘most likely descendants’ to monitor a site, they are notoriously lax. Fred Harvey Collins, the founder of NCTC, also went on to lead an effort to establish a national marine sanctuary, garnering significant attention and massive cultural and financial support. However, a legal battle involving his ancestry revealed in 2017 that he possessed no Native American heritage.",
+          "zh": "冒充美洲原住民还有其他获利丰厚的途径。再以加利福尼亚州为例，那里自称“部落”的团体大量涌现。其中有些团体比其他的更具合法性，而且并没有法律禁止某个团体自称为部落。例如，圣路易斯奥比斯波附近一个名为“北丘马什部落理事会”（NCTC）的团体，最初只是一个“文化监测”小组，负责监督可能存在美洲原住民遗骸或其他随葬品的敏感遗址的开发。文化监测合同的金额可达数十万美元，虽然法律规定只有“最可能的后裔”才能监测遗址，但相关法律是出了名的宽松。NCTC的创始人弗雷德·哈维·柯林斯（Fred Harvey Collins）后来还领导了一项建立国家海洋保护区的行动，赢得了极大的关注以及巨大的文化和资金支持。然而，2017年一场涉及其血统的法律诉讼揭露，他根本没有任何美洲原住民血统。"
+        },
+        {
+          "en": "Claiming to be Native allows one to distance oneself from America’s violent past",
+          "zh": "自称是原住民，能使人与美国充满暴力的过去拉开距离。"
+        },
+        {
+          "en": "Not everyone who dubiously calls themselves Native American does it for financial gain. In the US and Canada, it is wildly common to hear people talk about having ‘Indian blood’ or a mysterious Native American ancestor somewhere in the family tree, with no evidence whatsoever to back up the family lore. Sometimes, commercial DNA tests will suggest trace amounts of Indigenous ancestry in the distant past (recall Warren’s case), but as the scholar Kim TallBear has shown in Native American DNA (2012), from a Native standpoint, without a tribal community or family ties, DNA isn’t enough to legitimately call oneself Native American, and certainly not with any legal standing.",
+          "zh": "并非所有可疑地自称是美洲原住民的人都是为了谋取经济利益。在美国和加拿大，经常能听到人们谈论自己拥有“印第安血统”，或者家谱中某处有一位神秘的美洲原住民祖先，哪怕完全没有任何证据能够支持这种家族传说。有时，商业DNA检测会提示在很久以前存在微量的原住民血统（回想一下Warren的案例），但正如学者Kim TallBear在《Native American DNA》（2012）中所指出的那样，从原住民的角度来看，如果没有部落社群或家族纽带，仅凭DNA不足以名正言顺地自称为美洲原住民，更谈不上具备任何法律效力。"
+        },
+        {
+          "en": "So what’s in it for them – what are the benefits of untruthfully claiming Native American heritage?",
+          "zh": "那么，这对他们有什么好处——虚假声称拥有美洲原住民血统究竟有什么益处？"
+        },
+        {
+          "en": "There are psychological, affective benefits to thinking one has a linkage, however distant, to the ‘original Americans’. Who, after all, is more ‘American’ than Native Americans? In another strand of reasoning, claiming to be Native allows one to distance oneself from America’s violent past. If one is the colonised, they must not be coloniser. Self-indigenising is a way to be absolved of responsibility for the crimes of colonialism and maintain the fiction of familial innocence.",
+          "zh": "认为自己与“原始美国人”存在某种关联（无论多么遥远）会带来心理和情感上的益处。毕竟，还有谁能比美洲原住民更“美国”呢？从另一种逻辑来看，声称自己是原住民可以让一个人与美国暴力的过去撇清关系。如果一个人是被殖民者，那么他一定不是殖民者。“自我原住民化”是一种免除殖民主义罪行责任的方式，并能维持家族清白的假象。"
+        },
+        {
+          "en": "Ultimately, though, in a country founded on the rights to private property and free speech, identity is perceived as a personal possession, something one can claim at will. In the US, there is a strong common belief that a person can be whoever and whatever they say they are, regardless of facts or evidence.",
+          "zh": "但归根结底，在一个建立在私有财产权和言论自由权基础上的国家，身份被视为一种个人财产，是一个人可以随意声称的东西。在美国，人们普遍坚信，一个人可以成为他们口中所说的任何人或任何样子，而无论事实或证据如何。"
+        },
+        {
+          "en": "Native people have come to see the stakes of pretendianism as higher than ever. When university and entertainment jobs, contracts and grants meant for actual Native Americans are taken by people with no connection to legitimate tribal communities, it constitutes stealing resources from the descendants of people who have already been victimised by centuries of theft and loss. Money that is meant to help mitigate those patterns of erasure is unintentionally rendered a tool of more erasure.",
+          "zh": "原住民已经意识到，假冒原住民身份（pretendianism）所带来的利害关系比以往任何时候都更高。当原本属于真正美国原住民的大学和娱乐业职位、合同及资助被那些与合法部落社区毫无联系的人占据时，这便构成了对那些已经遭受了几个世纪掠夺和损失的人民后裔的资源窃取。原本旨在帮助缓解这种抹除模式的资金，却在无意中变成了进一步抹除的工具。"
+        },
+        {
+          "en": "At the same time, determining who is Native is not always a simple or easy task. There is a wide, grey area on the spectrum of Nativeness, where people can be legitimately Native American and not be an enrolled member of a federally recognised tribe. Confusion and fear about how to determine who is legitimately Native in our institutions has contributed to the perpetuation of pretendianism. There is growing recognition that something can and must be done to ensure that the resources meant for Native people go to Native people.",
+          "zh": "与此同时，判定谁是原住民并不总是一项简单或容易的任务。在原住民身份的光谱中存在着广泛的灰色地带，一个人可能是合法的美国原住民，但并不是联邦承认部落的注册成员。关于如何在机构中判定谁是合法原住民的困惑和恐惧，助长了假冒原住民现象（pretendianism）的延续。人们日益认识到，可以且必须采取行动，以确保原本属于原住民的资源真正落实到原住民手中。"
+        },
+        {
+          "en": "In the US, this has long been acknowledged in the art world. Since 1935, the Native American art market has been governed by the Indian Arts and Crafts Board, a US government agency within the Department of the Interior. It was originally set up to encourage the growth of the market, promoting economic self-sufficiency of ‘federally recognised American Indians and Alaska Natives (Indians)’. In 1990, US Congress passed the Indian Arts and Crafts Act, a truth-in-advertising law with strict requirements that anyone selling art as ‘Indian’-made should be enrolled in a federal or state-recognised tribe, or be a certified artisan of the tribe. It is meant to ensure authenticity, in turn guarding the commercial value of Indian-made art. While the law is widely viewed as deeply flawed for the ways it excludes documented Native people and simultaneously includes people from state-recognised groups, it does act as a bulwark against fraud.",
+          "zh": "在美国，艺术界对此早已达成共识。自1935年以来，美国原住民艺术市场一直由印第安艺术与工艺委员会（Indian Arts and Crafts Board）监管，该委员会是美国内政部下属的一个政府机构。它最初的设立旨在鼓励市场增长，促进“联邦承认的美国印第安人和阿拉斯加原住民（印第安人）”的经济自给自足。1990年，美国国会通过了《印第安艺术与工艺法案》（Indian Arts and Crafts Act），这是一部要求广告真实性的法律，其中规定了严格的条件：任何以“印第安人”制造的名义销售艺术品的人，必须是在联邦或州承认的部落注册的成员，或者是该部落认证的工匠。此举旨在确保真实性，进而维护印第安制造艺术品的商业价值。尽管该法律因其排斥了部分有记录的原住民、同时又纳入了州级承认群体的人员而被广泛认为存在严重缺陷，但它确实起到了防范欺诈的堡垒作用。"
+        },
+        {
+          "en": "Wrongly claiming Native American heritage is akin to stolen valour, especially when leveraged for financial or professional gain",
+          "zh": "错误地声称拥有美洲原住民血统类似于“窃取荣誉”，尤其是当这种行为被用于获取经济或职业利益时。"
+        },
+        {
+          "en": "The art world is virtually the only realm of social life with regulatory guardrails against Native ethnic fraud. Aside from this, those addressing the issue with the most urgency are in universities, particularly in Canada. There, a few colleges have implemented verification processes for admissions and scholarship applications. In the US, fears about violating race-based anti-discrimination laws present significant obstacles to implementing similar verification procedures.",
+          "zh": "艺术界几乎是社会生活中唯一对原住民种族欺诈设有监管防线的领域。除此之外，最紧迫地处理这一问题的人群集中在大学，特别是在加拿大。在那里，已有几所学院针对入学和奖学金申请实施了核查程序。而在美国，由于担心违反基于种族的反歧视法，实施类似的核查程序面临着重大障碍。"
+        },
+        {
+          "en": "Scholars push back against these fears by emphasising that Native Americans are more accurately understood as a political group than as a racial group by virtue of their sovereignty. Verification involves questions about relationships to claimed tribal communities, not questions about race. It’s not unlike asking for proof of military service for those who seek a veteran’s benefits. Wrongly claiming to be a veteran is called stolen valour and can lead to legal consequences. Wrongly claiming Native American heritage is akin to stolen valour, especially when it is leveraged for financial or professional gain. At the very least, it should not be rewarded.",
+          "zh": "学者们对这些担忧予以反击，他们强调，凭借其主权，美洲原住民更应被视为一个政治群体，而非种族群体。身份核实涉及的是与所声称的部落社区之间的关系，而非种族问题。这与要求寻求退伍军人福利的人提供服役证明并无二致。冒充退伍军人被称为“stolen valour”，并可能导致法律后果。虚报美洲原住民血统同样类似于“stolen valour”，尤其是当这种行为被用来谋取经济或职业利益时。至少，这种行为不应得到奖赏。"
+        },
+        {
+          "en": "The pretendian wars that Indigenous people are fighting in the US and abroad are aimed at spreading awareness that wrongful Native-claiming is not a harmless frivolity. Valuable resources are being diverted from those to whom they are intended. In some cases, it is a criminal offence, and more needs to be done to guard against it. It should be just as socially unacceptable to illicitly claim Native American heritage as it is to illicitly claim to be a military veteran. People with unsubstantiated stories about Native American heritage should seriously rethink those claims before perpetuating them. They should do the research to find out the truth, but if no evidence is found, they should stop repeating the story. They should also remember that DNA tests showing Indigenous ancestry do not substitute for kinship; this is how belonging is determined in most tribal communities. Until then, Native people are sounding the alarm bells with urgency and determination.",
+          "zh": "美国及海外原住民正在进行的“假冒原住民之战”，旨在让更多人意识到，错误地声称拥有原住民身份并非无伤大雅的小事。宝贵的资源正从其原本所属的人群手中被挪用。在某些情况下，这甚至构成刑事犯罪，需要采取更多措施来加以防范。非法声称拥有美洲原住民血统，应当像非法冒充退伍军人一样，在社会上不被接受。那些关于美洲原住民血统说法未经证实的人，在继续传播这些说法之前，应当认真反思。他们应当通过调查来查明真相，但如果找不到证据，就应当停止复述这类故事。他们还应当记住，显示有原住民血统的DNA检测结果并不能替代亲缘关系，而亲缘关系正是大多数部落社区确定身份归属的方式。在此之前，原住民正带着紧迫感和决心敲响警钟。"
+        }
+      ]
+    },
+    {
+      "source": "One Useful Thing",
+      "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "lang": "en",
+      "orig_title": "The Organizational AI Gap",
+      "title": "组织AI的断层：当三人小组完成一个部门的工作",
+      "category": "人工智能与组织管理",
+      "intro": "尽管AI技术正以惊人的速度演进，许多企业内部的少数小团队已凭借AI实现了百倍效能提升，但绝大多数企业却陷入了组织摩擦与政治内耗中。本文探讨了AI作为“单人技术”与企业需要“多人协同（Multiplayer）”之间的冲突，并提出了将AI融入组织的四象限策略框架。",
+      "clues": [
+        "AI的四种多人协作模式（AI作为队友、共享技能、暗黑与暮光工厂、组织操作系统）",
+        "为什么自动化是单人问题而扩张是多人问题：技术能力提升与组织协同滞后的矛盾"
+      ],
+      "read_time": "约 15 分钟",
+      "paragraphs": [
+        {
+          "en": "I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast. Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago. They are quickly completing projects that teams of dozens have spent months working on, stepping on the toes of legal, marketing, engineering, and sales with equal disregard.",
+          "zh": "每当我和那些积极应用AI的企业高管交流时，无论是美国中西部的大型制造商、加州的软件公司、欧洲的咨询公司，还是东海岸的银行，我听到的都是同一个故事。几乎在每家公司内部，都有那么几个两三人的小团队在AI的助力下，悄然将生产力提升到了比一年前高出十倍到百倍的水平。他们正在迅速完成过去数十人的团队耗时数月才能做完的项目，并且毫无顾忌地踩到了法务、市场、工程和销售等各个部门的领地上。"
+        },
+        {
+          "en": "But rather than sparking a company-wide productivity boom, these tiny teams are causing tremendous organizational strain, triggering brutal political infighting and urgent questions about how you coordinate work, train everyone else, and run a company when three people can do the work of a department. Meanwhile, the underlying capability curve keeps steepening: just since my last post, a mathematician working with Anthropic’s newest model proved the Riemann Hypothesis, one of the holy grails of math. Even after the AI breakthroughs of the past couple of months, betting markets still predicted this as happening in 2035 and one top mathematician estimated it wouldn’t occur until at least 2050. Yet the proof came mere weeks later.",
+          "zh": "然而，这些微型团队非但没有引发全公司范围的生产力大爆发，反而带来了巨大的组织压力，不仅触发了残酷的内部政治斗争，还引发了一系列紧迫的疑问：当区区三个人就能承担一整个部门的工作时，你究竟该如何协调工作、培训其他人员以及运营一家公司？与此同时，底层的能力曲线还在持续急剧变陡：仅仅自我上一篇文章发布以来，一位数学家借助 Anthropic 的最新模型，便证明了数学界的“圣杯”之一——黎曼猜想（Riemann Hypothesis）。即使在过去几个月 AI 取得诸多突破之后，预测市场依然押注这一时刻要到 2035 年才会到来，甚至有一位顶尖数学家估计至少要到 2050 年才可能实现。然而，该证明在仅仅几周后就诞生了。"
+        },
+        {
+          "en": "We now have a world where AI ability is increasing rapidly, but organizations are struggling to take advantage of that capability. A large part of the reason is that AI is still a single-player technology: the AI labs have built insanely capable systems where one person works with one AI, or directs many agents. Organizations do not work that way; their whole point is to be more than the sum of their parts. Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.",
+          "zh": "如今，AI 的能力正在飞速提升，但各组织却在如何利用这一能力方面举步维艰。其中很大一部分原因在于，AI 目前仍是一项“单人”技术：AI 实验室构建了功能极其强大的系统，让单个人与单个 AI 协作，或是由一人指挥多个智能体。但组织的运作并非如此；组织存在的全部意义就在于使其整体大于各部分之和。如今，一家拥有 10,000 名员工且每人都配备强大 AI 的公司，实际上不过是拥有 10,000 个私人 AI 账户罢了，并没有形成组织优势。"
+        },
+        {
+          "en": "Four kinds of multiplayer",
+          "zh": "四种“多人”模式"
+        },
+        {
+          "en": "The word for the alternative in the world of AI is “multiplayer,” and, like every term in AI, no one agrees on the definition. My wife and collaborator, Dr. Lilach Mollick, and I think we have a way of helping people understand how multiplayer might work, and, like any good strategy framework, it is a 2x2.",
+          "zh": "在 AI 领域，代表另一种选择的词是“多人”（multiplayer），而且就像 AI 领域的每一个术语一样，没人对其定义达成共识。我和我的妻子兼合作者 Dr. Lilach Mollick 认为，我们找到了一种可以帮助人们理解“多人”模式如何运作的方法，并且就像任何优秀的战略框架一样，它是一个 2x2 矩阵。"
+        },
+        {
+          "en": "There are two dimensions to this chart. The first is how the organization views the AI: does it join the work as a participant, taking on a role that might otherwise belong to a person or team, or does it become shared infrastructure through which people do their work? I think of these as AI as an entity and AI as a tool. The second dimension is whether the approach is sustaining or disruptive. A sustaining approach keeps roughly the organizational structure you already have. A disruptive one deeply changes the nature of the organization.",
+          "zh": "这张图表包含两个维度。第一个是组织如何看待AI：它是作为参与者加入工作、承担原本可能属于个人或团队的角色，还是成为人们开展工作所依托的共享基础设施？我将这两种形态分别视为“AI即实体”和“AI即工具”。第二个维度是该路径属于延续性还是颠覆性。延续性路径大致保留了原有的组织架构，而颠覆性路径则会深刻改变组织的本质。"
+        },
+        {
+          "en": "That gives four quadrants: AI as a teammate, shared skills, dark and twilight factories, and what I have been calling the organizational operating system. In the top row, the AI is an active participant doing the work. In the bottom row, it is the shared infrastructure people work through.",
+          "zh": "由此便划分出四个象限：AI作为队友、共享技能、黑灯与微光工厂，以及我一直称之为“组织操作系统”的模式。在上一行中，AI是开展工作的积极参与者；在下一行中，它则是人们借以开展工作的共享基础设施。"
+        },
+        {
+          "en": "AI as a Teammate",
+          "zh": "AI作为队友"
+        },
+        {
+          "en": "The AI Labs have been very active in the top left quadrant. For example, Claude Tag, which Anthropic launched in June, puts Claude into Slack as a member of the team, but all the AI labs have similar projects. Anyone in a channel can tag the AI to give it an assignment or ask a question.",
+          "zh": "AI 实验室在左上象限一直非常活跃。例如，Anthropic 在 6 月推出的 Claude Tag 将 Claude 作为团队成员引入 Slack，但所有 AI 实验室都有类似的项目。频道中的任何人都可以提及该 AI，为其分配任务或提出问题。"
+        },
+        {
+          "en": "We have used Tag on our own team, and the model is the same extremely capable assistant that you are used to interacting with. The problem is that a helpful assistant is not really an organizational role, and, as a result, we don’t know who Claude is on the team, and Claude doesn’t know either. Is it an assistant that all of us direct? A peer with its own responsibilities? A coordinator? In practice it takes orders from everyone, starts threads, and generates a lot of material, with predictably confusing results.",
+          "zh": "我们在自己的团队中使用了 Tag，该模型就是你习惯与之交互的那个能力极强的助手。问题在于，一个乐于助人的助手并不是真正的组织角色，因此，我们不知道 Claude 在团队中是谁，Claude 自己也不知道。它是一个受我们所有人指挥的助手吗？是一个有自己职责的同僚吗？还是一个协调者？在实践中，它听取每个人的命令，发起讨论串，并生成大量材料，其结果正如预料的那样令人困惑。"
+        },
+        {
+          "en": "I am sure better organization and prompting would help, but this is a surface problem. The deeper one is that AIs remain very jagged in terms of how they work with groups of people. Models understand individual needs quite well. What they don’t do is weigh social interactions the way people would. They can be very good at solving the stated task while missing the unstated social rules around it. They don’t really get the subtleties of hierarchy and who gets to decide what is done. They undervalue how much people care about not looking dumb in front of colleagues, or how groups and cliques have their own unwritten rules. They don’t anticipate how a completely reasonable piece of information might cause a fight between team members. And they have a very limited view of what people are for: someone kicks off the work, and someone grants permission. When they need something, they go back to whoever started the task, when they should be going to the right person. And, worst, they do all of it in a channel everyone can read.",
+          "zh": "我确信更好的组织和提示词会有所帮助，但这只是表面问题。更深层的问题在于，人工智能在与群体协作方面表现得依然非常生硬且不协调。模型能很好地理解个人需求，但它们不会像人类那样权衡社交互动。它们可能非常擅长解决既定任务，却忽略了围绕任务的那些不成文的社交规则。它们并不真正理解等级制度的微妙之处，以及究竟谁才有权决定该做什么。它们低估了人们有多在意不在同事面前显得愚蠢，也低估了小团体和派系如何拥有各自的潜规则。它们无法预见一段完全合理的信息可能会引发团队成员之间的争吵。而且，它们对人的职能看法非常局限：有人启动工作，有人给予许可。当它们需要什么时，它们会回过头去找任务的发起者，而实际上它们应该去找那个对的人。最糟糕的是，它们在所有人都能看到的频道里做这一切。"
+        },
+        {
+          "en": "These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months. The agent had its own account, the access a colleague would have, and the ability to act without being asked. It turns out that having an agent help with work was really useful and it got a lot of work done. However, it also did dumb things that a human, exquisitely tuned to the nature of hierarchy, would not. For example, when someone casually asked how a poster was coming along, it posted a link to the unfinished draft, which its owner had not wanted anyone to see yet. It also had a bad habit of reaching out to senior people for minor problems. It could also act surprisingly human: when an engineering lead told it, in a team-wide channel, to stop talking, it sent them a direct message asking them to take that kind of feedback “offline.” The lead shared the screenshot with the team. One person who saw it decided the AI had feelings. Another said they never wanted it to act human at all. That creates another problem: people start assigning human expectations to something that does not reliably behave like a human colleague.",
+          "zh": "谷歌研究人员的一项研究清楚地揭示了这些问题。在该研究中，他们将一个AI队友引入20多个真实团队，共同工作了五个月。该智能体拥有独立账号，具备与人类同事相同的访问权限，并能不经指令自主行动。事实证明，让智能体协助办公确实大有裨益，它完成了大量工作。然而，它也做了一些蠢事，而这些事对于深谙职场等级制度的人类来说是绝不会犯的。例如，当有人随口询问海报进度时，它直接发出了未完成草稿的链接，而其负责人原本并不希望让任何人看到。它还有一个坏习惯，即为了琐碎小事去联系高层领导。它的表现有时也惊人地像人类：当一名工程主管在全员频道要求它闭嘴时，它竟给主管发了一条私信，请求将这类反馈放到“线下”沟通。该主管随后将聊天截图发到了团队群里。看到截图的一位成员认定这个AI产生了情感，而另一位则表示，他根本不希望AI表现得像人。这引发了另一个问题：人们开始对一个行为表现并不像人类同事那样可靠的事物，寄予人类层面的期望。"
+        },
+        {
+          "en": "And then there is the problem of just having an AI on the team. Any worker would wonder: does the AI’s loyalty lie with me, my boss, the company, or some larger rules made up by the AI’s creator? The choice may be even weirder, and power might lie with whomever works harder to convince the AI. A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team. But it isn’t just the AIs actions that teams might find suspicious. Every time you tag the AI in a channel, you are partly doing work and partly showing your colleagues how you work. In an organization that looks down on AI use, you look weak. In an AI-forward organization, you risk demonstrating that anyone with access to Claude could do your job. Teams have not yet worked out the norms for when to work alone, when to work alone with the AI, and when to bring the AI to the group.",
+          "zh": "此外，团队中引入AI本身就是一个问题。任何员工都会产生疑问：AI的忠诚度究竟指向谁？是我、我的老板、公司，还是AI开发者制定的某些更宏大的规则？这种选择甚至可能更加诡异，权力或许会向那些更努力去说服AI的人倾斜。斯坦福大学及其他机构的研究人员发布的一项新基准测试发现，当一名团队成员极力追求个人利益时，AI往往会满足他们的要求，哪怕是以牺牲团队利益为代价。但团队可能产生疑虑的并不仅仅是AI的行为。每当你在频道中提及AI，你一方面是在处理工作，另一方面也是在向同事展示你的工作方式。在一个排斥AI使用的组织中，这会让你显得能力不足；而在一个推崇AI的组织中，你则面临着某种风险——即证明了任何能使用 Claude 的人都能胜任你的工作。团队目前尚未建立起明确的规范，来界定何时该独立工作、何时该独自配合AI工作，以及何时该将AI引入集体协作。"
+        },
+        {
+          "en": "I do think there is a better version of this quadrant: an AI that belongs to the team, with a role the team has actually agreed on. If I bring my own AI into a meeting, it is like bringing my lawyer or my best friend with me. Everyone else wonders what it is doing on my behalf. An AI that belongs to the team is less personal, and it can do things you would not accept from a human colleague: play devil’s advocate, provide mentoring, and push back against senior managers. Lilach’s suggestion is that it should mostly work quietly on the side and show you what it has done only when that is appropriate, so that over time it becomes what researchers call the team’s transactive memory system, its shared sense of who knows what. There are plenty of tricks that might help in the short term as well. When we experimented with putting an AI in meetings a couple of years ago, we learned that it needed to raise its hand and wait to be called on. I suspect that the Labs may solve some of these problems in the near future, so AIs on teams will become more common. Yet it is only one approach to multiplayer.",
+          "zh": "我确实认为这个象限存在一个更好的版本：一个归属于团队的AI，且其角色已得到团队成员的共识。如果我带着自己的AI参加会议，就像是带了律师或挚友随行，其他所有人都会纳闷它到底在代表我做些什么。归属于团队的AI则少了一些私人色彩，它能做一些你无法容忍人类同事去做的事：唱反调、提供指导，以及顶撞高级管理层。Lilach建议，AI大多时候应在侧旁静默工作，仅在适当时机展示其成果，这样随着时间的推移，它就会演变成研究人员所说的团队“交互记忆系统”（transactive memory system），即团队对于“谁掌握什么信息”的共同认知。短期内也有许多技巧可能奏效。几年前，当我们尝试将AI引入会议时，我们发现它需要学会“举手”并等待被点名发言。我推测实验室（the Labs）可能在不久的将来解决其中一些问题，因此团队AI将会变得更加普遍。然而，这仅仅是实现多人协作的一种方式。"
+        },
+        {
+          "en": "Skills and expertise",
+          "zh": "技能与专长"
+        },
+        {
+          "en": "The bottom-left quadrant treats AI as a tool for the organization as it currently exists. This approach mostly rests on skills, a set of written instructions that an AI opens when a task calls for them. The appeal of skills is pretty obvious to company leaders. You have teams write down how the work should be done according to existing rules, the result goes into a central library, and then everyone’s AI draws on it. The person using a skill doesn’t need to be good at AI, or even to understand every part of the job. Each use looks single-player, but it has multiplayer baked in as the skill library encourages the AI to do things in the way your organization prefers, presumably giving you a source of competitive advantage.",
+          "zh": "左下象限将 AI 视为服务于现有组织架构的工具。这种方法主要依赖于“技能”（skills），即一套在任务需要时由 AI 调用的书面指令。对于公司领导者而言，技能的吸引力显而易见：由团队根据现有规则记录下工作应如何开展，将其存入中央库，随后每个人的 AI 都会调用这些指令。使用技能的人不需要精通 AI，甚至不需要理解工作的每一个环节。虽然每次使用看起来都是“单人模式”，但它内置了“多人协作”属性，因为技能库会引导 AI 按照组织偏好的方式行事，这想必能为你提供竞争优势。"
+        },
+        {
+          "en": "I like skills, but they also have some issues. The first is organizational. Skills require someone to be in charge of developing, testing, maintaining, and sharing them. Just having random skill libraries can hurt you, as research found that when a small set of helpful skills was buried in a library of useless ones, AIs struggled to find the right skill to use. So skills require organizational choices, and most companies are having trouble striking a balance. One large company I know has thousands of skills in its internal repository while another has an AI council that meets a few times a quarter and has to approve each skill. I have written in my new book about Leadership, Lab, and Crowd as the three things a company needs to make AI work, and skills are a good test of it. The Crowd, the people doing the work, know which skills are worth writing. A Lab has to test them, cut them, and keep them current. Leadership has to decide what the library is for. A company that collects thousands of skills without testing and maintaining them has a Crowd and no Lab. A company that makes every experiment wait for a quarterly council has Leadership and not much else. All three will be needed to succeed.",
+          "zh": "我喜欢技能，但它们也存在一些问题。首先是组织层面的问题。技能需要有人负责开发、测试、维护和分享。仅仅拥有杂乱的技能库可能会适得其反，因为研究发现，当一小组有用的技能被埋没在大量无用的技能库中时，AI 很难找到正确的技能来使用。因此，技能需要组织层面的抉择，而大多数公司在寻求平衡方面都遇到了困难。我知道的一家大公司在其内部仓库中拥有数千个技能，而另一家公司则设有一个 AI 委员会，每季度开几次会，且必须批准每一个技能。我在新书中写到，领导层（Leadership）、实验室（Lab）和大众（Crowd）是公司让 AI 发挥作用所需的三要素，而技能正是对这一点的良好检验。大众，即具体做事的人，知道哪些技能值得编写。实验室必须对它们进行测试、筛选并保持更新。领导层则必须决定这个库的用途。一家收集了数千个技能却不进行测试和维护的公司，拥有大众但没有实验室。一家让每一项实验都等待季度委员会审批的公司，拥有领导层，但除此之外别无他物。想要成功，这三者缺一不可。"
+        },
+        {
+          "en": "But the organizational problem is just one issue. A second problem is that, as models get better, skills start to have less influence over the AI. Early in 2026, both OpenAI and Anthropic were advising people to spell things out in detail in their skills. By September, both were advising people to cut instructions back.  And when OpenAI gave two generations of one specialized model the same skills, it improved older model performance by a lot, but newer versions gained less because the AI could already work out most of it on its own. As models get smarter and tasks get longer, the AI uses fragments of a skill, or skips it entirely.",
+          "zh": "但组织上的问题还只是其中之一。第二个问题在于，随着模型能力的提升，技能对 AI 的影响开始变小。2026 年初，OpenAI 和 Anthropic 都建议人们在编写技能时事无巨细地详细说明。但到了 9 月，两家公司都转而建议人们精简指令。当 OpenAI 给某个专用模型的两代产品提供相同的技能时，旧模型的性能得到了大幅提升，但新版本获得的提升却较小，因为 AI 本身就已经能独立搞懂其中的大部分内容了。随着模型变得越来越聪明、任务变得越来越长，AI 往往只会运用技能的片段，甚至完全将其忽略。"
+        },
+        {
+          "en": "As AI improves, skills may start to act like a spice on top of an AI answer. Increasingly, they will change the flavor of what the AI produces, but they are not a way to control deep work. I suspect that the durable value of skills will increasingly come from giving the AI guidance on how to work with an organizations systems and culture. Uber’s biggest wins came from skills that gave agents a way into internal documents and data. Over time, organizations may need fewer tactical recipes explaining how to do a task, and more guidance about how people here want to think and work. Alongside the remaining tactical skills, that could eventually include something like a charter: how the organization sees the world, what it cares about, and what its strategy is.",
+          "zh": "随着人工智能的不断进步，技能的作用可能开始变得像是在AI生成的答案上撒的一层“调味剂”。它们会日益改变AI产出内容的“风味”，但并非控制深度工作的方式。我认为，技能的持久价值将越来越多地体现在为AI提供指导，使其了解如何与组织的系统及文化协同工作。Uber 取得的最大成功源于那些能让智能体（agents）访问内部文档和数据的技能。随着时间的推移，组织可能不再那么需要解释如何执行任务的“战术秘籍”，而是更需要关于“这里的人如何思考和工作”的指导。除了保留下来的战术技能外，这种指导最终可能演变为类似于“章程”的东西：组织如何看待世界、它关注什么，以及它的战略是什么。"
+        },
+        {
+          "en": "Dark and Twilight Factories",
+          "zh": "黑灯工厂与微光工厂"
+        },
+        {
+          "en": "Both skills and adding AI to the team can fit within the organization as it already exists, leaving its formal authority and reporting relationships largely intact. There is a lot to like here, especially because if every company is working with the same few models, what makes one company different from another has to come from somewhere else, some combination of people plus organization plus culture plus leadership. But sustaining approaches have limits, and they don’t answer the question of what to do with the sudden productivity that companies are seeing in pockets of their organization. To deal with that requires larger changes.",
+          "zh": "无论是提升技能还是将AI引入团队，都可以在现有的组织架构内实现，使其正式职权和汇报关系基本保持不变。这种模式有很多可取之处，尤其是考虑到如果每家公司都在使用同样的几种模型，那么一家公司区别于另一公司的特质必然源于其他方面，即人才、组织、文化与领导力的某种结合。但维持现状的方法有其局限性，它们无法回答如何处理公司在局部环节中出现的生产力爆发。要应对这一问题，需要更深层次的变革。"
+        },
+        {
+          "en": "The first change, the top right box in the chart, treats AI as an entity and hands it whole blocks of work. Instead of adding an AI to a team, you commission a project from a team of agents, the way you might outsource it. The extreme version is the dark factory, a term borrowed from manufacturing plants that need so few people that nobody has to turn the lights on. The agents take the assignment, do the work, and report back. Dark factories are furthest along in software development, but have been surprisingly effective because agents are quite good at coordinating with each other already. In one project of mine, 25,000 agents coordinated with each other without any clear instructions. They built an org chart on their own, broke into teams, and wrote 2.5 million lines of code. Agent swarms can be easier to coordinate when they share a clear objective and a way to test whether they have succeeded. They still have to resolve conflicting plans and fit their work together, but they do not have human careers, status, and departmental interests at stake. That can make it easier to hand a well-defined project to a team of agents than to add one AI to an established team of people.",
+          "zh": "第一种变化，即图表中右上角的方框，将人工智能视为一个实体，并将整块的工作交给它。与其将一个人工智能加入团队，不如向一个智能体团队委托项目，就像外包一样。这种模式的极端版本是“黑灯工厂”，这个词借用自那些因人员极少而无需开灯的制造工厂。智能体接受任务，开展工作，并汇报结果。“黑灯工厂”在软件开发领域进展最快，而且效果出奇地好，因为智能体之间已经非常擅长相互协作。在我的一个项目中，25,000个智能体在没有任何明确指令的情况下相互协作。它们自行构建了组织架构图，分成若干小组，并编写了250万行代码。当智能体集群共享一个明确的目标和一种测试是否成功的方法时，它们会更容易协调。虽然它们仍需解决计划冲突并整合工作，但它们并不牵涉人类的职业生涯、地位和部门利益。这使得将一个定义明确的项目交给智能体团队，比将一个人工智能加入既有的人类团队要容易得多。"
+        },
+        {
+          "en": "But I have argued before for a different version, the twilight factory, where the agents do the work but reach out to people along the way: for an approval, for expertise they lack, or because someone ought to know what is happening. I think this is the big missing piece, as AIs are not taught to be proactive in bringing in humans in the right way at the right time. But notice that a twilight factory needs exactly the knowledge the AI teammate lacked about how the relations between people in an organization work.",
+          "zh": "但我之前曾主张过另一种版本，即“黄昏工厂”（twilight factory），在这种模式下，智能体（agents）负责工作，但在过程中会联系人类：为了获得批准、寻求它们缺乏的专业知识，或者因为有人应该了解正在发生的情况。我认为这是目前缺失的重要一环，因为人工智能尚未被教会如何在正确的时间以正确的方式主动引入人类。但请注意，黄昏工厂恰恰需要人工智能队友所缺乏的那种知识，即关于组织内人际关系如何运作的知识。"
+        },
+        {
+          "en": "One solution might be to give agents distinct roles, the way an organization would. We already have delegators in agentic workflows: an agent orchestrates and delegates the work. We could also add a facilitator, whose job is to decide when to bring in a person. And we should add an auditor with an organizational point-of-view, something like a superego for the swarm, watching for bad behavior that only shows up across the whole system. I want that last one to be very afraid that another agent is screwing up.",
+          "zh": "一种解决方案可能是像组织那样赋予智能体不同的角色。在智能体工作流中，我们已经有了“委托者”（delegators）：一个智能体负责协调并委派工作。我们还可以增加一个“协调者”（facilitator），其职责是决定何时引入人类。此外，我们还应该增加一个具有组织视角的“审计者”（auditor），它就像是智能体群体的“超我”，监视只有在整个系统中才会显现的错误行为。我希望最后这个角色能时刻担心其他智能体把事情搞砸。"
+        },
+        {
+          "en": "Organizational Operating Systems",
+          "zh": "组织操作系统"
+        },
+        {
+          "en": "The bottom right is the quadrant I find most interesting, and the one we understand least. Here the AI is a tool again, but the tool is the organization’s operating system. Everything in the company is wired into a few very smart models. Information flows up to leaders, instructions flow down, and the AI assigns work to people and builds the workflows.",
+          "zh": "右下角是我认为最有趣的象限，也是我们了解最少的象限。在这里，AI 再次成为一种工具，但这种工具是组织的操作系统。公司里的一切都连接到几个非常智能的模型中。信息向上流向领导者，指令向下传达，AI 向人员分配工作并构建工作流程。"
+        },
+        {
+          "en": "Organizations look the way they do in large part because of the limits of human attention. In 1933, a management consultant named V.A. Graicunas pointed out that a manager with five subordinates has 100 possible relationships to keep track of, and that adding a sixth raises the number to 222. The theorists of the time concluded that nobody should supervise more than five or six people whose work interlocks, and we have been building hierarchies around numbers like that ever since, all the way to Amazon's \"two-pizza\" teams (small enough to be fed by two pizzas). AI does not have that limit.",
+          "zh": "组织之所以呈现出现在的样子，很大程度上是因为人类注意力的局限性。1933 年，一位名叫 V.A. Graicunas 的管理顾问指出，一名拥有五名下属的经理有 100 种可能的关系需要追踪，而增加第六名下属则会将这一数字提高到 222。当时的理论家得出结论，任何人都不应监督超过五到六名工作相互关联的人，从那时起，我们就一直围绕这些数字构建层级结构，一直到亚马逊的 \"two-pizza\" 团队（规模小到两个披萨就能喂饱）。AI 则没有这种限制。"
+        },
+        {
+          "en": "I recently spoke with a very large company that gave each member of its senior leadership team an AI agent with access to data from across the company. An executive can ask what they should be working on today and get an answer from something like a superhuman analyst, one that has looked at everything and can point to a problem at a single plant that nobody at headquarters knew about. Increasingly, AI agents can also take direct action creating solutions, rather than just analyzing the problems. I have been calling this an infinite span of control.",
+          "zh": "我最近与一家大型公司进行了交流，该公司为其高级领导团队的每位成员都配备了一个可以访问全公司数据的 AI 智能体。高管可以询问今天应该处理什么工作，并从类似超人分析师的工具那里得到答案，这个分析师审视了一切，并能指出总部无人知晓的某个工厂的问题。AI 智能体也越来越多地能够直接采取行动创造解决方案，而不仅仅是分析问题。我一直将此称为“无限管理幅度”。"
+        },
+        {
+          "en": "You can see the beginnings of this in the personal agents that launched this fall, like Meta’s Muse and OpenAI’s dots: early ambient AI that watches your email and calendar, notices problems, and solves them without being asked. On my own team, our agents now coordinate with each other through a shared task list and a notepad where they discuss priorities. They seem to be figuring out things among themselves remarkably well.",
+          "zh": "你可以在今年秋天推出的个人智能体中看到这种趋势的开端，比如 Meta 的 Muse 和 OpenAI 的 dots：这些早期的环境 AI 会监视你的电子邮件和日历，发现问题并在未被要求的情况下解决它们。在我自己的团队中，我们的智能体现在通过共享的任务列表和记事本相互协作，并在那里讨论优先级。它们似乎在彼此之间处理得非常好。"
+        },
+        {
+          "en": "I don’t know what an organization built this way looks like when it is finished. Much of management exists to carry information up and instructions down, and that is the work this quadrant absorbs. Like all of the other ways of bringing AI into an organization, it can be done in a way that expands or contracts human work.",
+          "zh": "我不知道以这种方式建立的组织在最终完成时会是什么样子。管理工作的很大一部分在于向上汇报信息和向下传达指令，而这正是这个象限所吸收的工作。就像将 AI 引入组织的所有其他方式一样，它可以以扩大或缩减人类工作量的方式来实现。"
+        },
+        {
+          "en": "The Challenge of Multiplayer",
+          "zh": "多人协作的挑战"
+        },
+        {
+          "en": "Look across the four quadrants and, at their best, they are all trying to do the same thing: take work off people so there is more time for work that is more interesting, more effective, or that AI cannot do. For now, the jagged frontier means there are many things AI cannot do, and relational work is where it is weakest.",
+          "zh": "纵观四个象限，在理想状态下，它们都在努力做同一件事：减轻人们的工作负担，从而腾出更多时间从事更有趣、更高效或 AI 无法完成的工作。就目前而言，“参差不齐的前沿”意味着 AI 仍有很多事情无法胜任，而关系型工作正是其最薄弱的环节。"
+        },
+        {
+          "en": "Three of my colleagues at Penn published books this fall, none of them explicitly about AI, and all three bear on this. Adam Grant’s Vibe is about building genuine interaction, even in a world of machines. Angela Duckworth’s Situated argues that we should pay attention to the people and places around ourselves to make sure we thrive. And Matthew Bidwell’s The Insider Advantage is about the edge that comes from knowing an organization from the inside, exactly where models are currently lacking.",
+          "zh": "今年秋天，我在 Penn 的三位同事出版了新书，虽然没有一本是专门讨论 AI 的，但三者都与此相关。Adam Grant 的 Vibe 探讨了即使在机器世界中也要建立真实的互动。Angela Duckworth 的 Situated 主张我们应该关注周围的人和环境，以确保我们能够蓬勃发展。而 Matthew Bidwell 的 The Insider Advantage 则讨论了深入了解组织内部所带来的优势，而这恰恰是目前模型所缺失的。"
+        },
+        {
+          "en": "Now go back to the three people doing the work of a department. A company in that position can do more with the same people, or do the same work with fewer. So far the value seems to come from expansion. When Anthropic interviewed people at 58 companies, over half of the uses of AI they heard about paid off as more output.",
+          "zh": "现在回到那三个承担一个部门工作量的人身上。处于这种境地的公司可以让同样的人做更多的事，或者用更少的人完成同样的工作。到目前为止，其价值似乎源于扩张。当 Anthropic 对 58 家公司的员工进行访谈时，他们听到的 AI 用例中，有一半以上的回报体现为产出的增加。"
+        },
+        {
+          "en": "I don’t think that is stable, because the two choices are not equally easy. Automation is a single-player problem. One person, or one executive with a swarm of agents, can do it without anyone else changing how they work. And because some people are much better at working with AI than others, in ways that are still hard to teach, those people may simply displace the rest (and demand higher pay as a result). Expansion is a multiplayer problem. It takes coordination and organizational work, not brilliant individual action. Figuring out multiplayer is hard, but without it, the only gain a company can reliably collect is in cut costs. And I suspect a lot of that cutting will be regretted. A company whose AI gives the same answers as everyone else’s has competed away its own moat.",
+          "zh": "我认为这并不稳定，因为这两种选择并非同样轻而易举。自动化是一个“单人游戏”问题。一个人，或者一个拥有群控智能体（swarm of agents）的高管，无需其他人改变工作方式就能完成。而且，由于有些人擅长与AI协作的程度远超他人，且这种能力目前仍难以教导，这些人可能会直接取代其余的人（并因此要求更高的薪酬）。而业务拓展则是一个“多人游戏”问题。它需要协调和组织工作，而非仅凭个人的惊艳表现。搞定“多人游戏”很难，但如果不这么做，公司能够稳妥收获的唯一收益就是削减成本。我猜许多这样的裁减最终都会令人追悔莫及。一家公司的AI如果能给出和其他公司完全相同的答案，它就等于亲手消解了自己的竞争护城河。"
+        },
+        {
+          "en": "The agents are getting better at working without us faster than they are getting better at working with us, and the AI labs understand single-player work far better than multiplayer. Until that changes, the three-person teams will keep getting faster, and their companies will keep not knowing what to do with everyone else.",
+          "zh": "智能体在不需要我们参与的情况下变得强大的速度，要快于它们与我们协同工作的速度；而AI实验室对单人模式工作的理解，也远比多人协作模式要深刻得多。在这种情况改变之前，三人团队的效率将持续飙升，而他们所在的公司则会继续不知该拿其他人怎么办。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "credibility",
+      "phonetic": "/ˌkredəˈbɪləti/",
+      "meaning": "可信度",
+      "example_en": "It’s important to evaluate the credibility of both the source and the author.",
+      "example_zh": "评估来源和作者的可信度非常重要。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "legitimacy",
+      "phonetic": "/ləˈdʒɪtɪməsi/",
+      "meaning": "合法性，正当性",
+      "example_en": "Can you find independent sources that verify the legitimacy or trustworthiness of the original source?",
+      "example_zh": "你能找到验证原始来源合法性或可信度的独立来源吗？",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "unambiguous",
+      "phonetic": "/ˌʌnəmˈbɪɡjuəs/",
+      "meaning": "明确的，不含糊的",
+      "example_en": "As Native people, our experiences and cultures are unambiguous to us, if not always well known to others.",
+      "example_zh": "作为原住民，我们的经历和文化对我们自己来说是明确的，即使其他人未必完全了解。",
+      "source": "Aeon"
+    },
+    {
+      "word": "static",
+      "phonetic": "/ˈstætɪk/",
+      "meaning": "静态的，停滞的",
+      "example_en": "Even Indigenous studies researchers recognise that, contrary to popular thought, Indigenous communities don’t remain static and unchanged over vast expanses of time.",
+      "example_zh": "即使是原住民研究人员也承认，与大众想法相反，原住民社区并不会在漫长的时间跨度里保持停滞不变。",
+      "source": "Aeon"
+    },
+    {
+      "word": "disruptive",
+      "phonetic": "/dɪsˈrʌptɪv/",
+      "meaning": "颠覆性的",
+      "example_en": "A disruptive one deeply changes the nature of the organization.",
+      "example_zh": "一种颠覆性的方法会深刻改变组织的本质。",
+      "source": "One Useful Thing"
+    }
+  ]
+}
