@@ -1,0 +1,634 @@
+{
+  "no": "007",
+  "date": "2026-12-06",
+  "display_date": "12月6日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+      "lang": "en",
+      "orig_title": "Should women be kings?",
+      "title": "女性能否为王？领导力的性别隐喻与多样性迷思",
+      "category": "历史与人类学",
+      "intro": "本文从古埃及女法老哈特谢普苏特的历史抹除切入，探讨了人类社会长期由男性主导的领导力模式及其背后的文化建构。作者结合跨文化人类学研究指出，权力的定义并非一成不变，面对当今复杂的全球危机，我们需要超越传统的支配型领导观念。",
+      "clues": [
+        "古埃及女法老哈特谢普苏特权力的建构与历史抹除",
+        "跨文化人类学视角下的多元领导形态与性别角色"
+      ],
+      "read_time": "约 26 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "请听这篇文章。"
+        },
+        {
+          "en": "34 minute listen",
+          "zh": "收听时长 34 分钟"
+        },
+        {
+          "en": "When Hatshepsut took the Egyptian throne in the 15th century BCE, she ruled as a woman in a king’s regalia. But in the following years, her sculptors remade her into a male pharaoh, complete with a false beard. The pressure to appear male likely stemmed from the throne. Because kingship admitted no female form, she had to be rendered male to be accepted as pharaoh. For some 15 years, she ruled as pharaoh alongside her stepson, King Thutmose III, conforming to an office that had almost exclusively been occupied by men. And in the decades after Hatshepsut’s death, Thutmose III set about unmaking his stepmother’s kingship. Her name was chiselled from temple walls and overwritten with those of her father, her husband and Thutmose III himself. Her statues were systematically broken and buried in pits or reused as building materials. For more than 3,000 years, Hatshepsut was all but absent from the historical record, surfacing only when 19th-century scholars learned to read her cartouches. The motive behind the erasure is debated, but the effacements were selective: they went after her statues and name only where she appeared as king.",
+          "zh": "公元前15世纪，当 Hatshepsut 登上埃及王位时，她以身着国王盛装的女性形象执政。但在随后的数年里，她的雕塑家们将她重塑为一位男性法老，甚至配上了假胡须。展现男性特质的压力很可能源于王权本身。由于王权容不下女性形式，她必须被刻画为男性才能被承认为法老。在大约15年的时间里，她与继子 King Thutmose III 并肩作为法老统治国家，顺应着这一几乎专属男性的职位。而在 Hatshepsut 去世后的数十年间，Thutmose III 开始着手抹去这位继母的统治痕迹。她的名字从神庙墙壁上被凿除，取而代之的是其父亲、丈夫以及 Thutmose III 本人的名字。她的雕像遭到系统性的破坏，被掩埋在土坑中，或是被重新用作建筑材料。在3,000多年的时间里，Hatshepsut 几乎从历史记载中彻底湮没，直到19世纪的学者们学会解读她的王名圈时才重见天日。这场抹杀背后的动机尚存争议，但其清除行为极具选择性：他们仅针对了她以国王形象出现的雕像和名字。"
+        },
+        {
+          "en": "This shouldn’t come as a surprise.",
+          "zh": "这并不令人意外。"
+        },
+        {
+          "en": "For as long as societies have kept records, and everywhere anthropologists have observed, the people holding formal authority have been overwhelmingly male. The shaman, the chief, the president, the CEO: across societies encompassing the full spectrum of cultural diversity, the seat at the top has most often gone to a man. The pattern still holds today. At the start of 2026, women served as head of state or government in just 28 of the world’s roughly 195 countries, and more than 100 of these countries have never had a woman in either role. Among the S&P 500 during the same year, fewer than one in 10 companies had a woman as CEO. They run just 11 per cent of Fortune 500 companies.",
+          "zh": "自人类社会有记录以来，且在人类学家观察过的所有地方，掌握正式权威的人绝大多数都是男性。无论是萨满、酋长，还是总统、CEO：在涵盖各种文化多样性的各类社会中，最高权力的宝座大多归男性所有。这一现象在今天依然如此。截至2026年初，全球约195个国家中，仅有28个国家的国家元首或政府首脑由女性担任，并且其中有100多个国家从未由女性担任过这两个职位中的任何一个。同年，在S&P 500成分股公司中，女性出任CEO的比例不足十分之一。她们执掌的Fortune 500公司也仅占11%。"
+        },
+        {
+          "en": "This discrepancy has sometimes been blamed on aptitude. Philosophers from Aristotle to Schopenhauer have argued that women lack the capacity to rule, and it’s an argument that persists. In 2005, Lawrence Summers, then president of Harvard University, pointed to what he called ‘issues of intrinsic aptitude’, explaining the shortage of women in senior science and engineering roles. The Google engineer James Damore made a similar case in 2017, arguing that women were underrepresented in tech leadership at Google because they had different psychological traits (including scoring higher on average for neuroticism). Claims like these treat the absence of women from leadership as a fact about women and obscure a simpler explanation: leadership itself has been defined in ways that favour traits coded as male. That is why the few women who reach the top of politics stand out, and are scrutinised, so much. Think of Hillary Clinton, Ellen Johnson Sirleaf, Margaret Thatcher or Jacinda Ardern.",
+          "zh": "这种差异有时被归咎于资质。从Aristotle到Schopenhauer，哲学家们都曾断言女性缺乏统治的能力，而这一论调至今依然存在。2005年，时任Harvard University校长的Lawrence Summers指出他所谓的‘issues of intrinsic aptitude’（内在资质问题），以此解释科学与工程领域高层职位中女性匮乏的现象。Google工程师James Damore在2017年也提出了类似的观点，认为女性在Google技术领导层中代表性不足，是因为她们具有不同的心理特质（包括在神经质维度上的平均得分更高）。诸如此类的论调将女性在领导层中的缺席视为女性自身的问题，却掩盖了一个更为简单的解释：领导力本身的定义方式偏向了那些被赋予男性色彩的特质。正因如此，少数能够跻身政界顶层的女性才会显得如此引人注目，并承受着如此多的审视。想想Hillary Clinton、Ellen Johnson Sirleaf、Margaret Thatcher或Jacinda Ardern便可知晓。"
+        },
+        {
+          "en": "Over time, the pervasiveness of male leaders has shaped social norms. As a result, outsized weight tends to be given to the commanding, solitary figure: the conquering general, the successful CEO, the ‘broad-shouldered’ statesman. Social science confirms the subjective appeal of this figure. During times of perceived threat, voters consistently prefer leaders who project ‘masculine’ traits such as dominance and assertiveness – traits that long structured human status hierarchies and reflect the evolutionary history of human sociality.",
+          "zh": "久而久之，男性领导者的普遍存在塑造了社会规范。结果，人们往往过度看重那种发号施令、独当一面的高大形象：征战四方的将军、功成名就的CEO、‘宽肩膀’的政治家。社会科学证实了这种形象所具有的主观吸引力。在感知到威胁的时期，选民总是一贯更偏好展现出统治力与魄力等‘男性化’特质的领导者——这些特质长期以来构建了人类的地位等级，并反映了人类社会性的演化历史。"
+        },
+        {
+          "en": "In certain contexts, a dominant style of leadership has provided important benefits to individuals and groups. We have come to treat this historically masculine mode of command as the default. In some cases, it is believed to be the only appropriate form of leadership. But does it still serve us today? What happens when societies face crises that cannot be solved by command or coercion alone?",
+          "zh": "在特定情境下，支配型的领导风格确实为个人和群体带来过重要益处。我们已经习惯将这种历史上具有男性色彩的统领模式视作默认选项。在某些情况下，它甚至被认为是唯一恰当的领导形式。但在今天，它是否依然适用于我们？当社会面临仅凭发号施令或强迫手段无法解决的危机时，又会发生什么？"
+        },
+        {
+          "en": "Leadership takes a much wider range of forms across human societies than our fixation on dominance suggests. As an evolutionary anthropologist who studies leadership cross-culturally, I’ve spent countless hours sifting through the ethnographic record of those forms, which has given me access to a century or more of first-hand field reports documenting how people in different societies actually live. Much of my work has involved contributing to this record by interviewing community members in remote villages to understand how leadership appears among rural, subsistence-based communities such as hunter-gatherers or small-scale agriculturalists. These societies span a continuum from informal, politically acephalous (or leaderless) groups, to chiefdoms and incipient states. When I first started this research, I was interested in documenting specific places and cultures but, at some point, I began to wonder about a broader question: how many forms of leadership could there possibly be?",
+          "zh": "人类社会中领导力的形式，远比我们对“支配”的执迷所展现出的要丰富得多。作为一名从事跨文化领导力研究的进化人类学家，我花费了无数时间梳理关于这些形式的民族志记录，这让我得以查阅一个多世纪以来记录不同社会人群真实生活的第一手田野报告。我的很大一部分工作也是在为这些记录添砖加瓦：通过采访偏远村落的社区成员，去理解领导力如何在狩猎采集者或小规模农耕者等以自给自足为基础的乡村社区中呈现。这些社会构成了一个连续的谱系，从非正式的、政治上无首（或无领袖）的群体，一直延伸到酋邦和早期国家。刚开始这项研究时，我的兴趣在于记录特定的地点和文化，但到了某个时刻，我开始思考一个更宏大的问题：领导力究竟可能存在多少种形式？"
+        },
+        {
+          "en": "To begin answering this, I systematically searched ethnographic archives to build a database of more than 1,000 descriptions of leaders across 59 non-industrial societies. Though working through the vast ethnographic record allowed me to correct the tunnel vision that can come from spending years in a single community, it raised a further problem: could the records I found of subsistence societies tell me anything about leadership in industrialised nations? Making this kind of broad, cross-cultural comparison can be tricky business because the leaders of nomadic groups and global multinationals operate at different scales and face very different pressures. Despite those risks, I think there is good reason to make the comparison. It shows us that every human society faces similar challenges.",
+          "zh": "为解答这一问题，我首先系统检索了民族志档案，建立起一个涵盖59个非工业社会中1,000多条关于领导者描述的数据库。尽管梳理浩瀚的民族志记录让我得以纠正因长年深耕单一社群而可能产生的狭隘视角，但它也引出了一个更深层的问题：我所找到的这些自给自足型社会的记录，究竟能否为理解工业化国家的领导力提供任何启示？进行这种广泛的跨文化比较可能相当棘手，因为游牧群体与全球跨国公司的领导者所处的运作规模截然不同，面临的压力也千差万别。尽管存在这些风险，但我认为进行这种比较仍有充分的理由。它向我们表明，每一个人类社会都面临着相似的挑战。"
+        },
+        {
+          "en": "Leadership, I’ve learned, is in essence a set of solutions to the same problem: how does a group organise to meet the demands it faces? This universal challenge is met by myriad solutions that are conditional upon ecology, group size, how much wealth can be stored or defended, and how members are related to each other. It is a problem that emerges in many contexts, including industrial nations, where it appears in family homes, corporate boards, sports teams, political campaigns and university seminars.",
+          "zh": "我逐渐认识到，领导力本质上是针对同一个问题的一套解决方案：一个群体该如何组织起来以应对其面临的需求？面对这一普遍挑战，存在着无数种解决方案，它们取决于生态环境、群体规模、可储存或保卫的财富体量，以及成员之间的相互关系。这一问题会出现在许多场景中，包括工业化国家，它存在于家庭、公司董事会、运动队、政治竞选活动和大学研讨会之中。"
+        },
+        {
+          "en": "Women’s authority is maintained through social position and expertise rather than force",
+          "zh": "女性的权威是通过社会地位和专业能力而非武力来维持的。"
+        },
+        {
+          "en": "A central aim of my research was to test a framework developed by the anthropologist Joseph Henrich and the psychologist Francisco Gil-White. In 2001, based on research into leadership styles around the world, they proposed two pathways to social influence. The first is dominance, which occurs through coercion and intimidation. It is an evolutionarily ancient strategy, common across social mammals, involving fear and power. The second is prestige, which grants influence through respect for culturally valued skills and prosociality. It’s a more distinctly human pathway: leading through example and expertise. Henrich and Gil-White’s framework has come to be known as the dominance-prestige model of leadership (also known as the dual-strategies theory).",
+          "zh": "我研究的一个核心目标，是检验人类学家 Joseph Henrich 和心理学家 Francisco Gil-White 提出的理论框架。2001年，基于对全球领导风格的研究，他们提出了获得社会影响力的两条途径。第一种是支配，通过胁迫与恐吓来实现。这是一种在演化上十分古老的策略，在群居哺乳动物中普遍存在，涉及恐惧与权力。第二种是声望，它通过人们对受文化认可的技能及亲社会性的尊重来赋予影响力。这是一种更具人类特性的途径：以身作则，依靠专业能力进行引领。Henrich 和 Gil-White 的这一框架后来被称为领导力的支配-声望模型（亦称双策略理论）。"
+        },
+        {
+          "en": "In recent years, some political figures have asserted dominance-based authoritarian leadership as an innate or even inevitable human quality. During an interview with CNN in January 2026, Stephen Miller, who was then the White House deputy chief of staff for policy and homeland security advisor, said that we live in a world ‘that is governed by strength, that is governed by force, that is governed by power’. These, he claimed, ‘are the iron laws of the world that have existed since the beginning of time’. The suggestion here is that the ‘real world’ demands dominant leaders. But evolutionary anthropology and ethnography reveal a more complex reality.",
+          "zh": "近年来，一些政治人物声称，基于支配的威权型领导是一种与生俱来、甚至不可避免的人类特质。在2026年1月接受CNN采访时，时任白宫负责政策的副幕僚长兼国土安全顾问Stephen Miller表示，我们生活在一个“由实力统治、由武力统治、由权力统治”的世界。他声称，这些“是自创世之初就存在的世间铁律”。言下之意是，“现实世界”需要支配型的强势领导者。然而，进化人类学和民族志却揭示了一个更为复杂的现实。"
+        },
+        {
+          "en": "Even in societies where politics is male-dominated and leaders are coercive, women have consistently held crucial leadership roles using different strategies to those typically employed by men. Their authority often appears in specific domains, such as health, conflict mediation and kin management. It also frequently emerges later in life, with authority built over decades from family ties and community knowledge. It is maintained through social position and expertise rather than force. That is, to use the framing of Henrich and Gil-White, it comes from prestige.",
+          "zh": "即使在政治由男性主导且领导者惯用强权的社会中，女性也始终凭借有别于男性的策略，扮演着至关重要的领导角色。她们的权威往往体现在特定领域，例如医疗健康、冲突调解和亲族事务管理。这种权威通常也在人生的较晚阶段才显现出来，是依托数十年来建立的家族纽带与社区见知逐步构筑而成的。它依靠的是社会地位与专长而非暴力强权来维系。也就是说，用 Henrich and Gil-White 的理论框架来看，它源自声望。"
+        },
+        {
+          "en": "At this point, it is important to remember that when men and women lead in different ways, biology is only part of the story. Almost every society divides work by sex, though in varied ways, and those divisions shape pathways to leadership. They shape how people lead, not necessarily how well they can. In fact, dominance or prestige can be pursued as a leadership strategy by anyone. In my data, male leaders relied on prestige more often than on dominance. This may seem to undercut the case for looking at women’s leadership at all, but it doesn’t. Whereas men’s prestige often stems from more conspicuous skills, such as providing access to difficult-to-acquire resources or defending territory, women’s prestige is typically earned behind the scenes by, for example, providing interpersonal care or holding together communities and groups.",
+          "zh": "在此，我们需要记住的是，当男女展现出不同的领导方式时，生物学因素只是一部分原因。尽管形式各异，但几乎所有社会都会按性别进行分工，而这些分工塑造了通往领导地位的路径。它们塑造的是人们“如何”去领导，而不必然是人们“能”领导得多好。事实上，任何人都可以将支配力或声望作为一种领导策略来追求。在我的数据中，男性领导者依赖声望的频率要高于依赖支配力。这看似削弱了去审视女性领导力的必要性，但实则不然。男性的声望往往源于更为显见的技能，例如获取稀缺资源的途径或保卫领地；而女性的声望通常是在幕后建立的，例如提供人际关怀，或是维系社区与群体的团结。"
+        },
+        {
+          "en": "What determines compliance is whether people believe the authority figure",
+          "zh": "决定人们是否服从的，在于他们是否相信权威人物。"
+        },
+        {
+          "en": "When responsibility for kin care and for maintaining social relationships falls disproportionately to women, it cultivates a particular kind of expertise: seeing a conflict before it escalates and keeping cooperation high between people who have reason to distrust one another. Those skills help a household thrive. I’ve seen such skills at work in my fieldwork among subsistence communities, and in the accounts of leadership I’ve collected. I think these skills are also increasingly valuable in political contexts as groups become larger. Yet this value can be hard to see, especially when the world appears to be governed by force. That’s why formal politics has often treated such social skills as set apart from, or opposed to, ‘real’ authority.",
+          "zh": "当照顾亲属和维系社会关系的责任不成比例地落在女性身上时，便培养出了一种独特的专长：在冲突升级前洞察先机，并在彼此有理由互不信任的人之间维持高度合作。这些技能有助于家庭的兴旺。在我对生计型社区的田野调查中，以及我所收集的领导力叙事里，都曾亲见这类技能发挥作用。我认为，随着群体规模的扩大，这些技能在政治语境中也愈发显得宝贵。然而，这种价值往往难以被看清，尤其是当这个世界看似由强权所支配时。正因如此，正式政治往往将此类社交技能视为脱离于‘真正的’权威之外，甚至与之为对立。"
+        },
+        {
+          "en": "In the societies I studied, dominant leadership works by getting people to fall in line. Such leaders readily punish free-riders who are taking more than their share, and they ensure collective cooperation is more likely to succeed. However, our most threatening challenges now tend to offer no one to punish. Climate change, pandemics, social isolation, declining trust, the collapse of a shared reality and other problems transcend the boundaries of any single polity and occur at scales no single authority can effectively monitor. Compliance must be given rather than coerced.",
+          "zh": "在我所研究的社会中，支配型领导力是通过让人们统一步调来发挥效用的。这类领导者会随时惩罚那些多吃多占的“搭便车者”，从而确保集体合作更有可能获得成功。然而，如今对我们最具威胁的挑战往往让人找不到可惩罚的对象。气候变化、大流行病、社会疏离、信任下降、共同现实的瓦解等问题，不仅超越了任何单一政体的边界，其发生的规模也是任何单一权威机构所无法有效监管的。面对这些问题，遵从必须出于自觉自愿，而非施加胁迫。"
+        },
+        {
+          "en": "Politicians, for example, cannot always force millions of people to stay home during a pandemic or to trust in a vaccine. Often, they can only persuade. What determines compliance is whether people believe the authority figure, and whether they understand why they are being asked to take on personal costs. The COVID-19 pandemic provided ideal conditions for measuring these phenomena. A study of 177 countries, covering the first 21 months of the pandemic, found that trust in government and trust in others were more closely related to lower infection rates than were healthcare capacity or pandemic-preparedness. The authors of the study estimate that if all countries had matched Denmark’s high level of interpersonal trust, global infections would have been 40 per cent lower. These capacities – building trust and communicating complex risks – are precisely the ones the ethnographic record often attributes to women.",
+          "zh": "例如，在疫情期间，政治家们并不总能强迫数百万人居家隔离或信任疫苗。很多时候，他们只能进行劝说。决定人们是否配合的关键，在于他们是否相信权威人士，以及是否理解为何要求他们付出个人代价。COVID-19 疫情为衡量这些现象提供了理想条件。一项涵盖疫情最初21个月、涉及177个国家的研究发现，相较于医疗救治能力或应对大流行的准备工作，对政府的信任以及对他人的信任与较低感染率之间的关联更为紧密。该研究的作者估计，如果所有国家都能达到丹麦那样高水平的人际互信，全球感染人数本可减少 40%。而这些能力——建立信任与沟通复杂风险——恰恰是民族志记录中经常归功于女性的特质。"
+        },
+        {
+          "en": "Other studies have found that countries and US states led by women had, on average, better public health outcomes. Although some researchers have questioned whether these correlations are spurious, where the trends hold, they are often attributed to more cautious decision-making, effective communication, and a stronger emphasis on collective wellbeing – traits more commonly associated with women leaders.",
+          "zh": "其他研究发现，由女性领导的国家和美国各州，平均而言取得了更好的公共卫生结果。尽管一些研究人员质疑这些相关性是否属于虚假相关，但在该趋势成立的情况下，通常被归因于更审慎的决策、有效的沟通，以及对集体福祉的高度重视——这些特质往往更常与女性领导者联系在一起。"
+        },
+        {
+          "en": "Our psychology is shaped by a deep history of favouring dominant leaders during times of threat, and that psychology has given rise to now-entrenched political institutions. Finding alternatives means working against a system that often rewards dominance. That is a difficult task, but it’s not unprecedented. To show what an alternative might look like, I’m not going to turn to descriptions of leadership in non-industrial societies – not just yet. First, I want to focus on a few historical examples from my own country, the United States, which increasingly appears to be held in the grip of dominant leaders.",
+          "zh": "我们的心理机制源于漫长的历史——在面临威胁时倾向于偏爱强势领导人，而这种心理也催生了如今根深蒂固的政治制度。寻找替代方案，意味着要对抗一个往往奖赏强势作风的体制。这是一项艰难的任务，但并非没有先例。为了展示另一种可能性，我并不打算求助于非工业社会中关于领导力的描述——至少现在还不。首先，我想重点关注来自我自己的国家——美国的一些历史案例，而如今的美国似乎正日益被强势领导人所掌控。"
+        },
+        {
+          "en": "Lillian Wald was born in Cincinnati in 1867. After training to become a nurse in New York, Wald was shocked by the conditions she witnessed on the city’s Lower East Side tenements. She later moved into the neighbourhood to deliver care directly in people’s homes, coined the term ‘public health nurse’, and helped put nurses into US public schools for the first time. Along the way, she turned bedside care into a platform for broad reform and helped to found the National Association for the Advancement of Colored People (NAACP) and the National Child Labor Committee, as well as campaigning for labour protections and women’s suffrage. Though she held no elected office, Wald made nursing itself a form of civic leadership by connecting public health to social justice.",
+          "zh": "Lillian Wald 于 1867 年出生于辛辛那提。在纽约接受护士培训后，Wald 对她在该市下东区出租公寓楼中所亲眼目睹的居住条件感到震惊。后来，她搬进了该社区，直接深入人们家中提供护理，创造了‘公共卫生护士’这一术语，并首次推动将护士引入美国公立学校。在此过程中，她将床边护理转化为推动广泛改革的平台，参与创立了美国有色人种协进会（NAACP）和全国童工委员会，并为劳工保护和妇女选举权奔走呼吁。尽管她从未担任过民选公职，但 Wald 通过将公共卫生与社会正义联系起来，使护理本身成为了一种公民领导力的体现。"
+        },
+        {
+          "en": "Her leadership abilities were tested during a moment of crisis. When the influenza pandemic began in 1918, she emerged as a key figure in managing public health responses, particularly through nursing and community care. For example, from Manhattan’s Henry Street Settlement, Wald coordinated a citywide effort: mapping new cases, dividing the city into nursing districts, recruiting and deploying nurses into the tenements to care for the sick in their own homes, enlisting volunteers, and pressing benefactors to fund the work.",
+          "zh": "在危机时刻，她的领导能力经受住了考验。1918年流感大流行爆发时，她脱颖而出，成为统筹公共卫生应对措施的关键人物，尤其是在护理和社区照护方面发挥了核心作用。例如，以曼哈顿的亨利街睦邻之家（Henry Street Settlement）为基地，Wald 统筹了一项覆盖全城的行动：绘制新增病例分布图、将全城划分为若干护理片区、招募护士并派其深入廉租公寓上门照料患者、召集志愿者，并促请捐资者为这项工作提供资金支持。"
+        },
+        {
+          "en": "Wald wasn’t the only woman who gained influence as a leader during the 1918 flu pandemic. When established medical institutions faltered or buckled, other women stepped forward, filling voids that official channels could not. In doing so, they redrew the map of public authority. The historian Nancy Bristow has argued that the disaster helped elevate women on the whole, through the field of nursing, particularly as the male-dominated medical establishment struggled to contain the crisis. Nursing staff, who were predominantly women, emphasised their success in treating patients, and positioned themselves apart from the blame directed at medical institutions for the pandemic’s spread – an important symbolic shift in professional recognition.",
+          "zh": "在1918年流感大流行期间，Wald并非唯一一位作为领导者获得影响力的女性。当既有的医疗机构动摇甚至瘫痪时，其他女性挺身而出，填补了官方渠道未能触及的空白。在此过程中，她们重塑了公共权力的格局。历史学家Nancy Bristow认为，这场灾难通过护理领域从整体上提升了女性的地位，尤其是在男性主导的医疗体制难以遏制这场危机之际。绝大多数为女性的护理人员强调了自己在救治病患方面的成效，并与针对医疗机构未能阻止疫情蔓延的指责划清界限——这标志着职业认可层面一次重要的象征性转变。"
+        },
+        {
+          "en": "Women have often entered leadership through non-traditional channels, such as public health, caregiving and community work",
+          "zh": "女性往往通过非传统渠道进入领导层，例如公共卫生、照护和社区工作。"
+        },
+        {
+          "en": "In the mid-to-late 19th century, figures such as Clara Barton, Dorothea Dix, Mary Livermore and Mary Ann Bickerdyke gained public recognition through their roles in wartime and health crises, helping shift perceptions of women’s civic capacities. Bickerdyke, a hospital administrator for Union soldiers during the Civil War, was so respected that Union General William Tecumseh Sherman – famous for his Civil War campaigns – reportedly exclaimed: ‘She outranks me. I can’t do a thing in the world,’ later referring to her as one of his best generals. Sherman may have held every formal advantage, yet, in this case, he deferred to a woman whose only standing was her expertise. That is an example of prestige overcoming the authority of dominance and rank. Other officers called her the ‘Brigadier Commanding Hospitals’.",
+          "zh": "19世纪中后期，克拉拉·巴顿、多罗西娅·迪克斯、玛丽·利弗摩尔和玛丽·安·比克代克等人物通过在战时及卫生危机中发挥的作用赢得了公众认可，推动了人们对女性公民能力观念的转变。南北战争期间，比克代克作为联邦军士兵的医院管理者深蒙尊重，以至于因南北战争战役而闻名的联邦将军威廉·特库姆塞·舍曼据传曾感叹：“她的军衔比我还高，我根本拿她没办法。”舍曼后来还称她是他最优秀的将军之一。舍曼或许拥有体制赋予的一切正式优势，但在这件事上，他却听从了一位完全凭借专业能力建立威望的女性。这正是个人声望战胜主导权与阶层权威的典型例证。其他军官甚至称她为“医院统领准将”。"
+        },
+        {
+          "en": "The link between public health leadership and the broader political influence of women is also evident in Native American history. Annie Dodge Wauneka was the daughter of Henry Chee Dodge, the first Chairman of the Navajo Tribal Council and a prominent political figure. In the 1950s, she became chair of the Tribal Council’s Committee on Health and Welfare. Deeply committed to tribal service, Wauneka played a central role in tuberculosis education and treatment, working with physicians such as Walsh McDermott to improve communication between Western doctors and traditional Navajo healers.",
+          "zh": "公共卫生领域的领导力与女性更广泛的政治影响力之间的联系，在美国原住民的历史中也同样显而易见。安妮·多奇·瓦内卡（Annie Dodge Wauneka）是纳瓦霍部落委员会（Navajo Tribal Council）首任主席兼著名政治人物亨利·奇·多奇（Henry Chee Dodge）的女儿。20世纪50年代，她担任部落委员会健康与福利委员会的主席。瓦内卡全情投入于部落服务，在结核病的健康教育与治疗中发挥了核心作用，并与沃尔什·麦克德莫特（Walsh McDermott）等医生合作，致力于改善西医与纳瓦霍传统治疗师之间的沟通。"
+        },
+        {
+          "en": "Wauneka’s efforts included broadcasting health messages in Navajo, acting as an intermediary with medicine men and hospital staff, and producing educational films with Navajo actors. She encouraged patients to remain in hospital until their treatment was complete and built trust in health institutions. In 1959, she even advocated for the involuntary commitment of residents with dangerous contagious diseases, a politically difficult public health intervention. Her empathetic, culturally fluent leadership style, combined with her political courage, earned her widespread respect.",
+          "zh": "瓦内卡的努力包括用纳瓦霍语广播健康信息、在传统巫医与医院工作人员之间充当沟通桥梁，以及制作由纳瓦霍演员参演的教育影片。她鼓励患者留院治疗直至痊愈，建立了大众对卫生机构的信任。1959年，她甚至倡导对患有危险传染病的居民实施强制收治，这是一项在政治上阻力重重的公共卫生干预措施。她那种富有同理心且精通本土文化的领导风格，结合其政治勇气，为其赢得了广泛的尊重。"
+        },
+        {
+          "en": "Taken together, these cases show that in moments of crisis, women have often entered leadership through non-traditional channels, such as public health, caregiving and community work. In doing so, they expanded the conception of leadership, shifting it, in the US at least, away from something that often operates primarily through dominance. It’s a change that likely led to enduring new rights for women.",
+          "zh": "综合来看，这些案例表明，在危机时刻，女性往往通过公共卫生、护理和社区工作等非传统渠道走上领导岗位。在这一过程中，她们拓展了领导力的内涵，至少在美国，使领导力不再仅仅是一种主要依靠支配和统治来运行的权力模式。这一转变很可能为女性赢得了持久的新权利。"
+        },
+        {
+          "en": "In September 1918, with the US about a year and a half into the First World War and during the peak of the pandemic, the US president Woodrow Wilson made an impassioned address to the Senate, arguing for the suffrage amendment, explicitly on the grounds of women’s wartime service:",
+          "zh": "1918年9月，正值大流行病最严重的时期，美国参战第一次世界大战也已有约一年半的时间。当时，美国总统伍德罗·威尔逊向参议院发表了一场慷慨激昂的演说，明确以女性在战时的贡献为由，呼吁通过妇女选举权修正案："
+        },
+        {
+          "en": "We have made partners of the women in this war; shall we admit them only to a partnership of suffering and sacrifice and toil and not to a partnership of privilege and right? This war could not have been fought, either by the other nations engaged or by America, if it had not been for the services of the women – services rendered in every sphere – not merely in the fields of effort in which we have been accustomed to see them work, but wherever men have worked and upon the very skirts and edges of the battle itself.",
+          "zh": "“在这场战争中，我们已经让女性成为了我们的伙伴；难道我们要让她们仅仅在苦难、牺牲和劳碌中做我们的伙伴，而不能在特权和权利上与我们共享伙伴关系吗？如果没有女性的付出——她们在各个领域所作出的奉献——无论是其他参战国还是美国，都无法打赢这场战争。这种付出不仅限于我们习惯看到她们工作的领域，而是延伸到了男性工作过的每一个角落，甚至到了战场本身的前沿与边缘。”"
+        },
+        {
+          "en": "What Wilson called ‘services’ included prestige-style leadership, and it’s worth considering the role that this type of emergent leadership may have played in reshaping broader social norms. As women stepped into decisive public roles during the crisis, their highly visible competence may have helped unsettle assumptions about women’s political fitness. Certainly, the ratification of the 19th Amendment in the US in 1920, which secured women’s suffrage, had many causes. Nonetheless, the timing of that change raises the possibility that women’s wartime and pandemic-era leadership contributed to a lasting reconfiguration of what counts as a leader, especially in the US.",
+          "zh": "威尔逊所谓的“服务”包含了威望型领导力，而这种应运而生的领导力在重塑更广泛的社会规范方面发挥了怎样的作用，非常值得深入探讨。随着女性在危机期间扮演起举足轻重的公共角色，她们有目共睹的卓越能力或许有助于动摇人们对女性从政资格的固有偏见。当然，1920年美国通过旨在保障女性选举权的《第十九条修正案》，其背后有着诸多原因。尽管如此，这一转变的时间点表明，女性在战时及大流行时期的领导表现，可能对“何谓领导者”这一定义的持久重塑做出了贡献，尤其是在美国。"
+        },
+        {
+          "en": "Yet, a century later, the job is half done. In most nations, though women have the right to vote for political leaders, they are rarely the ones voted for.",
+          "zh": "然而，一个世纪过去了，这项事业只完成了一半。在大多数国家，尽管女性拥有选举政治领导人的权利，但她们自己却很少成为被选举的对象。"
+        },
+        {
+          "en": "The forms of authority these women exercised were not new. I constantly see examples of them in my research. For example, among the Bemba of northern Zambia, the leader who directs girls’ initiations, known as a nacimbusa, earns her position through expert ritual knowledge and organising ability – again, through prestige. Greatly respected among her peers, she was traditionally allowed to don a feather headdress otherwise reserved for certain chiefs and hereditary counsellors. In Serbia, among zadruga (joint-family households), the headwoman ensured fair contributions to collective projects and divided up the women’s work.",
+          "zh": "这些女性所行使的权威形式并非新鲜事物。在我的研究中，我经常能看到类似的例子。例如，在赞比亚北部的班巴人（Bemba）中，主持女子成年礼的领导者被称为 nacimbusa，她是凭借精深的仪式知识和组织能力赢得这一地位的——归根结底，依然是凭借声望。她在同侪中备受尊崇，按传统被允许佩戴羽毛头饰，而这种头饰通常仅供特定酋长和世袭顾问佩戴。在塞尔维亚的 zadruga（联合家庭）中，女家长会确保每个人为集体项目做出公平的贡献，并分工安排女性的工作。"
+        },
+        {
+          "en": "The household offers us an interesting case. So far, I have shared examples of women who led in their own right. But in many of the societies I studied, women’s prestige didn’t operate alone. It worked alongside a male counterpart. In the zadruga, the headwoman’s authority was shared with a male head who managed the land and dealings with outsiders. From what I have seen in the ethnographic record, kin groups tend to work this way, with influence shifting to whomever has the relevant expertise. The question, then, is whether the forms of leadership developed to manage households can carry over into high-stakes environments. The public health examples from the US show that, in environments like hospitals, influence rests with those whose judgment is most trusted rather than with whomever sits at the top.",
+          "zh": "家庭为我们提供了一个有趣的案例。到目前为止，我分享的都是女性凭借自身能力独当一面的例子。但在我研究过的许多社会中，女性的威望并非孤立存在，而是与相对应的男性共同发挥作用。在“扎德鲁加”（zadruga）中，女主管的权力是与一位男主管共享的，后者负责管理土地以及与外界打交道。从我在民族志记录中所看到的情况来看，亲族群体往往倾向于以这种方式运作——影响力会转移到拥有相关专业知识的人身上。因此，问题在于：为管理家庭而演化出的领导模式，能否延伸应用到高风险的环境中？来自美国的公共卫生案例表明，在医院这样的环境中，影响力掌握在那些判断最受信任的人手中，而不是身处最高职位的人手中。"
+        },
+        {
+          "en": "So, if families and kin groups around the world often function effectively through shared leadership, why not our other institutions and governments? Why has political power so often been concentrated in the hands of only a few men?",
+          "zh": "那么，如果世界各地的家庭和亲族群体往往能够通过共享领导权来高效运转，为什么我们的其他机构和政府就不能如此呢？为什么政治权力往往只集中在极少数男性手中？"
+        },
+        {
+          "en": "Men led at the level of the whole community. Women, by contrast, often led at a smaller scale",
+          "zh": "男性在整个社区层面发挥领导作用。相比之下，女性则往往是在较小的规模上进行领导。"
+        },
+        {
+          "en": "As the anthropologists Sarah Hrdy, Barbara Smuts and others have argued, the evolutionary roots of patriarchy emerged from a confluence of factors: male coalitionary aggression, efforts to control female sexuality, and the structural dependencies that arose from intensive childrearing. Across primate species, males often (but not always) compete to control access to mates, and early human societies were likely shaped by similar pressures. Over time, male alliances gained disproportionate control across key domains such as warfare and resource distribution. As populations grew and political hierarchies became more complex, these dynamics ossified into patriarchal institutions. Although not inevitable or universal, the persistence of these patterns helps explain the global resilience of male-dominated leadership structures, even in societies that now espouse gender equality.",
+          "zh": "正如人类学家Sarah Hrdy、Barbara Smuts等人所指出的，父权制的演化根源源于多种因素的共同作用：男性联盟式攻击行为、控制女性性行为的企图，以及因高强度抚育而产生的结构性依赖。在各种灵长类物种中，雄性往往（但并非总是）通过竞争来控制获取配偶的途径，早期人类社会也很可能受到了类似压力的塑造。随着时间的推移，男性联盟在战争和资源分配等关键领域获得了极不对称的主导控制权。随着人口增长和政治等级制度日益复杂，这些动态机制逐渐固化为父权制制度。尽管这些模式并非不可避免，也非普遍存在，但它们的持续存在有助于解释男性主导的领导结构在全球范围内所展现出的顽强韧性，即使在如今倡导性别平等的社会中也是如此。"
+        },
+        {
+          "en": "And yet, our evolved predispositions are neither moral guides nor optimal approaches for all societies today. The household, in its many forms, has long functioned as a co-led unit, demonstrating an alternative. Our broader systems of governance might benefit from adopting a similar principle, by consciously designing structures that elevate relational intelligence and cooperative care. This is not a suggestion that we should reject our evolutionary history or cast aside masculine or even dominance-based leadership. It is rather a way of developing and diversifying leadership structures better adapted to our contemporary world.",
+          "zh": "然而，我们在演化中形成的倾向，既非道德指南，也不是适用于当今所有社会的最佳路径。形态各异的家庭长期以来一直作为一个共同领导的单元在运作，展示出了另一种可能。我们更广泛的治理体系或许能从采用类似的原则中获益，即通过有意识地设计出提升关系智慧与合作关怀的结构。这并不是建议我们去否定自身的演化历史，或是摒弃男性化乃至基于支配地位的领导力；而是要发展领导力结构并使其更加多元化，从而更好地适应当今世界。"
+        },
+        {
+          "en": "In societies very different from our postindustrial ones, prestige often holds groups together across many levels of social life. Men and women can both lead through prestige, but there are important differences in how they earn it and where they use it. This became clear to me as I worked through more than 1,000 descriptions of leaders I collected from around the world, drawn from interviews and the ethnographic work of other anthropologists.",
+          "zh": "在与我们当下的后工业社会迥然不同的社会中，威望往往在社会生活的各个层面将群体凝聚在一起。男性与女性都可以凭借威望行使领导权，但他们在如何赢得威望以及在何处施展威望方面存在显著差异。当我梳理收集自世界各地的1000多份领导者记录（取材于访谈以及其他人类学家的民族志研究）时，这一点变得尤为清晰。"
+        },
+        {
+          "en": "A primary difference is that men are more likely to be political leaders. In about 47 per cent of accounts, men led at the level of the whole community. Women, by contrast, often led at a smaller scale: about 25 per cent of accounts described women leaders inside households and family subgroups, compared with roughly 7 per cent of male leaders.",
+          "zh": "最主要的一个差异是，男性更有可能担任政治领导者。在约47%的记录中，男性在整个社区层面行使领导权。相比之下，女性通常在较小规模的范围内进行领导：约25%的记录描述了家庭及家族分支内部的女性领导者，而男性领导者的这一比例仅约为7%。"
+        },
+        {
+          "en": "In the records, male leaders appeared to use both prestige and dominance when they led. The most common descriptor of these leaders is high status, followed by experience, knowledge and wealth. Coercive authority, though widespread, is a relatively less common trait than prestige-style leadership. Even so, dominance in its aggressive form is a distinctly male strategy: descriptions of aggressiveness or bravery showed up in around 10 to 20 per cent of accounts of male leaders. Not one of the descriptions of female leaders in my data showed any evidence of these traits. When bound up with warfare and reproductive competition (through polygyny), aggressiveness and bravery mark the distinctly male edge of leadership.",
+          "zh": "在记载中，男性领导者在行使领导力时似乎会同时运用威望与支配力。对这些领导者最常见的描述是高地位，其次是经验、知识和财富。强制性权威虽然普遍存在，但相比于威望型领导，仍是一种相对不太常见的特质。即便如此，具攻击性的支配形式依然是一种鲜明的男性策略：在关于男性领导者的记载中，约有10%至20%包含了对其好斗或勇敢的描述。而在我的数据中，对女性领导者的描述没有一处显示出这些特质。当好斗与勇敢同战争以及（通过一夫多妻制进行的）繁衍竞争紧密结合时，便构成了领导力中鲜明的男性特征。"
+        },
+        {
+          "en": "Women tend to come into social and political influence later in life, often after their childbearing years",
+          "zh": "女性往往在步入人生后期才开始获得社会和政治影响力，通常是在她们的育龄期之后。"
+        },
+        {
+          "en": "In my research, female leaders are described through a narrower but more distinctive set of traits than those of male leaders. The quality that sets women apart the most is having a high-status spouse. This is present in about a quarter of descriptions of female leaders and almost none of the descriptions of men. Strategic family alliances, age and social connectedness also seem more important for women, suggesting a form of leadership that builds with time or through caregiving. It is embedded in relational networks rather than forced.",
+          "zh": "在我的研究中，与男性领导者相比，女性领导者被描述的特质范围更窄，但更具独特性。最让女性脱颖而出的特质是拥有一位地位显赫的配偶。这出现在大约四分之一的女性领导者描述中，而在对男性的描述中则几乎没有。战略性的家族联盟、年龄和社会联系对女性来说似乎也更为重要，这表明了一种随着时间推移或通过照料行为而建立的领导力形式。这种领导力植根于关系网络之中，而非强加。"
+        },
+        {
+          "en": "Anthropologists have long observed that, in many subsistence and Indigenous societies, women tend to come into social and political influence later in life, often after their childbearing years. As domestic demands ease and childcare responsibilities decline, older women are freed to engage more actively in community life. By drawing on the social and family networks they have built over decades, they frequently emerge as mediators of disputes. Beyond having fewer household obligations, these women are often deeply embedded in the social fabric of their communities, having raised children who now occupy important social roles themselves, and having built kinship networks that span multiple households and generations. Their authority is accrued. It can take a lifetime to build and cannot be seized in a coup or won in a single election. And, crucially, because it depends on the trust of others, it can be withdrawn the moment it is abused.",
+          "zh": "人类学家长期以来观察到，在许多自给自足社会和原住民社会中，女性往往在步入晚年——通常是在育龄期结束后——才获得社会和政治影响力。随着家务需求减轻和育儿责任减少，年长女性得以解脱出来，更积极地参与社区生活。凭借数十年来建立的社会和家庭网络，她们经常成为争端的调解人。除了家庭义务减少外，这些女性往往深深植根于社区的社会织网中，因为她们抚养的孩子如今已身居社会要职，且她们建立的亲属网络跨越了多个家庭和世代。她们的权威是累积而成的。这种权威可能需要耗费一生来建立，既无法通过政变夺取，也无法通过单次选举赢得。而且，至关重要的是，由于这种权威依赖于他人的信任，一旦被滥用，便会立即被收回。"
+        },
+        {
+          "en": "Leadership, in this context, emerges through caregiving. Mediation is one domain in which women exercise this accrued, relational authority. For example, among the Hamar, a patriarchal pastoralist people of southern Ethiopia, a colleague and I found that women are just as likely as men to mediate disputes between men and women – an opening for female authority in a society where formal politics is largely closed to them. In communities without courts or police, disputes can spiral, so the person who can settle confrontations, especially in a way that promotes cohesion, is providing an essential community service.",
+          "zh": "在这种背景下，领导力产生于关怀。调解是女性行使这种积攒的关系性权威的一个领域。例如，在埃塞俄比亚南部的父权制游牧民族哈马尔（Hamar）人中，我和一位同事发现，女性调解男女间纠纷的可能性与男性不相上下——在正式政治对女性基本关闭的社会里，这为女性权威提供了一个契机。在没有法院或警察的社区，纠纷可能会不断升级，因此，能够平息冲突、尤其是以促进凝聚力的方式解决问题的人，是在提供一项至关重要的社区服务。"
+        },
+        {
+          "en": "A similar pattern appears in the cross-cultural record when we examine the leadership functions of men and women. The most common roles for male leaders include resolving conflict, providing counsel, organising cooperation, commanding in warfare, and leading in supernatural or ritual contexts. Female leaders are most often described as providing counsel and organising cooperation. The latter appeared in about a quarter of descriptions of female leaders – roughly twice the rate for men. The ritual and supernatural domain is one of the few where women’s leadership appeared about as often as men’s, though formal religious office remained largely male. The sharpest difference is command in war, which was documented in close to one in 10 descriptions of male leaders and in none of the women’s descriptions. Some women are credited with leadership in areas like economic coordination, group decision-making, and even punishment or strategic planning, though these are rarer. This pattern underscores that, across a wide range of human societies, female leadership tends to be relational and community-oriented.",
+          "zh": "当我们审视男性和女性的领导职能时，跨文化记录中也出现了类似的模式。男性领导者最常见的角色包括解决冲突、提供建议、组织合作、指挥战争，以及在超自然或祭祀场合中担任领导。女性领导者最常被描述为提供建议和组织合作。后者出现在约四分之一的女性领导者描述中——大约是男性比例的两倍。祭祀与超自然领域是少数几个女性领导力出现频率与男性大致相当的领域之一，尽管正式的宗教职位在很大程度上仍由男性担任。最显著的差异在于战争指挥，近十分之一的男性领导者描述中记录了这一项，而在女性的描述中则完全没有。一些女性在经济协调、群体决策，甚至惩罚或战略规划等领域也被认为具有领导力，尽管这些情况较为罕见。这一模式凸显出，在广泛的人类社会中，女性领导力往往倾向于关系型和社区导向。"
+        },
+        {
+          "en": "The social psychologist Alice Eagly has found something similar: her research shows that women tend to lead in more participative and relational ways, reinforcing the idea that leadership rooted in collaboration and care can be especially effective in contexts that demand social cohesion. This is relevant to us today. In the US and other democracies, societies appear to be under visible strain and the combative style that some leaders have popularised is widening the faultlines. Cohesion is precisely what many of our intractable modern problems demand.",
+          "zh": "社会心理学家 Alice Eagly 发现了类似的情况：她的研究表明，女性往往以更具参与性和关联性的方式进行领导，这强化了这样一种观点，即植根于协作和关怀的领导力在需要社会凝聚力的环境下尤为有效。这与当下的我们息息相关。在美国和其他民主国家，社会似乎正处于明显的压力之下，而一些领导人推崇的对抗式风格正在扩大裂痕。凝聚力正是解决许多棘手现代问题的关键所在。"
+        },
+        {
+          "en": "These findings support a broader point: leadership takes many forms. The underrepresentation of women in formal political life reflects a historically narrow idea of what leadership looks like and where it occurs. The same narrowness applies to gender itself. Just as our idea of leadership has been cramped, so has our assumption that there are only two kinds of people who might exercise it.",
+          "zh": "这些发现支持了一个更广泛的观点：领导力有多种形式。女性在正式政治生活中的代表性不足，反映了历史上对领导力表现形式及其产生场所的狭隘认知。这种狭隘性同样适用于性别本身。正如我们对领导力的理解一直受到束缚一样，我们关于只有两类人可以行使领导力的假设也是如此。"
+        },
+        {
+          "en": "Across the globe, many societies recognise more than two socially meaningful gender categories, with non-binary or third-gender classifications integrated into social institutions. Among the Bugis of South Sulawesi in Indonesia, the bissu serve as priests and ritual specialists, regarded as a bridge between the secular and spiritual worlds because they are thought to embody both male and female characteristics. In Samoa, people assigned male at birth who take on feminine roles – known as faʻafāfine – are woven into family and community life as caretakers, cultural custodians and organisers, often holding important social influence. Across South Asia, hijra – a third-gender community spanning many ethnic and religious groups – often live in households led by a senior figure, a guru, and have special ritual authority to bless births and weddings in the name of the Hindu goddess Bahuchara Mata.",
+          "zh": "在全球范围内，许多社会承认两种以上具有社会意义的性别类别，非二元或第三性别分类已融入其社会制度之中。在印度尼西亚南苏拉威西的 Bugis 人中，bissu 担任祭司和仪式专家，被视为连接世俗与精神世界的桥梁，因为人们认为他们兼具男性与女性的特征。在 Samoa，出生时被指定为男性但承担女性角色的人——被称为 faʻafāfine ——作为照顾者、文化守护者和组织者深度融入了家庭与社区生活，往往拥有重要的社会影响力。在整个南亚，hijra ——一个跨越多个族群和宗教团体的第三性别群体——通常生活在由被称为 guru 的资深长者领导的家庭中，并拥有特殊的仪式权威，能以印度教女神 Bahuchara Mata 的名义为新生儿和婚礼赐福。"
+        },
+        {
+          "en": "Expertise can serve as a pathway to leadership, particularly for individuals outside binary gender categories",
+          "zh": "专业知识可以成为通往领导地位的途径，特别是对于处于二元性别类别之外的个人而言。"
+        },
+        {
+          "en": "Those who occupy these categories can hold distinctive social roles that reflect their liminal or integrative status: ritual specialist, healer, mediator or caretaker. After assuming leadership roles, they frequently draw on a combination of traits different from those stereotypically attributed to either men or women, allowing them to navigate complex social landscapes with a unique blend of authority and empathy. This duality can enhance their capacity to lead in contexts that demand both strength and relational insight.",
+          "zh": "处于这些类别中的人可以扮演独特的社会角色，反映其边缘或整合的地位：例如宗教仪式专家、治疗师、调解员或照顾者。在承担领导角色后，他们经常结合使用不同于传统男性或女性刻板印象的特质，从而能够以独特的威严与同理心结合的方式来应对复杂的社会环境。这种双重性可以增强他们在需要力量和关系洞察力的情境下的领导能力。"
+        },
+        {
+          "en": "A prominent example is We’wha, a 19th-century lhamana from Zuni Pueblo in present-day New Mexico. Lhamana is a Zuni term referring to natal males who combine roles traditionally associated with men and women, often occupying respected ceremonial and social positions. We’wha served as both a ceremonial leader and a cultural ambassador. Renowned as a weaver and potter, their expertise in material culture helped elevate their social standing, enabling them to act as a liaison between the Zuni community and European American settlers. In 1886, We’wha met the US president Grover Cleveland in Washington, DC, and represented Zuni interests in a diplomatic capacity.",
+          "zh": "一个突出的例子是威瓦（We’wha），他是19th世纪（译注：此处保留原文数字格式，或译为“19世纪”）祖尼普韦布洛（Zuni Pueblo）的一位“拉哈马纳”（lhamana），该地位于现今的新墨西哥州。“拉哈马纳”是一个祖尼语词汇，指生理性别为男性、却兼具传统上男性和女性社会角色的群体，他们通常在宗教仪式和社交中占据受人尊敬的地位。威瓦曾担任宗教仪式领袖和文化大使。他以编织和制陶技艺闻名，其在物质文化方面的专业造诣提升了他的社会地位，使他能够充当祖尼社群与欧裔美国定居者之间的联络人。1886年，威瓦在华盛顿特区会见了美国总统格罗弗·克利夫兰（Grover Cleveland），并以外交身份代表了祖尼人的利益。"
+        },
+        {
+          "en": "We’wha’s ability to navigate both Indigenous and settler systems, grounded in technical mastery and relational acumen, demonstrates how expertise can serve as a pathway to leadership, particularly for individuals outside binary gender categories. Cases like We’wha’s complicate inherited assumptions about what leadership looks like and who is eligible to lead. Even in We’wha’s lifetime, missionaries and government agents had begun working to stamp out the lhamana tradition, and these efforts intensified after the Zuni leader’s death in 1896. We’wha’s legacy was threatened just as Hatshepsut’s was when her statues were smashed and buried in pits, and her name chiselled from the record. It’s a reminder that what counts as a ‘leader’ is a matter of cultural values, and who has the power to enforce those values.",
+          "zh": "威瓦（We’wha）能够游刃于本土印第安系统与定居者系统之间，这根植于其精湛的技艺与出色的关系洞察力，展现了专业知识如何能够成为通往领导地位的途径，尤其是对于处于二元性别分类之外的个人而言。像威瓦这样的案例，打破了人们对于“领导者应当是什么样的”以及“谁有资格成为领导者”的既定假设。甚至在威瓦在世时，传教士和政府官员就已经开始着手根除拉哈马纳（lhamana）传统，而在这位祖尼（Zuni）领袖于1896年逝世后，这些打压 Efforts 更加剧烈。正如哈特谢普苏特（Hatshepsut）的雕像被砸碎并埋入坑中、其名字被从历史记录中凿去一样，威瓦的遗产也曾面临威胁。这提醒着我们，“领导者”的标准归根结底是一个文化价值观的问题，同时也取决于谁拥有强制推行这些价值观的权力。"
+        },
+        {
+          "en": "What does all this mean for political leadership today? Should women running for office, especially in postindustrial nations, adopt the dominant, combative style often celebrated in male leaders? Or should they lean into the more relational, integrative and care-oriented strategies that have long characterised successful women leaders in public health and education?",
+          "zh": "这一切对当今的政治领导力意味着什么？竞选公职的女性，尤其是在后工业化国家，是否应该采用男性领导人身上那种往往备受推崇的主导、好斗的风格？还是应该倾向于那种长期以来在公共卫生和教育领域的成功女性领导者身上所特有的、更具关联性、包容性和关怀导向的策略？"
+        },
+        {
+          "en": "The state of the evidence raises more questions than it answers. Gendered expectations shape how leaders are judged and elected, yet recent psychological research by Adi Wiezel and colleagues suggests that voters may prefer communal and competence-based traits over traditionally masculine ones, indicating a potential disconnect between stereotypes and actual preferences. The historical record makes clear that women have led, and led well, particularly in the contexts of care and risk. Rather than suggesting a one-size-fits-all template, the broader perspective asks us to consider what kinds of leadership our societies need and how to support a diversity of strategies that align with those demands, despite the biases embedded in our evolved psychologies and social institutions.",
+          "zh": "现有证据引发的问题比解答的问题还要多。性别期待影响着人们对领导者的评价与选举方式，然而，阿迪·维策尔（Adi Wiezel）及其同事近期开展的心理学研究表明，选民可能更青睐社群型和能力型特质，而非传统的男性化特质，这表明刻板印象与实际偏好之间可能存在脱节。历史记录明确表明，女性不仅能够胜任领导职务，而且表现出色，尤其是在关怀和应对风险的语境下。更广阔的视角并未提供一刀切的模板，而是要求我们思考我们的社会需要什么样的领导，以及如何在克服根植于进化心理和社会制度的偏见的同时，去支持符合这些需求的多样化策略。"
+        },
+        {
+          "en": "Women candidates must demonstrate command but uphold care, project strength but ensure collective wellbeing",
+          "zh": "女候选人必须展现出掌控力，同时又要保持关怀；既要彰显力量，又要确保集体的福祉。"
+        },
+        {
+          "en": "Our mounting crises demand a specific toolkit. That toolkit includes capacities such as caution and responsive communication, which are often cultivated through women’s experiences. They are not biologically fixed nor universally female, but they have been more often socialised and practised by women, and more commonly rewarded in traditionally female domains. The challenge now is political recognition. These styles must be seen as legitimate and, in the right contexts, more effective forms of authority.",
+          "zh": "我们不断加剧的危机需要一套特定的工具箱。这个工具箱包括审慎和回应当沟通等能力，这些能力通常是通过女性的经历培养出来的。它们既不是生物学上固定不变的，也不是女性所专有的，而是更多地由女性社会化并加以实践的，并且在传统的女性领域中更常见地获得回报。现在的挑战是政治上的认可。这些风格必须被视为合法的形式，并且在合适的语境下，是更有效的权威形式。"
+        },
+        {
+          "en": "Dominance remains the currency of political competition and international conflict, especially when groups feel threatened. This forces a difficult calculation on women candidates: demonstrate command but uphold care, project strength but ensure collective wellbeing. That calculus works only if the public does not view leaders as confused while navigating a path toward leadership. At the same time, voters must expand their vision of what protects and governs a society.",
+          "zh": "主导地位依然是政治竞争和国际冲突的通用货币，尤其是当群体感到受威胁时。这迫使女性候选人做出一道艰难的权衡：既要展现掌控力，又要保持关怀；既要彰显力量，又要确保集体的福祉。这种权衡只有在公众不认为领导者在探索通往领导地位的道路时感到迷茫的情况下才有效。与此同时，选民必须扩大他们对什么能够保护和治理社会的愿景。"
+        },
+        {
+          "en": "Our crises demand it, and this demand is no longer episodic. Climate instability, loneliness, ageing populations, deepening political polarisation and increasing mistrust of institutions are conditions we now live with rather than emergencies that come and go. Caregivers, connectors, mediators and problem-solvers must move from the periphery to the core of political strategy.",
+          "zh": "我们的危机要求我们这么做，而且这种需求已不再是偶发的。气候不稳定、孤独感、老龄化人口、日益加深的政治极化以及对体制信任的不断下降，是我们现在必须共存的常态，而非转瞬即逝的紧急情况。照顾者、联结者、调解者和问题解决者必须从政治战略的边缘走向核心。"
+        },
+        {
+          "en": "The leadership gender gap remains stark. Yet the record is clear: from influenza wards to tribal councils, women have led through times of upheaval, again and again. As this century’s crises mount, elevating women in leadership is important for reasons that go far beyond fairness or quota-filling. Increasingly, it will be a strategic necessity, a way of building institutions equal to the threats we face.",
+          "zh": "领导层中的性别差距依然鲜明。然而，事实显而易见：从流感病房到部落议会，女性一次又一次地引领人们度过动荡时期。随着本世纪的危机不断加剧，提升女性的领导地位其重要性远超公平或配额填充的范畴。越来越多的人将认识到，这是一项战略必需品，是建立足以应对我们所面临威胁的体制的一种途径。"
+        }
+      ]
+    },
+    {
+      "source": "澎湃新闻·思想市场",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34638174",
+      "lang": "zh",
+      "orig_title": "弦外｜“陈浩垚”转身消失后，受损的学术公信力如何修复",
+      "title": "弦外｜“陈浩垚”转身消失后，受损的学术公信力如何修复",
+      "category": "社会新闻",
+      "intro": "一个名为“陈浩垚”的虚构身份在四个月内频繁现身多所高校学术会议，被戳穿后销声匿迹。这场荒诞的骗局暴露出学术会议审核机制的空缺，以及背后折射出的学术生态与公信力危机。",
+      "clues": [
+        "学术会议主办方如何加强参会人员的身份核验与资质审查",
+        "青年教师考核压力与论文代写代发中介市场的深层治理"
+      ],
+      "read_time": "约 4 分钟",
+      "paragraphs": [
+        {
+          "zh": "- +1",
+          "en": ""
+        },
+        {
+          "zh": "弦外｜“陈浩垚”转身消失后，受损的学术公信力如何修复",
+          "en": ""
+        },
+        {
+          "zh": "“陈浩垚”这个可能是虚构的名字，在四个月内出现于全国多所知名高校参与举办的学术会议之中，俨然学术圈的新晋“红人”。",
+          "en": ""
+        },
+        {
+          "zh": "而在虚假身份被戳穿后，“陈浩垚”又突然消失。",
+          "en": ""
+        },
+        {
+          "zh": "按照我最初的想法，如果采访顺利，我想写一个荒诞的现实故事——一个身份成谜的人，如何在学术圈“登堂入室”，又在被发现后瞬间蒸发，留下诸多疑问，宛如“幽灵”。",
+          "en": ""
+        },
+        {
+          "zh": "随着采访的推进，剥开这出荒诞剧的表象，我看到的不仅是一个人的骗局，而是一种生态——当学术会议偏离初衷，成为学术圈互相捧场的一种形式，虚荣滋生、审查空缺，“陈浩垚”们就会不断出现。",
+          "en": ""
+        },
+        {
+          "zh": "学术会议的成色",
+          "en": ""
+        },
+        {
+          "zh": "从报名参加的学术会议主题看，“陈浩垚”简直称得上“全才”。",
+          "en": ""
+        },
+        {
+          "zh": "在一场外语学科论坛上，他是点评人；他报名参加一场音乐史研讨会，提交了关于“中国音乐史学基础理论建设的核心问题与发展方略”的论文，被主办方印入会议手册；在一次材料科学研讨会的会议手册里，他是科研院所专家；在一场美学大会的会议材料中，他被安排谈论古典美学实践。",
+          "en": ""
+        },
+        {
+          "zh": "他报名参加学术会议时，通常自称郑州大学讲师。",
+          "en": ""
+        },
+        {
+          "zh": "直到这一假身份被戳穿前夕，他还准备参加一场文化交流研讨会，并作题为《文明互鉴视域下中西文化交流的历史嬗变与范式重构》的报告。然而，他的身份只需一个电话即可证伪——郑州大学查无此人。",
+          "en": ""
+        },
+        {
+          "zh": "10月31日，“陈浩垚”报名的上述文化交流研讨会如期举行。在会议现场，我们看到了纸质会议手册，发现分会场议程里，“陈浩垚”这个名字已被黑色记号笔划去，但黑色的墨迹之下，字迹依然清晰可辨，像一个欲盖弥彰的伤口。",
+          "en": ""
+        },
+        {
+          "zh": "“陈浩垚”没有出现，虽然见到他本人的希望落空，但这也意味着谎言和欺骗真实存在。",
+          "en": ""
+        },
+        {
+          "zh": "梳理“陈浩垚”报名的学术会议时，我们追问其中多个会议的主办高校或会务人员，是否曾核查“陈浩垚”的身份？得到的回答大多相似：参会者通过填写报名表和提交论文题目摘要报名，并无严格的身份核验要求。有的高校表示，身份核验设在现场报到环节。而在有的会议中，“陈浩垚”虽然被邀请，但最终并未出现。",
+          "en": ""
+        },
+        {
+          "zh": "涉事方尽职尽责地解释“失职”，委屈于自身的无奈，而被冒名的郑州大学工作人员则认为，参会者身份核验的责任在会议主办方，该校没有义务替各地高校举办的学术会议把关。",
+          "en": ""
+        },
+        {
+          "zh": "“陈浩垚”测出了一场学术会议的成色。他曾如此高调，被打假后，一度轻信他的主办方便不愿再提起他，他似乎完美隐身了。",
+          "en": ""
+        },
+        {
+          "zh": "但问题并没有消失，“陈浩垚”们为什么混进学术会议？是单纯为了满足虚荣心，还是另有图谋？他们对学术公信力造成的伤害，谁来修复？谁来追究他们的责任？如果没有进一步的反思和行动，此事便只剩下荒诞感。",
+          "en": ""
+        },
+        {
+          "zh": "受访多位高校青年教师等，向我们描述了“陈浩垚”们的一种面貌：他们潜伏进学术会议的微信群里，自称是“某高校的老师”，想探讨学术问题，实际上是在寻找客户的论文代写代发中介。",
+          "en": ""
+        },
+        {
+          "zh": "学术公信力危机",
+          "en": ""
+        },
+        {
+          "zh": "中介活跃的背后是需求，有需求，就有市场。当青年教师为了完成考核指标，不得不疲于“攒”经历、“攒”论文，嗅觉灵敏的中介便会找上门。",
+          "en": ""
+        },
+        {
+          "zh": "在一些缺乏严格身份审核流程的学术“水会”中，不同身份的人带着截然不同的目的交汇。“陈浩垚”们之所以能一路绿灯，正源于这种生态。他们不需要提供资质证明，甚至不需要露面，就能在学术会议手册上占有一席之地。在某种程度上，一些学术会议已经异化为“生意场”、“名利场”。",
+          "en": ""
+        },
+        {
+          "zh": "如果只是几个中介混入学术会议，或许还不足以让我们如此担忧。真正需要重视的，是“学术假人”事件背后，学术圈面临的公信力危机。",
+          "en": ""
+        },
+        {
+          "zh": "不少学术会议的会务流程，普遍存在“轻前置审核”的问题。一般前置报名环节只做基础信息确认，因为默认参会者都是拥有学术信誉的学者，便省略了对身份证明的核验。",
+          "en": ""
+        },
+        {
+          "zh": "而在论文审核环节，面对日益泛滥的AI生成内容，许多学术会议主办方坦言，目前暂未做到对全部投稿论文进行AI排查。",
+          "en": ""
+        },
+        {
+          "zh": "事件发生后，有高校表示，后面的会议将在会前完成对报名人员的身份核验，确认属实后再对外发布名单。这是一个积极的修补措施，也是一种对学术公信力的捍卫。学术会议本应是思想交锋的地方，为学界提供开放的交流平台。",
+          "en": ""
+        },
+        {
+          "zh": "“陈浩垚”们看似没有造成实际的物质损失，但他们伤害的是学术评价体系的公信力。要终结这种荒诞，需要的不仅是真实身份验证，更需要对学术圈生态重新审视，对评价机制进行深刻反思。",
+          "en": ""
+        },
+        {
+          "zh": "“陈浩垚”被揭穿，或许正是一个改变的契机。",
+          "en": ""
+        },
+        {
+          "zh": "-----",
+          "en": ""
+        },
+        {
+          "zh": "《弦外》是澎湃人物的记者手记栏目。所谓“弦外”，是报道的弦外之音、弦外之意，也记录报道未能穷尽之处。有报道从0到1的过程，也有故事背后的故事，还有报道者的沉思。",
+          "en": ""
+        },
+        {
+          "zh": "- 报料热线: 021-962866",
+          "en": ""
+        },
+        {
+          "zh": "- 报料邮箱: news@thepaper.cn",
+          "en": ""
+        },
+        {
+          "zh": "互联网新闻信息服务许可证：31120170006",
+          "en": ""
+        },
+        {
+          "zh": "增值电信业务经营许可证：沪B2-2017116",
+          "en": ""
+        },
+        {
+          "zh": "© 2014-2026 上海东方报业有限公司",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "source": "The Conversation · Politics & Society",
+      "link": "https://theconversation.com/why-some-civil-servants-are-more-willing-to-resist-unethical-political-pressure-than-others-294089",
+      "lang": "en",
+      "orig_title": "Why some civil servants are more willing to resist unethical political pressure than others",
+      "title": "当公务员面对不道德的政治压力：美国与巴西的对比研究",
+      "category": "政治学与公共管理",
+      "intro": "本文通过对美国与巴西公务员在面临政治压力时的行为进行对比研究，探讨了为何不同国家的公务员在捍卫职业伦理与公共利益时表现出迥异的道德勇气。研究发现，这种差异不仅源于个人信念，更取决于工会支持、法律保护及社会网络等外部环境的强弱。",
+      "clues": [
+        "民主倒退时期的行政独立性与公务员的职业伦理困境",
+        "工会组织与法律保护对公务员行使道德勇气的影响"
+      ],
+      "read_time": "约 6 分钟",
+      "paragraphs": [
+        {
+          "en": "The civilians who get the work of the federal government done are known as a nation’s civil servants.",
+          "zh": "负责完成联邦政府工作的平民被称为国家的公务员。"
+        },
+        {
+          "en": "In nonpolitical roles, civil servants carry out programs that feed people; they argue legal cases; they help farmers get the benefits of research conducted by government scientists; they protect forests, wildlife and other natural resources; and they help deliver essential public services, including healthcare, education and social assistance. To ensure continuity and competence, their tenure usually lasts over several administrations. Their work is governed by the law, and it is done in the public interest.",
+          "zh": "在非政治角色中，公务员负责执行旨在为民众提供粮食的项目；他们参与法律诉讼；他们帮助农民获得政府科学家研究成果带来的益处；他们保护森林、野生动物和其他自然资源；他们还协助提供包括医疗卫生、教育和社会救助在内的基本公共服务。为确保工作的连续性和专业能力，他们的任期通常会跨越数届政府。他们的工作受法律管束，且以公共利益为宗旨。"
+        },
+        {
+          "en": "We are scholars who study civil servants’ experiences working under different presidencies. We are particularly interested in how civil servants display moral courage under regimes that are growing less democratic.",
+          "zh": "我们是研究公务员在不同总统任期下工作经历的学者。我们对公务员如何在日益走向不民主的政权下表现出道德勇气尤为感兴趣。"
+        },
+        {
+          "en": "We spoke with civil servants in the United States and Brazil who had worked under two leaders, Donald Trump during his first term and Jair Bolsonaro during his 2019-2022 time in office. In both countries, scholars say those administrations represented periods of democratic backsliding, when democratic norms and agency independence eroded under leaders seeking to concentrate power.",
+          "zh": "我们与美国和巴西的公务员进行了交谈，他们曾在唐纳德·特朗普的第一任期以及雅伊尔·博索纳罗2019至2022年在任期间在两位领导人手下工作过。在两国，学者们表示，这些政府代表了民主倒退时期，在寻求集中权力的领导人统治下，民主规范和机构独立性遭到侵蚀。"
+        },
+        {
+          "en": "We documented growing numbers of incidents during those periods of civil servants having been asked by political appointees to conduct work they thought was illegal, undemocratic or harmful to the public.",
+          "zh": "我们记录了这些时期内不断增多的事件，当时政治任命官员要求公务员开展他们认为是非法的、不民主的或对公众有害的工作。"
+        },
+        {
+          "en": "These requests sparked ethical dilemmas, and we wanted to see how civil servants handled these dilemmas. In the face of such a request, civil servants – like any employee – can go along with it, quit or speak up.",
+          "zh": "这些要求引发了道德困境，我们想要了解公务员是如何处理这些困境的。面对这样的要求，公务员——就像任何雇员一样——可以选择顺从、辞职或大声说不。"
+        },
+        {
+          "en": "If they speak up, they can do it quietly and alone, or openly with hundreds of colleagues in letters of protest. Either way, they risk their jobs and their professional future.",
+          "zh": "如果他们选择发声，可以悄无声息地独自进行，也可以与数百名同事一起通过抗议信公开表态。无论哪种方式，他们都在拿自己的工作和职业前景冒风险。"
+        },
+        {
+          "en": "If they don’t speak up, that can mean executing work that breaches the ethical code of public servants and may cause harm to the public. It can spark psychological distress, anxiety and depression for civil servants.",
+          "zh": "如果他们选择保持沉默，则可能意味着要执行违反公务员道德规范、并可能对公众造成伤害的工作。这可能会引发公务员的心理困扰、焦虑和抑郁。"
+        },
+        {
+          "en": "And if they quit rather than go along, their ethics may remain intact but their career may not.",
+          "zh": "而如果他们选择辞职而不是同流合污，他们的道德或许得以保全，但职业生涯可能就此断送。"
+        },
+        {
+          "en": "Responding to unethical leadership",
+          "zh": "应对不道德的领导层"
+        },
+        {
+          "en": "We aimed to find out who is morally courageous and willing to stand up to decisions they think do not serve their congressionally mandated agency missions or the public.",
+          "zh": "我们的旨在找出究竟是谁具有道德勇气，并且愿意站出来反抗那些他们认为违背了国会授权的机构使命或公众利益的决定。"
+        },
+        {
+          "en": "We interviewed 66 U.S. and 82 Brazilian career civil servants who have faced similar political pressures. Among them: scientists and others working to preserve clean air and water in the U.S. and natural resources in the Brazilian rainforest; public servants defending Indigenous peoples’ rights and territories; lawyers trying to uphold human and civil rights; and program officers supporting food programs for families in need.",
+          "zh": "我们采访了66名美国和82名巴西的职业公务员，他们都曾面临相似的政治压力。其中包括：致力于保护美国清洁空气和水资源以及巴西雨林自然资源的科学家及其他工作人员；捍卫原住民权利和领土的公务员；试图维护人权和公民权利的律师；以及支持贫困家庭食品项目的项目官员。"
+        },
+        {
+          "en": "Civil servants responded differently in the two countries.",
+          "zh": "两国公务员的反应截然不同。"
+        },
+        {
+          "en": "In Brazil, 87% of interviewees reported at least one act of moral courage, such as speaking up against illegal orders, continuing to encourage citizen participation despite political pressure to discourage it, or signing petitions protesting unethical, harmful or illegal directives.",
+          "zh": "在巴西，87%的受访者表示曾做出过至少一次道德勇气的行为，例如站出来反对非法命令顶住政治压力继续鼓励公民参与，或者签署抗议不道德、有害或非法指令的请愿书。"
+        },
+        {
+          "en": "In contrast, only 38% of U.S. interviewees reported acts of moral courage, most of which were not as daring as Brazilian civil servants’ actions. Brazilian civil servants were much more likely – 85% – to engage in open acts visible to their political superiors, compared with Americans, only 27% of whom reported such an act.",
+          "zh": "相比之下，只有38%的美国受访者报告了具有道德勇气的行为，其中大多数人的行动不如巴西公务员那么勇敢。巴西公务员更有可能（占85%）采取能被其政治上司看到的公开行动，而美国人报告此类行为的比例仅为27%。"
+        },
+        {
+          "en": "Individual vs. collective",
+          "zh": "个人与集体"
+        },
+        {
+          "en": "In witnessing wrongdoing, for example, at the U.S. Environmental Protection Agency, a senior civil servant sat in a meeting where an appointee pushed a policy the civil servant considered “indefensible” and likely to cause “a lot of harm” to human health. The policy would help a company that had donated to a member of Congress.",
+          "zh": "例如，在目睹不当行为时，在美国环保署，一位高级公务员参加了一场会议，会上的一位任命官员极力推行一项政策，该公务员认为该政策“不可辩护”，并极有可能对人类健康造成“重大损害”。这项政策将使一家曾向某国会议员捐款的公司受益。"
+        },
+        {
+          "en": "The senior official reported being “in shock.” Rather than speak up, he wrote down “every word,” notes which could be used later to report the incident. This felt like a deviant act, as others were not taking notes.",
+          "zh": "这位高级官员报告说自己当时“处于震惊之中”。但他没有站出来说话，而是记下了“每一个字”，这些记录日后可用于举报这一事件。这让他感觉像是一种越轨行为，因为其他人都没有做笔记。"
+        },
+        {
+          "en": "In contrast, in Brazil, more than 600 civil servants at the environmental agency IBAMA signed a public letter in 2021 arguing that a new rule from the environment minister blocked fieldwork, paralyzed operations and exposed protected areas to greater risk of environmental crime. They signed the letter with their full names, openly challenging the government.",
+          "zh": "相比之下，在巴西，环境署（IBAMA）的600多名公务员于2021年签署了一封公开信，指出环境部长的一项新规阻碍了实地考察，导致行动瘫痪，并使保护区面临更大的环境犯罪风险。他们签署这封信时使用了全名，公开向政府发起挑战。"
+        },
+        {
+          "en": "Many of them subsequently faced retaliation from Bolsonaro’s political appointees, including legal proceedings initiated by the government, removal from leadership positions and involuntary transfers to other departments. As several interviewees described it, they were effectively “put on ice” — sidelined from meaningful work as punishment for speaking out.",
+          "zh": "此后，他们中的许多人遭到了博索纳罗政府任命官员的报复，包括政府发起的法律诉讼、被免去领导职务以及被强制调往其他部门。正如几位受访者所描述的那样，他们实际上被“冷藏”了——作为直言不讳的惩罚，他们被排挤在实质性工作之外。"
+        },
+        {
+          "en": "A similar pattern appeared in how U.S. and Brazilian civil servants refused to comply with what they viewed as unethical work on civil and human rights in other parts of the government.",
+          "zh": "在美巴两国公务员如何拒绝执行政府其他部门中他们认为不道德的公民权利和人权工作方面，也出现了类似的模式。"
+        },
+        {
+          "en": "After “a few sleepless nights,” a senior U.S. government civil rights lawyer declined to sign a policy document that political appointees had altered, explaining that “10 years from now my name would be on something that is the absolute opposite of my own views.”",
+          "zh": "在经历“几个不眠之夜”后，一位美国政府高级民权律师拒绝签署一份经由政治任命官员修改过的政策文件，并解释称：“十年后，我的名字将出现在一份与我自身观点完全背道而驰的文件上。”"
+        },
+        {
+          "en": "In Brazil, civil servants acted collectively when political appointees sought to halt policies protecting certain Indigenous territories. Some continued conducting fieldwork out of sight of political appointees, seeking to ensure that Indigenous communities could still get essential government services and protections.",
+          "zh": "在巴西，当政治任命官员试图中止保护某些原住民领地的政策时，公务员们采取了集体行动。一些人继续在政治任命官员的视线之外开展实地工作，力求确保原住民社区仍能获得必要的政府服务与保护。"
+        },
+        {
+          "en": "Others tried to persuade their political superiors to maintain these policies, explaining their legal obligations and negotiating ways to keep services running.",
+          "zh": "另一些人则试图说服他们的政治上级维持这些政策，向他们阐明自身的法律义务，并就如何维持服务运作进行协商。"
+        },
+        {
+          "en": "Still others drafted public reports and technical notes documenting what they considered unlawful decisions and warning of their consequences.",
+          "zh": "还有一些人起草了公开报告和技术说明，记录了他们认为违法的决策，并对这些决策的后果发出了警告。"
+        },
+        {
+          "en": "These efforts met with mixed results. In some cases, political appointees ultimately accepted the civil servants’ arguments and reversed or reconsidered their decisions. In others, civil servants were removed from their areas of expertise and reassigned to positions where they could no longer carry out their core responsibilities.",
+          "zh": "这些努力的结果喜忧参半。在某些情况下，政治任命官员最终接受了公务员的论点，撤销或重新考虑了他们的决定。而在另一些情况下，公务员被调离了他们的专业领域，被重新分配到无法再履行其核心职责的岗位上。"
+        },
+        {
+          "en": "Sustaining data and public participation",
+          "zh": "维持数据与公众参与"
+        },
+        {
+          "en": "We found that U.S. and Brazilian civil servants tried to serve the public good and fulfill agencies’ mandates differently.",
+          "zh": "我们发现，美国和巴西的公务员在服务公共利益和履行机构职责的方式上存在差异。"
+        },
+        {
+          "en": "A manager at the U.S. National Science Foundation described protecting from destruction datasets on race, gender and wage gaps by drawing political appointees’ attention toward other topics, away from data they were likely to object to.",
+          "zh": "美国国家科学基金会的一位管理人员描述了他是如何保护有关种族、性别和工资差距的数据集免遭销毁的：通过将政治任命官员的注意力引向其他议题，使其远离那些他们可能会反对的数据。"
+        },
+        {
+          "en": "Meanwhile, in Brazil, civil servants committed to public participation fought to keep participatory committees in conservation areas functioning, despite government efforts to undermine them. These committees bring together civil servants and representatives of civil society – including local communities, businesses and environmental organizations – to help manage protected areas and give the public a voice in decisions affecting them.",
+          "zh": "与此同时，在巴西，致力于公众参与的公务员们努力维持保护区内参与式委员会的运作，尽管政府试图破坏它们。这些委员会汇集了公务员和公民社会代表（包括当地社区、企业和环保组织），旨在帮助管理保护区，并让公众在影响他们的决策中拥有发言权。"
+        },
+        {
+          "en": "Although political appointees imposed administrative barriers to restrict the committees’ activities, civil servants found ways to keep them running, drawing on constitutional protections for public participation.",
+          "zh": "尽管政治任命官员设置了行政障碍来限制委员会的活动，但公务员们利用宪法对公众参与的保护，找到了维持其运作的方法。"
+        },
+        {
+          "en": "Importance of external support",
+          "zh": "外部支持的重要性"
+        },
+        {
+          "en": "Why such differences between civil servants in the U.S. and Brazil?",
+          "zh": "为什么美国和巴西的公务员之间存在如此大的差异？"
+        },
+        {
+          "en": "It was not people’s values. In both countries, those who acted tended to be committed to their agency’s mission.",
+          "zh": "这并非源于人们的价值观。在这两个国家，那些采取行动的人往往都致力于实现其所在机构的使命。"
+        },
+        {
+          "en": "Brazilian civil servants were able to rely on professional associations and unions to coordinate colleagues across the country, hire lawyers for those facing lawsuits and build coalitions with nonprofits and lawmakers. These broad networks, as well as strong tenure protection for Brazil’s civil servants, made open dissent both possible and survivable.",
+          "zh": "巴西的公务员能够依靠专业协会和工会来协调全国各地的同事，为面临诉讼的人员聘请律师，并与非营利组织和立法者建立联盟。这些广泛的网络，加上巴西公务员享有的强有力的任期保障，使得公开异议既成为可能，也能够存续。"
+        },
+        {
+          "en": "U.S. civil servants worked under unique constraints. A federal law, the Hatch Act, limits political activity by federal employees and made them more wary of job-related public advocacy. A strong professional norm of political neutrality – to serve and support presidents equally across parties – also pushed them toward quieter tactics such as documenting apparent ethical transgressions or slow-walking tasks. And natural outside allies in the U.S., such as some advocacy groups of former employees, were cautious about exposing employees to retaliation.",
+          "zh": "美国公务员在独特的限制下工作。《哈奇法案》（Hatch Act）是一项联邦法律，它限制了联邦雇员的政治活动，使他们对与工作相关的公开倡导更为谨慎。一种强烈的政治中立的职业规范——即不分党派地平等服务和支持总统——也促使他们采取更隐蔽的策略，例如记录明显的道德违规行为或拖延任务。而美国国内天然的外部盟友，例如一些由前雇员组成的倡导团体，在保护雇员免受报复方面也持谨慎态度。"
+        },
+        {
+          "en": "Civil servants’ capacity to do their sworn duties under political pressure depends not only on personal dispositions, but also on the support around them from not only colleagues, but also civic groups, unions and professional associations.",
+          "zh": "公务员在政治压力下履行其誓言职责的能力，不仅取决于个人的性格倾向，还取决于他们周围的支持，这种支持不仅来自同事，也来自公民团体、工会和专业协会。"
+        },
+        {
+          "en": "This insight is especially timely under a presidential administration in the U.S. that is pushing the limits of executive power. Typical checks on the president have been significantly weakened. Inspectors general – who are charged with maintaining independent oversight to identify and prevent waste, fraud, abuse of power and other forms of mismanagement – have been fired en masse. Public service union power has been dramatically reduced. Executive accountability is at a historic low, at a time when civil servants need it the most.",
+          "zh": "在美国现任总统政府不断挑战行政权力边界的背景下，这一见解显得尤为及时。对总统的常规制衡已被显著削弱。负责保持独立监督以识别并防止浪费、欺诈、滥用职权及其他形式管理不善的监察长们被大规模解雇。公共服务工会的力量也受到了极大的削减。在公务员最需要行政问责的时候，这种问责却处于历史最低水平。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "discrepancy",
+      "phonetic": "/dɪˈskrepənsi/",
+      "meaning": "差异，不一致",
+      "example_en": "This discrepancy has sometimes been blamed on aptitude.",
+      "example_zh": "这种差异有时被归咎于资质能力。",
+      "source": "Aeon"
+    },
+    {
+      "word": "obscure",
+      "phonetic": "/əbˈskjʊər/",
+      "meaning": "掩盖，使模糊",
+      "example_en": "Claims like these treat the absence of women from leadership as a fact about women and obscure a simpler explanation: leadership itself has been defined in ways that favour traits coded as male.",
+      "example_zh": "此类论调将女性在领导层中的缺失视为女性自身的问题，却掩盖了一个更简单的解释：领导力本身被定义成了偏向男性特征的方式。",
+      "source": "Aeon"
+    },
+    {
+      "word": "scrutinise",
+      "phonetic": "/ˈskruːtənaɪz/",
+      "meaning": "仔细审视，严格检查",
+      "example_en": "That is why the few women who reach the top of politics stand out, and are scrutinised, so much.",
+      "example_zh": "这就是为什么少数登顶政坛的女性会如此脱颖而出，同时也受到极其严苛的审视。",
+      "source": "Aeon"
+    },
+    {
+      "word": "erode",
+      "phonetic": "/ɪˈrəʊd/",
+      "meaning": "侵蚀，削弱",
+      "example_en": "In both countries, scholars say those administrations represented periods of democratic backsliding, when democratic norms and agency independence eroded under leaders seeking to concentrate power.",
+      "example_zh": "学者们表示，在这两个国家，这些执政时期都代表了民主倒退的阶段，当时在寻求集中权力的领导人统治下，民主规范和机构独立性遭到了削弱。",
+      "source": "The Conversation · Politics & Society"
+    },
+    {
+      "word": "intact",
+      "phonetic": "/ɪnˈtækt/",
+      "meaning": "完好无损的，未受破坏的",
+      "example_en": "And if they quit rather than go along, their ethics may remain intact but their career may not.",
+      "example_zh": "而如果他们选择辞职而不是随波逐流，他们的道德准则或许能保持完好，但他们的职业生涯却未必能保全。",
+      "source": "The Conversation · Politics & Society"
+    }
+  ]
+}
