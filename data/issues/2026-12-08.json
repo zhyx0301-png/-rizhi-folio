@@ -1,0 +1,326 @@
+{
+  "no": "009",
+  "date": "2026-12-08",
+  "display_date": "12月8日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "The Marginalian",
+      "link": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
+      "lang": "en",
+      "orig_title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
+      "title": "意识在呼叫：电话如何重塑现代心灵与社会有机体的神经系统",
+      "category": "媒介传播史",
+      "intro": "本文借由詹姆斯·格雷克的著作《电话新史》，深入探讨了电话这项技术如何远远早于计算机重构人类的意识与社会神经系统。从改变时空感知、推动城市扩张与女性进入职场，到催生全球首个心理危机干预热线，电话展现了通信媒介如何隐蔽地塑造人类的认知与社会结构。在人工智能重新定义沟通的今天，重温电话的历史能带我们重新审视“连接”作为人类生存本质的深刻含义。",
+      "clues": [
+        "媒介作为认知的容器：从电话话务员的诞生到大语言模型（LLMs）对思维方式的重塑",
+        "重构社会神经系统：通信技术如何折叠时空并催生现代心理健康互助网络"
+      ],
+      "read_time": "约 5 分钟",
+      "paragraphs": [
+        {
+          "en": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
+          "zh": "意识来电：电话如何改变现代心智并重构社会有机体的神经系统"
+        },
+        {
+          "en": "By Maria Popova",
+          "zh": "作者：Maria Popova"
+        },
+        {
+          "en": "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human. Every great writer, in telling the story of any one thing, tells the story of everything — of how things connect to make a world.",
+          "zh": "每一本伟大的著作都是一个万花筒，作者借此将主题的聚光灯投射出去，展现出何以为人的丰富光谱。每一位伟大的作家在讲述任何一件事物时，其实都在讲述万事万物的故事——讲述事物如何彼此相连，从而构成一个世界。"
+        },
+        {
+          "en": "This is especially true of history books: The history of anything, rigorously told, is the history of everything, because history is the collective selective memory by which we look back on the facts and events of our lives to tell the story of who and what we think we are. A good historian traces how facts constellate into ideas that seed the beliefs that foment the choices that fuel the actions that shape our lives and steer our civilization. A good book of history gives us not a record of the past but a portrait of the present. It is not a still life but the living moment handed back to us annealed and clarified so that it may be more fully lived.",
+          "zh": "对于历史类书籍而言，这一点尤为真切：任何事物的历史，只要严谨叙述，便是万物的历史，因为历史是一种集体的选择性记忆，我们借此回顾生命中的事实与事件，以此讲述关于我们认为自己是谁、是什么的故事。一位优秀的历史学家会追溯事实如何聚集成思想，进而播种信仰、催生选择、驱动行动，最终塑造我们的生活并指引我们的文明。一本好的历史书带给我们的并非一份过去的记录，而是一幅当下的画像。它不是一幅静物画，而是重新交还给我们的、经过淬炼与澄清的鲜活瞬间，好让我们能更充分地去体验生命。"
+        },
+        {
+          "en": "The Telephone: A New History (public library) by James Gleick is one such book — the story of the technology that, long before the computer it made possible, changed the übermind of the world and human consciousness itself.",
+          "zh": "詹姆斯·格雷克（James Gleick）所著的《电话：一部新历史》（公共图书馆）就是这样一本书——它讲述了这项技术的历史：早在它催生出计算机很久以前，它就改变了世界的超级意识以及人类意识本身。"
+        },
+        {
+          "en": "Pulsating through the history of the telephone and its riveting telling is the haunting reminder of something the merchants of silicon and code have lulled us into forgetting: Every communication technology is a container — of our priorities, of our ideas about the world, of our self-image — that shapes its contents. In a sentiment that applies just as crisply to LLMs and AI, he writes:",
+          "zh": "贯穿电话的历史及其引人入胜的叙述之中，始终脉动着一个令人警醒的提醒，而那些硅与代码的商人早已麻痹我们，让我们遗忘了这一点：每一种通信技术都是一个容器——盛载着我们的优先事项、我们对世界的认知以及我们的自我形象——并塑造着其中的内容。这种观点同样非常切合如今的大语言模型（LLM）和人工智能（AI），他写道："
+        },
+        {
+          "en": "The paradox of the telephone was its plainness, its tendency to hide in the background while changing everything around it.",
+          "zh": "“电话的悖论在于它的平淡无奇，在于它往往隐匿于背景之中，却悄然改变着周围的一切。”"
+        },
+        {
+          "en": "[…]",
+          "zh": "[…]"
+        },
+        {
+          "en": "We might say the telephone was invented by the people who used it. They made it what it is, creating new habits and a new language as they went. Or we might say the telephone invented itself: it was an inevitability; it had to come, and when it came it could not be stopped, an invasive species dragging its wires through cracks in the familiar world.",
+          "zh": "我们或许可以说，电话是由它的使用者发明的。正是他们造就了电话如今的模样，并在日常使用中塑造了全新的习惯与语言。又或者，我们可以说电话是自我发明的：它的出现是一种必然；它注定会降临，且一旦降临便不可阻挡，宛如一种入侵物种，拖着电线穿过我们所熟悉世界的缝隙。"
+        },
+        {
+          "en": "The strange thing, the menacing thing, about these invisible substrates of life is how quickly they become embedded in the body of the world, how readily we come to seem them as vital organs. Proust captured this discomposing rapidity when the telephone was still young, describing it as “a supernatural instrument before whose miracles we used to stand amazed, and which we now employ without giving it a thought, to summon our tailor or order an ice cream.” It was thanks to the telephone, to how it folded space and time, that in just two human generations lovers went from waiting three weeks for a return letter to anxiously watching the three dots auguring an instantaneous response that is taking an instant too long.",
+          "zh": "这些生活中无形的底层结构，其奇特且令人不安之处在于，它们如此迅速地嵌入世界的躯体之中，以至于我们如此轻易地将其视为不可或缺的生命器官。普鲁斯特在电话尚属新鲜事物时就捕捉到了这种令人不安的演变速度，将其描述为“一种超自然的仪器，我们曾对其奇迹惊叹不已，而现在却可以不假思索地使用它来召唤裁缝或订购一份冰淇淋。”正是得益于电话对时空的折叠，在短短两代人的时间里，恋人们便从等待三周的回信，变成了焦虑地盯着那三个预示着即时回复的圆点，并因其多耽搁了哪怕一瞬而感到煎熬。"
+        },
+        {
+          "en": "Children, to whom everything is new, make sense of the world through metaphor. In the infancy of any technology, in the face of all incomprehensible novelty, it is metaphor we turn to in making sense of what it means and what it does to our familiar world:",
+          "zh": "儿童对一切事物都感到新奇，他们通过隐喻来理解世界。而在任何技术的雏形阶段，面对所有难以理解的新奇事物，我们也正是借助隐喻，来理解其含义以及它对我们熟悉的世界产生了怎样的改变："
+        },
+        {
+          "en": "The telephone was like a highway, carrying speech from door to door throughout the land. (The idea anticipated the “information superhighway” that would close out the century.)",
+          "zh": "电话就像一条公路，将话语传遍大地上的千家万户。（这一构想预示了将在本世纪末出现的“信息高速公路”。）"
+        },
+        {
+          "en": "The telephone was like a great reservoir in ancient Egypt, bringing the life-giving water of the Nile to all the people; therefore, “the entire country must be considered within the scope of one system, intelligently guided by one policy.”",
+          "zh": "电话就像古埃及的巨大水库，将尼罗河赐予生命的甘泉带给所有人；因此，“必须把整个国家视为处于同一个系统的范畴之内，并由一项政策进行明智的统筹引导。”"
+        },
+        {
+          "en": "The telephone was a bridge. “Savages built rude bridges so that they might communicate with their neighbors.”",
+          "zh": "电话是一座桥梁。“野蛮人建造粗陋的桥梁，以便能够与邻居沟通。”"
+        },
+        {
+          "en": "The telephone was a noble tree: “Leaves, twigs, branches, trunk and roots are all working together, each doing its part so that all may live.” The parts cannot live alone. They must always be connected, in the “tree system” — just like “that wonderful combination of wires, switchboards, telephones, employees and subscribers which helps make up what is called the Bell Telephone System.”",
+          "zh": "电话是一棵高贵的树：“树叶、细枝、树枝、树干和树根都在协同工作，各司其职，以使整体得以存活。”各个部分无法独自生存。它们必须始终紧密相连，处于“树状系统”之中——就像“线路、交换机、电话、员工和用户组成的那个奇妙组合，共同构成了所谓的贝尔电话系统。”"
+        },
+        {
+          "en": "The system was the nervous system of the social organism.",
+          "zh": "这一系统就是社会有机体的神经系统。"
+        },
+        {
+          "en": "The nervous system rewired the organism beyond recognition:",
+          "zh": "神经系统对这个有机体进行了彻底的重塑，使其变得面目全非："
+        },
+        {
+          "en": "The telephone enabled the expansion of cities and the creation of suburbs by freeing workspaces and living spaces from the requirement of proximity. It encouraged nationhood by softening the differences between regions… The telephone brought a generation of women into the workforce for the first time. The job of telephone operator — a profession like none that had ever existed — required intelligence, physical dexterity, mental focus, and genial patience, and it was decided by universal consent that the job belonged to women.",
+          "zh": "电话将工作空间和生活空间从地理临近的要求中解放出来，从而促进了城市的扩张和郊区的形成。它通过淡化地区间的差异增强了国家认同感……电话首次将整整一代女性带入职场。话务员这一职业——一种前所未有的全新行当——需要智慧、手脚灵巧、高度专注的精神以及温和有礼的耐心，人们一致认为这项工作非女性莫属。"
+        },
+        {
+          "en": "The consent sprang from resignation: The first choice for cheap labor were teenage boys. But very quickly it was discovered, in the words of one commentator from the era, that “they were noisy, impatient and talked back to subscribers.” They were, in the words of another, “complete and consistent failures” as operators. And so, by 1902, the U.S. Census had officially declared that “it has been demonstrated beyond all doubt that the work of operating is better handled by women than by men or boys.”",
+          "zh": "这种共识其实源于无奈：廉价劳动力的首选原本是十几岁的男孩。但正如当时一位评论员所述，人们很快发现“他们吵吵闹闹、急躁冲动，还会顶撞用户”。用另一位评论员的话来说，他们作为话务员是“彻头彻尾且一贯的失败者”。因此，到了1902年，美国人口普查局正式宣布：“事实已经无可置疑地证明，话务工作由女性来承担比由成年男性或男孩来承担更为出色。”"
+        },
+        {
+          "en": "The telephone also destigmatized mental health. A decade and a half before the creation of 911, in an era when suicide was a felony, an Anglican vicar set up a phone line in the crypt of his church for those on the brink to call and get help — the first suicide prevention hotline. He called these calls “befriendings” and had soon trained fifty volunteers, who in turn trained others as suicide prevention hotlines spread around the world.",
+          "zh": "电话还消除了心理健康问题的污名化。在 911 紧急呼叫系统建立的十五年前，在一个自杀仍属于重罪的时代，一位英国国教圣公会牧师在他教堂的地下室设立了一部电话专线，供那些身处绝望边缘的人打电话求助——这就是第一条自杀干预热线。他将这些来电称为“友伴倾听”，不久后便培训了五十名志愿者，而随着自杀干预热线在世界各地的推广，这些志愿者又相继培训了其他人。"
+        },
+        {
+          "en": "“Communication is health; communication is truth; communication is happiness,” wrote Virginia Woolf, who twelve years earlier had filled her pockets with stones and sadness, and waded into the river.",
+          "zh": "“沟通即健康；沟通即真理；沟通即幸福，”弗吉尼亚·伍尔夫（Virginia Woolf）写道。而在十二年前，她曾让口袋塞满石头与悲伤，趟入了河中。"
+        },
+        {
+          "en": "Like every great book, in telling the story of its particular subject, The Telephone touches the most elemental, most universal, most implicating truth of what it means to be alive, captured in James Gleick’s closing words:",
+          "zh": "就像每一部伟大的著作一样，《电话》（The Telephone）在讲述其特定主题的故事时，触及了关于活着意味着什么的最本质、最普遍、也最引人深思的真理，正如詹姆斯·格雷克（James Gleick）在结语中所写道的那样："
+        },
+        {
+          "en": "Connection is the profoundest fact of the human condition.",
+          "zh": "联结是人类生存境况中最深刻的事实。"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "Published December 6, 2026",
+          "zh": "发布于2026年12月6日"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
+          "zh": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        }
+      ]
+    },
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/when-argentina-recruited-nazi-scientists/",
+      "lang": "en",
+      "orig_title": "When Argentina Recruited Nazi Scientists",
+      "title": "当阿根廷招募纳粹科学家",
+      "category": "历史与技术史",
+      "intro": "二战后美苏两国争相招募德国科学家以发展军事与航天技术，阿根廷庇隆政府也试图效仿并招揽人才。然而，由于缺乏配套的工业基础与科学网络，这一雄心勃勃的科技计划最终以战机项目受挫和核聚变骗局告终。",
+      "clues": [
+        "庇隆主义时期的阿根廷工业化与自给自足经济政策",
+        "美苏冷战时期的“回形针行动”与纳粹科学家的战后流向"
+      ],
+      "read_time": "约 4 分钟",
+      "paragraphs": [
+        {
+          "en": "After World War II, both the US and the USSR used German scientists and technicians to advance their military and space technologies. They were part of the booty of war. Argentina tried it too. But it wasn’t nearly so successful. Scholar Jonathan Hagood reminds us that the history of technology isn’t always a story of continuing progress. The “nature of technological failure” has much to teach us, too, about the “critical importance to success of both the creation of viable technological networks and the existence of expertise, knowledge, and even competence of individual agents at key nodes within the network.”",
+          "zh": "第二次世界大战后，美国和苏联都利用德国科学家和技术人员来推进各自的军事与航天技术。他们也是战利品的一部分。阿根廷也曾尝试过这种做法，但远没有那么成功。学者 Jonathan Hagood 提醒我们，技术史并不总是一部持续进步的历史。“技术失败的本质”同样能给我们带来诸多启示，让我们深刻认识到“无论是构建可行的技术网络，还是网络关键节点上的个体人员具备专业专长、知识乃至胜任能力，对取得成功都具有至关重要的意义”。"
+        },
+        {
+          "en": "In early 1951, Juan Perón’s “New Argentina” announced two major breakthroughs. The Pulqui II, a jet fighter designed—and flown—by German aeronautics maven Kurt Tank, was introduced at a Buenos Aires air show. Then Perón announced that the world’s first “controlled thermonuclear reaction” had taken place in a project spearheaded by the Austrian Ronald Richter.",
+          "zh": "1951年初，胡安·庇隆的“新阿根廷”宣布了两项重大突破。由德国航空专家库尔特·坦克设计并试飞的“箭II”（Pulqui II）喷气式战斗机在布宜诺斯艾利斯的一个航空展上亮相。随后，庇隆宣布，在一个由奥地利人罗纳德·里希特带头的项目中，世界首例“受控热核反应”已经实现。"
+        },
+        {
+          "en": "South America’s first jet fighter and the promise of cheap energy via thermonuclear power were enormous selling points for Perón, who was eager to position Argentina as a third power between the two entrenched power blocs of the Cold War. The Netherlands and Egypt put in orders for the Pulqui II; the US and the USSR quickly supercharged spending on fusion experiments. But, Hagood writes, “events soon outpaced expectations, and at the time of Perón’s ouster in 1955, a durable Argentine jet aircraft industry had failed to develop and Richter had been exposed as a fraud.”",
+          "zh": "南美洲的第一架喷气式战斗机以及通过热核动力获得廉价能源的承诺，对庇隆来说具有巨大的吸引力，他渴望将阿根廷定位为冷战两大对立阵营之间的第三势力。荷兰和埃及对“箭II”下了订单；美国和苏联则迅速大幅增加了对聚变实验的经费投入。但黑古写道，“事态很快超出了预期，在1955年庇隆被推翻时，阿根廷未能建立起可持续发展的喷气式飞机产业，而里希特也被揭穿是个骗子。”"
+        },
+        {
+          "en": "Kurt Tank, at least, had bona fides. For the German aircraft maker Focke-Wulf, he had designed the Fw 200 Condor, the first passenger plane to cross the Atlantic nonstop, flying between Berlin and New York City in twenty-five hours (in August 1938). His Fw 190 was one of “the fastest and most advanced fighter planes” of World War II. The design for the Pulqui II was based on Tank’s work on the Ta 183, an unbuilt swept-wing jet fighter the Nazis did not have the time or ability to produce at the end of the war.",
+          "zh": "至少库尔特·坦克是货真价实的。他曾为德国福克-沃尔夫飞机制造厂设计了“秃鹰”Fw 200，这是第一架不经停横大西洋的客机，于1938年8月在柏林和纽约之间飞行了二十五个小时。他的Fw 190是第二次世界大战中“速度最快、最先进的战斗机”之一。“箭II”的设计基于坦克对Ta 183的研究，这是一种纳粹德国在战争结束时由于时间或能力不足而未能制造的未建成后掠翼喷气式战斗机。"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "更多探索"
+        },
+        {
+          "en": "The Committed Officers of Argentina’s Dirty War",
+          "zh": "阿根廷肮脏战争中坚定的军官们"
+        },
+        {
+          "en": "The Pulqui II was impressive, but the country lacked the advanced industrial context necessary for production. A great design isn’t enough for technological success. Perón had wanted to move Argentina into the ranks of the great industrial powers, but he was starting from the top down. Argentina’s “industrial sector” was made up mostly of very small firms, and Perónist autarky—a policy of economic self-sufficiency—rejected importation of foreign products. The state-run aeronautics monopoly was further undermined by Perón’s politically necessary demand for more domestic car and truck production. Ironically, one of the few Pulqui IIs built did see action—against Perónist loyalists in the coup that overthrew him. Tank himself would move to India before returning to West Germany in the late 1960s.",
+          "zh": "普尔基 II 型战斗机令人印象深刻，但该国缺乏量产所需的先进工业环境。伟大的设计并不足以确保技术上的成功。庇隆曾希望将阿根廷推入伟大工业国行列，但他采用的是自上而下的发展方式。阿根廷的“工业部门”大多由小型企业组成，而庇隆主义的自给自足经济政策又排斥外国产品的进口。庇隆出于政治需要，要求国内增加汽车和卡车产量，这进一步削弱了国营航空垄断企业的实力。具有讽刺意味的是，少数建造出来的普尔基 II 型飞机确实投入了实战——不过是在推翻庇隆的政变中对付庇隆的忠诚分子。谭克本人则先是移居印度，后于20世纪60年代末返回西德。"
+        },
+        {
+          "en": "Ronald Richter wasn’t as renowned as Tank, but Tank had recommended him to the very pro-German (and pro-Nazi) Perón. Perón lavishly funded Richter’s Proyecto Huemul, named after the isolated lake island where the facility was built. Hagood notes that Richter “ignored the relatively large pool of highly educated and well-trained Argentine physicists and assembled his research staff entirely from German immigrants.” In this, Richter echoed Perón’s own enmity toward Argentina’s own intellectuals and scientists, a thousand of whom Perón had purged from the country’s universities after he came to power in 1946.",
+          "zh": "罗纳德·里希特的名气虽然不及坦克，但正是坦克把他推荐给了极度亲德（且亲纳粹）的庇隆。庇隆慷慨资助了里希特的“韦乌穆尔项目”，该项目以设施建造所在的那个孤立湖岛命名。黑古德指出，里希特“忽视了阿根廷国内数量庞大、受过高等教育且训练有素的物理学家群体，转而完全从德国移民中组装其研究团队”。在这方面，里希特呼应了庇隆本人对阿根廷本土知识分子和科学家的敌意——庇隆在1946年上台后，曾将上千名这类人员从国内的大学中清洗出去。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周通讯"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填字段"
+        },
+        {
+          "en": "Humiliated by Richter’s false report of fusion power production, Perón shut down Huemul operations by sending in soldiers. Richter was placed under house arrest. After Perón’s overthrow, Richter would be briefly jailed. Richter died in the country in 1991. It’s unclear what Richter’s actual scientific bona fides were: opinions about the man in Argentina and abroad cover the spectrum from hapless amateur to professional con artist.",
+          "zh": "受到里克特关于聚变能产生虚假报告的羞辱，庇隆派兵查封了乌埃穆尔（Huemul）的设施，勒令其停止运作。里克特被软禁。庇隆被推翻后，里克特曾被短暂关押。1991年，里克特在该国去世。目前尚不清楚里克特真实的科学资质究竟如何：阿根廷国内及海外对他的评价褒贬不一，从倒霉的业余爱好者到职业骗子，各种看法都有。"
+        },
+        {
+          "en": "Perón had wanted “useful Germans” to guide and police Argentine industrialization. The recruitment of German scientists used the same “ratlines” out of postwar Europe that allowed war criminals, most notoriously Adolf Eichmann and Josef Mengele, to find welcome in Argentina. The US theoretically opposed such transfers, but engaged in the same practice through Operation Paperclip: more than 1,600 Germans, including Nazi Party and SS members, were brought to the US and offered American government work. Paperclip’s most notable score was Wernher von Braun, who moved from overseeing a civilian-killing missile program built on the labor of enslaved people to helping put Americans on the Moon.",
+          "zh": "庇隆曾希望借助“有用的德国人”来指导和监管阿根廷的工业化。这些德国科学家的招募，利用了战后欧洲臭名昭著的“鼠线”（ratlines）——正是通过这些逃亡路线，包括阿道夫·艾希曼和约瑟夫·门格勒在内的大批战犯得以在阿根廷受到庇护。美国在理论上反对这种转移，但自身却通过“回形针行动”（Operation Paperclip）从事着同样的勾当：超过1600名德国人（其中包括纳粹党和党卫军成员）被带到美国并获得美国政府的工作。“回形针行动”中最引人注目的战果是沃纳·冯·布劳恩，他从负责监督建立在奴隶劳工基础上的、杀害平民的导弹项目，转而协助美国人登上了月球。"
+        }
+      ]
+    },
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/from-gandhi-to-gen-z-a-century-of-protest/",
+      "lang": "en",
+      "orig_title": "From Gandhi to Gen Z: A Century of Protest",
+      "title": "从甘地到Z世代：印度抗争运动的百年演变",
+      "category": "政治学 / 历史",
+      "intro": "本文梳理了印度从甘地时期的非暴力不合作运动到当代Z世代数字抗争的百年历程。文章探讨了抗争形式如何从民族独立运动演变为针对教育公平、经济政策及公民权利的多元表达，并分析了社交媒体在现代动员中扮演的关键角色。",
+      "clues": [
+        "“甘地式抗争体系”：探讨非暴力不合作（Satyagraha）如何从一种政治策略演变为印度社会公认的合法抗争手段。",
+        "数字时代的动员机制：分析当代印度抗争中，社交媒体如何取代传统媒体成为事实核查与组织动员的核心阵地。"
+      ],
+      "read_time": "约 6 分钟",
+      "paragraphs": [
+        {
+          "en": "Gen Z protests in India in July demanded the resignation of the Minister for Education following a string of student suicides. The deaths followed the cancellation of a medical training examination after its exam paper was leaked. After millions engaged in peaceful protests throughout the country, the minister eventually resigned.",
+          "zh": "7月份，印度Z世代举行抗议活动，在一系列学生自杀事件发生后，要求教育部长辞职。此前，医学培训考试的试卷遭到泄露，导致考试被取消，随后便发生了这些学生死亡事件。在数百万人全国各地参与和平抗议之后，这位部长最终辞职。"
+        },
+        {
+          "en": "After a brief hiatus, the protests regained momentum following news that the election commissioner, who oversees the independent body responsible for conducting elections at both central and state levels, was accused of deleting thousands of names of eligible voters from electoral lists on the basis of their religion. Some parties claim that this has affected the outcome of elections across the country in favor of the Hindutva groups currently in power.",
+          "zh": "在短暂的间歇之后，抗议活动再次积聚势头。此前有消息称，负责监督中央和各邦选举独立机构的选举专员被指控根据宗教信仰从选民名册中删除了数千名合格选民的名字。一些政党声称，这影响了全国各地的选举结果，有利于目前当权的印度教至上主义集团。"
+        },
+        {
+          "en": "While the increased level of participation in these protests may seem surprising after years of citizens tolerating an increasingly fascist state apparatus, India has a long history of peaceful protests to bring about change.",
+          "zh": "尽管在公民忍受日益法西斯化的国家机器多年之后，这些抗议活动参与度的提高可能显得令人意外，但印度拥有通过和平抗议来促成变革的悠久历史。"
+        },
+        {
+          "en": "Mahatma Gandhi’s non-violent movements, which began 100 years ago, brought the mighty British Empire to heel. “Under the inspiring leadership of Gandhi, several movements were launched to pinpoint the urgency and need for granting independence to India,” writes Dalip Singh in his paper “Protest Movements in India,” published in The Indian Journal of Political Science in 1991. These movements took place in phases, including the Non-Cooperation Movement of 1920–21, the Civil Disobedience Movement of 1930–31, the Individual Disobedience Movement of 1940, and the Quit India Movement of 1942–45. The underlying principle common to all these movements, however, was non-violence. Singh writes, “Even those followers of Gandhi who did not believe in non-violence as a creed, accepted it as a political expediency. From the above account one has to accept that hunger strike, bandh, gherao, dharna, etc. had gained the legitimacy of the people during the nationalist movement.”",
+          "zh": "圣雄甘地于100年前发起的非暴力运动，让强大的大英帝国低头屈服。达利普·辛格（Dalip Singh）在1991年发表于《印度政治科学杂志》（The Indian Journal of Political Science）的论文《印度的抗议运动》（“Protest Movements in India”）中写道：“在甘地鼓舞人心的领导下，开展了数次运动，以指明授予印度独立地位的紧迫性和必要性。”这些运动分阶段进行，包括1920—1921年的非暴力不合作运动、1930—1931年的文明不服从运动、1940年的个人不服从运动以及1942—1945年的退出印度运动。然而，所有这些运动共同的核心原则都是非暴力。辛格写道：“即便甘地的那些不把非暴力当作信条的追随者，也将其作为一种政治权宜之计予以接受。从上述叙述中，人们不得不承认，绝食、罢工（bandh）、围困（gherao）、静坐抗议（dharna）等形式在民族主义运动期间已经获得了民众的合法性。”"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "更多探索"
+        },
+        {
+          "en": "Caught in Partition’s Violent Fray",
+          "zh": "陷入分治的暴力冲突"
+        },
+        {
+          "en": "This system, termed the “Gandhian system of protest” by retired professor Chaman Lal, was lauded in an article published in the Economic and Political Weekly in 2016. He wrote of a gathering of writers and activists on the eighty-sixth anniversary of the historic Dandi March to “raise their voice against growing communal aggression against innocent people, not only in India, but throughout the world.”",
+          "zh": "退休教授查曼·拉尔将这种体制称为“甘地式抗议体制”，该体制在2016年发表于《经济与政治周刊》的一篇文章中受到了赞誉。他写到了一次作家和活动人士在历史性的丹地游行八十六周年纪念日上的聚会，他们“为反对针对无辜民众日益加剧的宗教社群攻击而发声，不仅在印度，而且在全世界范围内。”"
+        },
+        {
+          "en": "David H. Bayley, meanwhile, divides the systems of protest in India into two distinct categories in a 1969 paper published in Pacific Affairs titled “Public Protest and the Political Process in India,” calling them legal and illegal forms of protest. The illegal forms come in two varieties—violent and nonviolent. Satyagraha, or nonviolent civil disobedience, is a nonviolent but often illegal form of protest. Violent illegal protest refers primarily to riots, although it may include assassinations and coups d’état as well. Bayley explains the political motivation for such violence:: “The point to underscore is that one common variety of social violence in Modern India has an explicitly political motivation, and it stems from a desire to shape government policy.” This, however, also seems to be the case with recent nonviolent protests.",
+          "zh": "与此同时，大卫·H·贝利（David H. Bayley）在1969年发表于《太平洋事务》（*Pacific Affairs*）杂志上一篇题为《印度的公众抗议与政治进程》（“Public Protest and the Political Process in India”）的论文中，将印度的抗议系统划分为两个截然不同的类别，称之为合法和非法的抗议形式。非法形式分为两种——暴力和非暴力。萨梯格拉哈（Satyagraha），即非暴力公民抗命，是一种非暴力但通常非法的抗议形式。暴力非法抗议主要指暴动，尽管它也可能包括暗杀和政变。贝利解释了这种暴力的政治动机：“需要强调的一点是，现代印度社会暴力的一种常见形式具有明确的政治动机，它源于塑造政府政策的渴望。”然而，近期的非暴力抗议似乎也是如此。"
+        },
+        {
+          "en": "A major cause of protests in the 1990s and early 2000s was the privatization of India’s economy. Katrin Uba collected data for her 2008 paper “Labor Union Resistance to Economic Liberalization in India: What Can National and State Level Patterns of Protests against Privatization Tell Us?” published in Asian Survey. Her findings reveal",
+          "zh": "20世纪90年代和21世纪初抗议活动的一个主要起因是印度经济的私有化。卡特琳·乌巴（Katrin Uba）为她2008年的论文《印度工会对抗经济自由化的抵抗：国家和省级层面的私有化抗议模式能告诉我们什么？》（发表于《亚洲调查》）收集了数据。她的研究结果表明"
+        },
+        {
+          "en": "increased anti-privatization protests and an enlarged repertoire of labor movement mobilization approaches from 1991 to 2003… While unions organized few protests during the early 1990s, their mobilization intensified as successive central governments and their state-level counterparts accelerated the pace and scope of privatization… This study also shows that all major labor unions in India, regardless of their ideological leanings, took part in protests against privatization.",
+          "zh": "从1991年到2003年，反对私有化的抗议活动增加，劳工运动的动员手段也更加丰富……尽管工会在20世纪90年代初组织的抗议活动较少，但随着历届中央政府及其地方政府加快私有化的步伐和范围，工会的动员活动也随之加剧……这项研究还表明，印度所有主要工会，无论其意识形态倾向如何，都参与了反对私有化的抗议活动。"
+        },
+        {
+          "en": "More recent mass protests include those following the 2012 gang rape in Delhi, which, for a variety of reasons outlined by Poulami Roychowdhury in her article “The Delhi Gang Rape: The Making of International Causes,” published in a 2013 issue of Feminist Studies, “provoked a mass media furore across the globe.”",
+          "zh": "更近的大规模抗议活动包括2012年德里轮奸案之后引发的抗议。正如波拉米·罗伊乔杜里（Poulami Roychowdhury）在2013年《女权主义研究》杂志上发表的文章《德里轮奸案：国际议题的形成》中概述的种种原因，该事件“在全球范围内引发了大众媒体的轩然大波”。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周通讯"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填字段"
+        },
+        {
+          "en": "In 2019–20, there was mass mobilization against the passing of the Citizenship Amendment Act, which sought to define citizenship on the basis of religion, and 2021–22 saw farmer protests against economic policies seen as favoring private enterprises over agricultural ones. Both drew large crowds, with social media and WhatsApp groups becoming an important source of information, assistance, and support. Madhavi Shivaprasad describes the experience in her paper “Protest and Performance: My Engagement with the Anti-CAA-NRC Protests in India,” published in the Journal of Feminist Studies in Religion in 2021. She wrote,",
+          "zh": "2019至2020年间，爆发了大规模抗议活动，反对通过旨在根据宗教界定公民身份的《公民身份修正案》（Citizenship Amendment Act）；2021至2022年，则爆发了抗议经济政策的农民抗议活动，这些政策被认为偏袒私营企业而非农业。这两场运动都吸引了大量民众参与，社交媒体和WhatsApp群组成为信息、援助和支持的重要来源。玛达维·希瓦普拉萨德（Madhavi Shivaprasad）在她2021年发表于《宗教中的女性主义研究杂志》（Journal of Feminist Studies in Religion）的论文《抗议与表演：我参与印度反CAA-NRC抗议活动的经历》（“Protest and Performance: My Engagement with the Anti-CAA-NRC Protests in India”）中描述了这一经历。她写道："
+        },
+        {
+          "en": "Students’ Instagram, Twitter, and Facebook accounts became temporary “responsible” digital fact-checking sites for news around the anti-CAA-NRC protests as local and national news channels became unreliable. These accounts began to be counted as dependable because they were being shared by and among other fellow protesters. I became actively involved on a daily basis in online mobilization and amplification of the voices of people at the various sit-ins and protest events being organized around the CAA-NRC through social media such as Facebook and Twitter.",
+          "zh": "随着地方和国家新闻频道变得不再可靠，学生们的 Instagram、Twitter 和 Facebook 账号在反 CAA-NRC 抗议活动期间，成了临时且“负责任”的数字事实核查网站。这些账号之所以开始被视为可靠，是因为它们在同伴抗议者之间相互分享。我开始积极参与日常的网络动员，通过 Facebook 和 Twitter 等社交媒体，扩大在 CAA-NRC 相关各种静坐和抗议活动现场人们的声音。"
+        },
+        {
+          "en": "This reliance on social media was taken a step further in the recent Gen Z protests organized by the satirically named political body known as the Cockroach Janata Party, during which independent news outlets on social media platforms were the only sources of news considered reliable.",
+          "zh": "在最近由一个名为“小强 जनता 党”（Cockroach Janata Party，意译为小强人民党）的讽刺性政治团体组织的 Z 世代抗议活动中，这种对社交媒体的依赖更进了一步，在此期间，社交媒体平台上的独立新闻机构被认为是唯一可靠的新闻来源。"
+        },
+        {
+          "en": "India’s robust history of protest movements, especially over the last 100 years, is affirmed by this observation from Dalip Singh: “So long as feeling of discrimination, injustice and denial of fair treatment to the genuine demands of such groups continue to exist, the phenomenon of protest in one form or the other will continue to operate.” Protests are, after all, a sign of a healthy democracy, and India considers itself to be the largest democracy the world.",
+          "zh": "印度拥有强有力的抗议运动历史，特别是在过去 100 年里，达利普·辛格（Dalip Singh）的这一观察印证了这一点：“只要歧视、不公正和拒绝公平对待此类群体正当诉求的感觉继续存在，这种或那种形式的抗议现象就将继续存在。”毕竟，抗议是健康民主的标志，而印度自诩为世界上最大的民主国家。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "foment",
+      "phonetic": "/foʊˈment/",
+      "meaning": "煽动，助长（情绪、行为等）",
+      "example_en": "A good historian traces how facts constellate into ideas that seed the beliefs that foment the choices that fuel the actions that shape our lives and steer our civilization.",
+      "example_zh": "一位优秀的历史学家会追溯事实如何聚集成思想，进而播下信念的种子，煽动那些驱动行动的选择，最终塑造我们的生活并引导我们的文明。",
+      "source": "The Marginalian"
+    },
+    {
+      "word": "riveting",
+      "phonetic": "/ˈrɪvɪtɪŋ/",
+      "meaning": "极吸引人的，引人入胜的",
+      "example_en": "Pulsating through the history of the telephone and its riveting telling is the haunting reminder of something the merchants of silicon and code have lulled us into forgetting.",
+      "example_zh": "在电话的历史及其引人入胜的讲述中，始终跳动着一个令人难忘的提醒，那是硅片和代码的商人们让我们在安逸中忘却的事情。",
+      "source": "The Marginalian"
+    },
+    {
+      "word": "spearhead",
+      "phonetic": "/ˈspɪrhed/",
+      "meaning": "领导，带头（行动、项目等）",
+      "example_en": "Then Perón announced that the world’s first “controlled thermonuclear reaction” had taken place in a project spearheaded by the Austrian Ronald Richter.",
+      "example_zh": "随后，贝隆宣布，在奥地利人罗纳德·里希特领导的一个项目中，世界上第一次“受控热核反应”已经发生。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "undermine",
+      "phonetic": "/ˌʌndərˈmaɪn/",
+      "meaning": "逐渐削弱，损害",
+      "example_en": "The state-run aeronautics monopoly was further undermined by Perón’s politically necessary demand for more domestic car and truck production.",
+      "example_zh": "贝隆出于政治需要要求增加国内汽车和卡车产量，这进一步削弱了国营航空垄断企业的地位。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "momentum",
+      "phonetic": "/moʊˈmentəm/",
+      "meaning": "势头，动力",
+      "example_en": "After a brief hiatus, the protests regained momentum following news that the election commissioner... was accused of deleting thousands of names of eligible voters.",
+      "example_zh": "在短暂的停顿后，有消息称选举专员被指控从选民名单中删除了数千名符合条件的选民姓名，抗议活动随之重新获得了势头。",
+      "source": "JSTOR Daily"
+    }
+  ]
+}
