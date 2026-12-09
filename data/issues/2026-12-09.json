@@ -1,0 +1,510 @@
+{
+  "no": "010",
+  "date": "2026-12-09",
+  "display_date": "12月9日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "lang": "en",
+      "orig_title": "The whole of capitalism",
+      "title": "资本主义的全球全貌：超越欧洲中心主义的叙事",
+      "category": "经济史",
+      "intro": "本文批判了长期以来将资本主义视为欧洲独特发明并以此解释世界经济秩序的“欧洲中心主义”叙事。作者主张，资本主义的发展本质上是全球共同生产的结果，必须通过纳入亚洲及其他地区的历史维度，才能真正理解当今世界的经济变局与权力转移。",
+      "clues": [
+        "Kenneth Pomeranz, The Great Divergence: China, Europe, and the Making of the Modern World Economy",
+        "Janet L. Abu-Lughod, Before European Hegemony: The World System A.D. 1250-1350"
+      ],
+      "read_time": "约 30 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "请听这篇文章。"
+        },
+        {
+          "en": "42 minute listen",
+          "zh": "收听时长 42 分钟"
+        },
+        {
+          "en": "Misreading history can make it difficult to make sense of the present, and even have real-world consequences. Think of the current reshuffling of the balance of economic power from the heartlands of the West to Asia, especially China. Europe and the United States are losing their long-held position at the lone centre of the global economy as Asian countries surpass them in economic growth and productivity gains and catch up in dynamic technologies such as AI and biotech. Europeans and Americans find it challenging to understand this strange new world. Accustomed to the economic hierarchies that have structured the world and Western thought for more than two centuries, they struggle to bring this shift into focus and, even more, to explain it.",
+          "zh": "误读历史会让人们难以看清当下，甚至可能带来现实层面的后果。不妨看看当前全球经济实力格局从西方核心地区向亚洲（特别是中国）转移的这场大洗牌。随着亚洲国家在经济增长和生产力提升方面超越欧美，并在人工智能和生物技术等充满活力的前沿技术领域不断赶超，欧洲和美国正在失去其长期独占的全球经济中心地位。欧美民众发现自己很难去理解这个陌生而全新的世界。两个多世纪以来，既有的经济等级体系塑造了世界以及西方的思维方式；早已习惯了这一体系的他们，如今难以看清这一转变，更遑论对其作出解释了。"
+        },
+        {
+          "en": "Wasn’t capitalism – the revolutionary logic of economic life that underlies the spectacular growth in production and consumption during the past 500 years – a European invention? Was it not born in the crucible of long-distance trade in 13th-century Florence or Venice? Or at the gates of Wittenberg, where Luther staked out his claim to Christianity? If not then, surely its birth can be traced to a new kind of class struggle in the southern English countryside? Or to the incipient factories of Lancashire of the late 18th century? For generations, European scholars, ideologues and others have told a story about capitalism that made Europe not just unique (which it was) but which described European centrality as timeless and, by implication at least, eternal. Depending on ideological proclivities, they have depicted the continent and its offshoots such as the US as special because of their distinctively rational religious beliefs, their Enlightenment traditions, their geography, climate, political and business institutions, class structure or, in the most racist formulations, the biology of their people.",
+          "zh": "资本主义——这种作为过去500年来生产和消费惊人增长之基础的经济生活革命性逻辑——难道不是欧洲的发明吗？它难道不是诞生于13世纪佛罗伦萨或威尼斯长途贸易的熔炉之中？抑或是在维腾贝格的大门前，路德在那里阐明了他对基督教的主张？如果不是那时，它的诞生难道不能追溯至英格兰南部乡村一种新型的阶级斗争？还是追溯至18世纪末兰开夏郡那些初具雏形的工厂？几代人以来，欧洲学者、意识形态家及其他人士一直在讲述一个关于资本主义的故事，这个故事不仅让欧洲显得独一无二（它也确实如此），还将欧洲的中心地位描绘成超越时间的，至少在隐含的意味上是永恒的。根据各自的意识形态偏好，他们将这片大陆及其衍生出的国家（如美国）描绘得极为特殊，归因于它们独特而理性的宗教信仰、启蒙运动传统、地理环境、气候、政治和商业制度、阶级结构，乃至在最带有种族主义色彩的表述中，归因于其人民的生物学特性。"
+        },
+        {
+          "en": "Such readings of capitalism’s history are numerous and span a wide range of ideological and methodological preferences. Robert Brenner locates what scholars call capitalism’s ‘big bang’ in the peculiar class structure of the English countryside. Niall Ferguson identifies six ‘killer apps’ that set the West apart from the rest of the world, David Landes points to a unique combination of institutions, geography and culture, and Joel Mokyr sees an ‘Industrial Enlightenment’ as the source of Europe’s rise. For Max Weber, a distinctively European rationality prepared the continent for the capitalist revolution, while W W Rostow describes a sequence of economic stages, first realised in Britain, that every other country was destined to follow. Eric Hobsbawm, by contrast, reserves his moral judgment on the past two centuries, from the enlightened bourgeois civilisation of the 19th century to the ‘age of extremes’ of the 20th, for events in Europe, the continent he treats as decisive. In Why Nations Fail (2012), Daron Acemoglu and James Robinson see ‘inclusive institutions’, first established in England, as the key to capitalism’s dynamic. These writers disagree with one another, and each has made important contributions, but they share a heavily Europe-focused account of capitalism’s history.",
+          "zh": "对资本主义历史的此类解读不胜枚举，涵盖了广泛的意识形态与方法论偏好。Robert Brenner 将学者们所谓的资本主义“大爆炸”（‘big bang’）归因于英国乡村特有的阶级结构。Niall Ferguson 指出了使西方区别于世界其他地区的六大“杀手级应用”（‘killer apps’），David Landes 指向了制度、地理与文化的独特结合，而 Joel Mokyr 则将“工业启蒙”（‘Industrial Enlightenment’）视为欧洲崛起的根源。对 Max Weber 而言，一种独特的欧洲理性让这片大陆为资本主义革命做好了准备；而 W W Rostow 则描述了一套率先在英国实现、其他所有国家注定都要追随的连续经济发展阶段。相比之下，Eric Hobsbawm 则把他对过去两个世纪——从19世纪开明的资产阶级文明到20世纪的“极端的年代”（‘age of extremes’）——的道德评判留给了欧洲发生的事件，他将这片大陆视作具有决定性意义的存在。在《国家为什么会失败》（Why Nations Fail, 2012）一书中，Daron Acemoglu 和 James Robinson 将率先在英国建立的“包容性制度”（‘inclusive institutions’）视为资本主义活力的关键。这些学者彼此观点各异，且各自都做出了重要贡献，但他们的共同之处在于，对资本主义历史的叙述都高度聚焦于欧洲。"
+        },
+        {
+          "en": "Scholars such as Janet L Abu-Lughod, Kenneth Pomeranz, Eric Williams, Prasannan Parthasarathi, Kaveh Yazdani, Jack Goody and others have pushed against elements of these interpretations, yet Eurocentric perspectives have remained astoundingly influential and have had consequences for how the West understood and represented the world outside Europe – home to the vast majority of the world’s people. Depending on the storyteller, people outside of Europe were either ignored entirely as significant historical actors, such as in Maurice Dobb’s work, or depicted as failures who were noteworthy only insofar as they amplified European accomplishments, as in Landes’s writings. At other times, they were presented as an abstraction, inhabiting a subordinate part of the world economy called, by Immanuel Wallerstein and others, ‘the periphery’. As Karl Marx put it succinctly, the world’s people could see their own (capitalist) futures by looking at Europe’s past. Until that time, they dwelt in what Marx called the ‘Asiatic mode of production’, with despotic states controlling resources and a downtrodden peasantry engaging in subsistence production. History’s dynamic centre, according to Marx, was Europe, while Asia was static.",
+          "zh": "尽管 Janet L Abu-Lughod、Kenneth Pomeranz、Eric Williams、Prasannan Parthasarathi、Kaveh Yazdani、Jack Goody 等学者对这些解释的某些方面提出了反驳，但欧洲中心主义的视角依然具有惊人的影响力，并对西方如何理解和描绘欧洲以外的世界——那里居住着世界上绝大多数的人口——产生了深远影响。因叙述者的不同，欧洲以外的人们要么完全不被视为重要的历史行动者而遭到全然忽视（如 Maurice Dobb 的著作），要么被描绘成只有在衬托欧洲成就时才值得一提的失败者（如 Landes 的论著）。在另一些时候，他们则被呈现为一种抽象的存在，生活在 Immanuel Wallerstein 等人所谓的‘the periphery’（边缘地带）这一世界经济的从属部分。正如 Karl Marx 简明扼要指出的那样，世界各地的人民只要看看欧洲的过去，就能看到自己（资本主义的）未来。在那之前，他们生活在 Marx 所说的‘Asiatic mode of production’（亚细亚生产方式）之中，专制国家掌控着资源，受压迫的农民则从事着维持生计的自给性生产。在 Marx 看来，历史充满生机的中心是欧洲，而亚洲则是停滞不前的。"
+        },
+        {
+          "en": "For more than two centuries, Europeans explained the world to the world from the vantage point of their own small continent. They built universalising theories on the back of that very limited empirical sample and a relatively local history. Because the emergence and spread of capitalism has been the most significant historical process of the past millennium, the telling of these stories has been deeply consequential. It justified among other things, colonial domination and plunder as part of a ‘civilising mission’.",
+          "zh": "两个多世纪以来，欧洲人一直立足于自己那块狭小大陆的视角，向世界阐释世界。他们基于极其有限的经验样本和相对局部的历史，构建了各种普适性理论。由于资本主义的兴起与扩张是过去一千年里最重要的历史进程，这些叙事方式产生了极其深远的影响。除其他外，它还为殖民统治与掠夺辩护，将其视为“文明使命”的一部分。"
+        },
+        {
+          "en": "In particular, Eurocentric readings make it difficult to understand the world today. In recent decades, China has seen the (by far) most significant economic development in human history, the growth rates of Asian economies tower above those of other countries, and Asian infrastructures and research-and-development capacities increasingly outpace those of the West. A sense of malaise has descended upon the Western world, just as economic development on the Asian continent is enormously dynamic. This situation is very difficult to explain in light of the Eurocentric histories of capitalism written over the past two centuries. If capitalism is a child of Protestantism, or if capitalism emerged from the allegedly more rational societies of Europe, how can we explain a present in which Asia has, in important ways, overtaken the West?",
+          "zh": "尤其是，欧洲中心主义的解读使得理解当今世界变得困难。近几十年来，中国经历了人类历史上（迄今为止）最重大的经济发展，亚洲经济体的增长率远高于其他国家，且亚洲的基础设施和研发能力正日益超越西方。正当西方世界笼罩在一种萎靡之感中时，亚洲大陆的经济发展却极具活力。如果结合过去两个世纪以来撰写的以欧洲为中心的资本主义史来看，这种情况便极难解释。如果资本主义是新教的产物，或者说资本主义起源于据称更为理性的欧洲社会，那么我们该如何解释亚洲在诸多重要方面已经超越了西方的现状？"
+        },
+        {
+          "en": "Today, thinking about capitalism requires us to consider the world we live in, not that of 1770, 1860 or 1900. As the saying goes, all history is contemporary history. Capitalism looked different when Adam Smith brilliantly observed so many of its key dynamics in the mercantilist age of the 1770s, or when Marx in the 1860s clairvoyantly charted the almost unfathomable impact of modern industry, or in the 1900s when Weber investigated economic divergences in the age of high imperialism.",
+          "zh": "今天，思考资本主义需要我们立足于当下所处的世界，而非1770年、1860年或1900年的世界。正如俗话所说，“一切历史都是当代史”。资本主义在不同时期呈现出不同的面貌：在1770年代的重商主义时代，Adam Smith 敏锐地洞察到了其诸多关键动力；在1860年代，Marx 富有预见性地描绘了现代工业那几乎难以估量的影响；而在1900年代，Weber 则在帝国主义鼎盛时期探究了经济差异。"
+        },
+        {
+          "en": "Because our present is so radically unlike these pasts, we need to look at the history of capitalism from today’s vantage point, which forces us to question the timeless nature of the West’s economic superiority that has structured the world for at least two centuries. When 72 per cent of economic output (as measured by purchasing-power parity) is produced outside the European Union and the US, we need to rethink not just the present but, more broadly, the narratives we have about capitalism. If we consider where we are now, new questions arise about how we got here. China, India, Indonesia and South Korea produce about one-third of the world’s economic output, more than the US and the EU combined, with China alone responsible for one-fifth. This is a stunning shift – as recently as 2000, China’s share was a modest 6.7 per cent.",
+          "zh": "由于我们的现状与这些过去截然不同，我们需要从当下的视角审视资本主义的历史，这迫使我们去质疑西方经济优势的永恒性，而这种优势在至少两个世纪的时间里塑造了世界格局。当 72% 的经济产出（按购买力平价计算）产生于欧盟和美国之外时，我们不仅需要重新思考现状，更需要从更广泛的层面重新审视我们关于资本主义的叙事。如果我们审视现状，关于我们如何走到今天的新问题便会随之而来。中国、印度、印度尼西亚和韩国的经济产出约占全球的三分之一，超过了美国和欧盟的总和，其中仅中国就占了五分之一。这是一个惊人的转变——就在不久前的 2000 年，中国的份额还仅为 6.7%。"
+        },
+        {
+          "en": "We need to discard the still-popular idea that capitalism’s history began with the Industrial Revolution",
+          "zh": "我们需要摒弃那种至今仍广为流传的观点，即资本主义的历史始于工业革命。"
+        },
+        {
+          "en": "Manufacturing is even more concentrated in Asia: in 2024, China, India, Indonesia and South Korea accounted for roughly 36 per cent of global value added in manufacturing, while the EU and the US together contribute about 34 per cent. The United Kingdom, the birthplace of modern industry, accounts for a minuscule 1.81 per cent. To slice the same story slightly differently, the G7 of ‘leading industrial economies’ today produce only about 29 per cent of the world’s GDP (by purchasing-power parity), when in the 1980s they produced half, while the ‘expanded BRICS’ group of countries (which includes China, Indonesia and India) today accounts for about 40 per cent of world economic output. Seven out of every 10 patents filed in the world today (2024) are filed in Asia. Europe, to be sure, is still powerful and rich in capital, institutions, infrastructures and financial prowess (just think of the City of London), but many important economic indicators point to a reshuffling of the balance of economic power in the world today.",
+          "zh": "制造业在亚洲的集中度甚至更高：2024年，中国、印度、印度尼西亚和韩国约占全球制造业增加值的36%，而欧盟和美国的总和约为34%。作为现代工业发源地的英国，其占比仅为微乎其微的1.81%。换个角度来解读同样的情况，如今被称为“领先工业经济体”的七国集团（G7）仅贡献了全球约29%的GDP（按购买力平价计算），而这一比例在20世纪80年代曾高达一半；与此同时，包括中国、印度尼西亚和印度在内的“扩员后的金砖国家”集团目前约占世界经济产出的40%。在当今（2024年）全球提交的专利申请中，每10项就有7项是在亚洲提交的。诚然，欧洲依然强大，在资本、制度、基础设施和金融实力（想想伦敦金融城即可）方面底蕴深厚，但许多重要的经济指标都指向了当今世界经济力量平衡的重新洗牌。"
+        },
+        {
+          "en": "Considering this state of the world, it is puzzling how so much of the history of capitalism remains focused on the West. Clearly, to understand our present, we need to reconsider the history of capitalism from a more global perspective, one that includes Asia, Africa, Latin America and the Caribbean.",
+          "zh": "考虑到当今世界的这种局势，资本主义史在很大程度上依然聚焦于西方，这确实令人费解。显然，为了理解我们的现状，我们需要从更具全球性的视角重新审视资本主义的历史，这一视角应当涵盖亚洲、非洲、拉丁美洲和加勒比地区。"
+        },
+        {
+          "en": "But to see that whole, we need to approach the history of capitalism itself from a fresh combination of vantage points. We need to look at capitalism from a longue durée perspective, discarding the still-popular idea that its history began with the Industrial Revolution of the late 18th century. As we globalise our perspective on capitalism’s history, we also need to dig down deeply into a great variety of very local histories in all parts of the world, and not just Europe. We also need to give a prominent place in our analysis to the countryside and to agriculture, not just to cities and industry. And we need to take note of all these resistances that have played a crucial role in capitalism’s construction and reconstruction. From such vantage points, Asia’s role in global capitalism becomes much clearer, and so does our present.",
+          "zh": "要领会这个整体，我们需要从一种全新的视角组合出发去审视资本主义本身的历史。我们需要以长时段（longue durée）的视角来看待资本主义，抛弃那种认为其历史始于18世纪末工业革命的、依然大行其道的观点。在将资本主义历史的视野全球化的同时，我们也需要深入挖掘世界各地（而不仅仅是欧洲）极其丰富多样的本土历史。我们还必须在分析中给予乡村和农业以显要地位，而不仅仅是城市和工业。并且，我们需要注意到所有这些在资本主义的建构和重构过程中发挥了关键作用的反抗力量。从这些视角出发，亚洲在全球资本主义中所扮演的角色变得更加清晰，我们的当下亦是如此。"
+        },
+        {
+          "en": "Let me suggest the promises of these perspectives by focusing on three crucial aspects of the history of capitalism. And let us begin at the beginning. At the core of the capitalist revolution was the emergence of a new logic to economic life – a logic propelled neither by the desire of small communities to secure their subsistence needs, nor by the tributary logic in which rulers take some of their dependents’ production by force or custom. Instead, capitalism is driven by capital-owners investing their capital productively with the goal of producing more of it – acts that their contemporaries found bizarre, and often illegitimate. Many centuries ago, this strange logic emerged among communities of long-distance merchants around the world. What they made was not yet capitalism but, as the world’s first capitalists, they played a crucial role in its construction. To be sure, there were rich people in the past who were not merchants, and there were moments of slow economic growth and technical innovation prior to capitalism as well – but they paled in comparison with what the capitalist revolution would eventually unleash.",
+          "zh": "让我通过聚焦资本主义历史的三个关键方面，来阐明这些视角所蕴含的前景。让我们从头说起。资本主义革命的核心，是经济生活中一种新逻辑的涌现——这种逻辑既不是由小社区满足自身生计的需求所驱动，也不是由统治者凭借武力或习俗拿走其依附民部分产出的贡赋逻辑所驱动。相反，资本主义是由资本所有者为了生产更多资本而将资本投入生产过程所驱动的——这些行为在当时的人们看来十分怪异，甚至往往是不合法的。几个世纪前，这种奇异的逻辑在世界各地长途商人的群体中萌芽。他们当时创造的还不是资本主义，但作为世界上最早的资本家，他们在资本主义的构建中发挥了关键作用。当然，过去也有并非商人的富人，在资本主义出现之前，也曾有过经济缓慢增长和技术创新的时期——但与资本主义革命最终释放的能量相比，它们都显得黯然失色。"
+        },
+        {
+          "en": "While such urban merchant communities formed in many parts of the world, including Europe and Africa, a longue durée perspective shows that Asia held a particularly dense concentration of these islands of capital. Consider Aden in Yemen, on the western edge of the Asian continent. From roughly the 10th through the 15th centuries – until the Portuguese became the first Europeans to reach Asia by sea – its merchants linked three continents through trade in textiles, spices, horses, brass and other valuable commodities. They shipped goods east to India, south to Africa, and west across the Arab world; stored the produce of Asia, Africa, Arabia and Europe in their warehouses, resold it far afield, provided shipping services, currency exchange and credit; and sometimes financed or organised the production of crops and manufactures. The wealth this generated and the institutions they built to manage money and goods were considerable. When the Maghrebi scholar Ibn Battuta visited in early 1330, he observed that ‘[t]he merchants of India live there, and the merchants of Egypt also’, and added that its inhabitants ‘have enormous wealth; sometimes a single man may possess a great ship with all it contains, no one sharing in it with him, because of the vast capital at his disposal, and there is ostentation and rivalry between them in this respect.’",
+          "zh": "尽管此类城市商人社群在全球许多地方都曾出现过，包括欧洲和非洲，但从长时段（longue durée）的视角来看，亚洲却拥有此类“资本孤岛”尤为密集的集中地。试看位于亚洲大陆西端、也门的亚丁。从大约10世纪到15世纪——直到葡萄牙人成为第一批乘船抵达亚洲的欧洲人——其商人通过纺织品、香料、马匹、黄铜及其他贵重商品的贸易将三大洲连结在一起。他们向东将货物运往印度，向南运往非洲，向西运往整个阿拉伯世界；将亚洲、非洲、阿拉伯和欧洲的产品储存在仓库中，运往远方转售，提供航运服务、货币兑换和信贷；有时还资助或组织农作物及手工业品的生产。由此产生的财富以及他们为管理资金和货物而建立的机构规模相当可观。当马格里布学者伊本·白图泰（Ibn Battuta）于1330年初到访时，他观察到“印度的商人们住在那里，埃及的商人们也住在那里”，并补充说当地居民“拥有巨大的财富；有时单一个人就可能拥有一艘大船及其装载的所有货物，无人与他合伙，因为他拥有庞大的可支配资本，他们在这方面充满炫耀与竞争”。"
+        },
+        {
+          "en": "Records name several hundred of these merchants, some Muslim and Jewish, others Hindu and possibly Christian. In the early 12th century, Rāmisht was a wealthy shipowner, probably of Persian origin, whose family owned at least three large ships sailing to India and China. Tinbu, Buda and Fatan Swami were merchants who came from India, and Mas’ud al-Habashi hailed from Africa. Abu al-Barakat bought lac (a natural resin), other dyestuffs and textiles in India for sale in Aden or shipment up the Red Sea to Cairo, along with goods traded at Aden such as brazilwood, cinnamon and rhubarb. Abu al-Hasan ‘Ali ibn al-Dahhak al-Kufi ran a quarry outside the city and traded in enslaved Africans. Merchants from Cairo, including Joseph Lebdī and Jekuthiel Abū Ya’qub al-Hakīm, did much business in Aden, and Lebdī himself travelled to India. Joseph ben Abraham, a local shipowner, traded with relatives based in India. Ibn Abī al-Katā’ib ran a family firm with his son: the father stayed in Aden while the son escorted the goods abroad. Madmūn ben Hasan ben Bundār was a port and customs superintendent, a shipowner, the representative of the merchant community to the local ruler, and head of the Jewish community of ‘the Land of Yemen’. Like many in Aden, he traded with India, where his associate Abraham ben Perahyā Ben Yijū sent him pepper, ginger, cardamom and betel nuts in exchange for copper, lead, gold coins, writing paper, sugar and dates. Some traders ran their business from Aden through agents in other ports, while others travelled with their goods, and many ventures were partnerships in which several merchants held shares.",
+          "zh": "记录中提到了几百名这样的商人，其中一些是穆斯林和犹太人，另一些是印度教徒，可能还有基督徒。在12世纪初，拉米什（Rāmisht）是一位富有的船东，可能具有波斯血统，他的家族拥有至少三艘驶往印度和中国的大型船只。丁布（Tinbu）、布达（Buda）和法坦·斯瓦米（Fatan Swami）是来自印度的商人，马苏德·阿尔-哈巴希（Mas’ud al-Habashi）则来自非洲。阿布·阿尔-巴拉卡特（Abu al-Barakat）在印度购买紫胶（一种天然树脂）、其他染料和纺织品，以便在亚丁出售或经红海运往开罗，同行的还有在亚丁交易的苏木、肉桂和大黄等商品。阿布·阿尔-哈桑·阿里·伊本·阿尔-达哈克·阿尔-库菲（Abu al-Hasan ‘Ali ibn al-Dahhak al-Kufi）在城外经营着一座采石场，并从事非洲奴隶贸易。来自开罗的商人（包括约瑟夫·莱布迪（Joseph Lebdī）和杰库蒂埃尔·阿布·雅库布·阿尔-哈基姆（Jekuthiel Abū Ya’qub al-Hakīm））在亚丁做了大量生意，莱布迪本人还曾前往印度。当地船东约瑟夫·本·亚伯拉罕（Joseph ben Abraham）与身在印度的亲属进行贸易。伊本·阿比·阿尔-卡塔伊布（Ibn Abī al-Katā’ib）与儿子共同经营一家家族企业：父亲留在亚丁，儿子则随货物出海。马德穆恩·本·哈桑·本·本达尔（Madmūn ben Hasan ben Bundār）身兼港口与海关总监、船东、商人群体对当地统治者的代表，以及“也门土地”犹太人社区的领袖。和亚丁的许多人一样，他与印度进行贸易，其印度合伙人亚伯拉罕·本·佩拉希亚·本·耶胡（Abraham ben Perahyā Ben Yijū）向他寄送胡椒、生姜、小豆蔻和槟榔，以换取铜、铅、金币、书写纸、糖和枣。一些商人通过其他港口的代理人在亚丁远程经营业务，另一些则亲自随货出行，许多风险投资都是由多位商人合股的合伙企业。"
+        },
+        {
+          "en": "Merchants in Asia created the world’s most vibrant economic space and many institutional innovations",
+          "zh": "亚洲的商人们创造了世界上最具活力的经济空间以及许多制度创新。"
+        },
+        {
+          "en": "The historian Roxani Eleni Margariti, in her deeply insightful Aden and the Indian Ocean Trade (2007), has reconstructed their economic lives. Linking the Mediterranean to the Indian Ocean (and beyond) by sea and land, she shows that Aden was a world city built by people whose mundane activities, vast in aggregate, consisted of assembling cargos, inspecting wares, haggling over prices, supervising shipbuilding, watching distant markets, gathering information, and raising capital. Performed intensively, these ordinary activities produced a world of economic life that was qualitatively new – early sparks of the revolution to come. But while we understand these merchants almost intuitively because we know their logic from our present – investing capital in search of profit – in the time they shipped, traded, insured, provided capital and produced things, they were truly exotic and outside the dominant logics of economic life. This tells us that, while the capitalist logic is old, capitalism is not the natural order of things. It is a peculiar economic order that itself has a history, and some of that history took place in Aden.",
+          "zh": "历史学家罗克萨尼·埃莱尼·马加里蒂（Roxani Eleni Margariti）在她那部洞察深刻的《亚丁与印度洋贸易》（*Aden and the Indian Ocean Trade*, 2007）一书中，重构了这些人的经济生活。通过海陆两路将地中海与印度洋（乃至更远地区）连接起来，她表明，亚丁是一座由普通民众构建的世界城市；他们聚沙成塔的日常活动，包括凑集货物、检验商品、讨价还价、监督造船、密切关注远方市场、搜集情报以及筹集资本。这些平凡的活动经过高强度的开展，催生了一个在质上全新的经济生活世界——那是未来革命的早期火花。然而，尽管我们对这些商人几乎有着一种直觉般的理解，因为我们从当下就能读懂他们的逻辑——即投资资本以谋取利润——但在他们从事海运、贸易、保险、提供资本和生产物品的时代，他们却着实异质奇特，游离于当时经济生活的主导逻辑之外。这告诉我们，尽管资本主义逻辑由来已久，但资本主义并非事物的自然秩序。它是一种特殊的经济秩序，本身就有着一段历史，而这段历史的一部分就发生在亚丁。"
+        },
+        {
+          "en": "In the first half of the 2nd millennium, similar islands of capital also thrived in West Asian cities such as Baghdad and Aleppo and in Central Asian Samarkand and Bukhara. In South Asia, Calicut and Mangalore deserve a place in the history of capitalism, as, in Southeast Asia, do Malacca and Banten. In East Asia, Hangzhou, which was in the 13th century the world’s largest city with as many as a million inhabitants, and Nanjing, almost as large and an important political centre, were prominent nodes of capital. Over time, merchants in Asia created the world’s most vibrant economic space and many institutional innovations, for example the transfer of money across vast distances and the pooling of capital for large undertakings. Bills of credit let them avoid carrying cash. Japanese merchants used instruments known as kaezeni, saifu and kawase to reduce the risks of travel. In South Asia, the hundi directed payment from one person to another, and the same instrument tied East African trade to India and the Arabian Peninsula. Chinese merchants had used the feiqian for long-distance transfers since at least the 9th century. Meanwhile, in the Islamic world, the hawāla (a transfer of debt, or order to pay) and the suftaja (a letter of credit equivalent to a bill of exchange) spread widely.",
+          "zh": "在公元第二个千年的前半叶，类似的资本绿洲也在西亚的巴格达和阿勒颇，以及中亚的撒马尔罕和布哈拉繁荣发展。在南亚，卡利卡特和芒格洛尔在资本主义历史上占有一席之地，东南亚的马六甲和万丹也是如此。在东亚，杭州在13世纪曾是世界上最大的城市，拥有多达百万居民；南京的规模也几乎与此相当，并是一个重要的政治中心：它们都是突出的资本节点。随着时间推移，亚洲的商人们创造了世界上最具活力的经济空间和许多制度创新，例如跨越广阔距离的资金划转以及为大型企业筹集资金。信用票据使他们免于携带现金。日本商人使用被称为kaezeni、saifu和kawase的金融工具来降低旅行风险。在南亚，hundi（汇票）指示从一人向另一人付款，同样的工具将东非贸易与印度和阿拉伯半岛联系在一起。至少从9世纪起，中国商人就已经使用“飞钱”进行长途汇兑。与此同时，在伊斯兰世界，hawāla（债务转移或支付令）和suftaja（相当于汇票的信用证）得到了广泛传播。"
+        },
+        {
+          "en": "Asian merchants also organised highly sophisticated manufacturing corridors where they produced brilliant cottons, refined porcelains and varied iron goods. Over many centuries, wealthy and powerful tea merchants plied their trades in Jianyang and Chang’an; the salt dealers of Yangzhou were even richer, some earning the modern-day equivalent of half a million dollars annually. In the 14th century, when Ibn Battuta visited the port city of Cambay in Western India, he reported on the ‘enormously wealthy’ merchant Taj al-Din ibn al-Kawlami, and noted how al-Kawlami sent ships to South Asia. More than a century earlier, the Gujarati Jain merchant Vastupâla was just as rich. He traded to the west with Aden and to the east with Southeast Asia, shipping Indian cottons, Chinese silks and porcelain, Southeast Asian spices and Arabian horses, among other things. Powerful merchants emerged in 17th-century Japan as well, among them Takatoshi Mitsui (born 1622), but also the Sumitomo and Kōnoike families, who traded in rice, salt, fabrics and hardware. Starting out in dry goods, Mitsui branched out into wholesale trade, became involved in finance, government loans, and eventually became one of Japan’s most prominent business dynasties, diversifying into banking and manufacturing. The Mitsuis, like their counterparts, also became important institutional innovators.",
+          "zh": "亚洲商人还组织了高度成熟的制造业走廊，生产出精美的棉织物、精致的瓷器和各种铁器。在漫长的岁月中，富有而强大的茶商在建阳和长安活跃经商；扬州的盐商则更为富有，其中一些人每年的收入相当于现代的五十万美元。14世纪时，当伊本·白图泰访问印度西部的港口城市坎贝时，他曾报道过“极其富有”的商人塔吉·丁·伊本·卡瓦拉米（Taj al-Din ibn al-Kawlami），并提及卡瓦拉米如何派遣船只前往南亚。一个多世纪前，古吉拉特的耆那教商人瓦斯图帕拉（Vastupâla）也同样富有。他向西与亚丁做生意，向东与东南亚贸易，运送印度棉布、中国丝绸和瓷器、东南亚香料以及阿拉伯马匹等货物。17世纪的日本也涌现出实力强大的商人，其中包括三井高俊（生于1622年），以及从事大米、盐、织物和五金交易的住友家族和鸿池家族。三井从经营干货起家，后拓展至批发贸易，并涉足金融与政府贷款，最终成为日本最显赫的商业世家之一，业务多元化至银行和制造业。和他们的同行一样，三井家族也成为了重要的体制创新者。"
+        },
+        {
+          "en": "Over the past decade or so, historians have learned much about these Indian, Chinese, Arab and Japanese families, yet our knowledge of them pales compared with the libraries filled with books that focus on similar communities in Florence, Genoa, Venice, Amsterdam and London. Nonetheless, we can see that the capitalist logic was just as present in Asia as it was in Europe, or, for that matter, Africa. Capitalism did not suddenly emerge on a particular date in a particular place, but as a globally networked and slowly moving process in which merchant communities in many parts of the world played a crucial role. Capitalism is as much Asian as it is European. The long and vibrant histories of merchant capital in Asia are crucial to understanding economic development up to the present day. A longue durée perspective thus makes the present less surprising.",
+          "zh": "在过去十几年里，历史学家对这些印度、中国、阿拉伯和日本家族有了许多了解，但与那些聚焦于佛罗伦萨、热那亚、威尼斯、阿姆斯特丹和伦敦类似社群的浩瀚藏书相比，我们对前者的认知仍显逊色。尽管如此，我们依然可以看出，资本主义逻辑在亚洲的存在感，绝不亚于在欧洲或非洲。资本主义并非在某个特定的日子突然出现于某个特定的地点，而是一个全球互联且缓慢演变的过程，世界许多地方的商人社群在其中发挥了至关重要的作用。资本主义既是欧洲的，也是亚洲的。亚洲商业资本悠久而充满活力的历史，对于理解直到今天的经济发展至关重要。因此，“长时段”（longue durée）的视角让人们对当下少了一些惊奇。"
+        },
+        {
+          "en": "The importance of Asia to the unfolding of capitalism did not end with the arrival of European ships on Asian shores, something we fail to see if we consider Europeans as the only significant actors in the construction of global capitalism. Once we combine our global perspective with intensely local vantage points, as we must, we note that Asian entrepreneurs, workers and political authorities also played major roles in the construction of global capitalism after 1500.",
+          "zh": "亚洲在资本主义发展进程中的重要性，并未随着欧洲船只驶入亚洲海岸而结束——如果我们把欧洲人视为构建全球资本主义的唯一重要参与者，就会忽略这一点。一旦我们将宏观的全球视角与微观的本土立场相结合（这是我们必须做到的），就会发现，在1500年之后，亚洲的企业家、工人和政治当局同样在全球资本主义的构建中扮演了重要角色。"
+        },
+        {
+          "en": "Connections between Asia and Europe, of course, were hardly new, as Europeans and Asians had traded with one another for at least two millennia. Throughout much of that history, the balance of economic power lay with Asian merchants who had many things to sell that Europeans desired – while Europeans had little that Asian consumers wanted. After 1498, these links intensified, accelerated by Vasco da Gama’s discovery of a sea route from Portugal to India that went around the African continent and avoided, from the Europeans’ perspective, those pesky Arab merchants, who had been middlemen in this trade for centuries.",
+          "zh": "亚欧之间的联系自然并非新鲜事，因为欧洲人与亚洲人之间的贸易往来至少已有两千年之久。在历史的很大一部分时间里，经济力量的平衡都掌握在亚洲商人手中，他们拥有许多欧洲人渴望的商品，而欧洲人却没有什么亚洲消费者想要的东西。1498年之后，这些联系进一步加深，随着达·伽马发现了绕过非洲大陆、从葡萄อร์ต直达印度的海上航线，这种进程得以加速。在欧洲人看来，这条航线避开了那些几个世纪以来一直充当贸易中间商的讨厌的阿拉伯商人。"
+        },
+        {
+          "en": "They further deepened when European imperial expansion integrated American land and African labour into the European-dominated circuits of economic reproduction, strengthening the wealth and power of both European capital-owners and their allies in the state. The discovery of huge silver deposits in Potosí, in present-day Bolivia, was particularly significant, as it provided Europeans with a commodity that Asians wanted. Gaining a foothold in the Americas was thus crucial to Europeans’ ability to connect to the world’s most vibrant economic spaces, those of Asia, and its varied and large manufacturing complex. As late as 1800, it is important to recall, about 60 per cent of the world economy was still located in Asia, with India and China alone producing twice as much as western Europe and the US combined.",
+          "zh": "当欧洲的帝国扩张将美洲的土地和非洲的劳动力纳入欧洲主导的经济再生产循环时，这种联系进一步加深了，这巩固了欧洲资本所有者及其国家盟友的财富与权力。现今玻利维亚境内波托西巨额白银矿藏的发现尤为重要，因为它为欧洲人提供了一种亚洲人梦寐以求的商品。因此，在美洲获得立足点，对于欧洲人融入世界上最具活力的经济空间（即亚洲及其庞大而多元的制造业集群）的能力至关重要。需要提醒的是，直到1800年，全球经济的大约百分之六十仍然集中在亚洲，仅印度和中国的产量就是西欧加美国总产量的两倍。"
+        },
+        {
+          "en": "And, indeed, as 16th-century Europeans arrived in Asian ports – in Surat and Guangzhou, in Banten and Aden – they encountered powerful, sophisticated and capital-rich merchant communities that had established some of the world’s most dynamic economic spaces. These Asian capitalists had been engaged for centuries in long-distance trade and had organised complex agrarian and manufacturing networks, reshaping their societies. They had been part and parcel of the very emergence of the capitalist world economy.",
+          "zh": "的确，当16世纪的欧洲人抵达亚洲港口——苏拉特和广州、万丹和亚丁——时，他们遇到的是强大、成熟且资本雄厚的商人社群，这些社群建立了一些世界上最具活力的经济空间。这些亚洲资本家几个世纪以来一直从事着长途贸易，并组织了复杂的农业和制造业网络，重塑了他们的社会。他们一直是资本主义世界经济萌芽的重要组成部分。"
+        },
+        {
+          "en": "Fledging European factories had little choice but to build on the trade networks that long existed before their arrival",
+          "zh": "初出茅庐的欧洲商馆别无选择，只能依托在其到来之前早已存在的贸易网络之上。"
+        },
+        {
+          "en": "In Surat in India, for example, on the western coast of South Asia, Europeans entered a major trade centre whose merchants had long connected markets in Asia and Africa with Surat’s fertile hinterland. By 1663, the city had 100,000 inhabitants making it one of the world’s largest. Gujarati, Persian, Ottoman, Portuguese, Armenian, Dutch, French, English and Arab traders mingled in Surat’s narrow lanes, purchasing textiles brought from rural producers near and far; dealing in manufactured wares such as iron, copper, diamonds and rubies; selling wheat, indigo, tobacco, lentils, sugar and opium; and acquiring silver and sending ships to Mocha and Mombasa, Java and the Moluccas, England and Japan.",
+          "zh": "例如，在南亚西海岸印度的苏拉特，欧洲人进入了一个重要的贸易中心，那里的商人长期将亚洲和非洲的市场与苏拉特肥沃的腹地连接在一起。到1663年，该市拥有10万居民，成为世界上最大的城市之一。古吉拉特人、波斯人、奥斯曼人、葡萄牙人、亚美尼亚人、荷兰人、法国人、英国人和阿拉伯人在苏拉特狭窄的小巷里熙来攘往，采购远近乡村生产者带来的纺织品；经营铁、铜、钻石和红宝石等制造品；出售小麦、靛蓝、烟草、小扁豆、糖和鸦片；并收购白银，派遣船只前往摩卡和蒙巴萨、爪哇和摩鹿加群岛、英国和日本。"
+        },
+        {
+          "en": "When the British chaplain Edward Terry arrived in Surat in 1616, he remarked that the area was a ‘very goodly, large, and exceedingly rich province’ with its merchants trading ‘to the Red Sea, to Achin [Aceh], and to divers other places.’ The Surat merchant Mulla Abd al-Ghafur owned 20 ships that plied the Indian Ocean. ‘There are People vastly rich in Surat,’ observed the French traveller Jean de Thévenot during his 1666 stay. Even though the English opened a trading post (or factory, as it was then called) in Surat in 1612, and the Dutch soon followed, and later the French, trade remained largely under Muslim and Hindu control. The East India Company clerk Richard Booth complained in 1630 that ‘base Banian [a merchant-heavy caste] brokers and zarofes [bankers] … governe the Companies affairs at their pleasure.’ Fledging European factories had little choice but to build on the trade networks that had long existed before their arrival. Gujarati merchants made the rules of trade. The Portuguese observer Tomé Pires even saw Gujarati merchants as ‘better … in the knowledge of all merchandise’ than their Italian counterparts.",
+          "zh": "1616年英国牧师爱德华·特里（Edward Terry）抵达苏拉特时，曾评论该地区是一个“极好、广大且极其富饶的省份”，其商人与“红海、亚齐（Achin）以及其他许多地方”进行贸易。苏拉特商人莫拉·阿卜杜勒·加富尔（Mulla Abd al-Ghafur）拥有20艘纵横印度洋的商船。“苏拉特有极富有的人，”法国旅行者让·德·泰弗诺（Jean de Thévenot）在1666年逗留期间观察到。尽管英国人于1612年在苏拉特开设了一个贸易站（当时称为商馆），荷兰人随后跟进，法国人也紧随其后，但贸易大体上仍然由穆斯林和印度教徒控制。东印度公司职员理查德·布思（Richard Booth）于1630年抱怨说，“卑劣的巴尼亚人[一个以商人为主的种姓]经纪人和萨罗夫人[银行家]……随心所欲地把持着公司的事务。”初出茅庐的欧洲商馆别无选择，只能依托在其到来之前早已存在的贸易网络之上。古吉拉特商人制定了贸易规则。葡萄牙观察家托梅·皮雷斯（Tomé Pires）甚至认为，古吉拉特商人在“所有商品知识”方面“优于”他们的意大利同行。"
+        },
+        {
+          "en": "Surat is just one of many Indian, Chinese and Southeast Asian cities where merchants conducted profitable business with the increasing number of European traders. In that interaction, Asian merchants remained the crucial source of capital, expertise and goods. Their ingenuity helped build massive protoindustrial networks too, for example coordinating the labour of millions of spinners, weavers and dyers in the Indian countryside who produced the fabulous cottons that attracted an increasing number of European consumers. These merchants played a crucial role in enabling market-oriented agrarian production as well, a change long treated by scholars as a crucial step in the development of capitalism. These so-called ‘vernacular’ capitalists also continued to trade across oceans – Gujarati merchants, as the historian Pedro Machado has shown, dominated the trade with East Africa, and some, such as the Shanxi merchants, built vast new trade networks connecting the Chinese heartland with its northern periphery. The arrival of European traders in Asian ports created new markets – and new nodes of capital (for instance, Bombay) – providing new opportunities for Asian merchants and producers as well. Focusing on these local histories of capital in various parts of Asia allows us to understand the global history of capitalism in novel ways. It helps us to ‘see’ Asia in capitalism’s history and thus to understand its position in the present as well.",
+          "zh": "苏拉特只是众多与欧洲贸易商开展盈利业务的印度、中国和东南亚城市之一。在这一互动过程中，亚洲商人始终是资本、专业知识和商品的关键来源。他们的独创性还助力构建了庞大的原始工业网络，例如，他们协调了印度乡村数以百万计的纺纱工、织布工和印染工，生产出吸引了越来越多欧洲消费者的精美棉布。这些商人对于推动以市场为导向的农业生产也发挥了至关重要的作用，而这一变革长期以来被学者视为资本主义发展中的关键一步。正如历史学家佩德罗·马查多（Pedro Machado）所展示的那样，这些所谓的“本土”资本家也继续进行跨洋贸易——古吉拉特商人主导了与东非的贸易，而一些商人（如晋商）则建立了连接中国腹地与其北部边缘地区的庞大新贸易网络。欧洲贸易商抵达亚洲港口创造了新的市场，也形成了新的资本节点（例如孟买），这同样为亚洲商人和生产者提供了新的机遇。聚焦于亚洲各地这些关于资本的本土历史，使我们能够以全新的方式理解资本主义的全球史。它有助于我们“看见”亚洲在资本主义历史中的位置，从而理解其在当今世界中的地位。"
+        },
+        {
+          "en": "Much early modern European trade, as we saw when looking at Surat, benefitted Asian merchants. However, as European imperial powers went beyond trade and seized political power, they had a devastating effect on local Asian economic development. European colonisation facilitated a massive transfer of resources from Asia to Europe, weakened local nodes of capital and, fatally, cut the links between that capital and local nodes of state power within Asia. The new powers of the colonial state were beholden to distant interests, not those of Indian, Chinese or other Asian peoples. As a result, by the early 19th century, a new and rapidly growing gap arose between the material wealth of Asia and that of Europe.",
+          "zh": "正如我们在考察苏拉特（Surat）时所见，早期现代欧洲的许多贸易曾使亚洲商人受益。然而，随着欧洲帝国列强不再满足于贸易，进而攫取政治权力，它们对亚洲本土的经济发展产生了毁灭性的影响。欧洲的殖民化促进了资源从亚洲向欧洲的大规模转移，削弱了亚洲本土的资本节点，并致命地切断了这些资本与亚洲内部国家权力节点之间的联系。殖民国家的新权力受命于遥远的利益集团，而非印度、中国或其他亚洲人民的利益。结果，到了19世纪初，亚洲与欧洲的物质财富之间出现了一道新的、且迅速扩大的鸿沟。"
+        },
+        {
+          "en": "Yet, even under the yoke of European imperialism, Asian labour, capital, land and markets still mattered greatly to the unfolding of global capitalism. Chinese, and later Indian, tea kept the British working class awake. Javanese sugar and coffee poured into the port of Amsterdam. Indian cotton textiles clothed the European elites. In a reversal that illustrates the European capture of manufacturing, India became the biggest market for Britain’s most important industry – cotton textiles. By the end of the 19th century, Punjabi wheat fed Europeans.",
+          "zh": "然而，即便在欧洲帝国主义的桎梏之下，亚洲的劳动力、资本、土地和市场对于全球资本主义的发展依然至关重要。中国（后来还有印度）的茶叶让英国工人阶级保持清醒。爪哇的糖和咖啡源源不断地涌入阿姆斯特丹港。印度的棉纺织品装点了欧洲的精英阶层。作为一种体现欧洲对制造业掌控的逆转，印度成为了英国最重要的产业——棉纺织业——最大的市场。到了19世纪末，旁遮普的小麦已成为欧洲人的口粮。"
+        },
+        {
+          "en": "Crucially, colonial extraction was also important for European development, and thus created new hierarchies. Britain, the Dutch Republic and France drew enormous wealth, dynamic markets, important technologies, plentiful labour and rich ecological resources from their often-violent exploitation and expropriation of large colonial holdings in Asia. Institutional innovations emerged from this European expansion into Asia as well: the stock exchange and the joint stock company with permanently tradable shares were forged in the crucible of European trade with Asia by the Dutch East India Company and the English East India Company. Trade with the vibrant economies of various parts of Asia thus were crucial to global capitalism’s ascendancy, a trade that built on the local activities of Asian merchants. At the same time, dispossessions, enslavement and, especially, the destruction of local nodes of state power stunted Asian economic development. Out of this ‘great connecting’, new hierarchies emerged in wealth, military power and institutional endowments and became important drivers of the capitalist revolution itself. As recognisably capitalist societies emerged after 1500, capitalism itself became a global co-production in which Asian capital, ingenuity and labour played crucial roles, so much so that capitalism, even in its most hierarchical moments, cannot be understood without giving centre-stage to that relationship.",
+          "zh": "至关重要的是，殖民掠夺对于欧洲的发展同样意义重大，并由此创造了新的等级制度。英国、荷兰共和国和法国通过对亚洲广大殖民地往往伴随着暴力的剥削与征用，攫取了巨额财富、充满活力的市场、重要的技术、充足的劳动力以及丰富的生态资源。欧洲向亚洲的扩张也催生了制度创新：证券交易所和拥有永久可交易股份的股份制公司，正是在荷兰东印度公司和英国东印度公司与亚洲的贸易熔炉中锻造出来的。因此，与亚洲各地充满活力的经济体进行的贸易，对于全球资本主义的崛起至关重要，而这种贸易本身就建立在亚洲商人本土活动的基础之上。与此同时，剥夺、奴役，尤其是对亚洲地方政权节点的破坏，阻碍了亚洲的经济发展。在这一“大连接”中，财富、军事力量和制度禀赋方面出现了新的等级制度，并成为资本主义革命本身的重要驱动力。随着1500年后可辨识的资本主义社会出现，资本主义本身成为一种全球性的共同产物，亚洲的资本、创造力和劳动力在其中发挥了关键作用；以至于即便在资本主义等级制度最森严的时刻，如果不将这种关系置于核心地位，也无法真正理解资本主义。"
+        },
+        {
+          "en": "By the mid-20th century, European colonialism was under siege. For a century, peasants, workers, capital-owners and statesmen across Asia battled European dominance in their parts of the world, and – to the surprise of many – eventually won. India became independent in 1947, Indonesia in 1949 and Vietnam in 1954. The ensuing decolonialisation, despite being far from fulfilling some of its protagonists’ greatest hopes for self-directed development, and encountering massive resistance from former colonial overlords, had a radical impact not just on the development of Asia, but on the shape of global capitalism. Indeed, it became the launch pad for the current rise of Asian economies in the global economy. To understand this reconstitution of global capitalism, we need to ‘see’ the resistances that have played a crucial role in this shapeshifting. Anticolonialism was one of the most impactful.",
+          "zh": "到20世纪中叶，欧洲殖民主义已陷入四面楚歌的境地。一个世纪以来，亚洲各地的农民、工人、资本持有者和政治家们一直在为反抗欧洲的统治而斗争，并最终——出乎许多人的意料——取得了胜利。印度于1947年独立，印度尼西亚于1949年独立，越南则于1954年独立。随之而来的去殖民化进程，尽管远未实现其部分主角对自主发展的最高期许，且遭遇了前殖民统治者们的强烈抵制，但它不仅对亚洲的发展，而且对全球资本主义的格局都产生了深远影响。事实上，它成为了当前亚洲经济在全球经济中崛起的重要基石。要理解全球资本主义的这种重构，我们需要“看到”那些在这一演变过程中发挥了关键作用的抵抗力量。反殖民主义正是其中最具影响力的一股力量。"
+        },
+        {
+          "en": "Indeed, decolonisation was the single most important event in 20th-century capitalism, bringing to an end the short but consequential Eurocentric moment: as late as 1950, Europe (including the USSR) and its Western offshoots generated about 70 per cent of world GDP. By 1975, their share fell to 63 per cent; in 2000 to 51 per cent; and in 2023 to just 39 per cent. Our present cannot be understood without giving decolonialisation a central role.",
+          "zh": "事实上，去殖民化是20世纪资本主义历史上最重要的单一事件，它终结了那个短暂却影响深远的“欧洲中心主义时刻”：直到1950年，欧洲（包括苏联）及其西方分支机构所创造的GDP仍占全球总量的约70%。到1975年，这一比例降至63%；2000年降至51%；而到了2023年，仅剩39%。如果不将去殖民化置于核心地位，我们就无法理解当下的世界。"
+        },
+        {
+          "en": "Decolonialisation removed many barriers to economic development. For centuries, as we know, colonialism had sharpened global inequalities. Through contract, dispossession and enslavement, it had transferred wealth from one part of the world to another. But perhaps the most insidious effect of colonialism was the way it had weakened and sometimes destroyed local sources of state power. During European colonial rule, policy-making, including economic policy-making, had disregarded the interests of local peasants, workers or elites, including capital-owners, in favour of the interests of European capitalists in a distant metropole. This was hugely consequential because the state was decisive to capitalism’s development as it built infrastructures, set trade rules, provided legal frameworks and regulated businesses.",
+          "zh": "去殖民化消除了许多阻碍经济发展的壁垒。众所周知，几个世纪以来，殖民主义加剧了全球不平等。通过契约、剥夺和奴役，它将财富从世界的一个角落转移到了另一个角落。但殖民主义最隐蔽的影响，或许在于它削弱甚至摧毁了地方层面的国家权力根基。在欧洲殖民统治期间，包括经济政策在内的决策制定，往往无视当地农民、工人和包括资本所有者在内的精英阶层的利益，转而优先考虑远在宗主国的欧洲资本家的利益。这一点影响深远，因为国家在资本主义的发展中起着决定性作用——它负责建设基础设施、制定贸易规则、提供法律框架并监管商业活动。"
+        },
+        {
+          "en": "He wanted to demonstrate to the world that Indians could manufacture things they had previously imported",
+          "zh": "他想向世界证明，印度人能够制造出他们此前一直依赖进口的产品。"
+        },
+        {
+          "en": "Twentieth-century decolonialisation created new states focused on local interests. India was perhaps the most prominent example of such links, in part because it had a distinguished history of entrepreneurship and a once-conspicuous position in global trade and manufacturing. Some Indian entrepreneurs had held on in the colonial economy, and others had taken advantage of new opportunities and accumulated wealth, first in finance and trade, later in modest manufacturing activities. Seeing these opportunities, from the mid-18th to the mid-19th century, they at times had even facilitated colonial conquest and consolidation. But as their interests diverged, some of them began to critique the colonial state and imagine a postcolonial future. By the early 20th century, economic and political nationalism to some degree intertwined as intellectuals, peasants, workers and other freedom-fighters concluded that only political independence could secure national economic development.",
+          "zh": "20世纪的去殖民化催生了一批专注于本土利益的新兴国家。印度或许是这种关联中最突出的范例，部分原因在于它拥有卓越的企业家传统，并曾在全球贸易和制造业中占据显著地位。一些印度企业家在殖民经济中坚守了下来，另一些人则抓住了新机遇并积累了财富——起初涉足金融与贸易，后来延伸至适度规模的制造业。因看重这些机遇，在18世纪中叶至19世纪中叶期间，他们有时甚至协助推动了殖民征服与统治巩固。但随着利益产生分歧，他们当中的一部分人开始批判殖民政权，并畅想后殖民时代的未来。到了20世纪初，经济民族主义与政治民族主义在一定程度上交织融合，知识分子、农民、工人及其他自由斗士逐渐形成共识：唯有政治独立，才能切实保障国家的经济发展。"
+        },
+        {
+          "en": "Ardeshir Godrej agreed: an ‘ardent nationalist’, as a Bombay newspaper editor described him in 1927, he became one of India’s leading industrialists. Born into a well-off Parsi family, Godrej trained as a lawyer. His move into industry came largely from his political commitments, not from experience in business or in engineering. He wanted to demonstrate to the world that Indians could manufacture things they had previously imported. Starting in 1897 with the production of locks, he and his family moved on to safes in 1902 and then soaps in 1918, adding steel cupboards in 1923, machine tools in 1942, and typewriters in 1955.",
+          "zh": "阿德希尔·戈德瑞吉（Ardeshir Godrej）对此表示赞同：正如1927年孟买的一位报纸编辑对他所评价的那样，他是一位“热忱的民族主义者”，后来成为了印度最杰出的工业家之一。戈德瑞吉出生于一个富裕的帕西人（Parsi）家庭，曾接受过律师培训。他投身工业界在很大程度上源于他的政治使命感，而非商业或工程方面的经验。他想向世界证明，印度人能够制造那些以前依赖进口的商品。从1897年生产锁具开始，他和他的家族在1902年转向保险箱生产，1918年开始生产肥皂，随后在1923年增加了钢柜，1942年增加了机床，并于1955年增加了打字机。"
+        },
+        {
+          "en": "As Godrej engaged in import-substitution manufacturing, he became ever more sensitive to the ill-effects of colonial rule, gravitating to anticolonial thinkers and activists. ‘A true nationalist Indian to his core’, he embraced swadeshi – economic self-reliance – so enthusiastically that the journalists at the Indian National Herald gushed that ‘our friend’s heart has been burning … furiously’ for economic self-sufficiency. A student of early anticolonial thinkers, especially of the fellow Parsi Dadabhai Naoroji, Godrej saw the way that the British had plundered India, drained its wealth, and destroyed an older Indian manufacturing tradition. As he put it: ‘Mother India has been bled white by foreign exploiters who have made us slaves of their tastes and goods.’",
+          "zh": "随着戈德瑞吉投身于进口替代制造业，他愈发敏锐地察觉到殖民统治的种种弊端，并开始向反殖民思想家和活动家靠拢。作为“一个骨子里的真正印度民族主义者”，他如此热忱地拥护“斯瓦德希”（swadeshi）——即经济上的自力更生，以至于《印度国民先驱报》的记者们感叹道，“我们这位朋友的心正为实现经济自给自足而……猛烈燃烧”。戈德瑞吉曾研习早期反殖民思想家的著作，尤其是同为帕西人的达达拜·诺罗吉，他看清了英国人掠夺印度、榨干其财富并摧毁印度古老制造业传统的手段。正如他所言：“印度母亲已被外国剥削者榨干，他们让我们成为了其品味和商品的奴隶。”"
+        },
+        {
+          "en": "Godrej and his family were nation-builders – they believed that the Indian nation depended on economic development to prosper and survive, just as private entrepreneurs depended on a state receptive to their interests. Long before independence, Godrej saw his company-building as indivisible from his nation-building.",
+          "zh": "Godrej 及其家族是国家建设者——他们相信，印度国家的繁荣与生存依赖于经济发展，正如私人企业家依赖于一个能接纳其利益的国家一样。早在独立之前，Godrej 就认为他的企业建设与国家建设是不可分割的。"
+        },
+        {
+          "en": "Such politics fed anticolonial movements across classes and countries: at the end of the Second World War, colonial powers still controlled nearly a third of Earth’s land and a third of its people. Three decades later, Europeans held less than 1 per cent of the world’s land as colonial dependencies, and more than 80 newly independent states had emerged.",
+          "zh": "这种政治主张滋养了跨阶层、跨国家的反殖民运动：第二次世界大战结束时，殖民列强仍控制着地球近三分之一的土地和三分之一的人口。三十年后，欧洲人作为殖民附属地持有的土地不到世界土地面积的 1%，并出现了 80 多个新独立的国家。"
+        },
+        {
+          "en": "As political power gravitated back to the Asian continent, new state policies resulted in a wave of industrialisation. Massive steelworks, dams, railway networks and power plants were built. Drawing on the powers of the newfound states, economic planning became the norm, with five-year plans sprouting across Asia. Some states embarked upon import-substitution industrialisation, some on manufacturing for export, but demonstrating either way that sovereignty was required for the enormous economic dynamism unfolding in many parts of Asia. Decolonialisation was a moment in which local nodes of capital gained access to developing state power (or fused entirely as in the many experiments in socialist central planning), and their combined might recast domestic – and later global – capitalism. This is not to underplay capitalist exploitation of labour in formally decolonised states or the history of conflicts between capital and labour in the late-colonial and postcolonial eras. Yet to aim to understand contemporary capitalism without taking decolonialisation into account is as futile as it is wrong, because decolonialisation became one of the most significant reconstitutions of global capitalism ever.",
+          "zh": "随着政治权力回流亚洲大陆，新的国家政策引发了一波工业化浪潮。大规模的钢铁厂、水坝、铁路网和发电厂相继建成。依托新成立国家的权力，经济规划成为常态，“五年计划”在亚洲各地纷纷涌现。一些国家走上了进口替代工业化的道路，另一些则致力于出口导向型制造业，但无论哪种方式都证明了，要在亚洲许多地区释放出如此巨大的经济活力，主权是必不可少的。去殖民化是一个契机，本土资本力量借此获得了发展中的国家权力（或者如许多社会主义中央计划实验那样，两者完全融合），它们的合力重塑了国内——以及后来的全球——资本主义。这并不是要淡化形式上已去殖民化国家中资本主义对劳工的剥削，或是殖民后期及后殖民时代劳资冲突的历史。然而，如果不将去殖民化纳入考量而试图理解当代资本主义，既是徒劳的也是错误的，因为去殖民化已成为有史以来全球资本主义最重大的重构之一。"
+        },
+        {
+          "en": "As a truly global history comes into focus, with Asia firmly embedded, capitalism itself appears in a new light. We see, for example, that the quest to find the exact place and time of the advent of capitalism in Europe is bound to fail. Rather, capitalism has emerged from an interconnected, global process that unfolded over centuries; it was born global. Unlike earlier forms of organising economic life, which were local or perhaps regional, capitalism was always a continent-spanning co-production and can be understood only as such. It is a totality whose origins and ongoing dynamics are rooted in integrating trade, production and consumption on a world scale.",
+          "zh": "随着真正的全球史逐渐清晰，且亚洲被紧密纳入其中，资本主义本身也呈现出新的面貌。例如，我们看到，试图在欧洲寻找资本主义兴起的确切时间和地点的努力注定会失败。相反，资本主义源于一个历经数世纪展开的、相互关联的全球过程；它生而全球化。与早期地方性或区域性的经济生活组织形式不同，资本主义始终是一种跨越大陆的共同产物，且只能被视为这样的产物。它是一个整体，其起源和持续动力都植根于全球范围内贸易、生产和消费的整合。"
+        },
+        {
+          "en": "Such a global and longue durée perspective also returns to centre-stage the vital role that merchants and merchant capital play in capitalism’s emergence and unfolding. The French historian Fernand Braudel also accentuated merchant capital in his magisterial works. Yet many observers, informed by the 19th-century European trajectory, insisted on the definitive centrality of industry and wage labour to the emergence of capitalism. As a result, they wrote merchants, merchant capital and commerce out of its history. They presented merchants as parasitic avatars who adjusted to whatever economic logic dominated a given society at a given time, not as the revolutionary actors they truly were. A broader perspective lets us see the profound impact that merchants had beyond the world of trade, that they remained central to the capitalist revolution until well into the 19th century. Their provision of credit, market-making, infrastructure construction, institution-building and organisation of manufacturing networks pushed the logic of capital beyond trade and into production. Reorganising agrarian production was often the first step, but merchants also built massive protoindustrial networks, none more important than the vast textile industry centred in India. Putting it more abstractly: the analytical separation of the sphere of circulation and the sphere of production is an artefact of a particular moment in the history of capitalism – the 19th century – and a particular place – Europe. It impoverished our understanding of capitalism – and marginalised the history of Asia, the supplier for a long time, and again today, of most of the world’s manufactured wares.",
+          "zh": "这样一种全球性和“长时段”（longue durée）的视角，也将商人及商业资本在资本主义兴起与演变中所扮演的关键角色重新推回了舞台中心。法国历史学家 Fernand Braudel 在其巨著中也强调了商业资本。然而，许多受19世纪欧洲发展轨迹影响的观察者，坚持认为工业和雇佣劳动对于资本主义的兴起具有决定性的核心地位。结果，他们将商人、商业资本和商业从这段历史中剔除。他们将商人描绘成寄生性的化身，只会顺应特定时期、特定社会中占主导地位的任何经济逻辑，而没有看到他们作为革命性行动者的真实面貌。更广阔的视角让我们看到，商人对贸易世界之外产生了深远影响，直到19世纪相当长的一段时期内，他们始终是资本主义革命的核心。他们提供的信贷、市场开拓、基础设施建设、制度建设以及对制造网络的组织，将资本逻辑从贸易领域推向了生产领域。重新组织农业生产通常是第一步，但商人还建立了庞大的原始工业网络，其中最重要的莫过于以印度为中心的庞大纺织业。更抽象地讲：流通领域与生产领域在分析上的分离，是资本主义历史上一个特定时刻（19世纪）和一个特定地点（欧洲）的产物。它削弱了我们对资本主义的理解，并边缘化了亚洲的历史——而亚洲在很长一段时间内，以及在今天，都是世界上大多数制成品的供应地。"
+        },
+        {
+          "en": "Differentiation and diversity are crucial to understanding capitalism’s global dynamic",
+          "zh": "差异化与多样性对于理解资本主义的全球动态至关重要。"
+        },
+        {
+          "en": "Furthermore, Eurocentric perspectives sometimes tell the history of capitalism as a history of contractual relations, wage labour, and peace. Looking at the larger world demonstrates that coercion and violence are also central to that story. Colonial expansion, of course, was driven by both state and private violence – the East India Company was one of the world’s largest fighting forces – and European navies played a critical role in restructuring Asia’s economic space. When the Dutch set about monopolising the nutmeg trade in the 17th century, they engaged in a genocidal campaign against the rulers, traders and workers of the Banda Islands, where nutmeg was grown. When the British and French wanted access to Chinese markets, they deployed their militaries in the so-called Opium Wars of the mid-19th century in a devastating blow to Chinese sovereignty. The mobilisation of labour also relied on coercion – slavery and forced labour were crucial to the expansion of plantation agriculture in Southeast Asia, among other places.",
+          "zh": "此外，欧洲中心主义的视角有时将资本主义的历史描述为一段契约关系、雇佣劳动与和平的历史。然而，审视更广阔的世界可以发现，强制和暴力同样是这段历史的核心。当然，殖民扩张是由国家暴力和私人暴力共同驱动的——东印度公司曾是全球规模最大的武装力量之一——而欧洲海军在重构亚洲经济空间方面发挥了关键作用。17世纪，当荷兰人着手垄断肉豆蔻贸易时，他们对肉豆蔻产地班达群岛的统治者、商人和劳动者发起了一场种族灭绝式的行动。19世纪中叶，当英法两国想要进入中国市场时，他们在所谓的“鸦片战争”中动用了武力，对中国主权造成了毁灭性的打击。劳动力的动员同样依赖于强制——奴隶制和强迫劳动对于东南亚等地的种植园农业扩张至关重要。"
+        },
+        {
+          "en": "Finally, a global perspective shows that capitalism is not a process of ever-greater homogenisation, but a process of differentiation across space, and the construction of ever-new hierarchies. The world, in fact, did not see its future by looking at the European past. Capitalism draws, to cite one example of such diversities, on a wide variety of labour regimes. Wage labour is one, and it did expand massively after the onset of the Industrial Revolution. But the vast growth of plantation slavery, indentured labour systems, sharecropping, debt bondage and small-scale entrepreneurship were all also crucial to its development. In every place, at every historical moment, different labour systems were combined and recombined in novel ways to propel the capitalist revolution. This becomes especially visible if we bring the countryside, including the Asian countryside, into the history of capitalism.",
+          "zh": "最后，全球视角表明，资本主义并非一个日趋同质化的过程，而是一个跨越空间的差异化过程，以及不断构建新等级制度的过程。事实上，世界并未通过审视欧洲的过去来预见自己的未来。以劳动力制度的多样性为例，资本主义利用了形形色色的劳动力体制。雇佣劳动就是其中之一，并且在工业革命爆发后确实得到了大规模扩张。然而，种植园奴隶制、契约劳务制、佃农制、债务奴役制以及小规模创业的巨大发展，对于资本主义的发展同样至关重要。在每一个地方，在每一个历史时刻，不同的劳动力体制以新颖的方式被组合并重新组合，共同推进了资本主义革命。如果我们把乡村（包括亚洲乡村）纳入资本主义的历史视野，这一点就会变得尤为明显。"
+        },
+        {
+          "en": "Such diversity is also crucial when it comes to forms of political rule. Once upon a time, Western scholars believed that liberal democracy is the natural habitat of a dynamic capitalism. But when we look at the past 500 years globally, we see that the capitalist economic order has been embedded in a multitude of political forms, from monarchies to imperial rule, from liberal democracy to fascism. Strikingly, in many Western empires, the emergence of liberal regimes went hand in hand with deeply illiberal colonial projects. Authoritarianism, as is evident today, is also perfectly compatible with capitalism. Such differentiation and diversity are crucial to understanding capitalism’s global dynamic, and help explain its enormous staying power. Capitalism, unlike many of those writing on it, is undogmatic.",
+          "zh": "这种多样性在政治统治形式上也至关重要。曾几何时，西方学者认为自由民主是充满活力的资本主义的天然栖息地。但如果我们纵观全球过去500年的历史，就会发现资本主义经济秩序一直根植于形形色色的政治形式之中，从君主制到帝国统治，从自由民主到法西斯主义。引人注目的是，在许多西方帝国中，自由政权的出现往往与极度不自由的殖民计划相伴相生。正如今天显而易见的那样，威权主义也完全可以与资本主义相容。这种分化与多样性对于理解资本主义的全球动态至关重要，也有助于解释其强大的生命力。资本主义与许多撰文论述它的人不同，它是务实且不教条的。"
+        },
+        {
+          "en": "A Eurocentric perspective on capitalism has blinded us to capitalism’s full history, marginalised Asia (and also Latin America, Africa and the Caribbean), left us unable to make sense of our present, and impoverished our conceptual imagination. In the face of the realities of our contemporary world, we urgently need to reconsider this history, including moving beyond any form of nationalist or civilisational exceptionalism. The time in which European scholars could generalise from a tiny empirical base to the entire world is over. To think about the world, we need to think with the world. Capitalism, it has become clear, is a global co-production. This rethinking is also crucial to gaining the insights and tools to allow us to confront, jointly, the urgent challenges we face today – from climate change to artificial intelligence, from social inequality to finding ways to deploy our enormous productive powers toward a future that provides dignity and decent conditions of life to everyone on our fragile planet.",
+          "zh": "欧洲中心主义的资本主义视角蒙蔽了我们，使我们看不到资本主义的完整历史，将亚洲（以及拉丁美洲、非洲和加勒比地区）边缘化，让我们无法理解当下，并 impoverish 了（贫瘠了）我们的概念想象力。面对当代世界的现实，我们迫切需要重新审视这段历史，包括超越任何形式的民族主义或文明优越论。欧洲学者从极小的经验基础出发向全世界推广普遍规律的时代已经结束了。要思考世界，我们就需要与世界一同思考。资本主义显然是一项全球共同产物。这种重新思考对于获得洞察力和工具也至关重要，能让我们共同应对当下面临的紧迫挑战——从气候变化到人工智能，从社会不平等，到如何运用我们巨大的生产力，为这个脆弱星球上的每个人创造一个充满尊严和体面生活条件的未来。"
+        }
+      ]
+    },
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/the-humanities-as-a-compass-in-a-post-truth-world/",
+      "lang": "en",
+      "orig_title": "The Humanities as a Compass in a Post-Truth World",
+      "title": "后真相时代的指南针：人文学科的价值与意义",
+      "category": "人文学科",
+      "intro": "在信息碎片化与真相被争议的后真相时代，人文学科不仅提供了批判性思维的工具，帮助我们甄别事实与偏见，更通过文学与艺术培养了理解他人经验的同理心。这种跨越数据与事实的深度洞察，是我们在复杂世界中保持理性与连接的关键。",
+      "clues": [
+        "西奥多·洛伊（Theodore Lowi）的政策类型学与黛博拉·斯通（Deborah Stone）的《政策悖论》",
+        "西蒙娜·德·波伏娃《极其温和的死》与达米尔·卡拉卡什《庆典》中的情感叙事"
+      ],
+      "read_time": "约 6 分钟",
+      "paragraphs": [
+        {
+          "en": "I studied government and politics as an undergraduate during a period of unprecedented political polarization and contested truth in the United States. With information shared at ever-increasing rates via digital media and 54 percent of adults receiving their news from social media at least some of the time (according to the Pew Research Center), there is an acute need to assess narratives for their factual accuracy, biases, and other qualities to determine their validity.",
+          "zh": "我在本科期间学习了政府与政治学，当时正值美国政治极化和真相受到质疑的前所未有时期。随着信息通过数字媒体以越来越快的速度传播，且根据皮尤研究中心（Pew Research Center）的数据，有54%的成年人至少在部分时间通过社交媒体获取新闻，我们迫切需要评估各类叙事的真实性、偏见及其他特质，以确定其有效性。"
+        },
+        {
+          "en": "In the past decade, instances of misinformation have come to the fore, with broad acceptance of viral social media posts as fact without further attempts at verification. This is a pervasive symptom of what is popularly known as a post-truth world—that is, according to Oxford Dictionaries, a world of “circumstances in which objective facts are less influential in shaping public opinion than appeals to emotion and personal belief.”",
+          "zh": "在过去十年中，虚假信息频发，人们广泛将社交媒体上的病毒式帖子视为事实，而不再进行进一步核实。这是所谓的“后真相”世界中一种普遍存在的症状。根据《牛津词典》的定义，所谓“后真相”世界，是指“客观事实在塑造公众舆论方面的影响力，不及诉诸情感和个人信念”的环境。"
+        },
+        {
+          "en": "This new era presents us with a unique challenge—how do we parse information that has not been subject to fact-checking or editorial judgment? How can we pursue factual accuracy while also recognizing the multiplicity of perspectives that shape our understanding of the world?",
+          "zh": "这个新时代为我们提出了一个独特的挑战：我们该如何甄别那些未经事实核查或编辑审校的信息？我们又该如何在追求事实准确性的同时，兼顾那些塑造我们世界观的多元视角？"
+        },
+        {
+          "en": "Studying and participating in the humanities can equip us with the tools required to navigate complex information landscapes, critically assess sources, and ultimately seek greater accuracy and understanding. By engaging with nuanced and varied concepts, we can enhance our critical thinking skills and appreciate the coexistence of multiple perspectives that shape our view of the world.",
+          "zh": "学习并参与人文科学研究，能够为我们提供驾驭复杂信息环境所需的工具，帮助我们审慎地评估信息来源，并最终追求更高的准确性与理解力。通过接触细致且多元的概念，我们可以提升批判性思维能力，并学会欣赏那些塑造我们世界观的多种视角是如何共存的。"
+        },
+        {
+          "en": "The role of critical thinking in the humanities",
+          "zh": "批判性思维在人文科学中的作用"
+        },
+        {
+          "en": "In my studies, I often had to dissect political rhetoric, media sources, and policy debates. Separating fact from spin required the ability to cut through conflicting information, evaluating statements not for their biases, but for the foundations of their stances. It was not enough to look at claims on their own. I had to look at where those claims came from, when and under what circumstances, to put them into context.",
+          "zh": "在我的学习过程中，我经常需要剖析政治辞令、媒体信息源以及政策辩论。要将事实与宣传区分开来，就需要具备从相互矛盾的信息中抽丝剥茧的能力，评估陈述时不能只看其偏见，而要看其立场的根基。仅仅关注主张本身是不够的，我还必须审视这些主张的来源、产生的时间以及背景环境，从而将它们置于特定的语境中去理解。"
+        },
+        {
+          "en": "Definitions of critical thinking are many. At its core, critical thinking means approaching information analytically. Thinking critically means questioning the motives behind information and challenging preconceived notions about topics at hand. More than accepting information at face value, critical thinking encourages us to consider the broader narratives and implications surrounding information.",
+          "zh": "关于批判性思维的定义有很多。其核心在于以分析的态度对待信息。批判性思维意味着质疑信息背后的动机，并挑战对当前议题的既定观念。批判性思维不仅要求我们不只看事物的表面，还鼓励我们去思考信息背后更广阔的叙事和深层含义。"
+        },
+        {
+          "en": "During my studies, one focus was on analyzing the 2020 presidential election in the United States with an emphasis on party polarization and media fragmentation. At the time, outlets and social media platforms were rife with conflicting narratives, all claiming to represent the truth. It was through the process of cross-referencing sources, understanding the historical context of each argument, and identifying biases that I could form a holistic scholarly perspective.",
+          "zh": "在我的学习过程中，重点之一是分析美国2020年总统大选，特别是党派极化和媒体碎片化的问题。当时，各类媒体和社交平台充斥着相互矛盾的叙事，都声称自己代表真相。正是通过交叉比对信息来源、理解每个论点的历史背景并识别偏见，我才得以形成一个全面的学术视角。"
+        },
+        {
+          "en": "In a world where the truth is heavily disputed, where social media posts and rhetoric distort facts, critical thinking has become more crucial than ever. Without it, we risk shaping our realities on the basis of half-truths and unfaithful representations.",
+          "zh": "在一个真相备受争议、社交媒体帖文和言论扭曲事实的世界里，批判性思维变得比以往任何时候都更加重要。如果没有它，我们就有可能在半真半假的信息和不实的陈述基础上构建我们的现实。"
+        },
+        {
+          "en": "Studying historical texts and political philosophy has been crucial in enhancing my understanding of how narratives are crafted. In particular, Theodore Lowi’s policy typology and Deborah Stone’s Policy Paradox have provided an important framework for discussing public policy, especially when evaluating how policy is categorized and presented. This allows me, for instance, to distinguish between what policies actually are and how they have been portrayed.",
+          "zh": "研究历史文献和政治哲学对我深入理解叙事是如何构建的至关重要。特别是西奥多·罗威（Theodore Lowi）的政策类型学和黛博拉·斯通（Deborah Stone）的《政策悖论》（Policy Paradox），为讨论公共政策提供了重要的框架，尤其是在评估政策如何被分类和呈现时。例如，这使我能够区分政策的本质与它被描述的方式之间的差异。"
+        },
+        {
+          "en": "The role of human experience and emotions in the humanities",
+          "zh": "人文科学中人类经验与情感的作用"
+        },
+        {
+          "en": "While critical thinking allows us to evaluate information for its factual accuracy, the humanities can teach us something equally important: how to understand the emotional and experiential forces that drive belief and behavior. After all, what motivates people to believe narratives that may or may not be false?",
+          "zh": "虽然批判性思维使我们能够评估信息的真实准确性，但人文科学能教会我们同样重要的东西：如何理解驱动信念和行为的情感与经验力量。毕竟，是什么促使人们去相信那些可能为真、也可能为假的叙事呢？"
+        },
+        {
+          "en": "Facts alone rarely carry enough weight to change the minds of entire groups. Emotions and lived experiences are what really influence our perceptions of the world. Studying politics in the late 2010s and early 2020s deepened my grasp of the emotional forces that drive political movements—fear, anger, hope. To truly grasp these dynamics, understanding the human stories behind data and headlines was of the utmost importance.",
+          "zh": "单凭事实往往不足以改变整个群体的观点。真正影响我们对世界认知的是情感和亲身经历。对2010年代末至2020年代初政治的研究，加深了我对驱动政治运动的情感力量——恐惧、愤怒、希望——的理解。若要真正把握这些动态，理解数据和头条新闻背后的人文故事至关重要。"
+        },
+        {
+          "en": "Of course, this does not only apply to politics. Media like literature, art, and film have a particular way of pulling at our heartstrings. From coming-of-age novels to artwork created during societal upheaval, we can experience parts of the world through the eyes of others. These media not only evoke emotion, but also offer the chance to better understand the human condition. Reading a novel that takes place in a new culture, looking at a work of art from a particular movement, or watching a film depicting a historical event can provide an emotional context that facts or statistics alone cannot.",
+          "zh": "当然，这不仅适用于政治领域。文学、艺术和电影等媒介有一种触动我们心弦的独特方式。从成长小说到社会动荡时期创作的艺术作品，我们得以通过他人的视角去体验世界的一部分。这些媒介不仅能唤起情感，还提供了更好地理解人类境况的机会。阅读一部以异域文化为背景的小说、欣赏一件特定艺术运动时期的作品，或是观看一部描绘历史事件的电影，都能提供一种单纯依靠事实或数据所无法企及的情感语境。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周通讯"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填字段"
+        },
+        {
+          "en": "For me, works like A Very Easy Death by Simone de Beauvoir (which I discuss at greater length in a previous article) and Celebration by Damir Karakaš have been particularly impactful as of late. A Very Easy Death explores a complex mother-daughter relationship as it meets its end, and Celebration explores the moral conflict of a man after his involvement in one of history’s greatest atrocities. Both stories appeal to the deeply human experiences of loss, guilt, and redemption, offering readers an intimate glimpse into the emotional landscapes of their characters.",
+          "zh": "对我而言，西蒙娜·德·波伏娃（Simone de Beauvoir）的《一个祥和的死亡》（A Very Easy Death，我曾在之前的文章中对此有过更详尽的探讨）以及达米尔·卡拉卡什（Damir Karakaš）的《庆典》（Celebration）近来对我影响尤为深远。《一个祥和的死亡》探讨了一段复杂母女关系走向终结的过程，而《庆典》则剖析了一名男子在参与了历史上最严重的暴行之一后所面临的道德冲突。这两部作品都触及了失落、愧疚与救赎这些深刻的人性体验，为读者提供了一窥角色内心世界的情感窗口。"
+        },
+        {
+          "en": "Through de Beauvoir’s candid exploration of grief and Karakaš’s portrayal of moral reckoning, I was reminded of the profound power literature holds to connect us with the inner lives of others—an essential skill in understanding both ourselves and the world around us.",
+          "zh": "通过波伏娃对悲伤的坦诚探索，以及卡拉卡什对道德清算的刻画，我深刻体会到文学所蕴含的巨大力量——它能将我们与他人的内心世界连接起来，而这正是理解我们自身及周围世界的必备能力。"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "更多探索"
+        },
+        {
+          "en": "Frankenstein, The Vampyre, and the Spirit of the Humanities",
+          "zh": "《弗兰肯斯坦》、《吸血鬼》与人文精神"
+        },
+        {
+          "en": "These works and others like them demonstrate how the humanities allow us to process complex emotions and develop empathy—skills that are crucial in today’s society. In a world marked by cultural and ideological divides, empathy enables us to understand perspectives that differ from our own, fostering more meaningful communication and social cohesion. By engaging deeply with human experiences through literature, history, and the arts, we nurture the ability to navigate these divides and build more inclusive communities.",
+          "zh": "这些作品以及其他类似的作品展示了人文学科如何帮助我们处理复杂的情感并培养同理心——这些技能在当今社会至关重要。在一个充满文化和意识形态分歧的世界里，同理心使我们能够理解与我们不同的观点，从而促进更有意义的沟通和社会凝聚力。通过深入接触文学、历史和艺术所呈现的人类经验，我们能够培养驾驭这些分歧并构建更具包容性社区的能力。"
+        },
+        {
+          "en": "The humanities offer us tools to connect with people on a deeper level. They help us see that behind politics, culture, and news headlines, there are real people with real experiences. In a post-truth world, understanding these human stories is just as crucial as verifying facts.",
+          "zh": "人文学科为我们提供了与他人建立更深层次联系的工具。它们帮助我们认识到，在政治、文化和新闻标题的背后，是拥有真实经历的真实个体。在一个“后真相”时代，理解这些人类故事与核实事实同样重要。"
+        },
+        {
+          "en": "Defending the humanities: a path forward",
+          "zh": "捍卫人文学科：前行之路"
+        },
+        {
+          "en": "In an era of contested truths and emotional turmoil, the humanities serve as a compass. They remind us that facts alone, while essential, are part of a greater picture. Fostering critical thinking and cultivating an understanding of the human experience through the humanities empowers us to delve deeper into information, connecting us to the histories, emotions, and perspectives that our world is composed of.",
+          "zh": "在一个真相备受争议、情绪动荡不安的时代，人文学科如同指南针一般指引着我们。它们提醒我们，事实固然必不可少，却只是宏大图景的一部分。通过人文学科培养批判性思维并加深对人类经验的理解，能够赋予我们深入挖掘信息的能力，将我们与构成这个世界的历史、情感和视角紧密相连。"
+        },
+        {
+          "en": "Knowing this, defending and teaching the humanities is more important than ever. With misinformation eroding trust in institutions and media, equipping future generations with critical thinking skills, openness to diverse perspectives, and empathy can help cultivate both intellectual rigor and emotional intelligence.",
+          "zh": "鉴于此，捍卫并教授人文学科比以往任何时候都更为重要。随着虚假信息不断侵蚀人们对机构和媒体的信任，为后代配备批判性思维能力、对多元视角的包容心以及同理心，将有助于培养他们的智识严谨性与情感智力。"
+        },
+        {
+          "en": "Advocating for the continued teaching of the humanities in classrooms, universities, and public spaces will allow us to teach generations to come how to engage thoughtfully with ideas. It will help us see beyond our own experiences and hold space for the stories of others, understanding the world in all its depth and nuance.",
+          "zh": "倡导在课堂、大学和公共空间持续教授人文学科，将使我们能够教会后代如何深入思考各种观点。这将帮助我们超越自身的经验，为他人的故事留出空间，从而以更深邃、更细腻的视角去理解这个世界。"
+        },
+        {
+          "en": "The humanities offer us a way to live meaningfully in the world. As we face the challenges of a post-truth society, we need to do more than simply analyze information. We need to build a future grounded in empathy, reason, and a shared commitment to the truth.",
+          "zh": "人文学科为我们提供了一种在世界上有意义地生活的方式。当我们面对后真相社会的挑战时，我们所需要的不仅仅是简单地分析信息。我们需要建立一个植根于同理心、理性和对真理共同承诺的未来。"
+        },
+        {
+          "en": "This is the final installment of a series that first appeared on the JSTOR Blog about the enduring importance of the humanities. Read the first two installments here and here.",
+          "zh": "这是关于人文学科持久重要性系列文章的最后一篇，该系列最初发表在 JSTOR 博客上。请点击此处和此处阅读前两篇。"
+        }
+      ]
+    },
+    {
+      "source": "The Marginalian",
+      "link": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
+      "lang": "en",
+      "orig_title": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
+      "title": "停止“忙碌”以开始“创造”：厄休拉·勒古恩论闲暇与创造性生活",
+      "category": "文学与哲学",
+      "intro": "厄休拉·勒古恩在晚年反思了现代社会对“闲暇时间”的误读，探讨了创造性工作如何被边缘化为一种消遣。她认为，真正的生活并非被“闲暇”填满，而是被深度参与的“生活本身”所占据。",
+      "clues": [
+        "厄休拉·勒古恩：《No Time to Spare: Thinking About What Matters》",
+        "约瑟夫·皮珀：《闲暇：文化的基础》"
+      ],
+      "read_time": "约 6 分钟",
+      "paragraphs": [
+        {
+          "en": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
+          "zh": "如何停止忙碌以开始创作：厄休拉·K·勒古恩谈忙碌与创作生活"
+        },
+        {
+          "en": "By Maria Popova",
+          "zh": "作者：Maria Popova"
+        },
+        {
+          "en": "Most people are products of their time. Only the rare few are its creators. Ursula K. Le Guin (October 21, 1929–January 22, 2018) was one.",
+          "zh": "大多数人都是时代的产物，只有极少数人才是时代的缔造者。厄休拉·K·勒古恩（1929年10月21日—2018年1月22日）便是其中之一。"
+        },
+        {
+          "en": "A fierce thinker and largehearted, beautiful writer who considered writing an act of falling in love, Le Guin left behind a vast, varied body of work and wisdom, stretching from her illuminations of the artist’s task and storytelling as an instrument of freedom to her advocacy for public libraries to her feminist translation of the Tao Te Ching and her classic unsexing of gender.",
+          "zh": "勒古恩是一位犀利的思想家，也是一位胸怀宽广、文笔优美的作家，她将写作视为坠入爱河的行为。她留下了宏大且风格多样的作品与智慧，其涉猎广泛，从她对艺术家使命的阐发、将讲故事视为争取自由的工具，到对公共图书馆的倡导，再到她对《道德经》充满女性主义色彩的翻译，以及对传统性别的经典解构。"
+        },
+        {
+          "en": "In her final years, Le Guin examined what makes life worth living in a splendid piece full of her wakeful, winkful wisdom, titled “In Your Spare Time” and included as the opening essay in No Time to Spare: Thinking About What Matters (public library) — the final nonfiction collection published in her lifetime, which also gave us Le Guin on the uses and misuses of anger.",
+          "zh": "在她生命的最后几年里，勒古恩在一篇精彩的文章中探讨了什么让生命值得过下去。这篇文章充满了她那清醒而又透着俏皮的智慧，题为《在你的闲暇时间》（In Your Spare Time），被收录在《闲暇无多：思考紧要之事》（No Time to Spare: Thinking About What Matters）一书中（该书可在公共图书馆借阅）。这是她生前出版的最后一部非虚作集，其中也包含了勒古恩关于如何正确与错误使用愤怒的见解。"
+        },
+        {
+          "en": "Two decades after her nuanced meditation on growing older, Le Guin revisits the subject from another angle, perhaps the most perspectival angle there is — the question of how we measure the light of a life as it nears its sunset. Like any great writer who finds her prompts in the most improbable of places, Le Guin springboards into the existential while answering a questionnaire mailed to the Harvard class of 1951 — alumni who, if living, would all be in their eighties. (What is it about eighty being such a catalyst for existential reflection? Henry Miller modeled it, Donald Hall followed, and Oliver Sacks set the gold standard.)",
+          "zh": "在对日渐衰老进行细腻沉思的二十年后，勒古恩从另一个角度重新审视了这个主题——也许是最具洞察力的一个角度：我们该如何衡量生命临近迟暮时的光芒。正如所有能在最意想不到的地方找到灵感的伟大作家一样，勒古恩借由填写一份寄给哈佛大学1951届校友的问卷，一跃进入了对存在主义的思考；这些校友如果健在，如今都已是八旬老人。（为什么八十岁会成为引发存在主义反思的催化剂？亨利·米勒为此作出了表率，唐纳德·霍尔紧随其后，而奥利弗·萨克斯则树立了黄金标准。）"
+        },
+        {
+          "en": "Arrested by the implications of one particular question in the survey — “In your spare time, what do you do?” — and by its menu of twenty-seven options, including golf, shopping, and bridge, Le Guin pauses over the seventh offering on the list: “Creative activities (paint, write, photograph, etc.).” She considers this disquieting valuation of creative work in a capitalist society where the practical is the primary currency of existential worth:",
+          "zh": "勒古恩被调查问卷中的一个特定问题——“在你的业余时间，你做什么？”——及其包含高尔夫、购物和桥牌等二十七个选项的清单所触动，她在名单上的第七个选项前停了下来：“创造性活动（画画、写作、摄影等）。”她思考了在资本主义社会中，这种对创造性工作的令人不安的估价，在这里，实用性是存在价值的主要流通货币："
+        },
+        {
+          "en": "Here I stopped reading and sat and thought for quite a while.",
+          "zh": "这里我停止了阅读，坐在那里想了好一会儿。"
+        },
+        {
+          "en": "The key words are spare time. What do they mean?",
+          "zh": "关键词是“业余时间”。它们是什么意思？"
+        },
+        {
+          "en": "To a working person — supermarket checker, lawyer, highway crewman, housewife, cellist, computer repairer, teacher, waitress — spare time is the time not spent at your job or at otherwise keeping yourself alive, cooking, keeping clean, getting the car fixed, getting the kids to school. To people in the midst of life, spare time is free time, and valued as such.",
+          "zh": "对于一个劳动者来说——无论是超市收银员、律师、公路施工人员、家庭主妇、大提琴手、电脑维修工、教师还是女服务员——闲暇时间就是你不用去工作，也不用去维持生计（比如做饭、打扫卫生、修车、送孩子上学）的时间。对于正处于人生奋斗期的人们而言，闲暇时间就是自由时间，并因此而显得弥足珍贵。"
+        },
+        {
+          "en": "But to people in their eighties? What do retired people have but “spare” time?",
+          "zh": "但对于八十多岁的老人呢？退休人员除了“闲暇”时间，还能有什么呢？"
+        },
+        {
+          "en": "I am not exactly retired, because I never had a job to retire from. I still work, though not as hard as I did. I have always been and am proud to consider myself a working woman. But to the Questioners of Harvard my lifework has been a “creative activity,” a hobby, something you do to fill up spare time. Perhaps if they knew I’d made a living out of it they’d move it to a more respectable category, but I rather doubt it.",
+          "zh": "我并不算真正意义上的退休，因为我从未有过一份可以从中退休的工作。我依然在工作，尽管不像过去那么辛苦。我一直认为自己是一名职业女性，并以此为荣。但在哈佛那些提问者眼中，我的毕生事业不过是一种“创造性活动”，一种业余爱好，一种用来打发闲暇时间的事情。也许如果他们知道我以此为生，会把它归入更体面的类别，但我对此深表怀疑。"
+        },
+        {
+          "en": "A century and half after Kierkegaard extolled the creative value of unbusied hours and ninety years after Bertrand Russell made his exquisite case for why “fruitful monotony” is essential for happiness, Le Guin examines the meanings and misconstruings of “spare” time in modern life:",
+          "zh": "在克尔凯郭尔盛赞闲暇时光的创造性价值一个半世纪后，在伯特兰·罗素为“富有成效的单调”为何是幸福的必要条件做出精彩论述九十年后，勒古恩审视了现代生活中“闲暇”时间的含义及其被误解之处："
+        },
+        {
+          "en": "The question remains: When all the time you have is spare, is free, what do you make of it?",
+          "zh": "问题依然存在：当你拥有的所有时间都是闲暇的、自由的，你该如何利用它？"
+        },
+        {
+          "en": "And what’s the difference, really, between that and the time you used to have when you were fifty, or thirty, or fifteen?",
+          "zh": "而且，这与你五十岁、三十岁或十五岁时所拥有的时间，究竟有什么区别呢？"
+        },
+        {
+          "en": "Kids used to have a whole lot of spare time, middle-class kids anyhow. Outside of school and if they weren’t into a sport, most of their time was spare, and they figured out more or less successfully what to do with it. I had whole spare summers when I was a teenager. Three spare months. No stated occupation whatsoever. Much of after-school was spare time too. I read, I wrote, I hung out with Jean and Shirley and Joyce, I moseyed around having thoughts and feelings, oh lord, deep thoughts, deep feelings… I hope some kids still have time like that. The ones I know seem to be on a treadmill of programming, rushing on without pause to the next event on their schedule, the soccer practice the playdate the whatever. I hope they find interstices and wriggle into them. Sometimes I notice that a teenager in the family group is present in body — smiling, polite, apparently attentive — but absent. I think, I hope she has found an interstice, made herself some spare time, wriggled into it, and is alone there, deep down there, thinking, feeling.",
+          "zh": "孩子们过去有很多空闲时间，至少中产阶级的孩子是这样。除了上学，如果他们不参加体育运动，大部分时间都是闲着的，他们或多或少能成功地想出怎么打发这些时间。我十几岁的时候，整个暑假都是空闲的。整整三个月的闲暇。没有任何既定的任务。放学后的大部分时间也是空闲的。我读书、写作，和简（Jean）、雪莉（Shirley）还有乔伊斯（Joyce）一起闲逛，我漫无目的地溜达，有着各种思绪和感受，天哪，深刻的思绪，深刻的感受……我希望现在的孩子们还能拥有那样的时光。我认识的孩子们似乎都困在日程安排的跑步机上，马不停蹄地赶往下一个日程，足球训练、玩伴聚会，诸如此类。我希望他们能找到缝隙，并钻进去。有时我注意到，家庭聚会里的某个青少年虽然人在现场——微笑、礼貌、看起来很专注——但心却不在这里。我想，我希望她找到了一个缝隙，为自己挤出了一点空闲，钻了进去，在那里独处，在内心深处，思考着，感受着。"
+        },
+        {
+          "en": "Two millennia after Seneca placed the heart of life in learning to live wide rather than long and a century after Hermann Hesse contemplated how busyness drains life of its little, enormous joys, Le Guin examines the vital difference between being busy with doing and being occupied with living:",
+          "zh": "在塞内卡（Seneca）提出生命的真谛在于拓宽生命的广度而非长度的两千年后，在赫尔曼·黑塞（Hermann Hesse）思考忙碌如何剥夺生活中那些细小而巨大的乐趣的一百年后，勒古恩（Le Guin）审视了“忙于做事”与“沉浸于生活”之间至关重要的区别："
+        },
+        {
+          "en": "The opposite of spare time is, I guess, occupied time. In my case I still don’t know what spare time is because all my time is occupied. It always has been and it is now. It’s occupied by living.",
+          "zh": "我想，闲暇时间的对立面应该是被占用的时间。就我而言，我至今仍不知道什么是闲暇时间，因为我所有的时光都被占用了。过去如此，现在亦然。它被生活所占据。"
+        },
+        {
+          "en": "An increasing part of living, at my age, is mere bodily maintenance, which is tiresome. But I cannot find anywhere in my life a time, or a kind of time, that is unoccupied. I am free, but my time is not. My time is fully and vitally occupied with sleep, with daydreaming, with doing business and writing friends and family on email, with reading, with writing poetry, with writing prose, with thinking, with forgetting, with embroidering, with cooking and eating a meal and cleaning up the kitchen, with construing Virgil, with meeting friends, with talking with my husband, with going out to shop for groceries, with walking if I can walk and traveling if we are traveling, with sitting Vipassana sometimes, with watching a movie sometimes, with doing the Eight Precious Chinese exercises when I can, with lying down for an afternoon rest with a volume of Krazy Kat to read and my own slightly crazy cat occupying the region between my upper thighs and mid-calves, where he arranges himself and goes instantly and deeply to sleep. None of this is spare time. I can’t spare it. What is Harvard thinking of? I am going to be eighty-one next week. I have no time to spare.",
+          "zh": "到了我这个年纪，生活中有很大一部分时间仅仅是在维持身体机能，这令人厌倦。但我生活中找不到任何一段、或任何一种没有被占据的时间。我是自由的，但我的时间并不自由。我的时间被睡眠、白日梦、处理事务、给亲友写邮件、阅读、写诗、写散文、思考、遗忘、刺绣、烹饪进餐并清理厨房、研读维吉尔、会见朋友、与丈夫交谈、出门买菜、散步（如果我能走的话）、旅行（如果我们正在旅行的话）、偶尔打坐内观、偶尔看电影、尽力做八段锦、以及午后躺下休息时读一本《疯狂猫》（Krazy Kat）——那时我那只同样有点“疯狂”的猫会占据我大腿根到小腿肚之间的位置，它在那儿安顿好自己，随即沉沉睡去——这些事情充实而鲜活地占据着。这些都不是闲暇时间。我一点也匀不出时间。哈佛大学在想什么呢？下周我就要八十一岁了。我没有时间可以浪费。"
+        },
+        {
+          "en": "No Time to Spare: Thinking About What Matters is a wonderful read in its totality, replete with Le Guin’s warm wisdom on art and life. Complement this particular portion with German philosopher Josef Pieper on why unoccupied time is the basis of culture, English psychoanalyst Adam Phillips on why a capacity for “fertile solitude” is the basis of contentment, and two hundred years of great thinkers on the creative purpose of boredom, then revisit what I continue to consider Le Guin’s greatest nonfiction masterpiece: her brilliant essay on “being a man.”",
+          "zh": "《无暇之刻：思考生命中重要的事》（No Time to Spare: Thinking About What Matters）整本书读来令人愉悦，字里行间充满了勒古恩（Le Guin）对于艺术与生活的温情智慧。若想进一步深化阅读，不妨结合德国哲学家约瑟夫·皮佩尔（Josef Pieper）关于“闲暇是文化的基础”的论述，英国精神分析学家亚当·菲利普斯（Adam Phillips）关于“丰盈的独处”是满足感之基石的见解，以及两百年来伟大思想家们对于无聊之创造性意义的探讨，再回过头来重读我一直认为的勒古恩最伟大的非虚构杰作——她那篇关于“身为男人”的精彩文章。"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "Published December 7, 2026",
+          "zh": "发布于2026年12月7日"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
+          "zh": "在《闲暇时光》（Spare Time）一文中，厄休拉·勒古恩（Ursula K. Le Guin）写道：“我们之所以如此害怕闲暇，是因为在闲暇的寂静中，我们可能会听到自己灵魂的声音，而那声音往往会告诉我们，我们所做的事情并非我们真正想做的，我们所过的生活也并非我们真正想过的。”"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "surpass",
+      "phonetic": "/sərˈpæs/",
+      "meaning": "超过，胜过",
+      "example_en": "Europe and the United States are losing their long-held position at the lone centre of the global economy as Asian countries surpass them in economic growth and productivity gains and catch up in dynamic technologies such as AI and biotech.",
+      "example_zh": "随着亚洲国家在经济增长和生产力提升方面超越欧美，并在人工智能和生物科技等动态技术领域赶超，欧洲和美国正在失去长期以来作为全球经济唯一中心的地位。",
+      "source": "Aeon"
+    },
+    {
+      "word": "pervasive",
+      "phonetic": "/pərˈveɪsɪv/",
+      "meaning": "普遍存在的，无处不在的",
+      "example_en": "This is a pervasive symptom of what is popularly known as a post-truth world—that is, according to Oxford Dictionaries, a world of \"circumstances in which objective facts are less influential in shaping public opinion than appeals to emotion and personal belief.\"",
+      "example_zh": "这是人们常说的“后真相世界”的一个普遍症状——即根据《牛津词典》的定义，在这一世界中“客观事实在塑造公众舆论方面的功效不如诉诸情感和个人信念”。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "nuanced",
+      "phonetic": "/ˈnuːɑːnst/",
+      "meaning": "细致入微的，微妙的",
+      "example_en": "By engaging with nuanced and varied concepts, we can enhance our critical thinking skills and appreciate the coexistence of multiple perspectives that shape our view of the world.",
+      "example_zh": "通过接触细致入微且多样化的概念，我们可以提升批判性思维能力，并体会塑造我们世界观的多重观点的共存。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "dissect",
+      "phonetic": "/daɪˈsekt/",
+      "meaning": "剖析，仔细分析",
+      "example_en": "In my studies, I often had to dissect political rhetoric, media sources, and policy debates.",
+      "example_zh": "在我的研究中，我经常需要仔细剖析政治修辞、媒体来源和政策辩论。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "catalyst",
+      "phonetic": "/ˈkætəlɪst/",
+      "meaning": "催化剂，促使变化的事物",
+      "example_en": "What is it about eighty being such a catalyst for existential reflection?",
+      "example_zh": "究竟是什么让八十岁成为了引发对存在进行深刻反思的催化剂？",
+      "source": "The Marginalian"
+    }
+  ]
+}
