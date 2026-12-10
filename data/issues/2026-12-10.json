@@ -1,0 +1,413 @@
+{
+  "no": "011",
+  "date": "2026-12-10",
+  "display_date": "12月10日",
+  "count": 2,
+  "articles": [
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+      "lang": "en",
+      "orig_title": "The mystery of ‘Green Arabia’",
+      "title": "“绿色阿拉伯”之谜：古人类为何避开昔日的绿洲？",
+      "category": "考古学",
+      "intro": "阿拉伯半岛的鲁卜哈利沙漠曾被认为在历史上的湿润期是古人类定居的理想绿洲。然而，2023年针对该沙漠内部的最新考察显示，尽管这里曾存在湖泊与野生动物，却完全没有人类生活的痕迹。这一发现打破了传统认知，为重新解释旧石器时代人类迁徙与繁衍的核心条件提出了新理论。",
+      "clues": [
+        "探讨除了水资源与猎物之外，还有哪些关键要素决定了古人类的栖息地选择。",
+        "关注环境考古学如何通过地质与遗迹证据，重构古气候变迁与人类活动的动态关系。"
+      ],
+      "read_time": "约 2 分钟",
+      "paragraphs": [
+        {
+          "en": "The Rub’ al Khali is the world’s largest sand desert, located in the south of the Arabian Peninsula. Its name translates to the ‘Empty Quarter’ for its lack of permanent human habitation, but across human history, the region has periodically been watery, lush and green, and thus an ideal place for settlement – or so archaeologists once widely believed. In this video from Nature, Jeff Rose, an archaeologist at the University of the Algarve in Portugal who studies early humanity’s migration beyond Africa and Arabia, discusses a 2023 expedition across the Empty Quarter’s interior that showed ample evidence of lakes and wildlife but no human presence. As Rose explains, these findings may point to a new theory of what Palaeolithic humans needed to flourish.",
+          "zh": "鲁卜哈利沙漠（Rub’ al Khali）位于阿拉伯半岛南部，是世界上最大的沙质沙漠。因缺乏人类永久定居，其名称意为“空白之地”（‘Empty Quarter’）；但在人类历史上，该地区曾周期性地水系充沛、绿意盎然，因而是理想的定居场所——至少考古学家曾经普遍这样认为。在来自《自然》（Nature）的这段视频中，葡萄牙阿尔加维大学（University of the Algarve）研究早期人类走出非洲与阿拉伯迁移史的考古学家 Jeff Rose，讲述了 2023 年深入“空白之地”腹地的一次考察。考察展示了湖泊和野生动物存在的充分证据，却没有任何人类存在的迹象。正如 Rose 所解释的，这些发现可能指向了一个关于旧石器时代人类繁衍生息所需条件的新理论。"
+        },
+        {
+          "en": "Why did we avoid once-lush landscapes? A new theory of human migration",
+          "zh": "我们为何曾避开曾经繁茂的土地？人类迁徙的新理论"
+        },
+        {
+          "en": "Video by Nature",
+          "zh": "视频来源：《自然》"
+        },
+        {
+          "en": "Producer: Dan Fox",
+          "zh": "制片人：Dan Fox"
+        },
+        {
+          "en": "videoArchaeology",
+          "zh": "视频考古"
+        },
+        {
+          "en": "Hohle Fels cave illuminates the rich symbolic world of Ice Age humans",
+          "zh": "霍勒费尔斯洞穴展现了冰河时代人类丰富的象征世界"
+        },
+        {
+          "en": "11 minutes",
+          "zh": "11分钟"
+        },
+        {
+          "en": "videoEcology and environmental sciences",
+          "zh": "视频：生态学与环境科学"
+        },
+        {
+          "en": "The perpetual motion of life and sand on the ‘walking islands’ of the North Sea",
+          "zh": "北海“行走之岛”上生命与沙粒的永恒运动"
+        },
+        {
+          "en": "8 minutes",
+          "zh": "8分钟"
+        },
+        {
+          "en": "videoThe environment",
+          "zh": "视频 环境"
+        },
+        {
+          "en": "Could one road forever change this remote Alaskan refuge?",
+          "zh": "一条公路是否会永远改变这个偏远的亚拉斯加保护区？"
+        },
+        {
+          "en": "14 minutes",
+          "zh": "14 分钟"
+        },
+        {
+          "en": "videoFairness and equality",
+          "zh": "视频：公平与平等"
+        },
+        {
+          "en": "There’s a dirty side to clean energy in the metal-rich mountains of South Africa",
+          "zh": "在南非金属矿藏丰富的山区，清洁能源也有着阴暗的一面。"
+        },
+        {
+          "en": "10 minutes",
+          "zh": "10分钟"
+        },
+        {
+          "en": "videoArchaeology",
+          "zh": "视频考古"
+        },
+        {
+          "en": "What the ‘Louvre of the desert’ reveals about the human story",
+          "zh": "“沙漠卢浮宫”揭示了怎样的人类故事"
+        },
+        {
+          "en": "15 minutes",
+          "zh": "15分钟"
+        },
+        {
+          "en": "videoArchaeology",
+          "zh": "视频考古"
+        },
+        {
+          "en": "At a prehistoric pigment mine, researchers glimpse our earliest moments in the Americas",
+          "zh": "在一处史前颜料矿，研究人员得以一窥人类在美洲的最早岁月"
+        },
+        {
+          "en": "25 minutes",
+          "zh": "25分钟"
+        },
+        {
+          "en": "videoEarth science and climate",
+          "zh": "视频 地球科学与气候"
+        },
+        {
+          "en": "‘Ice has a memory’ – an Inuit poem contemplates scientific exploration of Greenland",
+          "zh": "“冰是有记忆的”——一首因纽特诗篇对格陵兰岛科学探索的沉思"
+        },
+        {
+          "en": "28 minutes",
+          "zh": "28分钟"
+        },
+        {
+          "en": "videoEarth science and climate",
+          "zh": "视频 地球科学与气候"
+        },
+        {
+          "en": "Sand can be lava, coral, bones, even excrement. What’s on your favorite beach?",
+          "zh": "沙子可以是熔岩、珊瑚、骨骼，甚至是排泄物。你最喜欢的海滩上有什么？"
+        },
+        {
+          "en": "3 minutes",
+          "zh": "3分钟"
+        },
+        {
+          "en": "videoArchaeology",
+          "zh": "视频考古"
+        },
+        {
+          "en": "The story of the 16 bones that upended how we see our species",
+          "zh": "颠覆我们对自身物种认知的那16块骨头的故事"
+        },
+        {
+          "en": "7 minutes",
+          "zh": "7分钟"
+        }
+      ]
+    },
+    {
+      "source": "The Public Domain Review",
+      "link": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
+      "lang": "en",
+      "orig_title": "“Can You Feel the Angel?”: Rilke in Spain and the Spirit World",
+      "title": "“你能感受到天使吗？”：里尔克在西班牙与精神世界",
+      "category": "文学与传记",
+      "intro": "本文由学者桑德拉·里希特（Sandra Richter）撰写，回顾了奥地利大诗人里尔克在1912年的一次神秘西班牙之旅。此前，他在杜伊诺城堡的降神会上通过“自动写作”结识了一位自称来自托莱多的“神秘女子”，这段奇异的灵异体验与埃尔·格列柯的艺术交织，激发了他最具远见的诗歌创作。",
+      "clues": [
+        "里尔克与20世纪初欧洲知识分子的通灵术、超心理学及精神分析的复杂渊源",
+        "从杜伊诺城堡到西班牙托莱多：地理空间如何转化为了里尔克诗歌中的神秘主义景观"
+      ],
+      "read_time": "约 16 分钟",
+      "paragraphs": [
+        {
+          "en": "“Can You Feel the Angel?” Rilke in Spain and the Spirit World",
+          "zh": "“你能感受到天使吗？”：里尔克在西班牙与灵界"
+        },
+        {
+          "en": "In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle séance, promising to meet him in Toledo, on a bridge flanked by towers. To mark the centenary of the poet’s death, Sandra Richter recounts the Spanish adventure, during which Rilke feasted on the works of El Greco, communed with goats, and wrote some of his most visionary poetry.",
+          "zh": "1912年，在杜伊诺城堡的一场降神会上，一位神秘女子显灵，许诺在托莱多一座两端耸立着塔楼的桥上与赖纳·玛利亚·里尔克相见，里尔克随后启程前往西班牙。适逢这位诗人逝世一百周年纪念，桑德拉·里希特重述了这段西班牙历险记；在此期间，里尔克尽情汲取埃尔·格列柯杰作的养分，与山羊沟通心灵，并写下了他最具灵性的一些诗篇。"
+        },
+        {
+          "en": "December 9, 2026",
+          "zh": "2026年12月9日"
+        },
+        {
+          "en": "The Unknown Woman’s prophecy went like this: Red wine — glowing embers — steel — chains — churches — bloody chains.1",
+          "zh": "无名女子的预言是这样的：红酒——灼热的余烬——钢铁——锁链——教堂——血染的锁链。1"
+        },
+        {
+          "en": "In September and October of 1912, the Austrian poet Rainer Maria Rilke took part in several séances at Duino Castle while staying with his patron, Princess Marie of Thurn and Taxis. The mediums were Alexander (“Pascha”), a son of the Princess who was blessed with the gift, and another woman of his acquaintance. They made use of what was called a planchette, an oval board that was mounted on two rollers and had a pen threaded through it. That pen, secured with clamps or screws, would rest like a movable third leg on the sheet of paper placed underneath. The medium would then place their hand on top of the planchette and apply small amounts of pressure, which made the pen move around, thus producing markings on the paper. For the medium, whose view was obstructed by the board, those markings were impossible to see and difficult to control — an ideal instrument, then, for writing that was as if it were automatic, as if guided by the hand of a spirit. . .",
+          "zh": "1912年9月和10月，奥地利诗人Rainer Maria Rilke在造访其赞助人Princess Marie of Thurn and Taxis的Duino Castle期间，参加了几场降神会。灵媒是Princess那位天赋异禀的儿子Alexander (“Pascha”)，以及另一位他相识的女性。他们使用的是一种被称为planchette的工具，这是一种安装在两个滚轮上的椭圆形木板，中间穿插着一支笔。那支笔由夹子或螺丝固定，像一条可移动的“第三条腿”一样，立在下方铺着的纸上。灵媒随后将手放在planchette上方并轻轻施力，使笔随之移动，从而在纸上留下痕迹。对视线被木板遮挡的灵媒而言，这些痕迹既不可见也难以控制——因此，这成了一种理想的工具，用于进行那种仿佛是自动生成的、仿佛由神灵之手引导的写作……"
+        },
+        {
+          "en": "In the circles in which the Princess moved — filled with time-rich aristocrats and wealthy patrons as well as certain Surrealists and the Prague Circle of poets around Franz Kafka — the planchette was used for reasons of spiritualist, social, and literary interest. The Princess, a member of the Society for Psychical Research, liked to present herself as something of an expert in the field. She used the vocabulary of the initiated: on the night in question in Duino, for instance, she might have said that the group was “en rapport” with the astral realm.2",
+          "zh": "在这位公主出入的圈子里——其中既有闲暇充裕的贵族和富有的赞助人，也有某些超现实主义者以及围绕在 Franz Kafka 周围的布拉格诗人圈——人们出于通灵、社交和文学兴趣而使用占卜板。作为心理研究学会（Society for Psychical Research）的成员，公主喜欢以该领域的专家自居。她使用圈内人的术语：例如，在 Duino 的那个晚上，她可能会说，众人正与星光界处于“en rapport”（感应接通）的状态。2"
+        },
+        {
+          "en": "Rilke had been familiar with spiritualist ideas since childhood, by way of his mother. He had studied the work of parapsychologist Camille Flammarion and for a long time, as late as the age of twenty-three, had wanted to become one of Flammarion’s “initiates”.3 To that end, Rilke had sought advice from the spiritualist Karl Freiherr du Prel, to whom he gifted his early 1896–97 collection Christus / Elf Visionen (Visions of Christ).4 Rilke had also been fascinated by Karl Krall’s Elberfeld horses, which around the turn of the century had allegedly been capable of doing arithmetic and other mathematical operations. Rilke believed in the elevation of the human into the cosmic; to the Princess, he seemed like “a child exposed to the dark phantoms of the night, but also to sublime visions.”5 It was for good reason that she had dubbed him “Doctor Serafico”, in reference to the thirteenth-century mystic and theologian.6",
+          "zh": "里尔克从小就通过母亲熟悉了通灵论的思想。他研究过超心理学家Camille Flammarion的作品，并在很长一段时间里——直到23岁时——都想成为Flammarion的“入道者”之一。3为此，里尔克曾向通灵论者Karl Freiherr du Prel请教，并向其赠送了自己1896–97年间的早期作品集《基督/十一则幻象》（Christus / Elf Visionen）。4里尔克还对Karl Krall的“埃尔伯费尔德马”深感着迷，据称在世纪之交，这些马能够进行算术和其他数学运算。里尔克相信人类可以升华为宇宙性的存在；在公主看来，他就像“一个暴露在黑夜幽灵面前，却也面对着崇高幻象的孩子”。5她将他称为“Doctor Serafico”，以此指代那位13世纪的神秘主义者和神学家，这显然是有充分理由的。6"
+        },
+        {
+          "en": "To his friend and biographer Katharina Kippenberg, Rilke appeared to be some sort of “revenant”, capable of experiencing his own self outside of his body.7 Her evidence for this theory included an episode at Duino when, leaning against a tree, Rilke felt himself permeated by the tree’s vibrations. The psychoanalyst Lou Andreas-Salomé provided a rather sober diagnosis that Rilke was suffering from hysteria. Rilke himself greeted both spiritualism and psychoanalysis with curiosity, accepting both — but only insofar as they could stimulate his writing.",
+          "zh": "在 Rilke 的朋友兼传记作者 Katharina Kippenberg 看来，他似乎是某种“revenant”，能够体验到脱离肉身的自我。7 她为这一理论提供的证据包括在 Duino 发生的一段往事：当时 Rilke 倚靠在一棵树上，感到自己被树的震动所渗透。精神分析学家 Lou Andreas-Salomé 则给出了一个颇为冷静的诊断，认为 Rilke 患有癔症。Rilke 本人对通灵论和精神分析都抱有好奇，并对两者均予以接纳——但前提是它们能够激发他的创作。"
+        },
+        {
+          "en": "One night in Duino, following the séance’s rules, Rilke sat down at a table some distance from Pascha. He wrote down questions, to which the medium responded. The spiritualist gathering was impressed by Rilke’s elegantly phrased questions — and by the lovely and enigmatic, though not always comprehensible, answers they received. The Princess quipped that this Unknown Woman was speaking to Rilke in Rilkean. “What was your life like?” Rilke asked his spirit woman. “Hasty, cruel, and short”, she replied. Rilke asked: “Can you feel the angel?”8 She told him about a long-dead lady who had met Rilke as a child and who — stroking his head “with her large, lovely hands” — had conveyed to him an “indescribably strange sensation of happiness and peace”.9 The Unknown Woman then whispered: “In Toledo — you’ll be close to me there”, as if she were instructing Rilke that, by travelling to Spain, he would be able to recover that feeling.10 They arranged to meet in Toledo, on a bridge that had towers on either end. At a later séance, Rilke learned this Unknown Woman’s name: Rosemonde Trairieu. She was also, supposedly, from Bayonne.11",
+          "zh": "在杜伊诺的一个夜晚，里尔克遵循降神会的规则，坐在离 Pascha 稍远的一张桌子旁。他写下问题，灵媒则予以作答。降神会的参与者们对里尔克措辞优雅的提问印象深刻，也对那些优美、神秘，尽管并非总能被理解的回答感到惊叹。公主打趣道，这位“无名女子”是在用里尔克式的语言与里尔克对话。“你的一生是怎样的？”里尔克问他的灵界女子。“匆忙、残酷且短暂，”她回答道。里尔克问道：“你能感觉到天使吗？”8 她告诉他，有一位早已故去的女士曾在里尔克孩提时代见过他，她“用那双宽大、优美的手”抚摸他的头，向他传达了一种“难以言表的奇妙的幸福与安宁感”。9 随后，无名女子低语道：“在托莱多——你在那里会离我更近”，仿佛在指引里尔克，只要前往西班牙，他就能找回那种感觉。10 他们约定在托莱多的一座两端建有塔楼的桥上会面。在后来的一次降神会上，里尔克得知了这位无名女子的名字：Rosemonde Trairieu。据称，她来自 Bayonne。11"
+        },
+        {
+          "en": "The séances — the way they worked, what they produced — occupied Rilke’s thoughts. They might also have entertained him, but they did not surprise him.12 In any case, he felt a close connection to the spirits. The Unknown Woman’s travel suggestion was opportune, since Rilke had been wanting to visit Toledo for some time: to see the works of El Greco.13",
+          "zh": "降神会——其运作方式及产出的结果——占据了里尔克的思绪。这些活动或许也曾令他感到兴味盎然，但并未让他感到惊讶。12 无论如何，他觉得自己与那些灵体有着紧密的联系。那位“无名女子”提出的旅行建议正合时宜，因为里尔克一段时间以来一直想去托莱多：为了瞻仰格列柯的作品。13"
+        },
+        {
+          "en": "Rilke had been introduced to the artist around 1904, when Rilke’s friend, the Spanish painter Ignacio Zuloaga, had raved about him. In 1909, Rilke defended El Greco from some tedious commentary by art historian Julius Meier-Graefe, who believed that the artist merely marked the beginning of modern Spanish painting — Rilke saw this as an expression of Meier-Graefe’s “tactless, destructive admiration” for him.14 In 1911, Rilke viewed an entire wall of El Greco paintings in Munich, including his Laocoön: that pain-twisted body, those sublime Toledo hills. Encountering El Greco’s work, Rilke wrote in a letter to his publisher, was among the most important events in his life. He wanted to study it in depth.15 He tried to reproduce, in language, the chiaroscuro and the powerfully expressive visual imagery that he admired in El Greco.16 The city of Toledo, where El Greco passed away, had recently opened a museum in his honour. Naturally, Rilke decided to visit.",
+          "zh": "里尔克在1904年左右经人介绍结识了这位艺术家，当时里尔克的朋友、西班牙画家Ignacio Zuloaga对他推崇备至。1909年，里尔克曾为El Greco辩护，反驳艺术史学家Julius Meier-Graefe的一些乏味评论。后者认为这位艺术家仅仅标志着现代西班牙绘画的开端——里尔克认为这是Meier-Graefe对他“笨拙且具有破坏性的崇拜”的表现。14 1911年，里尔克在慕尼黑观赏了一整墙的El Greco画作，其中包括他的《Laocoön》：那因痛苦而扭曲的躯体，以及那些壮丽的Toledo山丘。里尔克在给出版商的一封信中写道，邂逅El Greco的作品是他一生中最重要的事件之一。他想要对其进行深入研究。15 他试图用语言再现他在El Greco作品中所钦佩的明暗对照法和极具表现力的视觉意象。16 El Greco去世的城市Toledo最近开设了一家纪念他的博物馆。自然而然地，里尔克决定前往参观。"
+        },
+        {
+          "en": "During Rilke’s time in Toledo, he was surprised to find El Greco’s paintings — which had so profoundly impressed him elsewhere — seemingly subsumed into the place itself. All they did, he felt, was unify the powerful impressions created by the desert-like landscape all around.17 Rilke, overwhelmed, gave this a metaphysical interpretation: Toledo, he wrote in a letter, “rises and rises and does not think of fulfilling anything.”18 He wrote to the Princess that he thought he could hear the language of the angels, who proclaimed a supreme order: “One cannot describe it to anyone; it is full of law.” According to legend, Rilke continued, on the fourth day of Creation God took the sun and positioned it directly above Toledo: “so very stellar is this extraordinary presence supposed to be in nature, so outward, so into space.” Everything — the vast landscape, the river, the bridges — appeared unfinished, as if work were still being done on it. Rilke walked along Calle Santo Tomé and Calle del Ángel to the Church of San Juan de los Reyes. From its walls, “resting on the cornices”, there hung chains that belonged to prisoners, or to those who had recently been freed. A brutal sight, which in Rilke’s eye — as so often — was transformed into something sublime.19",
+          "zh": "在里尔克身处托莱多期间，他惊讶地发现，格列柯的画作——那些曾在别处令他深受震撼的作品——似乎已消融于这片土地之中。他觉得，这些画作所做的一切，不过是将四周荒漠般的景观所带来的强烈印象整合在了一起。17 深受震撼的里尔克对此给出了一种形而上学的解释：他在一封信中写道，托莱多“不断升腾、升腾，全然不思圆满。”18 他写信给公主，说他觉得自己能听到天使的语言，他们在宣告一种至高无上的秩序：“无法向任何人描述；它充满了律令。”里尔克接着写道，根据传说，在创世的第四天，上帝取下太阳，将其直接安置在托莱多上空：“这种非凡的存在在自然中竟如此具有星辰之感，如此外向，如此深入空间。”一切事物——辽阔的景观、河流、桥梁——似乎都尚未完工，仿佛仍处于雕琢之中。里尔克沿着 Calle Santo Tomé 和 Calle del Ángel 走向圣若望皇家教堂（Church of San Juan de los Reyes）。在教堂的墙上，“悬于檐口之上”，垂挂着属于囚犯或近来获释者的锁链。这本是一幕残酷的景象，但在里尔克的眼中——正如往常一样——它被转化为了某种崇高之物。19"
+        },
+        {
+          "en": "Rilke felt Toledo to be a benevolent city, where the sick were cared for and the inhabitants looked after; at the same time, the surrounding countryside seemed so wild to him that he thought he might at any moment encounter a lion and “earn its allegiance through some involuntary gesture”.20 One night, Rilke was walking across a bridge when he saw a meteor streak across the sky: “O falling star, / once seen into from a bridge—: / Not to forget you. To endure.” Rilke wrote those lines in 1915, in Munich, remembering the scene. That poem is entitled “Death”.21",
+          "zh": "里尔克觉得托莱多是一座仁慈的城市，在那里病患得到照料，居民受到关怀；与此同时，周边的郊野在他看来又是如此荒野，以至于他觉得随时都可能遇到一头狮子，并“通过某种无意识的姿态赢得它的效忠”。20 一天晚上，里尔克正走过一座桥，这时他看到一颗流星划过天空：“哦，坠落的星，/ 曾从桥上望入其深处——：/ 莫要忘记你。去承受。”1915年，里尔克在慕尼黑回忆起这一场景，写下了这些诗句。那首诗的题目是《死亡》。21"
+        },
+        {
+          "en": "After four weeks in Toledo, Rilke had grown more at ease. He climbed nimbly up and down the city’s steep alleys; he studied Spanish. In Toledo, he discovered that he only really wanted to read the Old Testament, as he wrote to the saloniste Elsa Bruckmann: “One opens the Bible and continues reading in the landscape, a landscape that does not speak, but rather prophesies.”22 Rilke struggled with that quality, but accepted it. He felt small; the towering city put his own life into perspective.23 Everything was taking place “in the extraordinary”, he wrote to the Princess, “on a scale larger than life”.24 Rilke was struck by how reality and vision seemed to converge in everything — in nature, in architecture, in the art of El Greco. The exterior, he wrote in a different letter, possessed the “intensity of its interior equivalents”.25",
+          "zh": "在托莱多度过四周后，里尔克变得愈发自在。他身手敏捷地在城中陡峭的小巷里穿行；他还在学习西班牙语。在托莱多，他发现自己其实只想读《旧约》，正如他在给沙龙女主人 Elsa Bruckmann 的信中所写：“翻开圣经，继而在风景中读下去，那是一种并不言说、而是在预言的风景。”22 里尔克曾与这种特质角力，但最终接纳了它。他感到自身渺小；这座高耸的城市让他重新审视自己的生命。23 一切都发生在“非凡之中”，他在给公主的信中写道，“其尺度超乎寻常”。24 里尔克惊叹于现实与幻象似乎在万物中交汇——在自然中，在建筑中，在 El Greco 的艺术中。他在另一封信中写道，外部事物拥有“其内在对应物的强度”。25"
+        },
+        {
+          "en": "In one of the poems Rilke wrote in Toledo, he speaks as if in dialogue with his distant Unknown Woman:",
+          "zh": "在里尔克于托莱多创作的一首诗中，他仿佛在与他那遥远的“未知的女子”对话："
+        },
+        {
+          "en": "come when you should. All this will have been passing",
+          "zh": "在你该来的时候来吧。这一切都将一直流经"
+        },
+        {
+          "en": "through me and through me but for you to breathe.",
+          "zh": "我，流经我，只为让你呼吸。"
+        },
+        {
+          "en": "I’ve gazed at it so long now with the gaze",
+          "zh": "我已注视它如此之久，用那"
+        },
+        {
+          "en": "of poverty for your sake, and, as though",
+          "zh": "为你而生的贫穷目光，而且，仿佛"
+        },
+        {
+          "en": "you had begun to drink it in, have loved it.",
+          "zh": "你已开始将其饮下，我也已爱上了它。"
+        },
+        {
+          "en": "And yet: when I remember that all this—",
+          "zh": "然而：当我记起这一切——"
+        },
+        {
+          "en": "myself, stars, flowers, and the exquisite",
+          "zh": "我自己、星辰、花朵，以及那优美的"
+        },
+        {
+          "en": "dart of a bird from after-nodding bough,",
+          "zh": "鸟儿从余颤未定的枝头飞掠的姿态，"
+        },
+        {
+          "en": "the haughtiness of clouds, and what the wind",
+          "zh": "云朵的傲慢，以及那风"
+        },
+        {
+          "en": "at night could do to me, transporting me",
+          "zh": "在深夜对我所能做的一切，将我传送"
+        },
+        {
+          "en": "from this to that existence,—that all this,",
+          "zh": "从这一种存在到那一种存在，——这一切，"
+        },
+        {
+          "en": "self-portion by self-portion (for I am,",
+          "zh": "一部分又一部分地自我（因为我，"
+        },
+        {
+          "en": "am what the murmuring of swallowed drinks",
+          "zh": "是那吞下的饮品发出的低语"
+        },
+        {
+          "en": "left in my ear, am the sweet taste which once",
+          "zh": "留在我耳畔的，是那曾经的甜美滋味"
+        },
+        {
+          "en": "a luscious fruit expended on my lips),—",
+          "zh": "一颗在唇间消融的甘美果实），——"
+        },
+        {
+          "en": "that all this, if you ever really came,",
+          "zh": "这一切，如果你真的来了，"
+        },
+        {
+          "en": "all this, back to the child’s low-ranging glance",
+          "zh": "这一切，回到孩子那视线低浅的一瞥中"
+        },
+        {
+          "en": "into the flower-cups when the grass was tall,",
+          "zh": "钻进草深处的花盏里，"
+        },
+        {
+          "en": "back even to some smiling of my mother’s",
+          "zh": "甚至追溯到我母亲的一丝微笑，"
+        },
+        {
+          "en": "which I perhaps, so crowded with your presence,",
+          "zh": "那微笑也许我，因满心都是你的存在，"
+        },
+        {
+          "en": "look on as something pilfered,—that all this",
+          "zh": "眼看着这一切被窃走，——这一切"
+        },
+        {
+          "en": "I then must inexhaustibly outgive,",
+          "zh": "我便必须源源不断地倾其所有，"
+        },
+        {
+          "en": "daylong, nightlong, all this unsparingly",
+          "zh": "日以继夜，将这一切毫无保留"
+        },
+        {
+          "en": "assimilated nature,—never knowing",
+          "zh": "被同化的自然，——永远不知"
+        },
+        {
+          "en": "whether what glows in you is mine . . .26",
+          "zh": "在你体内发光的究竟是不是我……26"
+        },
+        {
+          "en": "The beings, here, are in a constant state of metamorphosis — they merge into one another: Rilke’s speaker himself becomes “the sweet taste” that a fruit once “expended” on his lips. His synaesthetic imagery evokes a sense of cosmic interconnectedness. He wonders how far this interconnectedness extends; he wonders if everything really is one, and if the poem’s addressee is really part of this unity, or if she is just a woman who is “not listening”.",
+          "zh": "这里的存在处于持续的形变之中——它们彼此融为一体：里尔克的抒情主人公自己化为了水果曾在他的唇齿间“释放”过的“甘甜”。他那通感式的意象唤起了一种宇宙间相互连结的感觉。他禁不住思索这种连结究竟延伸得有多远；他思索万物是否真的合为一体，这首诗的倾诉对象是否真的是这种统一体的一部分，抑或她只是一个“听而不闻”的女子。"
+        },
+        {
+          "en": "Rilke wandered about Toledo, suffering from the climate. Clear weather gave way to oppressive masses of charged air, huge thunderstorms, and dramatic fluctuations in temperature. He threw an object off a bridge in honour of his Unknown Woman, but she did not appear. Even when he travelled to Bayonne, he could find neither the Woman nor her grave — he did, though, see two more paintings by El Greco.27 Rilke continued on to Córdoba, where he visited the Great Mosque. Yet it was only after reaching Ronda that he could re-establish contact with his higher beings.",
+          "zh": "里尔克在托莱多四处游荡，饱受当地气候的折磨。晴朗的天气转为压抑的带电气团、巨大的雷暴以及剧烈的气温波动。他为了自己心中的“未知女性”将一件物品扔下了桥，但她并没有出现。甚至当他前往巴约讷时，他也既没能找到这位女性，也没找到她的墓——不过，他的确又看到了两幅埃尔·格列考的画作。27 里尔克接着前往科尔多瓦，在那里参观了大清真寺。然而，直到抵达龙达，他才重新与自己心中的高级存在建立联系。"
+        },
+        {
+          "en": "The small city of Ronda was spectacularly situated. Its old town stood on a rocky plateau; its new town, home to an eighteenth-century bullring, lay across a deep gorge.28 The surrounding countryside was rural, full of pastures. Rilke walked barefoot. In a letter he wrote to his daughter, he describes how, among the holm oaks, he encountered herds of goats with herdsmen, to whom he bid a good morning in Spanish. One curious goat appeared before him, eyeing him up suspiciously: “as if she were certain that what I held so intently before my eyes was a letter actually addressed to her: Dear Mrs. Goat So-And-So. (But she is wrong.)”29",
+          "zh": "隆达这座小城地理位置极其壮观。它的老城区伫立在岩石高原之上；新城区则隔着一条深谷与之遥遥相望，那里有一座建于18世纪的斗牛场。28 周围是田园风光，布满了牧场。里尔克赤脚行走。在写给女儿的一封信中，他描述了自己在冬青栎树林间遇到几群山羊和牧羊人，并用西班牙语向他们道早安的情景。一只好奇的山羊出现在他面前，带着怀疑的眼神上下打量着他：“就仿佛她十分确信，我眼前如此专注拿着的其实是一封写给她的信：亲爱的某某山羊太太。（但她错啦。）”29"
+        },
+        {
+          "en": "Here, in the crisp mountain air of southern Spain, Rilke found peace. He started writing again. He spent the whole winter at the Hotel Reina Victoria, where he took an attic room with fabulous views of the countryside. He wrote a short piece about the town’s white houses, which seemed to stretch out into the landscape; he imagined its beggars “upon the track of sacred kindliness”.30 As elsewhere in his work, the presence of beggars occasions a drift into sublimity. Rilke wanted to translate Ronda’s street scenes into the realm of the fantastic. His “Spanish Trilogy” of poems turned to bucolic subject matter — like the goatherds he had described for his daughter. In a hypothetical turn, the poem’s speaker becomes a goatherd himself and extols rural life:",
+          "zh": "在这里，西班牙南部清新凛冽的山间空气让里尔克（Rilke）找到了平静。他重新开始了写作。整个冬天他都住在维多利亚女王酒店（Hotel Reina Victoria），租下了一间能饱览乡村绝美风光的阁楼。他写过一篇关于小镇白色房屋的短文，那些房屋仿佛绵延融入了周围的风光之中；他将小镇上的乞丐想象成“踏上了神圣善意的足迹”。30 正如在他其他作品中一样，乞丐的出现总会引发一种向崇高境界的升华。里尔克渴望将隆达（Ronda）的街景转化为奇幻之境。他的诗作《西班牙三部曲》（“Spanish Trilogy”）转向了田园题材——比如他曾向女儿描述过的牧羊人。在假想的转折中，诗中的叙述者自己变成了一名牧羊人，并热烈赞美乡村生活："
+        },
+        {
+          "en": "Let me feel stony, and let",
+          "zh": "就让我感觉如石头般坚硬吧，让"
+        },
+        {
+          "en": "the shepherd’s daily task seem possible to me,",
+          "zh": "牧羊人每日的劳作在我看来尚能胜任，"
+        },
+        {
+          "en": "as he moves about and tans and with measuring stone-throw",
+          "zh": "当他四处踱步、晒黑皮肤，并用精准投出的石头"
+        },
+        {
+          "en": "mends the hem of his flock where it grows ragged.",
+          "zh": "缝补着他那渐显破败的羊群的边缘。"
+        },
+        {
+          "en": "His slow but laborious walk, his pensive body,",
+          "zh": "他那缓慢而吃力的步伐，他沉思的躯体，"
+        },
+        {
+          "en": "his glorious standing-still! Even to-day a god",
+          "zh": "他那庄严的驻足！直到今天，一位神明"
+        },
+        {
+          "en": "might secretly enter that form and not be diminished.31",
+          "zh": "可能会秘密进入那种形式而无所损耗。31"
+        },
+        {
+          "en": "It was in Ronda that Rilke also composed the first thirty-one lines of the sixth Duino Elegy. In doing so, he drew on motifs from Ancient Egypt and from the biblical legend of Samson: the fig tree, whose blossoms represent fertility; the chariot at Karnak; the hero who stands near the young dead; and the fantasy of an adult who turns back into a child, once more reading legendary tales and once more believing them: “Might I once more take on my boyish form, / Seated and leaning in the future’s arms, / And read of Samson, how his mother’s womb / At first gave birth to nothing, — then to all.”32 The images that emerge are charged with mysticism and myth.",
+          "zh": "里尔克也是在龙达创作了《杜伊诺哀歌》第六首的前三十一行。在创作过程中，他汲取了古埃及和参孙的圣经传说中的母题：象征生育的无花果树；卡纳克的战车；站在早逝者身旁的英雄；以及一个成年人重新变成孩子的幻想——再次阅读那些传奇故事并再次相信它们：“愿我能再次披上少年的身形，/ 坐在未来臂弯中依偎倾听，/ 读到参孙，看他母亲的腹中/ 先是空无一物，——接着产下万能。”32 浮现出的意象充满了神秘主义和神话色彩。"
+        },
+        {
+          "en": "Madrid, by contrast, struck Rilke as worldly and banal. “Madrid is like a mouth in which a dentist is working, open and full of unease”, he wrote. “Everywhere, something is missing, and is painfully replaced.”33 The Prado was only moderately to his taste. He had little appreciation for Velázquez; after his experience in Toledo, the El Grecos seemed not in their rightful place. The Goyas, however, did appeal to him.",
+          "zh": "相比之下，马德里给里尔克的印象则是世俗而平庸的。“马德里就像一张正在接受牙医治疗的嘴，大张着且充满了不安，”他写道。“到处都有所缺失，而这种缺失又被痛苦地填补着。”33 普拉多博物馆并不太合他的胃口。他对委拉斯开兹缺乏欣赏；在经历过托莱多之后，格列柯的作品也显得并非各得其所。不过，戈雅的作品确实吸引了他。"
+        },
+        {
+          "en": "Sobered, but pleased with what he had written, Rilke returned to Paris. He still hoped to find his Unknown Woman, tried to acquire a planchette, sought out a clairvoyant — all to no avail.34 Rilke did learn, thanks to “a newspaper with an unsavoury illustration”, about the so-called materialisations being performed by the parapsychologist Albert von Schrenck-Notzing, then extremely popular among those elements of Munich society who were interested in the spiritual.35",
+          "zh": "虽然情绪有所收敛，但对自己所写的内容感到满意，里尔克返回了巴黎。他仍希望找到他的“无名女人”，尝试购买一块占卜板，拜访了一位明察者——然而这一切都徒劳无功。34 托“一份带有不雅插图的报纸”之福，里尔克确实了解到有关灵学家阿尔伯特·冯·施伦克-诺钦正在进行的所谓“物质化”现象，这在当时慕尼黑社会中对灵性感兴趣的群体里极其受欢迎。35"
+        },
+        {
+          "en": "The news report left Rilke indignant. “I am willing to let any spirit speak; if it has the expansive power and the need to burst into my life”, he wrote to the Princess. “But simply scattering this spirit-sugar about so that God knows what cast-off, unwelcome rabble of spirits might come creeping across”36 — well, that was just tasteless and dreary. “You must understand that this is not directed against the ‘Unknown Woman’”, Rilke clarified. “She had that expansive power, and even if I never hear from her again, she will remain with me as something suspended somewhere, in communion with everything that remains suspended around us. Even to attract her, however, I would not take the slightest step.”37",
+          "zh": "这则新闻报道让里尔克感到愤慨。“我愿意让任何灵体发声，只要它具有开阔的力量，并且有闯入我生活的需要，”他在写给亲王的信中说道。“但把这种‘精神之糖’到处乱撒，好让鬼知道什么被抛弃的、不受欢迎的灵体乌合之众爬过来”36——这简直既无趣又乏味。“你必须明白，这不是针对‘未知的女人’，”里尔克澄清道。“她具有那种开阔的力量，哪怕我再也听不到她的消息，她也会作为某种悬置于某处的事物留在我身边，与周围所有悬置的事物融为一体。然而，哪怕是为了吸引她，我也不会采取哪怕是微不足道的行动。”37"
+        },
+        {
+          "en": "Honourable spirits, Rilke quipped, must have better things to do than haunt dinner parties. He was distancing himself from the social practices of spiritualism — which nevertheless found their way into his poetry — while continuing to observe the clairvoyant scene closely. In 1922, he was excited about a newly published book, Waldemar von Wasielewski’s Telepathie und Hellsehen (Telepathy and Clairvoyance), which attempted a scientific examination of telepathic abilities. Rilke enthused in a letter to Wasielewski that these phenomena were emerging “from the realm of ambiguity” and becoming open to serious consideration.38 He continued to believe in the supernatural — provided, of course, that it was natural. Wasielewski had tested his own wife’s telepathic abilities after seeing them in action. Such things were possibly real, but whatever was merely conveyed by mediums or invented for social gatherings did not count.",
+          "zh": "里尔克曾调侃道，尊贵的亡灵肯定有更重要的事情要做，而不是在晚宴上出没。他当时正与通灵术的社交活动保持距离——尽管这些活动最终还是渗透进了他的诗歌之中——同时却又继续密切关注着明察超常现象的风潮。1922年，他对一本刚出版的新书——瓦尔德马尔·冯·瓦西列夫斯基（Waldemar von Wasielewski）所著的《心灵感应与千里眼》（Telepathie und Hellsehen）——感到兴奋不已，该书试图对心灵感应能力进行科学的检验。里尔克在给瓦西列夫斯基的一封信中热情地写道，这些现象正在“从模糊不清的领域中”脱颖而出，并开始迎来被认真对待的契机。38 他依然相信超自然现象——当然，前提是它是自然的。瓦西列夫斯基在亲眼见证了自己妻子的心灵感应能力后，对其实验了一番。这些事情可能是真实的，但任何仅仅通过灵媒传递或为社交聚会而虚构出来的事物都不在此列。"
+        },
+        {
+          "en": "Rilke’s thinking around this time inverted the conventional perception of the world. He wrote in a 1924 letter that “our customary consciousness” inhabits only the “tip of the pyramid”, while “cosmic existence” — true existence — takes place beneath it, extending into far more breadth and depth, independent of space and time. We humans could not and would not perceive all that.39 The mode of existence that he sought to trace belonged to the mystical realm — a realm from which, again and again, the thing that Rilke hoped for might emerge: a turning point, a transformation. Rilke was, in spiritualist terms, a poet of the unconscious. In psychoanalytical terms, he was a poet of the subconscious.",
+          "zh": "里尔克这一时期的思想颠覆了人们对世界的传统认知。他在1924年的一封信中写道，“我们习以为常的意识”仅栖息于“金字塔的尖端”，而“宇宙的存在”——真正的存在——则在其下方展开，向更广阔、更深邃的维度延伸，超越了空间与时间和限制。我们人类无法也不可能感知到这一切。39他试图追寻的存在方式属于神秘的领域——正是在这个领域里，里尔克所期盼的事物一次次地涌现：一个转折点，一次蜕变。用唯灵论的话语来说，里尔克是一位无意识的诗人；用精神分析的话语来说，他是一位潜意识的诗人。"
+        },
+        {
+          "en": "Sandra Richter has been Professor of German Literature at the University of Hamburg since October 2025 and Director of the German Literature Archive in Marbach since 2019. She is the author of Rainer Maria Rilke oder Das offene Leben: Eine Biographie (Rainer Maria Rilke; Or, an Open Life: A Biography, 2025). Her publications also include Eine Weltgeschichte der deutschsprachigen Literatur (A World History of German-Language Literature, 2017). The exhibition Und dann und wann ein weißer Elefant. Rilkes Welten (And Every Now and Then a White Elephant: Rilke’s Worlds) is on view at the Museum of Modern Literature in Marbach until January 2027.",
+          "zh": "桑dra·里希特（Sandra Richter）自2025年10月起担任汉堡大学德意志文学教授，自2019年起担任马尔巴赫德意志文学档案馆馆长。她是《里尔克或开放的生活：一部传记》（*Rainer Maria Rilke oder Das offene Leben: Eine Biographie*，2025年）一书的作者。她的出版物还包括《德语文学世界史》（*Eine Weltgeschichte der deutschsprachigen Literatur*，2017年）。展览“偶尔一头白象：里尔克的世界”（*Und dann und wann ein weißer Elefant. Rilkes Welten*）目前正在马尔巴赫现代文学博物馆展出，展期至2027年1月。"
+        },
+        {
+          "en": "Alexander Wells is a nonfiction writer, editor, and translator living in Berlin. His essays and reviews have been published by The Guardian, The Drift, History Today, and Poetry, among others. His first book, Die Vögel Australiens (The Birds of Australia), is forthcoming with Matthes & Seitz Berlin.",
+          "zh": "亚历山大·威尔斯（Alexander Wells）是一位居住在柏林的非虚构作家、编辑和翻译家。他的散文和书评曾发表在《卫报》、《The Drift》、《今日历史》以及《诗歌》等刊物上。他的第一本著作《澳大利亚的鸟类》（Die Vögel Australiens）即将由柏林马特斯与塞茨出版社（Matthes & Seitz Berlin）出版。"
+        },
+        {
+          "en": "Excerpted and translated by Alexander Wells from Sandra Richter, Rainer Maria Rilke oder Das offene Leben. Eine Biographie © Insel Verlag Anton Kippenberg GmbH & Co. KG, Berlin, 2025, pp. 221–29.",
+          "zh": "由亚历山大·威尔斯（Alexander Wells）摘译自桑德拉·里希特（Sandra Richter）著《莱纳·玛利亚·里尔克或开放的生活：传记》（Rainer Maria Rilke oder Das offene Leben. Eine Biographie），© Insel Verlag Anton Kippenberg GmbH & Co. KG, 柏林，2025年，第221–229页。"
+        },
+        {
+          "en": "Enjoyed this piece? We need your help to keep publishing.",
+          "zh": "喜欢这篇文章吗？我们需要您的帮助来维持出版。"
+        },
+        {
+          "en": "The PDR is a non-profit project kept alive by reader donations – no ads, no paywalls, just the generosity of our community. It’s a really exciting model, but we need your help to keep it thriving. Visit our support page to become a Friend and receive our themed postcard packs. Or give a one-off donation. Already a supporter? A huge thank you for making all this possible.",
+          "zh": "PDR 是一个依靠读者捐赠维持的非营利项目——没有广告，没有付费墙，只有我们社区的慷慨支持。这是一个非常令人兴奋的模式，但我们需要您的帮助来维持它的蓬勃发展。访问我们的支持页面成为“之友”，即可获赠我们的主题明信片套装。或者进行一次性捐赠。已经是支持者了？非常感谢您让这一切成为可能。"
+        }
+      ]
+    }
+  ],
+  "vocab": []
+}
