@@ -2,7 +2,7 @@
   "no": "011",
   "date": "2026-12-10",
   "display_date": "12月10日",
-  "count": 2,
+  "count": 3,
   "articles": [
     {
       "source": "Aeon",
@@ -407,7 +407,164 @@
           "zh": "PDR 是一个依靠读者捐赠维持的非营利项目——没有广告，没有付费墙，只有我们社区的慷慨支持。这是一个非常令人兴奋的模式，但我们需要您的帮助来维持它的蓬勃发展。访问我们的支持页面成为“之友”，即可获赠我们的主题明信片套装。或者进行一次性捐赠。已经是支持者了？非常感谢您让这一切成为可能。"
         }
       ]
+    },
+    {
+      "source": "The Marginalian",
+      "link": "https://www.themarginalian.org/2026/11/30/fernando-pessoa-sleep/",
+      "lang": "en",
+      "orig_title": "Sleep and the Meaning of Life: Fernando Pessoa on the Existential Dimension of the Horizontal Hours",
+      "title": "睡眠与生命意义：佩索阿论卧眠时光的存在维度",
+      "category": "哲学",
+      "intro": "在崇尚生产力的现代文化中，睡眠常被视作效率的牺牲品，但它不仅关乎生理复原，更触及生存的形而上维度。葡萄牙诗人佩索阿在《不安之书》中借由失眠的体验，揭示了睡眠作为“解构自我”与融于无限的通道。当睡眠暂停了自我意识的执念，人类得以摆脱理性的控制，重回纯粹的存在状态与孩童般的圣洁。",
+      "clues": [
+        "费尔南多·佩索阿《不安之书》中关于“无我”（Unselfing）与存在焦虑的文学表达",
+        "从卡夫卡到佩索阿：失眠在现代文学中的形而上意味与创造力隐喻"
+      ],
+      "read_time": "约 5 分钟",
+      "paragraphs": [
+        {
+          "en": "Sleep and the Meaning of Life: Fernando Pessoa on the Existential Dimension of the Horizontal Hours",
+          "zh": "睡眠与生命的意义：费尔南多·佩索阿（Fernando Pessoa）论横卧时光的存在维度"
+        },
+        {
+          "en": "By Maria Popova",
+          "zh": "作者：Maria Popova"
+        },
+        {
+          "en": "One of the most important things I have learned about living is that, in any life of purpose and creative vitality, you must be as religious and disciplined about your sleep as about your work. And yet one of the great self-betrayals of our culture is the way it wears the lack of sleep as a badge of honor on the lapel of the ego of achievement — the cult of productivity gone past the sacrifice of presence, sacrificing even that precious nightly absence of conscious thought and metabolic urgency necessary to recover, to reset, to recalibrate so that we may begin again, in the deepest sense, in the new day.",
+          "zh": "关于生活，我学到的最重要的一点是：在任何充满目标感与创造活力的生命中，你必须像对待工作一样，虔诚且自律地对待睡眠。然而，我们文化中最大的自我背叛之一，便是将睡眠不足视为一种荣誉勋章，佩戴在追求成就的自我意识的翻领上——这种对生产力的狂热崇拜已经不仅是在牺牲“当下”，甚至牺牲了每晚那宝贵的、没有意识活动和代谢压力的“空白期”，而这种状态对于恢复、重置和自我校准至关重要，唯有如此，我们才能在最深层的意义上，在新的一天重新出发。"
+        },
+        {
+          "en": "Trouble sleeping both troubles living and signals a troubled life — because sleep is how most of the body’s physical systems recover; because, ever since evolution invented REM in the bird brain, it has been helping us regulate our negative emotions; because sleep goes beyond the physical, the mental, and the emotional to touch the existential.",
+          "zh": "睡眠困扰既让生活变得艰难，也预示着生活的困顿——因为睡眠是身体大部分物理系统恢复的方式；因为自从进化在鸟类大脑中创造出快速眼动睡眠（REM）以来，它一直在帮助我们调节负面情绪；因为睡眠超越了身体、心理和情感层面，触及了关乎存在的维度。"
+        },
+        {
+          "en": "No one has written more passionately or more perceptively about that existential dimension of sleep than the Portuguese poet and philosopher Fernando Pessoa (June 13, 1888–November 30, 1935) throughout The Book of Disquiet (public library) — the posthumously published masterpiece that also gave us Pessoa on how to be a good explorer in the lifelong expedition to yourself, the trouble with love, and how to unself into who you really are.",
+          "zh": "关于睡眠的这一存在维度，没有人比葡萄牙诗人、哲学家 Fernando Pessoa (June 13, 1888–November 30, 1935) 在整本《The Book of Disquiet》（公共图书馆）中写得更充满激情或更具洞察力了——这部死后出版的杰作也带给我们 Pessoa 关于如何在终身的自我探索之旅中做一名优秀的探险家、关于爱情的烦恼，以及如何摆脱自我、回归真实自我的思考。"
+        },
+        {
+          "en": "Pessoa recognizes that, more than a biological impediment, all those unsolved disquietudes and subtle estrangements from ourselves that keep the eyelids from closing the curtain on the day are emissaries of our existential angst. Wrestling with his own, he writes:",
+          "zh": "Pessoa 意识到，那些让眼睑无法为这一天拉上帷幕的、所有未解决的不安以及与自我的微妙疏离，不仅仅是生理上的障碍，更是我们存在性焦虑的使者。在与自己的焦虑搏斗时，他写道："
+        },
+        {
+          "en": "I’m going to life’s bed wide awake, unaccompanied and without peace, in the ebb and flow of my confused consciousness, like two tides in the black night where the destinies of nostalgia and desolation meet.",
+          "zh": "我清醒着走向生活宽广的床榻，孤身一人，心无宁日，任由迷乱的意识起伏跌宕，恰似黑夜中交汇着乡愁与绝望命运的股股暗潮。"
+        },
+        {
+          "en": "While Kafka is reverencing the creative power of insomnia a dozen degrees of latitude north, Pessoa discovers in his sleeplessness a strange metaphysical power:",
+          "zh": "正当卡夫卡在几十个纬度以北对失眠的创造力顶礼膜拜时，佩索阿也在他的失眠中发现了一种奇异的形而上学力量："
+        },
+        {
+          "en": "The clock in the back of the deserted house (everyone’s sleeping) slowly lets the clear quadruple sound of four o’clock in the morning fall. I still haven’t fallen asleep, and I don’t expect to. There’s nothing on my mind to keep me from sleeping and no physical pain to prevent me from relaxing, but the dull silence of my strange body just lies there in the darkness, made even more desolate by the feeble moonlight of the street lamps. I’m so sleepy I can’t even think, so sleepless I can’t feel. Everything around me is the naked, abstract universe, consisting of nocturnal negations. Divided between tired and restless, I succeed in touching — with the awareness of my body — a metaphysical knowledge of the mystery of things.",
+          "zh": "这座空屋深处的钟（大家都睡了）缓缓洒出凌晨四点清澈的四重报时声。我依然没有睡着，也不指望能睡着。我脑海里没有什么事让我无法入眠，也没有肉体上的痛苦阻止我放松，但我这具陌生躯体那沉闷的静默只是躺在黑暗中，被路灯微弱的月光衬托得愈发荒凉。我困得甚至无法思考，又失眠得毫无知觉。我周遭的一切都是赤裸的、抽象的宇宙，由夜间的虚无所构成。在疲惫与不安之间，我成功地——凭藉对身体的感知——触及了对万物奥秘的形而上认知。"
+        },
+        {
+          "en": "The portal into that mystery, Pessoa realizes, is the cessation of selfing that marks waking life:",
+          "zh": "佩索阿意识到，通往那个奥秘的入口，正是标志着清醒生活的“自我化”过程的停止："
+        },
+        {
+          "en": "To cease, to sleep, to replace this intermittent consciousness with better, melancholy things, whispered in secret to someone who doesn’t know me! … To cease, to be the ebb and flow of a vast sea, fluidly skirting real shores, on a night in which one really sleeps! … To cease, to be unknown and external, a swaying of branches in distant rows of trees, a gentle falling of leaves, their sound noted more than their fall, the ocean spray of far-off fountains, and all the uncertainty of parks at night, lost in endless tangles, natural labyrinths of darkness! … To cease, to end at last, but surviving as something else: the page of a book, a tuft of dishevelled hair, the quiver of the creeping plant next to a half-open window, the irrelevant footsteps in the gravel of the bend, the last smoke to rise from the village going to sleep, the wagoner’s whip left on the early morning roadside… Absurdity, confusion, oblivion — everything that isn’t life…",
+          "zh": "停止，睡眠，用更好、更忧伤的事物来取代这断断续续的意识，低声诉说给一个不认识我的人听！……停止，去成为浩瀚大海的涨落，顺滑地绕过真实的海岸，在一个真正沉睡的夜晚！……停止，变得未知而外在，成为远方林木中枝桠的摇曳、落叶的轻柔飘零——人们注意到它们的沙沙声胜过它们的坠落——成为远方喷泉的水雾，以及夜色中公园的一切不确定性，迷失在无尽的纠葛、黑暗的天然迷宫里！……停止，终于结束，却以某种别的方式存活：书中的一页、一绺蓬乱的头发、半开窗户旁蔓生植物的颤动、弯道沙砾上无关紧要的脚步声、沉睡村庄升起的最后一缕炊烟、遗落在清晨路旁的马车夫长鞭……荒谬，混乱，遗忘——一切不是生命的事物……"
+        },
+        {
+          "en": "Behind me, on the other side of where I’m lying down, the silence of the house touches infinity.",
+          "zh": "在我身后，在我躺下的地方的另一侧，房子的寂静触及了无限。"
+        },
+        {
+          "en": "It is sleep, Pessoa comes to believe, that most readily allows us to empty ourselves of our selves and touch the infinite:",
+          "zh": "佩索阿渐渐相信，正是睡眠，最能让我们掏空自我并触及无限："
+        },
+        {
+          "en": "There are moments when the emptiness of feeling oneself live attains the consistency of a positive thing. In the great men of action, namely the saints, who act with all of their emotion and not just part of it, this sense of life’s nothingness leads to the infinite. They crown themselves with night and the stars, and anoint themselves with silence and solitude. In [them] the same feeling leads to the infinitesimal; sensations are stretched, like rubber bands, to reveal the pores of their slack, false continuity… And in these moments both types of men love sleep, as much as the common man who doesn’t act and doesn’t not act, being a mere reflection of the generic existence of the human species. Sleep is fusion with God, Nirvana, however it be called. Sleep is the slow analysis of sensations, whether used as an atomic science of the soul or left to doze like a music of our will, a slow anagram of monotony.",
+          "zh": "有时，那种感到自己活着的空虚感会转化为一种实质的东西。在伟大的行动者，即圣徒身上，这种全情投入而非部分投入行动的人身上，生命虚无的感知通向了无限。他们为自己加冕以黑夜与群星，用寂静与孤独为自己涂抹圣油。而在[他们]这类人身上，这种感觉通向了无穷小；感官被拉伸，如同橡皮筋，暴露出其松弛、虚假连续性的毛孔……而在这些时刻，两类人都热爱睡眠，就像那个既不行动也不非行动、仅仅是人类物种普遍存在的虚影的普通人一样。睡眠是与上帝的融合、涅槃，无论它被称作什么。睡眠是对感官的缓慢剖析，无论它是被当作灵魂的原子科学，还是任由其像我们意志的音乐一样打盹，成为单调缓慢的字谜。"
+        },
+        {
+          "en": "Pessoa eventually experiences one such moment himself — a moment of profound unselfing, on the other side of which he comes to feel that one is most awake to life, to its essence and its mystery, when asleep:",
+          "zh": "佩索阿最终也经历了这样一个时刻——一个深刻忘我的时刻，跨过这个时刻，他开始觉得，人在睡觉时才是对生活、对生活的本质及其奥秘最清醒的时刻："
+        },
+        {
+          "en": "It was just a moment, and I saw myself. I can no longer even say what I was. And now I’m sleepy, because I think — I don’t know why — that the meaning of it all is to sleep.",
+          "zh": "那只是一瞬间，我看到了自己。我甚至说不出那时我是什么。而现在我困了，因为我觉得——我不知道为什么——这一切的意义就是睡觉。"
+        },
+        {
+          "en": "This may be so because meaning is so often muddled by interpretation, but sleep disables the whipping hand of the analytical mind, quells all the rationalizations that pass for reason, returns us to a state of pure being before the storying of identities and opinions. Pessoa writes:",
+          "zh": "情况或许正是如此，因为意义往往会被解释弄得混浊，但睡眠却能废除分析之脑挥舞的鞭子，平息所有以理性自居的诡辩，让我们回到身份与观点开始编造故事之前的纯粹存在状态。佩索阿写道："
+        },
+        {
+          "en": "When asleep we all become children again. Perhaps because in the state of slumber we can do no wrong and are unconscious of life, the greatest criminal and the most self-absorbed egotist are holy, by a natural magic, as long as they’re sleeping.",
+          "zh": "当我们入睡时，我们都重新变成了孩子。也许是因为在睡眠的状态下，我们不会做错事，对生活也毫无意识，所以无论是最大的罪犯还是最自私的利己主义者，只要他们在睡觉，就会通过一种自然的魔法变得圣洁。"
+        },
+        {
+          "en": "[…]",
+          "zh": "[…]"
+        },
+        {
+          "en": "All life is a dream. No one knows what he’s doing, no one knows what he wants, no one knows what he knows. We sleep our lives, eternal children of Destiny. That’s why, whenever this sensation rules my thoughts, I feel an enormous tenderness that encompasses the whole of childish humanity, the whole of sleeping society, everyone, everything.",
+          "zh": "人生皆如梦。没有人知道自己在做什么，没有人知道自己想要什么，没有人知道自己知道什么。我们浑浑噩噩地度过一生，做着命运永远的孩子。正因如此，每当这种感触主宰我的思绪时，我都会感到一种巨大的温柔，它包容了整个幼稚的人类、整个沉睡的社会、每一个人以及万事万物。"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "Published November 30, 2026",
+          "zh": "发布于 2026年11月30日"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "https://www.themarginalian.org/2026/11/30/fernando-pessoa-sleep/",
+          "zh": "https://www.themarginalian.org/2026/11/30/fernando-pessoa-sleep/"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        }
+      ]
     }
   ],
-  "vocab": []
+  "vocab": [
+    {
+      "word": "flourish",
+      "phonetic": "/ˈflɜːrɪʃ/",
+      "meaning": "繁荣，蓬勃发展",
+      "example_en": "As Rose explains, these findings may point to a new theory of what Palaeolithic humans needed to flourish.",
+      "example_zh": "正如罗斯所解释的那样，这些发现可能指向了一个关于旧石器时代人类繁衍生息所需条件的新理论。",
+      "source": "Aeon"
+    },
+    {
+      "word": "sublime",
+      "phonetic": "/səˈblaɪm/",
+      "meaning": "崇高的，超凡脱俗的",
+      "example_en": "To the Princess, he seemed like \"a child exposed to the dark phantoms of the night, but also to sublime visions.\"",
+      "example_zh": "在王妃看来，他就像“一个既暴露在黑夜幽灵面前，又能看到崇高幻象的孩子”。",
+      "source": "The Public Domain Review"
+    },
+    {
+      "word": "permeate",
+      "phonetic": "/ˈpɜːrmieɪt/",
+      "meaning": "渗透，弥漫",
+      "example_en": "Her evidence for this theory included an episode at Duino when, leaning against a tree, Rilke felt himself permeated by the tree’s vibrations.",
+      "example_zh": "她支持这一理论的证据包括在杜伊诺发生的一幕：当里尔克靠在一棵树上时，他感觉到自己被树的震动所渗透。",
+      "source": "The Public Domain Review"
+    },
+    {
+      "word": "recalibrate",
+      "phonetic": "/ˌriːˈkælɪbreɪt/",
+      "meaning": "重新调整，重新校准",
+      "example_en": "...sacrificing even that precious nightly absence of conscious thought and metabolic urgency necessary to recover, to reset, to recalibrate so that we may begin again, in the deepest sense, in the new day.",
+      "example_zh": "……甚至牺牲了每晚极其宝贵的无意识思考与新陈代谢停歇的时间，而这些对于恢复、重置和重新调整自我至关重要，以便我们能在最深层的意义上开启新的一天。",
+      "source": "The Marginalian"
+    },
+    {
+      "word": "perceptive",
+      "phonetic": "/pərˈseptɪv/",
+      "meaning": "洞察力敏锐的",
+      "example_en": "No one has written more passionately or more perceptively about that existential dimension of sleep than the Portuguese poet and philosopher Fernando Pessoa...",
+      "example_zh": "没有人比葡萄牙诗人兼哲学家费尔南多·佩索阿更能热情且敏锐地描写睡眠的这一存在维度了……",
+      "source": "The Marginalian"
+    }
+  ]
 }
