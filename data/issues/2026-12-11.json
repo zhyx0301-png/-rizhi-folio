@@ -1,0 +1,458 @@
+{
+  "no": "012",
+  "date": "2026-12-11",
+  "display_date": "12月11日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "lang": "en",
+      "orig_title": "The vindication of Ernst Mach?",
+      "title": "欧内斯特·马赫的平反：量子力学与观察者世界的回归",
+      "category": "科学史与哲学",
+      "intro": "长期以来，人们坚信物质世界独立于观察者而客观存在。然而，从19世纪物理学家马赫的哲学思辨到现代量子力学的实验验证，科学正逐渐揭示：世界本质上由观察者的信息构成，心智与物质犹如硬币的两面。",
+      "clues": [
+        "欧内斯特·马赫的“感觉元素”与现代信息论的交汇",
+        "从贝尔不等式实验到2022年诺贝尔物理学奖：量子力学如何印证马赫的观点"
+      ],
+      "read_time": "约 17 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "收听这篇文章"
+        },
+        {
+          "en": "22 minute listen",
+          "zh": "22分钟收听"
+        },
+        {
+          "en": "According to many people’s common sense, the material Universe is objective and ‘real’. They picture that its parts – atoms – make up the molecules of the body, and that these parts will persist long after their experience fades away, when the body dies. But this is not the only way to picture the mind-matter relationship.",
+          "zh": "在许多人的常识中，物质宇宙是客观且“真实”的。他们设想，宇宙的组成部分——原子——构成了身体的分子，并且当肉体死亡、主观体验消逝很久之后，这些原子仍将继续存在。但这并不是构想心物关系的唯一方式。"
+        },
+        {
+          "en": "Another possibility is that mind and matter relate as the sides of a coin, the one inseparable from the other. This latter picture has been repeatedly suggested by philosophers from the time of the ancient Indian Upanishads, which taught the maxim Tat tvam asi (‘You are that’): the self and ultimate reality are the same thing. The Anglican clergyman George Berkeley expressed a similar idea in 1710 when he wrote in Anglicised Latin that esse is percipi: to be is to be perceived. And the German philosopher Arthur Schopenhauer said it another way in 1818: ‘this whole world is only object in relation to subject, perception of a perceiver.’",
+          "zh": "另一种可能性是，心灵与物质的关系犹如硬币的两面，二者不可分割。自古印度《奥义书》时代起，哲学家们就多次提出后一种图景。《奥义书》传授了“Tat tvam asi”（“你即是彼”）这一箴言：自我与终极实在乃是同一事物。英国圣公会牧师乔治·贝克莱（George Berkeley）在1710年表达了类似的观点，他用英化拉丁文写道“esse is percipi”：存在即是被感知。而德国哲学家亚瑟·叔本华（Arthur Schopenhauer）在1818年则换了一种说法：“这整个世界不过是相对于主体的客体，是感知者的感知。”"
+        },
+        {
+          "en": "At the turn of the 20th century, the question entered the realm of physics, where our pictures can be tested by experiment. Two of the era’s leading physicists, Ernst Mach and Max Planck, clashed over whether science describes an objective reality separable from the perceiving mind. It was a bitter and personal dispute and, for a while, one of them appeared to have won decisively. Then quantum mechanics reopened the case. Even today, the answer that quantum mechanics provides is one that common sense struggles to accept.",
+          "zh": "在20世纪之交，这个问题进入了物理学领域，在这一领域中，我们对世界的图景可以通过实验来检验。当时两位顶尖的物理学家 Ernst Mach 和 Max Planck，曾就“科学描述的是否是一种可以与感知心灵相分离的客观现实”这一问题展开了激烈交锋。这是一场激烈且带有个人色彩的争论，在一段时间内，其中一方似乎取得了决定性的胜利。然而，量子力学随后重新开启了这一悬案。时至今日，量子力学所给出的答案依然让常识难以接受。"
+        },
+        {
+          "en": "In 1853, when Mach was a boy of 15, he perused a book in his father’s library by the philosopher Immanuel Kant, who endorsed the idea of ‘the thing-in-itself’, the notion that any given thing, say a table, can be considered objectively, as if it has properties that are separable in principle from one’s experience. What nonsense, Mach thought. He realised, as he recalled, ‘that the thing-in-itself was a useless, metaphysical fabrication, a superfluous metaphysical illusion.’ Mach decided then and there that all a given thing can ever be is a collection of observations: how the table feels under one’s arm, how it looks in the evening light, how long and wide a yardstick tells us it measures. These observations are the table. The world is the world-as-experienced.",
+          "zh": "1853年，当马赫（Mach）还是个15岁的少年时，他在父亲的书房里翻阅了哲学家伊曼努尔·康德（Immanuel Kant）的一本书。康德在书中赞同“物自体”（the thing-in-itself）的观点，即任何给定的事物——比如一张桌子——都可以被客观地看待，仿佛它具有原则上可以与人的经验相分离的属性。“真是荒谬，”马赫心想。正如他后来回忆的那样，他意识到：“物自体是一个无用的、形而上学的捏造，是一种多余的形而上学幻觉。”马赫当即断定，任何给定的事物归根结底不过是一系列观察的集合：手臂抵在桌上的触感，它在傍晚光线下呈现的模样，以及码尺测量出的长宽尺寸。这些观察本身就是这张桌子。世界，即是被体验的世界。"
+        },
+        {
+          "en": "At 23, Mach became a lecturer in physics at the University of Vienna. His teenage epiphany matured into the conviction that physics should refer to a new domain. Instead of describing objective stuff, it should describe what an observer measures through ears, eyes, skin, scientific instruments and so forth. In a lecture given in Vienna in the summer of 1864, he argued that this would unify physics (the description of the material realm) and psychology (the description of experience). Physical laws would describe only observation, not ‘real’ stuff.",
+          "zh": "23岁时，Mach成为维也纳大学的物理学讲师。他少年时期的顿悟逐渐成熟为一种坚定的信念，即物理学应当指向一个全新的领域。它不应去描述客观实体，而应描述观察者通过耳朵、眼睛、皮肤、科学仪器等所测量到的一切。在1864年夏天于维也纳发表的一场演讲中，他提出这种做法将统一物理学（对物质领域的描述）与心理学（对经验的描述）。物理定律将只描述观察，而非“真实”的实体。"
+        },
+        {
+          "en": "Einstein read Mach as a student, and his inspiration for his theory of special relativity came at least in part from Mach",
+          "zh": "Einstein在学生时代读过Mach的著作，他提出狭义相对论的灵感至少有一部分便来自Mach。"
+        },
+        {
+          "en": "Mach’s academic career took him to Graz, and then to Prague, where he remained for 28 years as a professor of physics at the Charles-Ferdinand University (where his own father had studied before becoming a tutor to the aristocracy). All the while, Mach developed his core idea that physics should describe observation and not some hypothetical ‘real’ world that is separable from experience. In his book The Analysis of Sensations and the Relation of the Physical to the Psychical (1886), he included a self-portrait depicting the world as seen by the observer, himself.",
+          "zh": "Mach的学术生涯先后将他带到了格拉茨（Graz）和布拉格（Prague）。在布拉格的查理-费迪南德大学（Charles-Ferdinand University，他父亲在成为贵族家庭教师之前曾就读于此），他担任了28年的物理学教授。在此期间，Mach不断深化他的核心思想，即物理学应当描述观察，而非某种可以脱离经验的假想“真实”世界。在他的著作《感觉的分析与物理向心理的转化》（The Analysis of Sensations and the Relation of the Physical to the Psychical，1886年）中，他收录了一幅自画像，描绘了观察者——即他本人——眼中所看到的世界。"
+        },
+        {
+          "en": "He termed the basic building blocks of experience the ‘elements’, the ‘very simplest components of what we experience and live through which we do not know how to divide further’. Today we would call Mach’s elements ‘information’.",
+          "zh": "他将经验的基本构成要素称为“元素”，即“我们所经历和体验到的事物中最简单、且不知道如何进一步分割的组成部分”。今天，我们会把马赫的“元素”称为“信息”。"
+        },
+        {
+          "en": "Mach’s idea that physics ultimately describes the observer’s information became widely influential. Albert Einstein read Mach as a student, and his initial inspiration for his theory of special relativity, published in 1905, came at least in part from Mach’s book, The Science of Mechanics (1883), which stresses the description of nature from the observer’s perspective. Special relativity bases its definitions of length and time in the observer’s reference frame, the coordinate system in which she makes measurements – a very Machian approach.",
+          "zh": "马赫关于物理学归根结底是对观察者信息的描述这一观点产生了广泛影响。阿尔伯特·爱因斯坦（Albert Einstein）在学生时代就读过马赫的著作，他于1905年发表的狭义相对论的最初灵感，至少部分源自马赫1883年出版的《力学史评》（The Science of Mechanics）一书，该书强调从观察者的视角来描述自然。狭义相对论将其对长度和时间的定义建立在观察者的参考系（即观察者进行测量的坐标系）之上——这是一种非常马赫式的方法。"
+        },
+        {
+          "en": "Some prominent physicists, however, refused to embrace Mach’s observer-centred worldview. One of the most influential was Max Planck, the foremost physicist in Prussia; he was 20 years Mach’s junior and occupied a chair in theoretical physics at the Friedrich Wilhelm University of Berlin. He believed fervently in the meaningfulness of the objective world, and that physics must aim to describe it. Planck’s defence of this belief drew him into a prolonged battle with Mach. Eventually, Planck’s mentee Einstein came to appreciate his position, and took his side in the fight.",
+          "zh": "然而，一些著名的物理学家拒绝接受马赫这种以观察者为中心的世界观。其中最具影响力的是普鲁士顶尖的物理学家马克斯·普朗克（Max Planck）；他比马赫小20岁，担任柏林腓特烈-威廉大学（Friedrich Wilhelm University of Berlin）的理论物理学讲席教授。他热切地相信客观世界的意义，并认为物理学必须以描述客观世界为目标。普朗克对这一信念的捍卫使他卷入了与马赫长期的论战之中。最终，普朗克的晚辈爱因斯坦逐渐理解并认同了他的立场，并在论战中站在了他这一边。"
+        },
+        {
+          "en": "Although a man of the establishment by temperament – he descended from a long line of academic theologians and jurists – Planck seeded a revolution nonetheless. In 1900, he discovered an improved description for the light energy radiated from a black body (a non-reflective object) heated to a given temperature. This new description was an equation that uses quanta, discrete chunks sized in multiples of a new constant of nature, h, now called Planck’s constant. This equation and Planck’s new constant kicked off quantum mechanics, which spelled fundamental changes for our picture of matter and understanding of our role in the Universe.",
+          "zh": "尽管普朗克在性格上恪守传统——他出身于一个学术神学家和法学家辈出的世家——但他依然播下了革命的种子。1900年，他发现了对加热至特定温度的黑体（一种不反射光的物体）所辐射光能的更完善描述。这一新描述是一个使用了“量子”概念的方程，量子是以一个新的自然常数 *h*（现称为“普朗克常数”）的整数倍为单位的不连续块。该方程和普朗克的新常数揭开了量子力学的序幕，从根本上改变了我们对物质图景的认知以及对自身在宇宙中所处角色的理解。"
+        },
+        {
+          "en": "During a 1908 lecture in Leiden, Planck began to publicly attack Mach. He said that accepting Mach’s premise that physics merely describes observation ‘might well disturb the thought processes of leading minds, lame the flight of their imagination, and by such means interfere with the progress of science in disastrous ways.’ Planck told his audience that physics develops a description of the world that ‘reflects real natural processes which exist in complete independence from us’. The great physicists of the past did not aim to just describe observation but rather to understand how the world really is. He concluded with Biblical fury that he had ‘serene trust in the power of the Word which for over 1,900 years has taught us the ultimate indubitable sign of how to distinguish true from false prophets: By their fruits shall ye know them!’ Planck derided Mach as a false prophet leading physics astray, and the proof was that he had no fruits to show.",
+          "zh": "1908年，在莱顿的一场演讲中，普朗克开始公开抨击马赫。他指出，接受马赫关于物理学仅仅是描述观察这一前提，“很可能会干扰顶尖头脑的思维过程，折断他们想象力的翅膀，并由此以灾难性的方式阻碍科学的进步。”普朗克告诉听众，物理学构建的是对世界的描述，它“反映了完全独立于我们而存在的真实自然过程”。过去的伟大物理学家们，其目标绝不仅仅是描述观察，而是去理解世界的真实面貌。他带着如《圣经》般的怒火总结道，自己“对圣言的力量怀有坦然的信任，1900多年来，它教给了我们区分真假先知最无可置疑的终极法则：‘凭着他们的果子，就可以认出他们来！’”普朗克嘲讽马赫是一个将物理学引入歧途的假先知，而证据就是他拿不出任何果实来证明自己。"
+        },
+        {
+          "en": "To conjure a hypothetical objective world made of ‘real’ parts like atoms was to Mach unjustifiable ‘metaphysics’",
+          "zh": "对马赫而言，去凭空构想一个由像原子这样的“真实”部分组成的假想客观世界，属于毫无道理的“形而上学”。"
+        },
+        {
+          "en": "Planck continued his broadside in the spring of 1909 in a lecture in New York. He explained that physics should aim for a picture of nature that is unified: the same for ‘physicists of all places, all times, all peoples, all cultures’, even for ‘the inhabitants of other heavenly bodies’. This would unify physics, not by bringing experience into the picture, as Mach wanted, but by moving toward an observer-independent description.",
+          "zh": "1909年春天，普朗克在纽约的一场演讲中继续对他发起猛烈抨击。他解释说，物理学应当追求一种统一的自然图景：对于“所有地方、所有时代、所有民族、所有文化的物理学家”，乃至“其他天体上的居民”来说都是相同的。这将使物理学走向统一，但并非如马赫所希望的那样将经验纳入图景，而是通过迈向一种独立于观察者的描述来实现。"
+        },
+        {
+          "en": "As atomic theory became established, Mach continued to reject that the world is made of ‘real’ atoms. He insisted that atoms are only a means ‘of symbolising experience’. He stressed that ‘the atomic theory plays a part in physics similar to that of certain auxiliary concepts in mathematics; it is a mathematical model for facilitating the mental reproduction of facts.’ To go beyond the task of explaining observation, and to conjure a hypothetical objective world made of ‘real’ parts like atoms, was to Mach unjustifiable ‘metaphysics’ that fell back upon an ‘older, lower, and more limited point of view’.",
+          "zh": "随着原子论逐渐确立，马赫依然拒绝承认世界是由“真实”的原子构成的。他坚持认为，原子仅仅是一种“将经验符号化”的手段。他强调：“原子论在物理学中所起的作用，类似于数学中的某些辅助概念；它是一种数学模型，用以便利事实在思想上的再现。”在马赫看来，超越解释观测的任务，去凭空构想出一个由原子等“真实”构件组成的假想客观世界，是站不住脚的“形而上学”，退回到了某种“更古老、更低级且更具局限性的视角”。"
+        },
+        {
+          "en": "Mach wrote a response directly to Planck in a leading physics journal, Physikalische Zeitschrift (which had also published Planck’s lectures against him). He explained: ‘Expressed in the briefest way, the task of scientific knowledge appears to be: Fitting thoughts to facts and thoughts to each other.’ Physical models are just thoughts – structured thoughts that reflect order, often using mathematics – which we endeavour to fit to observed facts, not to some hypothetical external world. Planck’s goal for physics to come nearer to objective description is preposterous, Mach wrote, because ‘in every observation, in every opinion, both the environment and the observer enter into the expression.’",
+          "zh": "马赫在一流物理学期刊《物理学杂志》（*Physikalische Zeitschrift*，该刊此前也发表过普朗克驳斥他的演讲）上直接撰文回应了普朗克。他解释道：“用最简短的话来说，科学知识的任务似乎就是：使思想与事实相契合，并使思想相互契合。”物理模型只不过是思想——即反映秩序、且往往借助数学构建的结构化思想——我们致力于将其与观察到的事实相契合，而不是去契合某种假设的外部世界。马赫写道，普朗克企图让物理学更接近客观描述的目标是荒谬的，因为“在每一次观察、每一种观点中，环境与观察者都参与到了这一表述之中。”"
+        },
+        {
+          "en": "‘Concern for a physics valid for all times and all peoples including Martians’ is, he wrote, ‘almost comic, while so many everyday physical problems press upon us.’",
+          "zh": "“关注一种适用于所有时代和所有人（包括火星人在内）的物理学，”他写道，“几乎是滑稽的，因为当下有如此多的日常物理问题正迫在眉睫。”"
+        },
+        {
+          "en": "Mach saw himself as part of a long line of Enlightenment thinkers unafraid to challenge orthodoxy. He much admired Voltaire, and was irritated by Planck’s Christian metaphors. He wrote in conclusion that ‘one sees that physicists are already on the best way to becoming a church and have already grasped the readiest means at hand. Let me answer plain and simple: if belief in the reality of atoms is so essential to you, then I will have nothing more to do with physical ways of thinking; I will no longer be a genuine physicist; I will give back my scientific reputation. In short, thank you so much for the community of believers, but for me freedom of thought is more precious.’ If calling out physicists’ faith in an unobservable ‘real’ world made him a heretic, so be it. Mach would not repent.",
+          "zh": "马赫将自己视为一脉相承、不畏挑战正统的启蒙思想家中的一员。他极其推崇伏尔泰，并对普朗克所使用的基督教隐喻感到十分反感。他在结尾处写道：“人们可以看到，物理学家们正大踏步地走在成为‘教会’的道路上，并且已经掌握了手头最现成的手段。就让我明明白白地回答吧：如果对原子真实性的信仰对你们来说如此至关重要，那我将不再与物理学的思维方式有任何瓜葛；我将不再是一名真正的物理学家；我宁愿交还我的科学声望。总之，‘信徒共同体’的好意我心领了，但对我而言，思想自由远比这更为珍贵。”如果因为指出物理学家对不可观察的“真实”世界的盲信而让他沦为异端，那就这样吧。马赫绝不会悔改。"
+        },
+        {
+          "en": "Planck was incensed. He wrote to his physicist friends Max von Laue and Wilhelm Wien that ‘until October I will allow him his pleasure in the article; later he will wish that he had never written it … Naturally I should like to avoid everything that could wound the worthy old man personally, but now I must rise up against his “antimetaphysical” theory; I owe that to my own convictions.’",
+          "zh": "普朗克大怒。他在给物理学家好友马克斯·冯·劳厄和威廉·维恩的信中写道：“在十月之前，我且由他在那篇文章里自得其乐；但之后，他会恨不得自己从未写过它……我自然想尽量避免伤害这位尊老个人的任何事情，但现在我必须挺身反抗他的‘反形而上学’理论；这是我对自身信念的交代。”"
+        },
+        {
+          "en": "Later that year, Planck slapped back hard, also in Physikalische Zeitschrift. He tried to show Mach’s weak technical grasp of various physical principles, to destroy his credibility. He scorned that ‘at present, his “fruits” scarcely amount to much. But perhaps one day in the future? I would be happy at any time to let the facts correct me … he doesn’t believe in the reality of atoms. Well, perhaps he or one of his followers will one day develop another theory which will be able to accomplish more. Let us wait.’",
+          "zh": "同年晚些时候，普朗克同样在《物理学杂志》（Physikalische Zeitschrift）上做出了强力反击。他试图指出马赫对各种物理原理的技术性理解十分薄弱，以此摧毁其公信力。他嘲讽道：“就目前而言，他的‘成果’几乎微不足道。但或许未来的某一天会改变？我随时乐于让事实纠正我……他不相信原子的真实存在。好吧，也许有一天他或他的某个追随者会发展出另一种能够成就更多的理论。让我们拭目以待。”"
+        },
+        {
+          "en": "It appeared to most physicists that Planck won the argument, but Mach’s fruit was ripening on the vine. He died in 1916 and did not live to see his own vindication. It was the development and success of quantum mechanics – ironically enough, the theory that Planck himself seeded – that eventually proved Mach’s ideas regarding what physics ultimately describes – the observer’s information as opposed to ‘real’ stuff – unassailably correct.",
+          "zh": "在大多数物理学家看来，普朗克赢得了这场争论，但马赫的果实正在藤上悄然成熟。马赫于1916年去世，未能亲眼看到自己得到平反。正是量子力学的发展与成功——极其讽刺的是，这恰恰是普朗克本人播下的理论种子——最终证明了马赫关于物理学究竟描述什么（即观察者的信息，而非‘真实’的实体）的观点是无可辩驳地正确的。"
+        },
+        {
+          "en": "In the summer of 1925, the young German physicist Werner Heisenberg published a paper that began modern quantum mechanics. The new theory was based, he explained, only on ‘quantities which in principle are observable’. Heisenberg had been oriented toward it, he later recalled, by debating Mach’s ideas with his friends Wolfgang Pauli and Otto Laporte on a bicycle tour around Walchensee in the Bavarian Alps. As they pedalled through the alpine scenery, Laporte strenuously endorsed Mach’s ideas, which, Heisenberg said, eventually helped set him on the path to his discovery.",
+          "zh": "1925年夏天，年轻的德国物理学家维尔纳·海森堡发表了一篇开创现代量子力学的论文。他解释说，这一新理论仅建立在“原则上可观察的量”之上。海森堡后来回忆道，他是在与朋友沃尔夫冈·泡利和奥托·拉波特环绕巴伐利亚阿尔卑斯山脉的瓦尔兴湖骑行游览时，通过辩论马赫的思想而确定了这一方向。当他们在高山风光中骑行时，拉波特竭力赞同马赫的思想，海森堡说，这最终帮助他走上了发现之路。"
+        },
+        {
+          "en": "Einstein followed his mentor Planck to worship the idea that physics should describe objective reality",
+          "zh": "爱因斯坦追随他的导师普朗克，奉行物理学应当描述客观现实这一观念。"
+        },
+        {
+          "en": "Heisenberg also recalled a conversation with Einstein in the spring of 1926. ‘But you don’t seriously believe,’ Einstein protested, ‘that none but observable magnitudes must go into a physical theory?’ Heisenberg replied to say: ‘The idea that a good theory is no more than a condensation of observation … surely goes back to Mach, and it has, in fact, been said that your relativity theory makes decisive use of Machian concepts.’",
+          "zh": "海森堡还回忆了1926年春天与爱因斯坦的一段对话。“但你总不会真的相信，”爱因斯坦反驳道，“物理理论中除了可观察的物理量之外什么都不应该包含吧？”海森堡回答说：“‘一个好的理论不过是对观察的提炼……’这一观念确实可以追溯到马赫，而且事实上，甚至有人说您的相对论也决定性地运用了马赫的概念。”"
+        },
+        {
+          "en": "‘You are moving on very thin ice,’ Einstein warned. ‘For you are suddenly speaking about what we know about nature and no longer about what nature really does. In science we ought to be concerned solely about what nature does.’ Einstein had by then followed his mentor Planck to worship the idea that physics should describe objective reality.",
+          "zh": "“你正处于如履薄冰的境地，”爱因斯坦警告道，“因为你突然开始谈论我们对自然的认知，而不再谈论自然本身究竟是如何运作的。在科学中，我们应当只关注自然是如何运作的。”那时，爱因斯坦已经追随他的导师普朗克，坚信物理学应当描述客观现实。"
+        },
+        {
+          "en": "Modern quantum mechanics, however, describes only measurements made under well-defined conditions. It has nothing to say about what nature really does.",
+          "zh": "然而，现代量子力学描述的只是在明确定义的条件下所作的测量。对于自然究竟是如何运作的，它则一字未提。"
+        },
+        {
+          "en": "In his last book, his Scientific Autobiography (1948), written just before his death, Planck castigated the idea that physical laws ultimately describe measurements, ‘since every measurement presupposes an observer’. This meant that ‘the real substance of a law of physics can never be detached from the observer, and it loses its meaning as soon as one attempts mentally to eliminate the observer and to see something more, something real, behind him and his measurement.’ The idea that physical theory refers to measurements, and not to reality independent of the observer, was the Machian garbage that Planck thought he had banished from physics. Heisenberg and the other pioneers of the modern theory had dragged it back in. And it would prove an immense success.",
+          "zh": "在他临终前撰写的最后一部著作《科学自传》（1948）中，普朗克严厉斥责了“物理定律归根结底是对测量的描述”这一观点，“因为每一次测量都以观察者为前提”。这意味着“物理定律的真正实质永远无法脱离观察者，一旦人们试图在思想上消除观察者，去窥探他及其测量背后某种更深层、更真实的事物，该定律就会失去意义。”这种认为物理理论指向的是测量而非独立于观察者的现实的观点，正是普朗克以为自己早已驱逐出物理学界的那套马赫主义垃圾。然而，海森堡和现代理论的其他先驱们又把它重新拉了回来。而事实证明，它取得了巨大的成功。"
+        },
+        {
+          "en": "As the 20th century unfolded, Planck’s dream of a physics that describes the ‘real’ world was destroyed. Modern quantum mechanics provides astonishingly accurate probabilistic predictions for what the observer measures when she runs a particular experiment. When a system like an atom is not measured, the theory describes it as not in a definite state but rather in a superposition of possibilities. Quantum superposition creates the possibility for new correlations between systems when they interact, called entanglement.",
+          "zh": "随着20世纪的演进，普朗克关于建立一门描述“真实”世界的物理学的梦想破灭了。现代量子力学为观察者在进行某项特定实验时所测量到的结果，提供了惊人准确的概率性预测。当像原子这样的系统未被测量时，该理论将其描述为并非处于某种确定的状态，而是处于各种可能性的叠加态。当系统发生相互作用时，量子叠加为其创造了产生新型关联的可能性，这种关联被称为“纠缠”。"
+        },
+        {
+          "en": "For instance, consider particles with two possible states, each of which is measured with equal probability. When we make a single-particle measurement, the outcome is completely uncertain. Now consider that two of the particles are entangled. Their entanglement may entail a correlation so strong that, when we measure the first particle, all uncertainty in the second particle’s state is eliminated. The entangled particles may even be separated by a huge distance when the first is measured. It is as if measurement of the first particle changes the state of the second particle instantaneously, faster than the speed of light.",
+          "zh": "例如，假设存在具有两种可能状态的粒子，每种状态被测量到的概率相同。当我们对单个粒子进行测量时，结果是完全不确定的。现在，假设其中两个粒子处于纠缠态。它们之间的纠缠可能带来极强的关联性，以至于当我们测量第一个粒子时，第二个粒子状态的所有不确定性都会随之消除。在测量第一个粒子时，这两个纠缠粒子之间甚至可能相隔极远的距离。这就仿佛对第一个粒子的测量瞬间改变了第二个粒子的状态，其速度超越了光速。"
+        },
+        {
+          "en": "Physicists had become very used to quantum mechanics’ predictions being correct",
+          "zh": "物理学家们早已非常习惯于量子力学的预测准确无误。"
+        },
+        {
+          "en": "For this reason, Einstein considered entanglement to involve ‘spooky action-at-a-distance’. He would have preferred a theory – an alternative to quantum mechanics – in which there are no faster-than-light effects, and things like particles always have ‘real’ concrete properties and are never smeared in a superposition of possibilities. Things like particles would have definite properties all along, which we would only reveal by measurement. A model that imagines this kind of hidden quality is called a hidden variables model. A hidden variables model in which faster-than-light effects do not occur is called a local hidden variables model.",
+          "zh": "正因如此，爱因斯坦认为量子纠缠涉及“鬼魅般的超距作用”。他更倾向于一种理论——一种作为量子力学替代方案的理论——在其中不存在超光速效应，且像粒子这样的实体始终具备“真实”具体的属性，绝不会模糊地处于可能性的叠加态之中。像粒子这样的实体自始至终都拥有确切的属性，我们通过测量只不过是将其揭示出来罢了。假设存在这种隐藏特质的模型被称为隐变量模型。而其中不存在超光速效应的隐变量模型，则被称为定域隐变量模型。"
+        },
+        {
+          "en": "A way to test whether any local hidden variables model could replace quantum mechanics and restore physics to a description of the sort that Planck and Einstein desired was devised in 1964, by the Northern Irish physicist John Stewart Bell. Bell formulated a logical relationship, now called Bell’s Theorem, that would hold if things like particles really always have definite properties, and spooky action-at-a-distance is not allowed. In 1969, a young Californian named John Clauser and a few interested colleagues translated Bell’s Theorem into a proposed experiment, which Clauser and a graduate student, Stuart Freedman, ran in 1972. The results did not surprise physicists, who had become very used to quantum mechanics’ predictions being correct: Clauser and Freedman’s measurements showed that Bell’s Theorem is violated. They had experimentally proven that no local hidden variables model could explain actual observations. Unless we allow faster-than-light effects, Mach’s kind of picture, which is a description of the observer’s measurements, not the ‘real’ world, is here to stay.",
+          "zh": "1964年，北爱尔兰物理学家 John Stewart Bell 设计出一种方法，用于检验是否存在某种定域隐变量模型能够取代量子力学，并将物理学恢复到 Planck 和 Einstein 所期望的那种描述方式。Bell 构想了一种逻辑关系（即如今所称的“Bell’s Theorem”）：如果像粒子这样的对象确实始终具有确定的属性，并且不允许存在“鬼魅般的超距作用”（spooky action-at-a-distance），那么这一逻辑关系就会成立。1969年，一位名为 John Clauser 的年轻加州人与几位对此感兴趣的同事将 Bell’s Theorem 转化为了一个实验设想；1972年，Clauser 与研究生 Stuart Freedman 共同完成了该实验。实验结果并没有让物理学家感到意外，因为他们早已习惯了量子力学预测的准确性：Clauser 和 Freedman 的测量结果表明，Bell’s Theorem 被违反了。他们通过实验证明，没有任何定域隐变量模型能够解释实际的观测结果。除非我们允许超光速效应的存在，否则 Mach 式的图景——即一种对观察者测量结果而非“真实”世界的描述——就将继续存在下去。"
+        },
+        {
+          "en": "‘Extraordinary claims require extraordinary evidence,’ as the saying goes, and so, since then, physicists have painstakingly tested whether this conclusion holds water. Starting in the 1980s, Alain Aspect and colleagues made experimental refinements. In the late 1990s, Anton Zeilinger and colleagues performed important corroborations. (Zeilinger’s book Dance of the Photons (2010) offers a wonderfully readable but still substantial discussion of the results.) For the next 20 years, ingenious teams of physicists from Boulder to Leiden to Urbana-Champaign to Innsbruck eliminated loopholes that could have allowed the conclusion to be avoided. The result has stood: no local hidden variables model can describe actual measurements.",
+          "zh": "俗话说，“非凡的论断需要非凡的证据”。因此，自那时起，物理学家们便孜孜不倦地检验这一结论是否站得住脚。从20世纪80年代开始，Alain Aspect 及其同事对实验进行了精细化改进。20世纪90年代末，Anton Zeilinger 及其同事完成了重要的佐证。（Zeilinger 的著作《Dance of the Photons》（2010）对这些结果进行了极具可读性却又不失深度的探讨。）在接下来的20年里，从博尔德到莱顿，再到厄巴纳-香槟和因斯布鲁克，聪慧的物理学家团队排除了所有可能规避这一结论的漏洞。结果依然屹立不倒：没有任何定域隐变量模型能够描述实际的测量结果。"
+        },
+        {
+          "en": "Mach would have raised his glass when Clauser, Zeilinger and Aspect received the 2022 Nobel Prize in physics for their hand in this work. As Clauser wrote in 2021: ‘Sadly, for those of us who had hoped to find a theory of real stuff in real space-time, we are left with the situation wherein quantum mechanics describes abstract, impossible-to-be-real stuff. Said stuff is described by an abstract mathematical framework …’, which lines up with observation well. In other words, we have a mathematical model that describes the observer’s measurements and nothing more, just as Mach desired.",
+          "zh": "当 Clauser、Zeilinger 和 Aspect 因其在这一领域的工作而获得 2022 年诺贝尔物理学奖时，Mach 肯定会举杯致意。正如 Clauser 在 2021 年所写：\"遗憾的是，对于我们这些希望在真实时空中找到真实物质理论的人来说，我们面临的现状是量子力学描述的是抽象的、不可能真实存在的物质。所述物质由一个抽象的数学框架所描述……\"，这与观测结果非常吻合。换句话说，我们拥有一个描述观测者测量结果的数学模型，仅此而已，正如 Mach 所愿。"
+        },
+        {
+          "en": "Yet, even today, Mach’s vision still meets resistance. The idea that there is something apart from experience, something underneath or behind it, a hypothetical ‘real’ world, is still entrenched in many physicists’ common sense, so they continue Planck’s struggle.",
+          "zh": "然而，即便在今天，Mach 的愿景仍然面临阻力。认为在经验之外、在经验之下或之后存在某种东西，即一个假设的“真实”世界，这种观念在许多物理学家的常识中依然根深蒂固，因此他们继续着 Planck 的抗争。"
+        },
+        {
+          "en": "For instance, Roger Penrose, a 2020 Nobel laureate in physics, has for decades championed a so-called objective-collapse theory, which aims to replace quantum mechanics with a theory of what really happens ‘out there’, apart from the observer’s measurements. Gerard ’t Hooft, a 1999 Nobel laureate in physics, recently said that: ‘I believe quantum mechanics is not the right way of ultimately saying what basic laws objects obey when they hit each other,’ and that ‘if you believe right from the beginning that quantum mechanics is a theory that gives you only statistical answers … then I think you’re on the wrong track.’ He claims that ‘we must unwind quantum mechanics, so to speak, to see what happens underneath.’",
+          "zh": "例如，2020年诺贝尔物理学奖得主Roger Penrose几十年来一直倡导所谓的“客观坍缩理论”，该理论旨在用一种关于“外界”真实发生情况的理论来取代量子力学，而这种真实情况独立于观测者的测量。1999年诺贝尔物理学奖得主Gerard ’t Hooft最近表示：“我相信量子力学并不是最终说明物体相互碰撞时遵循哪些基本规律的正确方式，”并且“如果你从一开始就认为量子力学是一个只给你统计学答案的理论……那么我认为你走错了路。”他声称，“可以说，我们必须拆解量子力学，以探寻其底层发生了什么。”"
+        },
+        {
+          "en": "Information makes up the world. The world is contained in the observer’s information",
+          "zh": "信息构成了世界。世界包含在观察者的信息之中。"
+        },
+        {
+          "en": "But would-be reformers of quantum mechanics miss out on a major advantage of Mach’s kind of physical theory. Describing only the observer’s information dissolves a major pseudo-problem, what Mach called a Scheinproblem, a sham problem: how an organisation of matter creates a mind. The question turns out to be predicated on a wrong picture of the mind-matter relationship.",
+          "zh": "但那些量子力学的潜在改革者们错失了 Mach 式物理理论的一个主要优势。仅描述观察者的信息便化解了一个重大的伪问题，即 Mach 所称的 Scheinproblem（虚假问题）：物质的组织形式如何创造出心灵。事实证明，这个问题是建立在对心物关系的错误图景之上的。"
+        },
+        {
+          "en": "Erwin Schrödinger, a major developer of modern quantum mechanics, who coined the word entanglement, realised this. Schrödinger wrote that he followed Mach to conclude that the ‘same elements go to make up both the Self and the external world’. He saw that this position ‘does away with a whole mass of pseudo-problems’, in particular ‘how feeling and consciousness could arise from a movement of atoms’. Asking how matter’s organisation creates experience is not possible after one assimilates that the world only appears in experience. We accept that there is no world that is not mediated by the observer, and that matter and mind relate as the sides of a coin.",
+          "zh": "现代量子力学的主要奠基人、创造了“纠缠”一词的 Erwin Schrödinger 意识到了这一点。Schrödinger 曾写道，他追随 Mach 的观点并得出结论：“构成‘自我’与外部世界的是同样的元素”。他发现这一立场“消除了一大堆伪问题”，尤其是“感受和意识如何能从原子的运动中产生”。一旦人们领悟到世界仅存在于体验之中，再去追问物质的组织形式如何创造体验便不再成立。我们接受这样一个事实：不存在一个不经由观察者中介的世界，而物质与精神的关系就像一枚硬币的正反两面。"
+        },
+        {
+          "en": "Schrödinger said that this idea, which he traced to Mach, ‘comes as near to the orthodox dogma’ of the Indian Upanishads – the aforementioned Tat tvam asi (‘You are that’) – as it could possibly do without spelling it out. ‘The external world and consciousness,’ he wrote, ‘are one and the same thing, in so far as both are constituted by the same primitive elements.’ In modern parlance, information makes up the world. The world is contained in the observer’s information.",
+          "zh": "薛定谔说，他追溯至 Mach 的这一观点，在不直接点明的情况下，已经尽可能地接近了印度《奥义书》中的“正统教义”——即前文提到的 Tat tvam asi（“你即彼”）。他写道：“外部世界与意识是同一事物，因为二者都是由相同的原始元素构成的。”用现代的话说，信息构成了世界。世界就包含在观察者的信息之中。"
+        },
+        {
+          "en": "In the present day, Zeilinger – one of Mach’s intellectual heirs – has been pushing forward this vision at the University of Vienna. This is especially fitting as both Mach and Schrödinger spent much of their careers there too. Zeilinger writes that ‘it is obvious that any property or feature of reality “out there” can only be based on information we receive. There cannot be any statement whatsoever about the world or about reality that is not based on such information.’ Since anything and everything ‘out there’ is based on information, ‘the distinction between information, that is knowledge, and reality is devoid of any meaning.’",
+          "zh": "如今，Zeilinger——Mach 的思想传人之一——一直在维也纳大学推进这一愿景。这显得尤为契合，因为 Mach 和 Schrödinger 职业生涯的大部分时间也都是在那里度过的。Zeilinger 写道：“显而易见，‘外界’现实的任何属性或特征都只能基于我们接收到的信息。任何关于世界或现实的论断，都不可能不是基于此类信息的。”既然“外界”的万事万物都基于信息，那么“信息（即知识）与现实之间的区别便没有任何意义”。"
+        },
+        {
+          "en": "This was the unification that Mach fought for all along, since his days as a young lecturer. What’s new in our time is that the opposite point of view, that the world consists of a reality independent of us, is at odds with an extremely well-tested physical theory: quantum mechanics. We have yet to absorb the consequences.",
+          "zh": "这正是 Mach 自年轻讲师时代起就始终在奋斗追求的统一。而在我们的时代，新情况在于，与之相反的观点——即世界是由独立于我们的现实所构成的——与一个经过极其严密验证的物理理论相抵触，那就是量子力学。我们尚未消化其带来的后果。"
+        }
+      ]
+    },
+    {
+      "source": "The Marginalian",
+      "link": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+      "lang": "en",
+      "orig_title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
+      "title": "内向者的友谊田野指南：梭罗论坦诚相连的挑战与馈赠",
+      "category": "哲学与人文",
+      "intro": "本文探讨了梭罗这位敏感而内向的思想家关于友谊的挣扎与向往。通过其日记片段，梭罗展现了孤独与渴望建立真诚连结之间的内心拉扯，最终揭示了真正友谊中超越表象的深刻共鸣与灵魂合一。",
+      "clues": [
+        "爱默生与亨利·大卫·梭罗的哲学交集",
+        "塞内卡论真假友谊的古罗马智慧"
+      ],
+      "read_time": "约 5 分钟",
+      "paragraphs": [
+        {
+          "en": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
+          "zh": "内向者友谊指南：梭罗论坦诚交往的挑战与回报"
+        },
+        {
+          "en": "By Maria Popova",
+          "zh": "作者：Maria Popova"
+        },
+        {
+          "en": "Friendship is the sunshine of life — the quiet radiance that makes our lives not only livable but worth living. (This is why we must use the utmost care in how we wield the word friend.) In my own life, friendship has been the lifeline for my darkest hours of despair, the magnifying lens for my brightest joys, the quiet pulse-beat beneath the daily task of living. You can glean a great deal about a person from the constellation of friends around the gravitational pull of their personhood. “Whatever our degree of friends may be, we come more under their influence than we are aware,” the trailblazing astronomer Maria Mitchell observed as she contemplated how we co-create each other and recreate ourselves in friendship. Her friend Ralph Waldo Emerson — whom she taught to look through a telescope — believed that all true friendship rests on two pillars. In his own life, he put the theory into practice in his friendship with his young protégé Henry David Thoreau (July 12, 1817–May 6, 1862) — a solitary and achingly introverted person himself, who thought deeply and passionately about the rewards and challenges of friendship.",
+          "zh": "友谊是生活的阳光——那宁静的光辉不仅让我们的生活变得可以忍受，更让生活值得一活。（这就是为什么我们在使用“朋友”这个词时必须慎之又慎。）在我自己的生命中，友谊是我最黑暗的绝望时刻里的生命线，是我最灿烂的欢乐时的放大镜，也是日常生活琐碎任务之下宁静的脉动。观察围绕一个人人格引力而形成的友谊星群，你可以对这个人有极深的了解。“无论我们的朋友处于何种层次，我们受到的影响都比我们意识到的要深，”先驱天文学家 Maria Mitchell 在思考我们如何在友谊中相互成就并重塑自我时如此评论道。她的朋友 Ralph Waldo Emerson——她曾教过他如何使用望远镜——认为所有真正的友谊都建立在两根支柱之上。在他自己的人生中，他将这一理论付诸于他与年轻门生 Henry David Thoreau (July 12, 1817–May 6, 1862) 的友谊实践中——Thoreau 本人是一个孤独且极度内向的人，他曾对友谊的馈赠与挑战进行过深刻而热忱的思考。"
+        },
+        {
+          "en": "Like all unusual people, Thoreau had a hard time connecting. In a desponded diary entry from his mid-thirties, found in The Journal of Henry David Thoreau, 1837–1861 (public library), he writes:",
+          "zh": "像所有特立独行的人一样，Thoreau 很难与他人建立联结。在他三十多岁时写下的一篇充满沮丧的日记中（收录于《The Journal of Henry David Thoreau, 1837–1861》，公共图书馆），他写道："
+        },
+        {
+          "en": "Why should I speak to my friends? for how rarely is it that I am I; and are they, then, they? We will meet, then, far away.",
+          "zh": "“我为什么要和朋友们说话？因为我很难得是我自己；而他们，在那时又是他们自己吗？那么，我们将在遥远的地方相会。”"
+        },
+        {
+          "en": "Several months later, just before the Christmas holidays with their cruel magnifying lens of loneliness for the lonely, he rues his inability to connect openheartedly:",
+          "zh": "几个月后，就在圣诞假期来临前——这段时光对于孤独的人来说，就像是一面残酷的孤独放大镜——他对自己无法敞开心扉与人交往感到痛心："
+        },
+        {
+          "en": "My difficulties with my friends are such as no frankness will settle. There is no precept in the New Testament that will assist me. My nature, it may be, is secret. Others can confess and explain; I cannot.",
+          "zh": "我和朋友之间的矛盾，是任何坦诚都无法解决的。新约圣经里没有任何一条教义能帮到我。我的性格或许生来保密。别人能够坦白和解释；而我不能。"
+        },
+        {
+          "en": "Thoreau finds himself pocked with self-doubt about his ability to connect, his sense of isolation at times swelling into punitive despair:",
+          "zh": "梭罗发现自己对维系关系的能力充满自我怀疑，他的孤立感有时会膨胀为惩罚性的绝望："
+        },
+        {
+          "en": "Nothing makes me so dejected as to have met my friends, for they make me doubt if it is possible to have any friends. I feel what a fool I am.",
+          "zh": "没有什么事比见到朋友更让我沮丧的了，因为他们让我怀疑是否有可能交到朋友。我觉得自己真是个傻瓜。"
+        },
+        {
+          "en": "Over and over, Thoreau anguishes with the extreme shyness and reticence of his nature, longs for a confidante beyond the diary page, longs for companionship beyond the birds and the trees. On a beautiful spring Sunday, he despairs:",
+          "zh": "梭罗一次又一次地为自己极端害羞和沉默寡言的性格感到痛苦，渴望日记本之外能有一个知己，渴望鸟儿和树木之外能有伴侣。在一个美好的春日星期天，他绝望地写道："
+        },
+        {
+          "en": "I have got to that pass with my friend that our words do not pass with each other for what they are worth. We speak in vain; there is none to hear. He finds fault with me that I walk alone, when I pine for want of a companion; that I commit my thoughts to a diary even on my walks, instead of seeking to share them generously with a friend; curses my practice even. Awful as it is to contemplate, I pray that, if I am the cold intellectual skeptic whom he rebukes, his curse may take effect, and wither and dry up those sources of my life, and my journal no longer yield me pleasure nor life.",
+          "zh": "我和朋友的关系已经到了这样的地步：我们说的话无法体现出应有的价值。我们的言语白费了；没有人倾听。他指责我独来独往，而我却因渴望伴侣而日渐消瘦；指责我甚至在散步时也将想法记在日记里，而不是试着大方地与朋友分享；他甚至诅咒我的这种做法。尽管这令人不寒而栗，但我祈祷着，如果我就是他所斥责的那种冷酷的理智怀疑论者，那么他的诅咒或许会应验，让那些滋养我生命的源泉枯萎干涸，让我的日记再也不能带给我快乐或生命。"
+        },
+        {
+          "en": "Months after publishing Walden, with its lyrical celebration of solitude, his loneliness deepens into a primal scream of longing for connection:",
+          "zh": "在出版了充满对孤独的诗意赞美的《瓦尔登湖》数月之后，他的孤独感加剧，化为了一声对人际连接的原始而渴望的呐喊："
+        },
+        {
+          "en": "What if we feel a yearning to which no breast answers? I walk alone. My heart is full. Feelings impede the current of my thoughts. I knock on the earth for my friend. I expect to meet him at every turn; but no friend appears, and perhaps none is dreaming of me.",
+          "zh": "如果我们感受到一种没有哪个胸膛能够回应的渴望呢？我独自漫步。我的内心充盈。情感阻碍了我思绪的流淌。我叩击大地呼唤我的朋友。我期待在每一个转角与他相遇；但没有朋友出现，或许也没有人在梦中想念我。"
+        },
+        {
+          "en": "And yet this openhearted longing is itself the only real raw material of friendship — only by surrendering to it, with all the vulnerability this demands of us, do we become receptive to the longing of others, the mutual yearning for connection that is shared heartbeat of humanity. Thoreau quietly intuits this equivalence, so that when he does connect, when he does feel the warm glow of friendship envelop him, it is nothing less than an exultation:",
+          "zh": "然而，这种赤诚的渴望本身就是友谊唯一的真实原材料——只有向它臣服，带着它对我们所要求的一切脆弱，我们才能对其他人的渴望保持敏锐，那种对连接的共同渴望是人类共同的心跳。梭罗默默地直觉到了这种对等，因此当他确实建立起连接，当他确实感受到友谊的温暖光芒将他包裹时，这无异于一种欢欣鼓舞："
+        },
+        {
+          "en": "Ah, my friends, I know you better than you think, and love you better, too.",
+          "zh": "啊，我的朋友们，我比你们想象的更了解你们，也更爱你们。"
+        },
+        {
+          "en": "At only twenty-four, Thoreau had arrived at a foundational fact of living — his own grand unified theory of human connection, which he spent the remainder of his short life trying, often with touching difficulty, to put into practice:",
+          "zh": "年仅二十四岁时，梭罗便已参透了生活的根本事实——他那套关于人际联系的宏大统一理论，并在他短暂人生的剩余时间里，常常怀着令人动容的艰难，试图将其付诸实践："
+        },
+        {
+          "en": "Friends are those twain who feel their interests to be one. Each knows that the other might as well have said what he said. All beauty, all music, all delight springs from apparent dualism but real unity. My friend is my real brother.",
+          "zh": "所谓朋友，便是二人皆感彼此利益休戚与共。彼此深知，对方所言亦正是自己欲说之语。世间一切美妙、一切音乐、一切欢乐，皆源于表面上的二元对立而实际上的浑然一体。我的朋友即是我的亲兄弟。"
+        },
+        {
+          "en": "Pulsating beneath all of his uneasy reckonings is a deep-thinking, deep-feeling recognition of the essence of friendship:",
+          "zh": "在他所有那些充满不安的审视与权衡之下，搏动着的是一种对友谊本质的深刻思考与真切感悟："
+        },
+        {
+          "en": "The field where friends have met is consecrated forever. Man seeks friendship out of the desire to realize a home here… The friend is like wax in the rays that fall from our own hearts. My friend does not take my word for anything, but he takes me. He trusts me as I trust myself. We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.",
+          "zh": "朋友相聚过的土地，其神圣将永存。人类寻找友谊，源于在这里建立一个精神家园的渴望……朋友就像落在我方心头之光下的蜡烛。我的朋友不会对我的言语盲目接受，而是全然接纳我。他信任我，如同我信任自己一样。我们只需对他人像对自己一般真诚，便足以奠定友谊的基石。"
+        },
+        {
+          "en": "Complement these fragments from The Journal of Henry David Thoreau — a biblical kind of book, replete with his deep-souled wisdom on how to see more clearly, the myth of productivity, the greatest gift of growing old, the sacredness of public libraries, the creative benefits of keeping a diary, and the only worthwhile definition of success — with Seneca on true and false friendship, Kahlil Gibran on the building blocks of meaningful connection, Henry Miller on the relationship between creativity and community, Lewis Thomas on the poetic science of why we are wired for connection, and this lovely vintage illustrated ode to friendship.",
+          "zh": "请将梭罗《日记》中的这些片断——这部充满他灵魂深处的智慧之作，涵盖了如何更清晰地看待事物、效率的迷思、变老赋予的最伟大礼物、公共图书馆的神圣性、写日记的创造性益处，以及对成功唯一有价值的定义——与塞涅卡关于真假友谊的论述、纪伯伦关于建立有意义联系之基石的见解、亨利·米勒关于创造力与社群关系的看法、刘易斯·托马斯关于我们天生渴望建立联系的诗意科学，以及这首优美的复古插图友谊颂歌结合起来。"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "Published December 7, 2026",
+          "zh": "发布于2026年12月7日"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+          "zh": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        }
+      ]
+    },
+    {
+      "source": "One Useful Thing",
+      "link": "https://www.oneusefulthing.org/p/the-overhang",
+      "lang": "en",
+      "orig_title": "The Overhang",
+      "title": "能力悬崖：当AI的潜能超越我们的想象",
+      "category": "人工智能",
+      "intro": "当前人工智能的发展速度令人目不暇接，而人类社会的应对系统却显得十分迟缓。本文作者指出，比未来AI风险更迫在眉睫的，是现阶段AI强大功能与大众对其认知及应用之间的巨大“能力悬崖”。",
+      "clues": [
+        "探讨在AI时代如何通过深厚知识、广泛涉猎、独特审美品味以及主观能动性这四项人类优势，与人工智能形成互补协作。",
+        "反思如何利用现有的AI工具（如自动化3D建模与内容生成）重塑经济结构与工作流程，而不是仅仅担忧未来模型的失控。"
+      ],
+      "read_time": "约 9 分钟",
+      "paragraphs": [
+        {
+          "en": "We are still on an exponential curve of AI development. I try to put out a Substack post every couple weeks or so, yet, as the pace speeds up, that sometimes feels too slow. In the weeks since my last post, we had the apparent cracking of one of the most famous problems in math by an AI (accompanied by controversy) and widespread discussions about the risks posed by AI and what to do about it (also accompanied by controversy). I think these concerns, along with a mounting set of other worries, come down to the same problem I have with my posts: how slowly our very human systems and processes work to keep up with the pace of AI development.",
+          "zh": "我们仍然处于人工智能发展的指数曲线上。我尽量每两周左右在 Substack 上发表一篇博文，然而，随着发展步伐的加快，这个频率有时会显得太慢了。自我上一篇博文发布以来的这几周里，人工智能不仅攻克了数学界最著名的难题之一（伴随着争议），还引发了关于人工智能所带来风险及其应对措施的广泛讨论（同样伴随着争议）。我认为，这些担忧以及一系列日益增加的其他隐忧，归根结底都指向了我写博客时遇到的同一个问题：我们人类自身的系统和流程在跟上人工智能发展步伐时的运转速度是多么缓慢。"
+        },
+        {
+          "en": "I don't think the people worried about this are wrong, but I also think a sole focus on future AIs, as important as that is, ignores the fact that AI, right now, is already incredibly capable. In fact, the new GPT-6 Astra and Fable 5.1 are already enough for transformative impact in large sections of the economy and they can reliably do weeks worth of human work when properly guided and harnessed.",
+          "zh": "我并不认为担心这一点的人是错的，但我也觉得，仅仅将目光局限于未来的AI（尽管这同样重要）忽视了一个事实：当下的AI已经具备了极其强大的能力。事实上，全新的 GPT-6 Astra 和 Fable 5.1 已经足以对经济的许多领域产生颠覆性影响，在得到正确的引导和利用时，它们完全可以可靠地完成相当于人类数周的工作量。"
+        },
+        {
+          "en": "A few fun examples of that: I had GPT-6 Astra turn a 1977 text adventure game called Zork into a full 3D action-adventure game you can play. Zork has no graphics and each location is a paragraph of prose, so the AI had to decide what the white house looks like, what a grue looks like (the original only tells you that you are likely to be eaten by one in the dark), and how to turn “fight the troll” into an action sequence. I also had Fable 5.1 try to reconstruct Italian author Umberto Eco’s library in 3D. Eco kept tens of thousands of books in his Milan apartment and the AI could not find a floor plan, so it instead decided to work from a dozen videos, the foundation's photographs of each bookcase, and two library catalogues. It read spines frame by frame, inferred the rooms, and placed the 5,000 or so books it could identify among 27,000 shelf slots. It marked every book certain, guess, or unknown, and drew the bookcases the cameras never reached in fog. This task, like the Zork game and a lot of real-world work I have had the AI do recently, would have taken weeks of human work involving researchers, coders, and designers. But here we are.",
+          "zh": "一些有趣的例子是：我曾让 GPT-6 Astra 把一款 1977 年的文字冒险游戏《Zork》变成了一款你可以畅玩的完整 3D 动作冒险游戏。《Zork》没有图形界面，每个地点都只是一段散文式的文字，因此 AI 必须决定白宫是什么样子、格鲁（grue）长什么样（原作只告诉你你在黑暗中很可能会被它吃掉），以及如何把“与巨魔战斗”变成一段动作场面。我还让 Fable 5.1 尝试用 3D 还原意大利作家翁贝托·埃科（Umberto Eco）的藏书室。埃科在他的米兰公寓里藏书数万册，而 AI 找不到平面图，于是它决定根据十几段视频、基金会拍摄的每个书架的照片以及两份藏书目录来进行还原。它逐帧识别书脊，推断房间布局，并在 2.7 万个书架空位中放置了它能辨认出的约 5,000 本书。它将每一本书标记为“确信”、“猜测”或“未知”，并用迷雾画出了摄像机未曾触及的书架。这项任务，就像《Zork》游戏以及我最近让 AI 完成的许多现实世界的工作一样，如果由人类来做，需要研究人员、程序员和设计师耗费数周时间。但我们现在就是这样走过来了。"
+        },
+        {
+          "en": "My point is that, while there is a lot of debate over what future models will do, the current capabilities of existing models are barely being used, and are often not even well understood. For example, I did not know GPT-6 Astra could operate Blender (a sophisticated piece of 3D modelling software) until it did.",
+          "zh": "我的观点是，尽管对于未来模型的功能有许多争论，但现有模型的当前能力却几乎没有被充分利用，甚至往往没有被很好地理解。例如，在 GPT-6 Astra 实际操作 Blender（一款复杂的三维建模软件）之前，我根本不知道它能做到这一点。"
+        },
+        {
+          "en": "I gave it a copy of my upcoming book, Co-Existence, and asked it to create a trailer for the book from the perspective of an AI. Without clear instructions from me, it proceeded to use Blender and build out an entire animated 3D scene (not an easy task), along with a script with some jokes and reveals (I did reject the first joke it added, but the second was quite good). It then figured out how to generate voices and music and sound effects and gave me this film 45 minutes later. The final product feels a little more ominous than I would like, but that was the AI’s decision, not mine.",
+          "zh": "我把即将出版的新书《共存》（Co-Existence）的副本交给了它，并要求它以人工智能的视角为这本书制作一个宣传片。在没有我明确指令的情况下，它开始使用 Blender 并构建了整个动画 3D 场景（这不是一项简单的任务），同时编写了一个包含一些笑话和包袱的剧本（我确实拒绝了它添加的第一个笑话，但第二个相当不错）。随后，它弄清楚了如何生成语音、音乐和音效，并在 45 分钟后交给了我这部影片。最终的成品感觉比我预期的要稍微不祥一些，但那是人工智能的决定，而不是我的。"
+        },
+        {
+          "en": "To see how much further it could go, I prompted: “That’s good, but I actually want you to make an action movie trailer based on Co-Existence. Have fun with it. No more than 30 seconds.” Again, it wrote a script and made a 3D prototype in Blender. After I asked for a more cinematic version, it used the Blender animation as a storyboard, operated a video generator through my browser, and edited the generated shots into the final trailer. I gave some minor creative feedback, but never touched any production decision or even knew exactly how it was accomplishing its tasks. You can see the results here.",
+          "zh": "为了解它还能做到什么程度，我提示道：“这很好，但我实际上想让你根据《共存》（Co-Existence）制作一个动作电影预告片。发挥创意吧。不超过30秒。”它再次写好剧本，并在Blender中制作了3D原型。在我要求一个更有电影质感的版本后，它将Blender动画用作分镜，通过我的浏览器操作视频生成器，并将生成的镜头剪辑成了最终的预告片。我提供了一些微小的创意反馈，但从未干预任何制作决策，甚至都不知道它是如何准确完成这些任务的。你可以在这里看到结果。"
+        },
+        {
+          "en": "There are plenty of flaws in these efforts that you can spot. But they are also examples of the AI exercising a kind of judgement and creativity, things that not long ago were considered uniquely human traits. And they were all done with just a fraction of the token budget of the ChatGPT account I pay for. I think these are fun demonstrations, but they are also a bit scary because AI is getting better at things that were once purely human. Still, none of these projects happened on their own. I chose them, I knew enough about Zork and Eco and my own book to see where the AI went wrong, and to ask for a second version when the first wasn't right. The capability overhang, the gap between what these models can do and what almost anyone is doing with them, is an opportunity because most people don't bring their own advantages to AI, and those who do get much more out of it.",
+          "zh": "你完全可以挑出这些尝试中的诸多瑕疵。但它们也是人工智能展现某种判断力和创造力的例证——就在不久前，这些还被认为是人类独有的特质。而且，所有这些都只消耗了我付费使用的 ChatGPT 账户中极小一部分的 Token 额度。我认为这些都是有趣的演示，但也让人有些害怕，因为人工智能在曾经纯粹属于人类的领域里变得越来越优秀。不过，这些项目没有一个能凭空独立发生。我选择了它们，我对《魔域》（Zork）、埃柯（Eco）以及我自己的书有足够的了解，能够看出人工智能错在哪里，并在第一次不尽如人意时要求它给出第二个版本。能力悬崖（capability overhang）——即这些模型的能力与几乎所有人对它们实际应用之间的差距——是一个机遇，因为大多数人并未将自身的优势带给人工智能，而那些这样做的人则能从中获得更多收益。"
+        },
+        {
+          "en": "That is why I think we will need to focus on the individual traits we have that remain useful even as AI abilities improve. You are not trying to compete with AI in producing outputs, that is a losing game. Instead, you want to use your human advantages as basis of working with AI to do things that neither of you could do alone. In my book, I outline four particular personal advantages that matter a lot if you want to use AI in unique and enhancing ways: deep knowledge, wide knowledge, taste, and agency.",
+          "zh": "这就是为什么我认为我们需要专注于我们所拥有的、即使在人工智能能力提升时依然有用的个人特质。你并不是在试图与人工智能在产出方面竞争，那是一场注定要输的游戏。相反，你想把你的人类优势作为与人工智能合作的基础，去做你们任何一方单独都无法完成的事情。在我的书中，我概述了四个特别的个人优势，如果你想以独特且赋能的方式使用人工智能，这些优势至关重要：深厚的知识、广泛的知识、品味和自主性。"
+        },
+        {
+          "en": "The Four Advantages",
+          "zh": "这四大优势"
+        },
+        {
+          "en": "The first two advantages come from what you know. Deep knowledge is the expertise that comes from understanding a field or subject so well that you build intuition around it to quickly and accurately make decisions. It is how an experienced accountant can glance at a spreadsheet and know something is wrong, or how a golf pro can watch a swing and instantly understand the mistake the golfer is making. It is also why I could tell within seconds that the first trailer was more ominous than the book actually is. Deep knowledge is the realm of the specialist, and it is the only way to truly understand the shape of the Jagged Frontier, because only experts can understand the patterns of where AI succeeds or fails, at least in their area of expertise. It also helps you adapt to change because deep knowledge makes it easier to switch from being someone who does the work to someone who manages it. And recent work from Anthropic suggests that expertise also shapes the quality of what AI gives back. Experts not only get better work out of AI, they get more work out of it.",
+          "zh": "前两大优势源于你的知识储备。深厚知识是一种源自对某个领域或学科深刻理解的专业技能，它能让你围绕该领域建立直觉，从而迅速而准确地做出决策。这就像经验丰富的会计师扫一眼电子表格就能发现异常，或是高尔夫职业选手观察一次挥杆就能瞬间看出击球者的失误。这也是为什么我能在几秒钟内看出那部预告片比原著小说本身更具不祥的氛围。深厚知识属于专家的领域，这也是真正理解“参差前沿”（Jagged Frontier）形态的唯一途径，因为只有专家才能摸清人工智能在哪些地方成功、哪些地方失败的规律——至少在其专业领域内是这样。它还能帮你适应变化，因为深厚知识能让你更容易从“具体做事的人”转型为“管理者”。Anthropic公司近期的一项研究还表明，专业知识也决定了人工智能反馈内容的质量。专家不仅能从人工智能那里获得更好的成果，还能获得更多的成果。"
+        },
+        {
+          "en": "But you don’t just need deep knowledge, you also want wide knowledge. The training data for LLMs is a large swath of humanity’s vast output. The AI has learned something of design thinking and Bayesian reasoning and the Toyota Production System and Rogerian therapy and Marxist literary criticism. But AI tends not to volunteer any of these patterns unless you know to ask.",
+          "zh": "但你不仅需要深厚的知识，还需要广博的知识。大语言模型的训练数据涵盖了人类浩瀚产出的大片领域。人工智能已经掌握了设计思维、贝叶斯推理、丰田生产方式、罗杰斯疗法以及马克思主义文学批评等方面的知识。但除非你懂得去询问，否则人工智能往往不会主动提供这些模式。"
+        },
+        {
+          "en": "This is where wide knowledge comes in. Lets take one example: the way AI handles design work. If you ever ask AI to create a webpage, it will have certain preferences, including a very annoying habit of adding little headlines on top of your headlines. If you don’t have any grounding in design, you may not realize that you need to ask the AI to stop “adding eyebrows” to the work. It is also how I knew that using a Blender animation as a storyboard for a video generator was a sensible way to make a film, and not the AI wandering off. If you do know the right terms, asking for changes is easy. To gain wide knowledge you need to read and study widely, across fields and formats and traditions. This is valuable in and of itself (the return of the liberal arts!) but doubly so in the age of AI",
+          "zh": "这就是广博知识发挥作用的地方。我们来看一个例子：AI处理设计工作的方式。如果你曾让AI创建一个网页，它就会表现出某些偏好，包括一个非常讨厌的习惯：在你的标题上方添加小标题。如果你没有任何设计基础，你可能不会意识到你需要要求AI停止在作品中“添加眉毛”。这也是为什么我知道使用Blender动画作为视频生成器的故事板是制作电影的明智方法，而不是AI在胡思乱想。如果你知道正确的术语，要求修改就会变得很简单。要获得广博的知识，你需要广泛地阅读和学习，跨越不同的领域、形式和传统。这本身就很有价值（博雅教育的回归！），在AI时代更是如此。"
+        },
+        {
+          "en": "Now let’s go back the videos and projects I demonstrated above... You may have reacted viscerally to one or another, or hated them all. You may have found a theme or idea you would like to see more of. In doing this, you are using the third human differentiator in the age of AI, taste. Before AI, making things was hard and slow. Writing a draft took hours. Generating twenty product concepts took a team a week. An academic paper could take years. The constraint was always making enough stuff. Now making is fast and cheap. The scarce resource is your ability to select among stuff using your own taste. Again, in the trailers, I rejected the first joke and kept the second. I asked for a more cinematic version. Those were the only decisions I made on the trailer, but they were based on my taste.",
+          "zh": "现在让我们回到我上面展示的那些视频和项目……你可能对其中某个或某些产生了本能的反应，或者把它们全盘否定。你可能发现了一个让你想看到更多内容的主题或想法。在这个过程中，你正在运用人工智能时代人类的第三个区分特质——品味。在AI出现之前，创作既困难又缓慢。写一份初稿需要几个小时。生成二十个产品概念需要一个团队忙碌一周。一篇学术论文可能需要数年时间。当时的制约因素始终是产出的东西不够。而现在，创作变得既快又廉价。稀缺资源变成了你运用自己的品味从各种事物中进行筛选的能力。同样，在预告片中，我否定了第一个笑话，保留了第二个。我要求制作一个更有电影感的版本。这是我在预告片上做出的仅有的几个决定，但它们都基于我的品味。"
+        },
+        {
+          "en": "Some people have a taste for things that many people will find popular, others have a taste that is unique to them, and still others have a taste for what is novel and new. Yes, generative AI leads mostly to slop: a flood of work that is very similar to each other. But slop can be defeated by taste. Making great things with AI means knowing which AI outputs to keep, which to discard, and which to use as raw material for something the AI would never have generated on its own.",
+          "zh": "有的人喜欢大多数人都会觉得受欢迎的东西，有的人有着自己独特的品味，还有的人则偏爱新奇的事物。诚然，生成式人工智能大多会导致平庸的垃圾内容：涌现出大量千篇一律的作品。但审美品味可以战胜平庸。用人工智能创作出伟大的作品，意味着要知道该保留哪些人工智能的输出，该丢弃哪些，以及把哪些作为原材料，去创作出人工智能凭自身绝无可能生成的东西。"
+        },
+        {
+          "en": "The final human advantage, agency, might be the most important and the hardest to talk about, because it is difficult to define and the subject of a lot of debate. But in the context of AI, I think it is a willingness to test the boundaries of what’s possible when everybody is equally confused about what AI can do. The jagged frontier is unmapped in your field, so agency is about becoming an explorer. It’s the difference between waiting for someone to tell you that AI can now do something, and discovering it yourself by trying. That is part of why I do so many weird AI experiments — like trying to get the AI to play games — it teaches me a lot about what AI can do.",
+          "zh": "人类的最后一项优势——自主性，或许是最重要也最难讨论的一点，因为它很难定义，且充满争议。但在人工智能的语境下，我认为它是一种意愿：在所有人对人工智能到底能做什么都感到同样迷茫时，去测试可能性边界的意愿。参差不齐的前沿在你的领域中尚属未知，因此自主性就意味着成为一名探索者。这就像是等待别人告诉你人工智能现在能做某事，与通过尝试亲自发现它之间的区别。这也是为什么我要做那么多奇怪的人工智能实验——比如试图让人工智能玩游戏——这让我对人工智能的潜能有了深刻的认识。"
+        },
+        {
+          "en": "An interlude about the pre-order bonus for my book",
+          "zh": "关于我书的预订赠品的插曲"
+        },
+        {
+          "en": "I discuss these four advantages, and a lot more, in Co-Existence, which comes out October 20. If you pre-order it and let me know at co-existence.ai (pre-ordering really helps authors), we will send you a link to a free voice interview with an AI within a day or two. It asks you about what you know, what you like, and what you have tried, and then gives you a report on your own deep knowledge, wide knowledge, taste, and agency, along with use cases and prompts built around them.",
+          "zh": "我在10月20日出版的新书《共存》（Co-Existence）中探讨了这四大优势以及更多内容。如果您预订该书并通过 co-existence.ai 告诉我们（预订对作者真的很有帮助），我们将在一天左右向您发送一个链接，其中包含与人工智能的免费语音访谈。它会询问您的知识、喜好和尝试过的事物，然后为您生成一份关于您自身的深厚知识、广博知识、品味和能动性的报告，并附带围绕这些内容构建的应用场景和提示词。"
+        },
+        {
+          "en": "Where this all leaves us",
+          "zh": "这一切将我们带向何方"
+        },
+        {
+          "en": "Most of the anxiety about AI right now is about future models and whether we will be able to control them. It seems reasonable for governments and AI labs to be arguing about how to manage the speed of development to mitigate these risks. But a slowdown does not undo what already exists. If every lab stopped training new models tomorrow, that wouldn’t change the fact that GPT-6 Astra and Fable 5.1 are already enough to change how large parts of the economy work. The capability overhang between what those models can do today and what most folks are using them for is massive.",
+          "zh": "当前对人工智能的大部分担忧都集中在未来的模型以及我们能否控制它们上。政府和AI实验室争论如何控制发展速度以减轻这些风险，似乎合情合理。但放慢速度并不能撤销已经存在的东西。如果每个实验室明天都停止训练新模型，也无法改变这样一个事实：GPT-6 Astra 和 Fable 5.1 已经足以改变经济中许多领域的运作方式。这些模型今天能做到的事情与大多数人实际使用它们的方式之间，存在着巨大的能力滞后（能力悬崖）。"
+        },
+        {
+          "en": "So change is coming no matter how the frontier is paced. It will not happen all at once and it will be uneven, but it is inevitable. Yet inevitable change does not mean the type of change is inevitable. It is increasingly important that we, as a society, develop and share models of AI-human work that enhance, rather than only replace, human labor. And it is equally important that we, as individuals, use AI in ways that enhance, rather than only replace, our own efforts. I don’t think there are bright lines we can point to and say AI will never cross them (see above). But your four advantages are a place to start today.",
+          "zh": "因此，无论前沿发展的步伐如何，变革终将到来。它不会一蹴而就，且进程会有所参差，但这是不可避免的。然而，变革的不可避免，并不意味着变革的方向和形式也是一成不变的。作为一个社会，我们越来越需要开发并分享人机协作的模式，以赋能而非仅仅取代人类劳动，这至关重要。同样重要的是，作为个体，我们在使用人工智能时，应当去增强而非仅仅取代我们自身的努力。我不认为有什么明确的界限可以让我们指出人工智能绝不会跨越（见上文）。但你的四项优势正是今天可以着手的地方。"
+        },
+        {
+          "en": "The Zork project and Library project are both open source, feel free to modify them if you want (Zork is itself open source).",
+          "zh": "Zork 项目和 Library 项目都是开源的，如果您想修改，请随意进行（Zork 本身就是开源的）。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "persist",
+      "phonetic": "/pərˈsɪst/",
+      "meaning": "持续，存留",
+      "example_en": "They picture that its parts – atoms – make up the molecules of the body, and that these parts will persist long after their experience fades away, when the body dies.",
+      "example_zh": "他们想象着其组成部分——原子——构成了身体的分子，并且这些部分在体验消逝、身体消亡后很久仍会存留。",
+      "source": "Aeon"
+    },
+    {
+      "word": "dispute",
+      "phonetic": "/dɪˈspjuːt/",
+      "meaning": "争端，争论",
+      "example_en": "It was a bitter and personal dispute and, for a while, one of them appeared to have won decisively.",
+      "example_zh": "这是一场激烈且针锋相对的争论，有一段时间，其中一方似乎已经决定性地获胜了。",
+      "source": "Aeon"
+    },
+    {
+      "word": "glean",
+      "phonetic": "/ɡliːn/",
+      "meaning": "搜集，点滴搜寻",
+      "example_en": "You can glean a great deal about a person from the constellation of friends around the gravitational pull of their personhood.",
+      "example_zh": "你可以从一个人格魅力吸引圈周围的朋友群中，获知关于这个人的许多信息。",
+      "source": "The Marginalian"
+    },
+    {
+      "word": "vulnerability",
+      "phonetic": "/ˌvʌlnərəˈbɪləti/",
+      "meaning": "脆弱性，脆弱面",
+      "example_en": "...only by surrendering to it, with all the vulnerability this demands of us, do we become receptive to the longing of others...",
+      "example_zh": "...只有向它臣服，并付出这一切所要求的脆弱，我们才能接纳他人的渴望...",
+      "source": "The Marginalian"
+    },
+    {
+      "word": "infer",
+      "phonetic": "/ɪnˈfɜːr/",
+      "meaning": "推断，推论",
+      "example_en": "It read spines frame by frame, inferred the rooms, and placed the 5,000 or so books it could identify among 27,000 shelf slots.",
+      "example_zh": "它逐帧读取书脊，推断出房间的布局，并将它能识别的大约 5000 本书放置在 27000 个书架槽中。",
+      "source": "One Useful Thing"
+    }
+  ]
+}
