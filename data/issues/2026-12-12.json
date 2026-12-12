@@ -1,0 +1,474 @@
+{
+  "no": "013",
+  "date": "2026-12-12",
+  "display_date": "12月12日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/",
+      "lang": "en",
+      "orig_title": "How Spy Satellites Helped Prevent Nuclear War",
+      "title": "镜头代替炸弹：间谍卫星如何避免核战爆发",
+      "category": "国际关系史",
+      "intro": "冷战初期，对遭遇核突袭的恐惧促使美苏不惜冒着击落风险派遣侦察机深入对方领空，导致冲突一触即发。伴随第一颗人造卫星升空，艾森豪威尔政府顺势推动了“外层空间自由”准则，将原本高度敏感的军事侦察转化为默许的国际惯例。这些搭载相机的卫星提供了可验证的战略情报，不仅缓解了双方误判，更为后续的军控条约与冷战和平奠定了基石。",
+      "clues": [
+        "艾森豪威尔“开放天空计划”（Open Skies）向“外层空间自由”原则的政策演进",
+        "美苏军备控制核查机制中“国家技术手段”（NTM）的确立与影响"
+      ],
+      "read_time": "约 3 分钟",
+      "paragraphs": [
+        {
+          "en": "In 1954, an American aircraft penetrated Soviet airspace. An hour into its mission, three MiG-17 fighter jets intercepted it over the Kola Peninsula, firing on the American plane and hitting its wing. Despite an explosion in the fuselage, the plane managed to escape. The crew landed safely in England with the precious cargo they had risked their lives to obtain: images captured on photographic film.",
+          "zh": "1954年，一架美国飞机深入苏联领空。在执行任务一小时后，三架 MiG-17 战斗机在科拉半岛上空对其进行拦截，向这架美国飞机开火并击中了它的机翼。尽管机身发生了爆炸，该机仍设法逃脱。机组人员带着冒着生命危险获取的珍贵货物在英格兰安全降落：胶片上捕捉到的影像。"
+        },
+        {
+          "en": "Spying from planes had become common during the world wars. In the decades leading up to 1945, this “strategic reconnaissance” primarily meant identifying bombing targets. But this was not the goal of the Kola mission. Postwar fears had transformed the goals of military reconnaissance, argues historian Cargill Hall. It was hoped that those images might prevent conflict.",
+          "zh": "在两次世界大战期间，利用飞机进行间谍侦察已十分普遍。在截至1945年的数十年里，这种“战略侦察”主要意味着确定轰炸目标。但这并非科拉任务的目的。历史学家 Cargill Hall 认为，战后的恐慌改变了军事侦察的目标。人们当时希望这些影像能够阻止冲突的发生。"
+        },
+        {
+          "en": "The shock of Pearl Harbor lingered in the minds of American leaders. And in a world with nuclear weapons, the prospect of another surprise attack was terrifying. Target information would not matter if you could not strike back. In an accelerating arms race, what mattered most was information for predicting an attack. Obtaining it, however, was dangerous.",
+          "zh": "珍珠港事件带来的震撼依然萦绕在美国领导人的心头。而在一个拥有核武器的世界里，再次遭受突袭的前景令人不寒而栗。如果根本无法进行反击，目标信息便毫无意义。在愈演愈烈的军备竞赛中，最重要的是用来预测袭击的信息。然而，获取这些信息极其危险。"
+        },
+        {
+          "en": "Both Harry S. Truman and Dwight D. Eisenhower authorized limited photographic excursions into Soviet airspace, but the Kola incident shows exactly why such missions were difficult. The US hoped high-altitude aircraft like the U-2 could avoid such situations, but an altitude race was unsustainable. Any sort of overflight kept tensions high.",
+          "zh": "Harry S. Truman 和 Dwight D. Eisenhower 都曾批准过对苏联领空进行有限的空中摄影侦察，但科拉（Kola）事件恰恰说明了此类任务为何困难重重。美国曾希望像 U-2 这样的高空飞机能够避免此类情况，但高度上的竞争是不可持续的。任何形式的越境飞行都会使局势持续高度紧张。"
+        },
+        {
+          "en": "Eisenhower believed that intelligence was necessary for preventing nuclear war and was willing to make concessions. Hall explains that he first tried promoting an “Open Skies” policy, in which the US and the USSR would conduct “mutually supervised reconnaissance overflights.” Soviet leaders rejected the idea.",
+          "zh": "Eisenhower 认为获取情报对于预防核战争至关重要，并且愿意做出让步。Hall 解释说，他首先尝试推行“Open Skies”（开放天空）政策，即美苏双方进行“mutually supervised reconnaissance overflights”（相互监督的侦察飞行）。然而，苏联领导人拒绝了这一提议。"
+        },
+        {
+          "en": "Then, in 1957, the USSR launched Sputnik. US military leaders fast-tracked their existing satellite programs to place cameras into orbit. It was unclear, however, whether a nation’s airspace extended into space. To Eisenhower, this uncertainty was an opportunity. If he could establish space as a neutral region, he could transform reconnaissance from an aggressive gesture into an international norm.",
+          "zh": "随后，苏联在 1957 年发射了 Sputnik。美国军方领导人加快推进了既有的卫星项目，以将相机送入轨道。然而，一个国家的领空是否延伸至外层空间在当时尚不明确。对 Eisenhower 而言，这种不确定性正是一个契机。如果他能将太空确立为中立区域，就能将侦察行动从一种侵略性姿态转变为一项国际规范。"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "探索更多"
+        },
+        {
+          "en": "Garbage on the Final Frontier",
+          "zh": "最后疆界上的垃圾"
+        },
+        {
+          "en": "This “Freedom of Space” doctrine took effort to establish. The US went to great pains to portray spaceflight as a peaceful, civilian endeavor. Early US satellites were publicly proclaimed to be scientific, even (and especially) when they were really covert tests of orbital photography.",
+          "zh": "确立这项“太空自由”原则耗费了大量心血。美国竭尽全力将航天飞行描绘成一项和平的民用事业。早期的美国卫星对外一律宣称为科学研究性质，即便（尤其是）它们实际上是在秘密进行轨道摄影测试时也是如此。"
+        },
+        {
+          "en": "Ultimately, Hall explains, the doctrine only worked once the USSR developed its own reconnaissance satellites. But starting in the 1960s, orbital spying became the norm alongside aerial photography from advanced planes. Mutual strategic intelligence reassured the leaders of both powers in the Cold War, enabling them to slow the arms race.",
+          "zh": "Hall 解释说，归根结底，只有在苏联研制出自己的侦察卫星之后，这一学说才真正奏效。但从 20 世纪 60 年代起，轨道侦察便与先进飞机的空中摄影侦察一道成为了常态。冷战时期两大强国相互掌握的战略情报让双方领导人都放下了心，从而使他们得以放缓军备竞赛的步伐。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周简报"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填项"
+        },
+        {
+          "en": "“Strategic overflight reconnaissance,” Hall argues, “eventually made possible verifiable arms control treaties and underpinned the tenuous peace between the United States and the Soviet Union from the first U-2 mission in July 1956 until the USSR imploded in December 1991.”",
+          "zh": "霍尔认为，“战略飞越侦察最终使可核查的军备控制条约成为可能，并且从1956年7月U-2的首次任务开始，直到1991年12月苏联解体，一直维系着美苏之间脆弱的和平。”"
+        },
+        {
+          "en": "This aerial and orbital photography, he writes, “helped prevent an Armageddon.” It could be argued that the most important planes and rockets of the twentieth century carried cameras instead of bombs.",
+          "zh": "他写道，这种空中与轨道摄影“帮助阻止了一场世界末日般的浩劫”。可以说，二十世纪最重要的飞机和火箭搭载的并不是炸弹，而是相机。"
+        }
+      ]
+    },
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "lang": "en",
+      "orig_title": "Permission to belong",
+      "title": "归属的许可",
+      "category": "政治哲学",
+      "intro": "本文从罗兴亚人与泰米尔难民被国家机器扣押却被民间及原住民社区接纳的现实困境切入，批判了现代国家对“归属权”的垄断与对自然迁徙的刑事化。作者引入原住民哲学的思考，指出真正持久的归属并不依赖国家边界与法律凭证，而是基于人与人、人与土地之间自下而上的伦理责任与互惠关怀。",
+      "clues": [
+        "罗宾·沃尔·基默尔（Robin Wall Kimmerer）与原住民土地伦理：打破将土地视为资本与领土的视角，强调归属源于对生活场域的互惠道德责任。",
+        "莉安·贝塔萨莫萨克·辛普森（Leanne Betasamosake Simpson）的“结晶化”（Sintering）概念：以雪花聚结的物理隐喻，倡导在没有国家强权干预下，通过建立信任与资源共享来构想共同体生活。"
+      ],
+      "read_time": "约 21 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "收听这篇文章"
+        },
+        {
+          "en": "29 minute listen",
+          "zh": "收听时长 29 分钟"
+        },
+        {
+          "en": "In December 2024, more than 100 Rohingya refugees were drifting in a boat off the coast of Mullaitivu, in the North-East of Sri Lanka. A Muslim minority group from Myanmar, the Rohingya had been stripped of citizenship in 1982; in 2017, they were driven out en masse by a military campaign that UN investigators later found was carried out with genocidal intent. Seven years on, many were still fleeing. This particular boat had been at sea for two weeks. It was running critically short of food and water, its passengers extremely weary. Then they were spotted by Tamil fishermen, who guided them in. On shore, a crowd was assembled, ready to help strangers whose language they couldn’t understand. It was a picture of rescue.",
+          "zh": "2024年12月，100多名罗兴亚难民乘船在斯里兰卡东北部穆莱蒂武（Mullaitivu）海岸附近漂流。罗兴亚人是来自缅甸的一个穆斯林少数族群，于1982年被剥夺了公民身份；2017年，他们在一次军事行动中被大规模驱逐，联合国调查人员后来发现该行动带有灭绝种族的意图。七年过去了，许多人仍在逃亡。这艘船已经在海上漂了两周，船上的食物和水严重告急，乘客们疲惫不堪。就在这时，他们被泰米尔渔民发现并引导靠岸。岸上聚集了一群人，准备向这些语言不通的陌生人伸出援手。这是一幅救援的画面。"
+        },
+        {
+          "en": "But, treated by the authorities as the cargo of a trafficking operation rather than as people seeking asylum, the group was soon swept into naval custody. Sri Lanka, signatory to neither the Refugee Convention of 1951 nor its 1967 protocol, has rarely participated in the Western performance of safe haven. A court ordered the group to be transferred to an immigrant detention centre near the city of Colombo. Instead, in a show of disobedience not rare for the Sri Lankan army, the refugees were diverted to the Keppapulavu Air Force base in Mullaitivu. They remain there today, living under armed guard, denied access to the United Nations High Commissioner for Refugees (UNHCR) and suspended between legal categories.",
+          "zh": "然而，当局并未将这群人视为寻求庇护者，而是当作贩运活动的非法货物，他们很快就被收押于海军。斯里兰卡既不是1951年《难民公约》及其1967年议定书的缔约国，也极少参与西方那种提供避难所的做派。法院下令将这群人转移至科伦坡市附近的一处移民拘留中心。然而，这群难民却被转送到了穆莱蒂武的凯帕普拉武（Keppapulavu）空军基地——这种抗命举动在斯里兰卡军队中并不罕见。直到今天，他们依然留在那裡，在武装警卫的监视下生活，被剥夺了接触联合国难民署（UNHCR）的权利，并在各种法律身份之间进退维谷。"
+        },
+        {
+          "en": "The base has its own history. Constructed after the armed conflict between the Sri Lankan government and the Liberation Tigers of Tamil Eelam (LTTE) ended in 2009, it stands on land where tens of thousands of Eelam Tamils were murdered in the final months of fighting. The military never left; the landscape remains one of occupation as much as aftermath. That a group fleeing genocidal violence should find themselves confined here, at a site shaped by another people’s mass death and dispossession, carries a certain irony. But it is not exceptional.",
+          "zh": "这座基地有着它自己的历史。它建于斯里兰卡政府与泰米尔伊拉姆猛虎解放组织（LTTE）之间的武装冲突于2009年结束后，坐落在数万名伊拉姆泰米尔人在最后几个月的战斗中被屠杀的土地上。军方从未撤离；这里的风貌既是战争的余波，也是军事占领的延续。一群为逃避灭绝种族暴力而四处逃亡的人，最终却被禁锢在这个由另一个民族的集体死亡和被剥夺之地所塑造的场所，这带有某种讽刺意味。但这并非特例。"
+        },
+        {
+          "en": "Fourteen years earlier, another boat with a similar story reached a different shore. In August 2010, the MV Sun Sea, carrying 492 Eelam Tamil asylum seekers who’d spent months at sea, was intercepted off Vancouver Island in Canada and escorted into the naval base at Esquimalt, on the unceded land of the Lekwungen-speaking Songhees and Xʷsepsəm (Esquimalt) Nations. Vic Toews, then Canada’s public safety minister, warned that suspected terrorists were aboard. The government detained the passengers and pursued aggressive legal strategies to deny claims and refuse appeals. Anti-immigration protesters demanded their removal, casting them as threats to the state. Meanwhile, Indigenous elders from the Xʷsepsəm First Nation held prayers to welcome the newcomers onto their traditional territories, and solidarity actions across the country called for their protection.",
+          "zh": "十四年前，另一艘有着相似经历的船只抵达了不同的海岸。2010年8月，“MV太阳海”号（MV Sun Sea）在海上漂泊了数月后，载着492名伊拉姆泰米尔族（Eelam Tamil）寻求庇护者，在加拿大温哥华岛附近被拦截，并被护送至埃斯奎马尔特海军基地——这里是说勒库根语（Lekwungen）的松黑斯（Songhees）部族和霍瑟普森（Xʷsepsəm，即埃斯奎马尔特）部族未让渡的土地。时任加拿大公共安全部长维克·托夫斯（Vic Toews）发出警告，称船上有恐怖分子嫌疑人。政府拘留了乘客，并采取强硬的法律策略来驳回他们的难民申请和上诉。反移民抗议者要求将他们驱逐出境，将其视为对国家的威胁。与此同时，霍瑟普森第一民族（Xʷsepsəm First Nation）的原住民长老们举行祈祷仪式，欢迎新来者踏上他们的传统领地，全国各地的声援行动也纷纷呼吁对他们予以保护。"
+        },
+        {
+          "en": "I know these two shores – ‘Sri Lankan’ and ‘Canadian’ – intimately. My own family arrived in Canada as Eelam Tamil refugees, fleeing the same war and genocide in Sri Lanka. I was taught to recognise the Canadian state as generous and benevolent. Canada is a country that has built its self-image on the story of refuge, in the offering of land that it itself has no right to give. When my family arrived, displacement was less often met with outright detention than with incorporation – one that celebrates the arrival of refugees through the language of multiculturalism, even as this arrival unfolds on land held through the dispossession of Indigenous peoples.",
+          "zh": "这两个海岸——“斯里兰卡”海岸与“加拿大”海岸——我都熟稔于心。我自己的家人作为伊拉姆泰米尔人难民来到加拿大，逃离了斯里兰卡同样的战争与种族灭绝。我曾被教育去认知加拿大国家的慷慨与仁慈。加拿大是一个将自我形象建立在避难故事之上的国家，它提供着一块它自己根本无权给予的土地。当我的家人抵达时，流离失所极少遭遇直接的拘留，而是被接纳——这种接纳通过多元文化的语言来庆祝难民的到来，尽管这种到来发生在一片通过剥夺原住民而占有的土地之上。"
+        },
+        {
+          "en": "What’s striking is not that people move but that movement has come to require a state’s permission at all",
+          "zh": "令人惊奇的并非人们会迁徙，而是迁徙竟已变得必须获得国家的许可。"
+        },
+        {
+          "en": "Across both states, refugees appear as objects of action: rescued or detained, welcomed or refused. Their arrival becomes an occasion for states to perform benevolence or violence. And there are far more refugees now than a decade ago; the issues and afterlives of displacement have grown with them. According to the UNHCR, in the past decade, displacement has nearly doubled. By the end of 2025, there were 41.6 million refugees around the world. One in every 70 people on Earth was forcibly displaced the year before. Their arrival is rarely met quietly: politicians stoke fear over migrant caravans and rising prices, thinkpiece after thinkpiece is written on whether countries can handle the strain. Less often asked is what refugees reveal about the political order that produces them: an order built around the state and its claim to decide who belongs.",
+          "zh": "在两个国家中，难民似乎都成了某种行动的对象：被营救或被拘留，被欢迎或被拒绝。他们的到来成了国家展示仁慈或施加暴力的契机。如今的难民人数远超十年前；随之增长的还有流离失所带来的种种问题及其后续影响。据联合国难民署（UNHCR）统计，在过去十年中，流离失所的人数几乎翻了一番。截至2025年底，全球共有4160万难民。在此前一年，地球上每70人中就有一人被迫流离失所。他们的到来鲜有平静的时刻：政客们煽动对移民大篷车和物价上涨的恐惧，一篇又一篇的评论文章讨论着各国是否能承受这种压力。然而，人们较少提出的问题是：难民揭示了制造他们的政治秩序——一种围绕国家及其对“谁属于这里”的裁定权而建立的秩序——究竟是什么样的。"
+        },
+        {
+          "en": "‘Migration is natural,’ wrote Willow Defebaugh, the editor of Atmos magazine, in January 2026. ‘Only humans criminalise it.’ Across the natural world, movement is neither an anomaly nor a crisis but a condition of life, Defebaugh continued: birds cross continents, ‘shimmering clouds of globe skimmer dragonflies’ fly over the Indian Ocean, elephant herds follow seasonal rhythms older than any border. Humans, too, have always moved – tracking game and water long before there were any states to stop them, and never more urgently than when war, dispossession or a failing climate made staying impossible. What’s striking, then, is not that people move but that movement has come to require a state’s permission at all.",
+          "zh": "“迁徙是自然而然的，”《Atmos》杂志编辑威洛·德费博（Willow Defebaugh）在2026年1月写道，“唯有人类将其定为罪行。”德费博继续写道，在自然界中，迁徙既非反常现象，亦非危机，而是生命的一种状态：鸟类跨越大陆，成群“闪烁的全球漫游蜻蜓”飞越印度洋，象群遵循着比任何国界都更为古老的季节性节奏。人类也向来如此——早在任何国家建立并阻碍迁徙之前，人类就在追随猎物和水源，而当战争、流离失所或气候恶化使人无法安身时，这种迁徙的需求便愈发迫切。因此，令人震惊的并非人们在迁徙，而是迁徙竟变得必须获得国家的许可。"
+        },
+        {
+          "en": "The policing of movement is neither accidental nor inevitable. It is bound up with the rise of the modern state, whose authority depends on the ability to fix populations in place, to distinguish between those who belong and those who do not. Borders do not simply demarcate territory: they produce political categories and make citizenship the currency of belonging. To be a citizen is to be counted – legible to the state as one of its own; to be a refugee is to appear at its edge, as someone whose movement is illegible and must be explained, justified, and ultimately governed.",
+          "zh": "对人口流动的管控既非偶然，也非不可避免。它与现代国家的兴起紧密相连，而现代国家的权威恰恰依赖于将人口固定在特定位置的能力，以及区分“归属者”与“非归属者”的能力。边界不仅仅是领土的界线：它们制造了政治范畴，并使公民身份成为衡量归属感的货币。成为公民意味着被纳入统计——在国家眼中是“自己人”；而成为难民则意味着出现在国家的边缘，作为一个其流动轨迹无法被解读的人，必须对其行踪进行解释、辩护，并最终接受国家的治理。"
+        },
+        {
+          "en": "The modern refugee regime, often understood as one of the great humanitarian achievements of the postwar order, emerged from this same logic. The 1951 Refugee Convention was drafted to stabilise a Europe reeling from the largest mass displacement in its history. A refugee was defined as someone outside their country of nationality who, owing to a well-founded fear of persecution on account of race, religion, nationality, membership of a particular social group or political opinion, was unable or unwilling to seek that country’s protection. States were not to penalise refugees for entering or remaining without authorisation, provided they came directly from danger and presented themselves promptly to the authorities. And, most crucially, states couldn’t return refugees to any territory where their life or freedom would be threatened. The creation of this framework also formalised a distinction between legitimate and illegitimate mobility, between those who could be granted refuge and those who would remain outside its protections. The refugee, as a legal category, is a figure produced by the very system that claims to resolve their condition.",
+          "zh": "现代难民制度常被视为战后秩序中最伟大的成就之一，它正是源于同样的逻辑。《1951年难民公约》的起草，旨在稳定当时因历史上最大规模的大规模流离失所而陷入动荡的欧洲。公约将难民定义为：因种族、宗教、国籍、参加特定社会团体或持有某种政治见解而有正当理由畏惧受迫害，并因此无法或不愿寻求其国籍国保护，从而身处国籍国之外的人。只要难民直接来自危险地带并及时向当局报告，各国便不得因其未经授权入境或居留而对其进行惩罚。最关键的是，各国不得将难民遣返回任何其生命或自由可能受到威胁的领土。这一框架的建立，也正式确立了合法流动与非法流动之间的界限，区分了哪些人可以获得庇护，而哪些人则被排除在保护范围之外。作为一种法律范畴，“难民”这一形象正是由那个声称要解决其处境的体系所制造出来的。"
+        },
+        {
+          "en": "This points to a deeper contradiction. The state remains the principal guarantor of rights, yet it is precisely the withdrawal of state protection that renders refugees vulnerable. Those displaced from their countries must depend on the willingness of another state to recognise and protect them. Refuge, moreover, offers a conditional form of protection that remains subject to the authority of the receiving state. The refugee regime seeks to remedy the consequences of exclusion through the same sovereign framework that makes such exclusion possible.",
+          "zh": "这指向了一个更深层的矛盾。国家仍然是权利的主要保障者，然而恰恰是国家保护的撤回，使得难民变得脆弱。那些背井离乡的人必须依赖另一个国家是否愿意承认并保护他们。此外，避难提供了一种有条件的保护形式，这种保护始终受制于接收国的权威。难民制度试图通过正是导致这种排斥发生的主权框架，来补救排斥所带来的后果。"
+        },
+        {
+          "en": "Refugees are welcomed into a political order built upon the dispossession of Indigenous peoples",
+          "zh": "难民被接纳进入了一个建立在剥夺原住民基础之上的政治秩序之中。"
+        },
+        {
+          "en": "The state presents itself as a guarantor of belonging, but it can do so only through exclusion. For example, the very fact that one can be a Canadian implies that there are those who cannot. To grant refuge, then, is to allow outsiders into this group, to perform and enact authority, and to demonstrate that the state is capable of compassion and of recognising suffering beyond its borders. However, this framework leaves the role states themselves play in producing conditions of displacement largely unexamined. Rather than resolving the fundamental vulnerability of those deprived of state protection, or the role of the state in perpetuating displacement, the refugee regime manages that vulnerability within a political order that continues to make the enjoyment of rights dependent upon the decisions of sovereign states.",
+          "zh": "国家将自身呈现为归属感的保障者，但它唯有通过排他才能做到这一点。例如，一个人能够成为加拿大人这一事实本身，就意味着存在无法成为加拿大人的人。因此，给予庇护就是允许局外人进入这一群体，以此来行使和实施权威，并证明国家有能力展现同情心，以及承认其边界之外的苦难。然而，这一框架使得国家自身在制造流离失所状况中所扮演的角色在很大程度上未受审视。难民制度并未解决那些失去国家保护者所面临的根本脆弱性，也未解决国家在导致流离失所持续化中所起的作用，而是将这种脆弱性管理于一种政治秩序之内，而这种政治秩序依然使权利的享有取决于主权国家的决策。"
+        },
+        {
+          "en": "In Canada, the display of sovereignty oscillates between inclusion and exclusion. The state wields its benevolence and its willingness to receive those fleeing violence and persecution as a tool of settler-colonial sovereignty. Refugees are welcomed into a political order built upon the dispossession of Indigenous peoples, on terms that leave the state’s claims to land, sovereignty and the power to regulate belonging largely unquestioned. The Canadian settler-colonial state practices its own multicultural nationalism, celebrating difference, often contrasting its ‘mosaic’ with the United States’ ‘melting pot’, as a function of its sovereignty.",
+          "zh": "在加拿大，主权的展现总是在包容与排斥之间摇摆不定。国家将自身的仁慈以及对逃离暴力与迫害者敞开怀抱的意愿，作为一种行使定居殖民主义主权的工具。难民被接纳进入一个建立在剥夺原住民权益基础之上的政治秩序中，而这种接纳的前提，是国家对土地、主权以及界定“归属感”的权力主张在很大程度上不受质疑。加拿大定居殖民国家践行着其特有的多元文化民族主义，通过颂扬差异性——并常将其“马赛克”文化与美国的“大熔炉”进行对比——来发挥其主权功能。"
+        },
+        {
+          "en": "At other times, Canada chooses the opposite: exclusion. Sixteen years after the MV Sun Sea docked, the state still dangles before the refugees the ever-elusive promise of citizenship. And, despite its image of diversity, Canada rejects visas by the boxload in fear that visitors may never leave, with a 2024 visitor visa refusal rate of 54 per cent, up significantly from 38 per cent in 2023. And 2025 was a record year for deportations, which numbered 23,160, marking the highest annual number in the nation’s history, and drawing clear lines between the welcomed and the suspect.",
+          "zh": "而在其他时候，加拿大却选择了截然相反的做法：排斥。在“太阳海号”（MV Sun Sea）靠岸十六年后，国家依然向这些难民抛出公民身份这一遥不可及的承诺。尽管加拿大以多元化形象著称，却因担心访客滞留不归而大量拒签——2024年的访客签证拒签率高达54%，较2023年的38%显著上升。2025年更是创下了驱逐出境人数的纪录，总数达23,160人，创下该国历史之最，也为“受欢迎者”与“受怀疑者”之间划下了清晰的界限。"
+        },
+        {
+          "en": "Either way, the handling of refugees is a way for states to articulate their identities: benevolent, secure, sovereign. The refugee is positioned as both evidence and instrument of this identity, the means by which the state can demonstrate its capacity to include, while maintaining the power to exclude. This raises a more unsettling possibility: that the persistence of refugeehood is not a malfunction of the system but the result of a system functioning as intended. If the state’s authority rests on being the sole guarantor of rights, then the existence of people who hold no rights anywhere is not a failure to be corrected, but a condition to be managed.",
+          "zh": "无论如何，对难民的处理方式是国家阐明自身身份的一种途径：仁慈、安全、主权。难民既是这种身份的证据，也是其工具，是国家借以展示其包容能力，同时又维持排斥权力的手段。这引出了一个更令人不安的可能性：难民身份的持续存在并非系统失灵，而是系统按预期运作的结果。如果国家的权威建立在作为权利的唯一担保人这一基础上，那么那些在任何地方都毫无权利的人的存在，就不是需要纠正的失误，而是一种需要被管理的常态。"
+        },
+        {
+          "en": "Right now, across much of the world, the architecture of refuge is being reworked. Detention centres are expanding, borders are being externalised, and asylum is offshored, deferred and redirected elsewhere. Arrangements such as the UK’s attempted deportation scheme to Rwanda, the European Union’s deals with Mauritania, Egypt, Lebanon and Morocco, or the Safe Third Country Agreement between Canada and the US requiring refugee claimants to request protection in the first safe country in which they arrive, do not eliminate responsibility for refugees so much as displace it. States are on a constant search for gaps in the Convention in a race to the bottom of protection schemes.",
+          "zh": "目前，在世界大部分地区，庇护体系的架构正在被重构。拘留中心不断扩张，边界日益外延，而庇护权则被离岸化、推迟并转移至他处。诸如英国试图推行的卢旺达遣送计划、欧盟与毛里塔尼亚、埃及、黎巴嫩及摩洛哥达成的协议，或是加拿大与美国之间要求难民申请人在抵达的第一个安全国家寻求保护的《安全第三国协议》，这些安排与其说是消除了对难民的责任，不如说是将责任转嫁。各国不断寻找《公约》中的漏洞，在削减保护机制的“逐底竞争”中竞相角逐。"
+        },
+        {
+          "en": "Even as the architecture of refuge is being rebuilt to the detriment of refugees, states continue to sustain the very conditions that produce forced displacement: war, extractive development, climate crisis. Canada, which celebrates its welcome to those fleeing war, has kept supplying armoured vehicles to Saudi Arabia under a roughly $15 billion deal, despite evidence that Canadian-made vehicles have been used in the war in Yemen, a war that has displaced millions of people. These contradictions are not hidden. One might hope that their visibility would produce transformation. Instead, migration regimes are recalibrated to serve shifting state interests, washing its hands of any of humanitarian responsibility and charging ahead into migration as economic policy.",
+          "zh": "即便庇护体系的构建正以损害难民利益为代价，各国仍在持续助长导致被迫流离失所的根源：战争、掠夺性开发以及气候危机。加拿大在标榜自己欢迎战争难民的同时，却仍在履行一项价值约150亿美元的协议，持续向沙特阿拉伯供应装甲车。尽管已有证据表明，加拿大制造的车辆被用于也门战争——一场导致数百万人流离失所的战争——但这种矛盾并未被掩盖。人们或许会寄希望于这些事实的曝光能带来变革，然而现实却是，移民制度被重新调整以服务于不断变化的国家利益，各国不仅推卸了所有的人道主义责任，还一头扎进将移民政策作为经济政策的歧途。"
+        },
+        {
+          "en": "Bill C-12, written into law in March 2026, marks what Adam Sadinsky of the Canadian Association of Refugee Lawyers called the ‘most significant rollback of refugee rights in more than a decade’. It bars people who have been in Canada for more than a year from having a refugee claim heard, and gives the government sweeping powers to cancel immigration documents and applications en masse. A statement from a broad coalition of human rights, civil liberties, refugee and migrant rights, gender justice, and data privacy organisations said that: ‘Bill C-12 sets the current and future governments on a dangerous path by limiting the ability to seek refugee protection in Canada, enabling the mass cancellation of immigration documents and applications, and facilitating the sharing of personal information within and outside the country.’ As refugee provisions are being retracted, the reception of migration-as-labour oscillates based on the needs of the state. And this is not new.",
+          "zh": "2026年3月签署生效的C-12法案，被加拿大难民律师协会（Canadian Association of Refugee Lawyers）的亚当·萨丁斯基（Adam Sadinsky）称为“十多年来对难民权利最严重的倒退”。该法案禁止在加拿大停留超过一年的人士申请难民身份，并赋予政府大规模取消移民证件和申请的广泛权力。一个由人权、公民自由、难民与移民权利、性别正义以及数据隐私组织组成的广泛联盟发表声明称：“C-12法案限制了在加拿大寻求难民保护的能力，使大规模取消移民证件和申请成为可能，并助长了境内外个人信息的共享，这让本届及未来的政府走上了一条危险的道路。”随着难民条款的收回，社会对“移民作为劳动力”的接纳程度也随国家需求而波动。这并非新鲜事。"
+        },
+        {
+          "en": "In the US, the language of belonging has become ever more threatening",
+          "zh": "在美国，关于归属感的论述已变得愈发具有威胁性。"
+        },
+        {
+          "en": "This opening and closing of doors reveals how readily the Canadian state can move between competing narratives of itself: a nation defined by compassion and multicultural inclusion, and one whose security and sovereignty depend upon the careful regulation of who may enter. The celebrated mosaic, then, is a national identity the boundaries of which are continually negotiated through immigration policy, rather than simply an expression of humanitarian generosity. Populations are admitted, contained or excluded according to how they can be made to fit within existing political and economic arrangements, deeply tinted by the discriminatory foundations on which the state was built.",
+          "zh": "这种门户的开合揭示了加拿大国家如何在两种相互竞争的自我叙事之间自如切换：一种是定义为充满同情心和多元文化包容的国家，另一种则是其安全与主权依赖于对准入人员进行审慎管控的国家。因此，备受赞誉的“马赛克”文化并非仅仅是人道主义慷慨的体现，而是一种国家认同，其边界始终通过移民政策不断进行博弈。人口的准入、限制或排斥，取决于他们能在多大程度上契合现有的政治与经济安排，而这些安排深受该国建立之初所植入的歧视性根基的影响。"
+        },
+        {
+          "en": "The unevenness of this hospitality is particularly visible in Canada’s responses to recent displacement crises. Following Russia’s invasion of Ukraine in 2022, Canada introduced an emergency travel pathway without a cap on applications, ultimately approving more than 960,000. By contrast, its special resettlement initiatives for Afghans operated through limited, targeted pathways, while the temporary visa programme for Palestinians fleeing Gaza was initially capped at just 1,000 applications (later increased to 5,000). These differences do not suggest that Canada’s welcome of Ukrainians was misplaced, but do raise questions about why comparable urgency and openness are not extended across crises.",
+          "zh": "这种好客程度的不均衡在加拿大应对近期流离失所危机的方式中尤为明显。2022年俄罗斯入侵乌克兰后，加拿大推出了一条不设申请上限的紧急旅行通道，最终批准了超过96万份申请。相比之下，加拿大针对阿富汗人的特殊安置计划是通过有限的、有针对性的渠道运作的，而为逃离加沙的巴勒斯坦人设立的临时签证项目最初仅限1000份申请（后增至5000份）。这些差异并不意味着加拿大对乌克兰人的欢迎是不当的，但确实引发了人们的质疑：为何在面对不同危机时，加拿大未能展现出同等的紧迫感和开放度。"
+        },
+        {
+          "en": "The same logic appears more overtly in the US, where the language of belonging has become ever more threatening. In 2025, the Donald Trump administration announced a refugee admissions ceiling of just 7,500 for the following fiscal year, down from 125,000 under the former president Joe Biden, with places allocated primarily to white South Africans. The ceiling was later raised to 17,500, with the additional places reserved for the same group. By the end of the fiscal year, all but five of the 16,292 refugees admitted had come from South Africa. Even as refuge is denied to the overwhelming majority of those seeking it, it remains available to those whom the state chooses to recognise as deserving of protection.",
+          "zh": "同样的逻辑在美国表现得更为露骨，在那里，关于归属感的言论变得愈发具有威胁性。2025年，唐纳德·特朗普政府宣布将下一财年的难民准入上限大幅压缩至仅7500人，而前总统乔·拜登时期的这一数字为12.5万人，且名额主要分配给白人南非人。该上限后来被提高到1.75万人，新增名额同样留给了该群体。在该财年结束时，在接纳的16,292名难民中，除了5人之外，其余全部来自南非。尽管绝大多数寻求庇护的人被拒之门户外，但对于那些被国家选择认定为值得保护的人来说，庇护通道依然敞开。"
+        },
+        {
+          "en": "The selective recognition of who deserves protection is mirrored over the course of Trump’s second term by an increasingly public performance of who does not belong. Immigration enforcement is political theatre, where the power to include or exclude is asserted through spectacle. In June 2026 alone, CNN found that Immigration and Customs Enforcement reached 39,600 arrests within the US, in comparison with 3,600 arrests by Customs and Border Protection at the border. Raids, detentions and meme after meme posted on the Department of Homeland Security’s official social media pages: each is a performance of defence, and together they move the border inward, into workplaces, cities and everyday life.",
+          "zh": "在特朗普的第二任期内，这种对谁值得保护的有选择性的认可，与一场日益公开的、展示谁不属于这里的表演相呼应。移民执法是一场政治戏剧，其纳入或排除的权力是通过奇观来宣示的。仅在2026年6月，据CNN报道，美国移民及海关执法局在美境内逮捕了39,600人，相比之下，海关与边境保护局在边境逮捕的人数为3,600人。突袭搜查、关押拘留，以及国土安全部官方社交媒体主页上接连发布的各种表情包：每一次都是一场防御的表演，而它们共同将边境向内推进，渗透到工作场所、城市以及日常生活之中。"
+        },
+        {
+          "en": "These developments suggest a shift in how states seek to legitimise the exercise of sovereignty, rather than a transformation of the underlying logic of state sovereignty. If the 20th-century liberal state obscured its constitutive exclusions through carefully calibrated acts of inclusion (resettlement programmes, multicultural policies, humanitarian welcomes), today’s state is increasingly willing to make exclusion itself a public demonstration of political strength. The state has always defined itself, in part, through whom it can refuse. What is changing is its willingness to make that refusal the very basis of its public political legitimacy.",
+          "zh": "这些发展表明，国家在寻求使其主权行使合法化方面的方式发生了转变，而不是国家主权底层逻辑的根本改变。如果说20th世纪的自由主义国家曾通过精心权衡的包容举措（如安置计划、多元文化政策、人道主义收容）来掩盖其根本性的排斥，那么当今的国家则愈发愿意将排斥本身作为政治力量的公开宣示。国家在很大程度上一直是通过其能够拒绝的对象来定义自身的。正在改变的，是国家愿意将这种拒绝作为其公开政治合法性的基石。"
+        },
+        {
+          "en": "States and international actors help to create the conditions that make displacement inevitable",
+          "zh": "各国和国际行为体助推了导致流离失所不可避免的各种条件。"
+        },
+        {
+          "en": "Yet, the resounding pushback against these changes rarely unsettles their premise. From the mass mobilisation of the ‘No Kings’ protests to the public outrage surrounding the wrongful deportation of Kilmar Ábrego García, resistance to the Trump administration has been widespread. But this opposition remains confined to the terms of the system it seeks to resist. Outrage coalesces around the figure of the perfect victim: the person wrongfully detained, mistakenly deported or demonstrably deserving of protection. In insisting that these individuals should never have been excluded, the argument risks leaving intact the assumption that others may rightfully be. The question becomes whether the state has exercised its power correctly, rather than whether its authority to determine who belongs, and whose rights are protected, should itself be challenged. Calls for a return to democracy, to a time when the violence of exclusion was more easily concealed beneath the language of liberal principle, risk restoring the legitimacy of the system without confronting the exclusions on which it has always depended.",
+          "zh": "然而，针对这些变革的强烈抵制却很少动摇其前提。从“拒绝国王”（No Kings）抗议运动的大规模动员，到围绕基尔马·阿夫雷戈·加西亚（Kilmar Ábrego García）被错误驱逐出境所引发的公众愤慨，对特朗普政府的抵抗已十分普遍。但这种反对意见仍局限于其试图抵制的体制框架之内。愤怒往往聚焦于“完美受害者”这一形象：即那些被错误拘留、被误驱逐或显然理应受到保护的人。当人们坚持认为这些人本不该被排斥时，这种论调便冒着一种风险，即默认了其他人被排斥是理所应当的。问题变成了国家是否正确行使了权力，而不是国家决定谁有权留下、谁的权利受保护的权威本身是否应该受到挑战。呼吁回归民主，回归那个排斥暴力更容易被自由主义原则所掩盖的时代，其风险在于，在未能直面体制所赖以生存的排斥机制的情况下，反而恢复了该体制的合法性。"
+        },
+        {
+          "en": "That displacement is built into the system is something that advocates, forced migrants and scholars such as Harsha Walia, Nandita Sharma and Sunera Thobani have long understood. From the war in Sudan, where millions have been uprooted by a conflict sustained amid competing regional interests, to the Democratic Republic of Congo, where decades of violence and struggles over territory and resources have displaced generations, forced migration cannot be understood as a series of isolated humanitarian emergencies. In Afghanistan, decades of foreign intervention and conflict have been followed by mass deportations from neighbouring countries, returning millions to a country still struggling with the consequences of war. The forced displacement of the Rohingya, too, belongs to this broader political order, in which states and international actors help to create the conditions that make displacement inevitable, while simultaneously responding to it.",
+          "zh": "倡导者、被迫移徙者以及 Harsha Walia、Nandita Sharma 和 Sunera Thobani 等学者早已认识到，流离失所是体制本身固有的产物。从苏丹战争（在相互竞争的区域利益裹挟下持续延宕的冲突已使数百万人背井离乡），到刚果民主共和国（数十年围绕领土和资源的暴力与争夺令几代人颠沛流离），被迫移徙绝不能被仅仅理解为一系列孤立的人道主义紧急事件。在阿富汗，数十年的外国干涉与冲突之后，接踵而至的是来自邻国的大规模驱逐，致使数百万人被遣返回一个仍在苦苦承受战争恶果的国家。罗兴亚人的被迫流离失所同样植根于这一更广泛的政治秩序之中——在这一秩序下，各国与国际行为体一边推波助澜，造成了使流离失所不可避免的种种条件，一边又在对其施以应对。"
+        },
+        {
+          "en": "But displacement does more than move bodies. It severs relationships to land, to history and to collective forms of life. It fragments communities, interrupts the transmission of knowledge and reorients survival toward the individual: legal status, economic stability and the precarious pursuit of recognition. What is lost are the conditions that make life meaningful in a particular place.",
+          "zh": "然而，流离失所带来的绝不仅是肉体的迁徙。它割裂了人与土地、历史以及集体生活形态之间的纽带。它瓦解社群，中断知识的传承，并将生存的重心转向个体层面：合法身份、经济稳定，以及对获得认同的艰难追求。失去的，恰恰是让生命在某一特定之地具有意义的条件。"
+        },
+        {
+          "en": "Severing people from the land has long been the logic of the Sri Lankan state’s relationship to the Tamil homeland. The report ‘State Sponsored Sinhalization of the North-East: The Anti-Development Machine’ (2026) by People for Equality and Relief in Lanka (PEARL) documents how successive post-independence governments expanded agricultural development and irrigation schemes that resettled Sinhalese populations into Tamil- and Muslim-inhabited areas of the North-East. Presented as projects of national development, agricultural prosperity and territorial integration, schemes such as Gal Oya in the late 1940s and the Mahaweli Development Project in subsequent decades also served to transform the demographic and political character of these regions. By the 1980s, the process had become militarised. In Manal Aaru, renamed Weli Oya, Tamil residents were driven from their land as the state settled Sinhalese families in their place. The armed conflict, from 1983 to 2009, intensified this dispossession, and the mass displacement of Eelam Tamils continued after the war through land seizures, militarisation and state-led demographic restructuring. Villages were emptied and remade, land reclassified and occupied, return rendered partial or impossible. Displacement was, and remains, a means of establishing territorial control and making it endure: severing people from land so that both can be remade.",
+          "zh": "割断人民与土地的联系，长期以来一直是斯里兰卡国家对待泰米尔人家园的逻辑。People for Equality and Relief in Lanka（PEARL）发布的报告‘State Sponsored Sinhalization of the North-East: The Anti-Development Machine’（2026）记录了独立后历届政府如何通过扩大农业开发与灌溉计划，将僧伽罗人口迁入东北部泰米尔人和穆斯林的居住区。这些计划（如1940年代后期的Gal Oya以及随后数十年的Mahaweli Development Project）表面上被包装为促进国家发展、农业繁荣和领土整合的项目，但也起到了改变这些地区人口结构与政治特征的作用。到了1980年代，这一进程已走向军事化。在被更名为Weli Oya的Manal Aaru，随着国家将僧伽罗家庭安置于此，当地的泰米尔居民被逐出自己的土地。1983年至2009年的武装冲突加剧了这种剥夺；而在战后，通过土地掠夺、军事化以及国家主导的人口重构，Eelam Tamils的大规模流离失所仍在持续。村庄被清空并重构，土地被重新分类并占领，返乡变得残缺不全甚至绝无可能。制造流离失所过去是、现在也依然是确立领土控制并使其永久化的一种手段：割断人民与土地的联系，以便将两者彻底重塑。"
+        },
+        {
+          "en": "Read alongside the Rohingya refugees in Mullaitivu, or the more than 1 million refugees Canada has resettled since 1980 – families like my own – this continuity of dispossession becomes difficult to ignore. One displacement is layered onto another. In Mullaitivu, the newly displaced are confined on land from which Tamils were driven; in Canada, the displaced are welcomed onto land taken from Indigenous nations. There, the refugee becomes both beneficiary and participant in this arrangement, drawn into a system that depends on the continual production of those who do not fully belong: a condition that scholars have called refugee settlerhood.",
+          "zh": "若将穆莱蒂武的罗兴亚难民，或是加拿大自1980年以来重新安置的100多万难民——比如像我自己的家庭——对照来看，这种剥夺的延续性便难以被忽视。一次流离失所叠加在另一次之上。在穆莱蒂武，新遭流离失所的人被限制在泰米尔人曾被驱逐的土地上；在加拿大，流离失所者被迎接到从原住民族手中夺来的土地上。在那里，难民既成了这种安排的受益者，也是其参与者，被卷入了一个依赖不断制造“不完全属于此地者”的体系之中：学者们将这种境况称为“难民定居者身份”（refugee settlerhood）。"
+        },
+        {
+          "en": "Citizenship could not return the life that might have been lived had they never been forced to leave",
+          "zh": "公民身份无法还给他们若未曾被迫离开本可能拥有的人生。"
+        },
+        {
+          "en": "It is easy to reduce this condition to a question of identity: the familiar tension of belonging somewhere while remaining an outsider, of being both displaced and implicated in the displacement of others. But to leave it there would be to mistake a political problem for an individual one. That the same order of states that uproots people from their homes can also offer them refuge, and that the possibility of belonging in one place can rest upon the dispossession of others, is not a question of individual blame but political configuration.",
+          "zh": "人们很容易将这种境况简化为一个身份认同问题：即那种既归属于某处却仍是局外人、既自身流离失所又牵涉进他人流离失所的熟悉张力。但若止步于此，便是将政治问题误判为了个人问题。同一个国家秩序，既能将人们逐出家园，又能为他们提供庇护；而在某一处获得归属的可能性，竟可以建立在剥夺他人所有物的基础之上——这关乎的不是个人层面的指责，而是政治格局的建构。"
+        },
+        {
+          "en": "If displacement can be used to fragment, to reorder, to govern, then belonging cannot simply be the opposite of exclusion, something restored once movement ends or status is granted. In Canada, my own family found refuge and, eventually, citizenship and the possibility of building a life beyond the violence that had forced them from Eelam. But the granting of rights in one country could not restore what had been taken in another: their own relationships to land, community and history. Citizenship could not return the life that might have been lived had they never been forced to leave. The consequences of displacement persist, even as new forms of belonging are built around and against what has been lost.",
+          "zh": "如果流离失所可以被用来割裂、重组与统治，那么归属就绝不能仅仅被视作排斥的对立面，绝非一旦颠沛流离结束或获得身份便可恢复之物。在加拿大，我的家人找到了庇护所，并最终获得了公民身份，以及在迫使他们逃离Eelam的暴力之外重建生活的可能。然而，在一个国家被赋予权利，并不能挽回在另一个国家被剥夺的一切：他们自身与土地、社群和历史之间的纽带。公民身份无法换回若未曾被迫离开、他们原本可以度过的那种人生。流离失所的后果始终存在，即便人们正围绕着、也对抗着那些失去的一切，去构筑起新形式的归属。"
+        },
+        {
+          "en": "The question, then, is not whether particular refugees deserve protection. It is whether belonging should remain a category over which states claim exclusive authority. If the state’s legitimacy depends on deciding who may enter political life and who must remain outside it, then perhaps the problem is not merely how exclusion is exercised, but why we have accepted the state as the arbiter of belonging. Refugeehood exposes the limits of the state, and in doing so points toward forms of belonging that do not depend on it.",
+          "zh": "因此，问题并不在于某些特定难民是否理应获得保护，而在于“归属”是否仍应是一个国家声称拥有专属权力的范畴。如果国家的合法性取决于由其决定谁可以进入政治生活、谁必须被排斥在外，那么问题或许不仅在于这种排斥是如何实施的，更在于我们为何接受了由国家来担任归属的裁决者。难民身份暴露了国家的局限性，并藉此指引我们去探寻那些并不依赖于国家的归属形式。"
+        },
+        {
+          "en": "But if the state is not to decide who belongs, then who should? The question is difficult because the state retains the power to determine whether other forms of belonging can endure. The Xʷsepsəm elders’ welcome could not prevent the passengers of the MV Sun Sea from being detained, just as the fishermen who brought the Rohingya ashore could not prevent their confinement on an air-force base. In both cases, belonging was extended beyond the authority of the state, yet neither act of welcome could guarantee the rights or protections that the state withheld. The difficulty, then, is not simply imagining belonging beyond the state, but understanding how it might be sustained when the power to recognise, regulate and deny it remains so firmly in the state’s hands.",
+          "zh": "然而，如果不是由国家来决定谁属于这里，那么又该由谁来决定？这个问题之所以棘手，是因为国家依然掌握着决定其他形式的归属能否长存的权力。正如将罗兴亚人送上海岸的渔民无法阻止他们被关押在空军基地一样，Xʷsepsəm 长老们的接纳也未能阻止 MV Sun Sea 号上的乘客遭到拘留。在这两起事件中，归属的赋予都超越了国家的权威，但无论哪一种接纳之举，都无法保障被国家拒绝给予的权利或庇护。因此，难点不仅在于去设想超越国家层面的归属，更在于理解：当承认、规制和否认这种归属的权力依然如此牢固地掌握在国家手中时，它究竟该如何存续。"
+        },
+        {
+          "en": "One possible answer lies in understanding belonging as formed through relationships and obligations, such as those to land, to community, and to those who arrive seeking refuge. Rather than treating belonging as a right conferred through citizenship, property or legal recognition, this understanding begins with the responsibilities people hold towards one another and the places they inhabit. Indigenous thinkers offer ways of imagining these relationships beyond the state’s authority to determine who may belong. In the work of scholars such as Robin Wall Kimmerer and Leanne Betasamosake Simpson, belonging emerges from reciprocity, care and the ongoing responsibilities that sustain collective life. As Kimmerer writes:",
+          "zh": "一种可能的答案在于，将归属理解为通过关系与义务而形成的纽带，例如对土地、对社群以及对前来寻求庇护之人所承担的关系与义务。这种理解并非将归属视为由公民身份、财产或法律认可所赋予的权利，而是始于人与人之间以及人与其栖居之地所肩负的责任。原住民思想家提供了一种构想这些关系的方式，超越了国家决定谁能归属的权力。在诸如 Robin Wall Kimmerer 和 Leanne Betasamosake Simpson 等学者的著作中，归属源于互惠、关爱以及维系集体生活的持续责任。正如 Kimmerer 所写："
+        },
+        {
+          "en": "Land is the residence of our more-than-human relatives, the dust of our ancestors, the holder of seeds, the makers of rain; our teacher. Land is not capital to which we have property rights; rather it is the place for which we have moral responsibility in reciprocity for its gift of life.",
+          "zh": "土地是超越人类的亲族的居所、祖先归于的微尘、种子的承载者、雨水的造就者，更是我们的导师。土地并非我们享有产权的资本；相反，它是我们应当承担道德责任的居所，以互惠之举回报它所赐予的生命之礼。"
+        },
+        {
+          "en": "For her, land is a relation that demands care rather than a territory to be possessed. Where the state treats belonging primarily as a question of territorial authority and legal permission, Kimmerer asks what it means to belong through the relationships we sustain with land and with one another. Her framing doesn’t make borders disappear, nor does it resolve the question of who can offer protection, but it challenges the assumption that the authority to control territory is the only basis upon which belonging can be recognised.",
+          "zh": "对她而言，土地是一种需要倾注关怀的关系，而非供人占有的领土。在国家主要将归属视为领土管辖权与法律许可之问题的地方，Kimmerer 提出了追问：通过我们与土地以及彼此之间维系的关系来实现归属，究竟意味着什么。她的视角并没有让边界彻底消失，也未能解决究竟由谁来提供保护的问题，但它挑战了这样一种预设——即控制领土的权力是归属得以获得认可的唯一根基。"
+        },
+        {
+          "en": "Belonging has never been fully contained within legal recognition, even if law has become its dominant language",
+          "zh": "归属从未完全局限于法律层面的认可，即便法律已经成为诠释归属的主导语言。"
+        },
+        {
+          "en": "In Theory of Water (2025), Simpson offers a complementary vision through the concept of ‘sintering’, the process by which individual snowflakes bond into a dense, enduring formation. For Simpson, this is more than metaphor: it is political instruction, a way of understanding how relationships among humans, and between humans and the nonhuman world, are made resilient through ongoing acts of connection. It offers one answer to how belonging beyond the state might endure.",
+          "zh": "在《Theory of Water》（2025）中，Simpson通过‘sintering’（烧结）这一概念提出了一种互补的愿景——即单个雪花结合成致密、持久形态的过程。对Simpson而言，这不仅是一种隐喻，更是一种政治指引，一种理解人与人之间、以及人与非人类世界之间的关系如何通过持续不断的联结行为而变得坚韧的方式。对于超越国家的归属感何以长存，它提供了一种答案。"
+        },
+        {
+          "en": "She recalls how Anishinaabe communities of North America historically travelled between settlements, shared food, visited one another, and developed the trust necessary for collective resistance. Like snowflakes bonding without losing their individual forms, these communities strengthened one another through connection without requiring sameness. Sintering, then, is a political practice: the patient work of building trust, sharing resources and sustaining relationships across difference. Such relationships may not yet possess the power to override the state, but they offer a way of building collective life beyond its authority to determine who belongs.",
+          "zh": "她回忆起北美洲的Anishinaabe社群在历史上如何在各个聚居地之间往来穿梭、共享食物、相互走访，并建立起集体抵抗所必需的信任。正如雪花凝聚在一起却不失各自的形态，这些社群通过相互联结而彼此强化，却不强求千篇一律。由此看来，烧结（sintering）便是一种政治实践：这是一项跨越差异来耐心建立信任、共享资源并维系关系的工作。这类关系或许尚未具备凌驾于国家之上的力量，但它们提供了一种构筑集体生活的方式，超越了国家界定“谁属于这里”的权力。"
+        },
+        {
+          "en": "These frameworks don’t offer resolution, nor should they. They suggest that belonging has never been fully contained within legal recognition, even if law has become its dominant language. Belonging is not only granted by the state but enacted through relationships with the land, with others, and with the more-than-human world. It is iterative, collective and slow, built through forms of reciprocity that accumulate and endure.",
+          "zh": "这些框架并未提供解决之道，它们本也不该提供。它们表明，归属从未完全局限于法律认可的范畴之内，即便法律已成为其主要的话语体系。归属不仅是由国家赋予的，更是通过与土地、与他人以及与超越人类的世界之间的关系践行出来的。它是反复迭代的、集体的且缓慢的，是通过日积月累、持久延续的互惠形式构建起来的。"
+        },
+        {
+          "en": "‘More than lines on a map,’ Defebaugh writes, ‘a home is made by those who live there: citizens and neighbours, holding each other’s sanctity hand-in-hand.’ To envision belonging after the state is to ask what obligations arise between people, and between people and land, that the state neither creates nor extinguishes. Those obligations exist beyond the state’s authority: in the prayers offered by Xʷsepsəm elders for the people arriving on their unceded land, in the fishermen who pulled a boat ashore in Mullaitivu without waiting to be told whether its passengers were legal.",
+          "zh": "“家园不仅是地图上的线条，”Defebaugh 写道，“它是由生活在那里的人创造的：公民与邻里携手并肩，守护彼此的神圣尊严。”构想超越国家的归属，就是要追问在人与人之间、人与土地之间，存在着哪些既非国家所创造、亦非国家所能抹杀的义务。这些义务存在于国家权威之外：存在于 Xʷsepsəm 长老为来到他们未割让土地上的人们所作的祈祷中，也存在于 Mullaitivu 的渔民身上——他们不等别人告知船上的乘客是否合法，便毅然将船拉上了岸。"
+        },
+        {
+          "en": "The Rohingya refugees in Mullaitivu are still there, held at a base built on the edge of someone else’s annihilation, at the edge of a country’s borders, waiting for an international system to arbitrate their humanity and a state to calculate their innocence. The future that becomes imaginable from those edges is not a tidy one. It will not arrive by policy or proclamation. But it can be built, unevenly and insistently, by people who don’t wait for permission to belong to one another. That, too, is a kind of politics. And it is older than any border drawn to contain it.",
+          "zh": "Mullaitivu 的罗兴亚难民依然滞留在那里，被扣留在一座建在他者覆灭边缘、国家边界边缘的基地里，等待着国际体系来裁决他们的人性，等待着某个国家来权衡他们的清白。从这些边缘处所能想象的未来绝非整齐划一。它不会凭政策或宣言降临。但它可以由那些无需等待许可便彼此接纳与归属的人们，以参差却坚韧的方式逐步建立起来。那也是一种政治。并且，它比任何企图限制它的边界都更加古老。"
+        },
+        {
+          "en": "This Essay is supported by a grant from the Open Society Foundations.",
+          "zh": "本文得到了开放社会基金会的资助。"
+        }
+      ]
+    },
+    {
+      "source": "The Public Domain Review",
+      "link": "https://publicdomainreview.org/blog/2026/12/q&a-with-creative-commons-at-25",
+      "lang": "en",
+      "orig_title": "Licence to Share: A Q&amp;A with Creative Commons at 25",
+      "title": "共享的许可证：知识共享组织成立25周年的反思与AI前瞻",
+      "category": "数字文化与法学",
+      "intro": "二十五年前，知识共享（Creative Commons）组织应运而生，通过灵活的法律工具打破了传统版权法默认的“保留所有权利”，奠定了现代互联网开放共享的基础设施。然而在人工智能时代，大规模数据训练使得知识共享再次面临“全盘封闭”与“被无偿吸纳”的双重困境。CC团队正在探索如 CC Signals 等新型工具，力求在保护创作者表达意愿的同时，继续守护人类公共知识的流动性。",
+      "clues": [
+        "埃里克·埃尔德雷德诉阿什克罗夫特案（Eldred v. Ashcroft）：美国版权法延长案如何直接促成了知识共享协议的诞生。",
+        "生成式AI背景下的开放知识基础设施与数据主权：传统开源许可在AI训练中的适用边界与新兴调控机制（如 CC Signals）。"
+      ],
+      "read_time": "约 11 分钟",
+      "paragraphs": [
+        {
+          "en": "Twenty-five years ago this year, as the web was starting to radically transform how we share knowledge and culture, a small band of lawyers, technologists, and activists came together to found Creative Commons. In the quarter century since, the organisation has made a difference that’s hard to overstate, with its free legal tools for sharing now attached to everything from Wikipedia and scientific papers to holiday snaps and museum collections. The internet would be a far sadder place without it, and a project like The Public Domain Review difficult to imagine at all!",
+          "zh": "今年正好是二十五年前，正当互联网开始彻底改变我们分享知识和文化的方式时，一小群律师、技术人员和活动家联合创立了知识共享（Creative Commons）。在此后的四分之一个世纪里，该组织做出的贡献怎么强调都不为过，其免费的共享法律工具如今已广泛应用于从维基百科、科学论文到度假照片和博物馆藏品的方方面面。如果没有它，互联网将会是一个逊色得多的地方，而像《公有领域评论》（The Public Domain Review）这样的项目更是根本难以想象！"
+        },
+        {
+          "en": "Yet you may hardly have noticed CC’s work. Like any good tool, it does its job without much fanfare. But behind the scenes it has helped build a special kind of economy, one based on giving rather than gatekeeping, in which ideas can circulate free of friction and fear. Much of what makes the web feel generous rests on this unsung infrastructure.",
+          "zh": "然而，你可能几乎没有注意到 CC 的工作。就像任何好用的工具一样，它默默无闻地发挥着作用。但在幕后，它帮助构建了一种特殊的经济形态——一种基于给予而非把关的经济，思想在其中可以毫无阻碍与顾虑地自由流动。互联网之所以让人感到慷慨包容，很大程度上仰赖于这一默默无闻的基础设施。"
+        },
+        {
+          "en": "To mark its anniversary, we put five questions to the team at Creative Commons about how it all began, how it has evolved since, and what AI means for the future of the commons.",
+          "zh": "为了纪念这一周年，我们向 Creative Commons 团队提出了五个问题，探讨这一切是如何开始的、自那时以来又是如何演变的，以及人工智能对公共资源的未来意味着什么。"
+        },
+        {
+          "en": "1. Can you take us back to how Creative Commons began? It would be great to hear about the wider landscape of copyright and the early web at the time, and the motivation behind starting CC.",
+          "zh": "1. 您能否带我们回顾一下 Creative Commons 是如何诞生的？如果能听您聊聊当时版权与早期互联网的大背景，以及创立 CC 背后的动机，那就太好了。"
+        },
+        {
+          "en": "Creative Commons started when the web was making it much easier to connect, publish, and share works across borders. But copyright law hadn’t caught up with what technology was making possible. Since copyright applies automatically the moment someone creates an original work, almost everything online was “all rights reserved” by default. There wasn’t a way for a creator to indicate permissions for reuse. Anyone who wanted to reuse a photo, song, lesson plan, etc. had to track down the rightsholder and ask for permission. People were left with two bad choices: reuse the work and risk breaking the law, or leave it alone and lose out on the knowledge and creativity it held.",
+          "zh": "Creative Commons 诞生之时，网络正使跨国界的连接、发布和共享作品变得更加便捷。但当时的版权法尚未跟上技术带来的变革。由于版权在创作出原创作品的那一刻起就会自动生效，因此网络上的几乎所有内容在默认情况下都是“保留所有权利”。创作者无法标明允许他人二次使用的权限。任何想要重新使用照片、歌曲、教案等内容的人，都必须找到权利人并获取许可。人们只能面临两个糟糕的选择：要么冒着违法风险使用作品，要么彻底放弃并错失其中蕴含的知识与创意。"
+        },
+        {
+          "en": "During that time, copyright law was heading towards more restrictions, not fewer. In the United States, a 1998 law extended copyright terms by twenty years, to the life of the author plus 70 years (or 95 years for older works and works owned by companies), and applied the extension to works already under copyright. That law delayed material from entering the public domain. The impact was palpable to Eric Eldred as a web publisher who put public domain literature online for free so people could enjoy those works. The extension kept books he planned to share locked up for another two decades. With Lawrence Lessig as his lawyer, Eldred challenged the law, and the case reached the US Supreme Court.",
+          "zh": "在那段时间里，版权法正朝着限制越来越多、而非越来越宽松的方向发展。在美国，1998年颁布的一项法律将版权期限延长了20年，达到作者终生加上70年（对于较旧的作品和公司拥有的作品则为95年），并且这一延长条款也适用于已经处于版权保护期内的作品。这项法律推迟了相关材料进入公有领域的时间。对于Eric Eldred这样一位将公有领域文学作品免费发布到网络上供人们欣赏的网络出版者来说，这种影响是切身而明显的。保护期的延长导致他计划分享的图书被继续封存了整整20年。在律师Lawrence Lessig的代理下，Eldred对该法律发起了挑战，此案最终一路打到了美国最高法院。"
+        },
+        {
+          "en": "While the case was underway, Lessig, Eldred, MIT computer science professor Hal Abelson, and others worked on a different approach that would give copyright holders a way to give permission to everyone: universal copyright licenses. Creative Commons was founded as an organization in 2001, and the first suite of licenses came out in December 2002. In 2003, the Supreme Court upheld the extension and Eldred lost. However, CC licenses were starting to gain momentum. Creators could keep their copyright and still let others use their works on terms they chose. Instead of “all rights reserved” they could choose “some rights reserved,” granting permission in advance so people didn’t have to track the copyright holder down and ask. Today, tens of billions of works are CC-licensed.",
+          "zh": "在该案审理期间，Lessig、Eldred、MIT 计算机科学教授 Hal Abelson 等人致力于探索另一种方法，为版权所有人提供一种向所有人授予许可的方式：通用版权许可协议。Creative Commons（知识共享）作为一个组织成立于 2001 年，首套许可协议于 2002 年 12 月推出。2003 年，最高法院维持了延长期限的判决，Eldred 败诉。然而，CC 许可协议开始展现出强劲的发展势头。创作者既可以保留自己的版权，又能允许他人根据自己选择的条款使用其作品。他们可以选择“保留部分权利”（some rights reserved），而非“保留所有权利”（all rights reserved），通过预先授予许可，人们就不必再费力去寻找版权所有人进行询问。如今，已有数百亿件作品采用了 CC 许可。"
+        },
+        {
+          "en": "2. How do you think the licences have changed how people think and talk about copyright and reuse? Were there effects that surprised you?",
+          "zh": "2. 您认为这些许可协议如何改变了人们思考和讨论版权与复用的方式？是否有一些影响出乎您的意料？"
+        },
+        {
+          "en": "One of the biggest changes was making permission visual. The visual license elements (the icons and buttons) became a shared shorthand of understanding: BY for Attribution, SA for ShareAlike, NC for NonCommercial, and ND for NoDerivatives. For the person reusing a work, that means a clear sense of what they can or cannot do with it. For the person sharing, it invites a proactive approach to sharing: what would I like other people to be able to do with my work?",
+          "zh": "最大的变化之一是将授权可视化。可视化的许可要素（图标和按钮）成为了大家共同理解的速记符号：BY 代表署名（Attribution），SA 代表相同方式共享（ShareAlike），NC 代表非商业性使用（NonCommercial），ND 代表禁止演绎（NoDerivatives）。对于作品的复用者来说，这意味着他们能清楚地了解自己可以或不能对作品做什么。对于分享者来说，它引导了一种更为主动的分享态度：我希望其他人能用我的作品做什么？"
+        },
+        {
+          "en": "Asking that question opens up a broader conversation about what sharing makes possible. A teacher can adapt a resource for their students. A researcher can build on someone else’s findings and reach a solution neither could have found alone. A museum collection can inspire someone’s next creative work. CC licenses work within the copyright system to make those possibilities easier to realize, and they help people see copyright as something that can enable reuse, not just restrict it. For many people, CC has been their introduction to copyright itself, to both the rights they hold and the permissions they can grant. Attribution has come to mean more than a license requirement. It is a way of crediting the person whose work made yours possible.",
+          "zh": "提出这个问题，开启了一场关于“分享能够带来什么”的更广泛探讨。教师可以为自己的学生改编资源；研究人员可以在他人研究成果的基础上继续探索，找到单凭任何一方都无法独自实现的解决方案；博物馆的馆藏可以激发某人的下一部创意作品。CC 许可协议在版权体系内发挥作用，使这些可能更容易成为现实，并帮助人们认识到版权不仅是对使用的限制，更可以是一种促成再利用的工具。对许多人而言，CC 是他们认识版权本身的起点，让他们既了解了自己所拥有的权利，也知晓了自己可以授予的许可。署名也不再仅仅是一项许可条款的要求，它成了一种致谢方式，向那些让你的作品成为可能的人致敬。"
+        },
+        {
+          "en": "Another benefit of the licenses is that as a legal tool, they provide certainty in the terms of reuse. For institutions especially, that certainty matters. Instead of negotiating permissions work by work, they can rely on standardized, legally vetted terms that are recognized around the world. That makes it easier to set clear policies, share at scale, and reuse others’ works with confidence.",
+          "zh": "许可协议的另一个好处在于，作为一种法律工具，它们为再利用条款提供了确定性。对于机构而言，这种确定性尤为重要。机构无需逐件作品去谈判授权，而是可以依靠在全球范围内获得认可的标准化且经过法律审查的条款。这使得制定明确政策、开展大规模共享以及放心地再利用他人作品变得更加容易。"
+        },
+        {
+          "en": "What has inspired us is how the individual choices of people and institutions have grown into shared practices across entire fields. Open licensing is critical infrastructure for open education, open access research, open science, and open heritage, giving people a common framework for sharing across organizations, disciplines, and borders.",
+          "zh": "最令我们备受鼓舞的是，个人与机构的个体选择如何演变为贯穿整个领域的共同实践。开放许可协议是开放教育、开放获取研究、开放科学和开放文化遗产的关键基础设施，它为人们提供了一个跨越机构、学科和国界进行共享的通用框架。"
+        },
+        {
+          "en": "And there’s something powerful in the invitation that sharing makes: “Others please do something with this.” Sharing opens the door to serendipity, connecting people from opposite corners of the world who would otherwise never have found each other. The range of what can grow from that one decision to share is part of what makes the commons so valuable.",
+          "zh": "此外，共享所发出的邀请本身就蕴含着某种强大的力量：“请其他人以此做点什么吧。”共享开启了意外惊喜的大门，将原本可能永远不会相遇的世界角落的人们连接在一起。仅凭“共享”这一个决定所能孕育出的无限可能，正是共享资源如此宝贵的原因之一。"
+        },
+        {
+          "en": "3. CC seems at once a practical toolkit (a set of licences people can attach to their work) and also something closer to a movement or community. How do you see the relationship between these two aspects? And has the emphasis shifted over the 25 years?",
+          "zh": "3. CC（知识共享）似乎既是一个实用工具包（一套人们可以附加到自己作品上的许可协议），又更接近于一场运动或一个社区。您如何看待这两方面之间的关系？在这25年间，侧重点是否有所转移？"
+        },
+        {
+          "en": "The licenses make sharing practical, and communities give that sharing purpose. A license can grant permission, but it takes people to turn that permission into a translated textbook, a collaborative research project, or an art collection that someone can discover and use.",
+          "zh": "许可协议让共享具备可操作性，而社区则赋予了这种共享以目标和意义。许可协议能够给予授权，但唯有通过人们的努力，才能将这种授权转化为一本翻译好的教材、一个合作研究项目，或是能够被人发现并利用的艺术藏品。"
+        },
+        {
+          "en": "That relationship was there from the beginning. CC’s founding vision included a grassroots movement of creators choosing how to share their work, and the tools and the movement have always grown together. The licenses are legally sound, machine-readable, and recognized around the world, but they spread because people trusted them and taught others to use them. Volunteers, lawyers, educators, and advocates adapted the licenses across countries around the globe, carrying the work into their own languages and legal systems.",
+          "zh": "这种关系从一开始就存在。CC最初的愿景就包含了一场由创作者自主选择如何共享作品的草根运动，工具与运动始终相辅相成、共同发展。这些许可协议具备健全的法律效力、机器可读且在全球范围内获得认可，但它们之所以能够广泛传播，是因为人们信任它们并教导他人去使用。全球各地的志愿者、律师、教育工作者和倡导者在各个国家对这些许可协议进行了调适，将其引入各自的语言和法律体系之中。"
+        },
+        {
+          "en": "Over 25 years, the emphasis has shifted from tools to the people and conditions around them. Early on, the main job was building the licenses and showing they worked. As adoption grew, the question changed from “How do we enable sharing?” to “What makes sharing work well?” People also need skills, resources, infrastructure, and confidence. Institutions need policies that support their staff. Communities need opportunities, and sharing needs to be fair, inclusive, and sustainable, respecting the people and communities behind it.",
+          "zh": "25年来，关注的重点已经从工具本身转向了使用工具的人及其身处的环境。早期，主要工作是制定许可协议并证明其切实可行。随着采纳范围的扩大，核心问题从“我们如何实现共享？”转变为“如何让共享良性运作？”人们还需要技能、资源、基础设施和信心。机构需要能够支持其员工的政策。社群需要机遇，而共享需要具备公平性、包容性和可持续性，尊重其背后的人与社群。"
+        },
+        {
+          "en": "AI has made that question more urgent. People who share openly now want to know what that means when their work can be used in AI systems, and the licenses alone can’t answer every part of that. Our Licensing Guidance helps people understand how CC licenses apply to AI training and use.",
+          "zh": "人工智能让这一问题变得更加紧迫。如今，公开共享作品的人希望了解，当自己的作品可以被用于AI系统时究竟意味着什么，而单凭许可协议本身无法解答其中的所有疑问。我们的《许可指南》旨在帮助人们理解CC许可证如何适用于AI的训练与使用。"
+        },
+        {
+          "en": "4. In recent years the internet has been flooded with images and texts made by generative AI, creations which lack a clear idea of a creator in the traditional sense. Many of these AI systems were also trained on openly licensed and public domain material. What complications or new avenues of consideration has this raised for CC? Has it changed how you think about the licences themselves, or the ideals of sharing behind them?",
+          "zh": "4. 近年来，互联网上充斥着由生成式AI生成的图像和文本，这些创作缺乏传统意义上明确的创作者概念。其中许多AI系统也是利用开放许可和公有领域的素材训练而成的。这给CC带来了哪些复杂问题或新的思考方向？它是否改变了您对许可证本身或其背后共享理念的看法？"
+        },
+        {
+          "en": "When it comes to copyright protection for AI outputs, originality and human authorship must remain essential to the granting of copyright over creative works. Copyright exists to incentivize human creativity and, where the hallmarks of creative choices do not exist, protection should not arise. When a person uses AI as part of a creative process, the question is whether the resulting work expresses their own creative choices. For example, a person might select and arrange AI-generated material or substantially revise it. Any copyright protection should extend only to the original expression attributable to the person’s creative choices. That needs to be evaluated case by case. Giving exclusive rights for works produced solely by AI can impede copyright’s core purposes and impoverish the commons without any recognizable public benefit in the form of bolstered creativity.",
+          "zh": "在涉及AI生成物的版权保护时，独创性与人类作者身份必须始终是创意作品获得版权保护的核心要素。版权的存在旨在激励人类的创造力；在缺乏创造性选择特征的情况下，便不应产生保护。当创作者将AI作为创作过程的一部分加以使用时，核心问题在于最终呈现的作品是否体现了其自身的创造性选择。例如，创作者可能会对AI生成的素材进行甄选与编排，或是对其进行实质性修改。任何版权保护都应仅限于归因于个人创造性选择的原创表达。这一点需要进行个案评估。若对完全由AI生成的作品赋予专有权利，不仅可能妨碍版权的核心宗旨，而且在未能以激发创造力的形式带来任何显而易见的公共利益的情况下，还会使公有领域日益匮乏。"
+        },
+        {
+          "en": "AI has brought longstanding questions about sharing onto the main stage. Who has agency? Who receives credit? Who benefits? And what supports the people and institutions whose work makes further creation possible?",
+          "zh": "人工智能将长期以来关于共享的诸多疑问推到了舞台中央：谁拥有主体性？成果归功于谁？谁从中受益？又有什么在支撑着那些为后续创作奠定基础的个人与机构？"
+        },
+        {
+          "en": "CC licenses can play a limited role in shaping how AI developers use openly shared material for training. CC licenses grant permissions where copyright applies. Training on public domain material requires no copyright permission. But in many jurisdictions where an exception or limitation allows AI training without permission, the license conditions don’t apply. And even where license terms do apply, their conditions weren’t written with AI in mind. Choosing a more restrictive license may limit valuable reuse by people without necessarily preventing AI training. That’s why our current guidance when using CC licenses continues to encourage people to choose the most flexible CC license or tool that meets their goals.",
+          "zh": "在规范人工智能开发者如何使用公开共享材料进行训练方面，CC许可协议所能发挥的作用有限。CC许可协议仅在适用版权的前提下授予许可。使用公有领域的材料进行训练无需获得版权许可。然而，在许多通过例外或限制条款允许未经许可进行AI训练的司法管辖区，许可条件并不适用。即使在许可条款确实适用的情况下，其制定之初也未曾考虑到AI。选择限制性更强的许可协议，可能会限制人们开展有价值的再利用，却未必能阻止AI训练。正因如此，我们目前关于使用CC许可协议的指南依然鼓励人们选择符合自身目标的最灵活的CC许可协议或工具。"
+        },
+        {
+          "en": "Beneath the legal questions is a question about values. Someone may have shared a photograph or an educational resource hoping people would learn from it and build on it. They may feel differently when that work is absorbed at scale into commercial systems where their contribution is hard to trace, where credit disappears, and where the benefits seem concentrated in a few hands. For many, it feels as though the ground shifted beneath them.",
+          "zh": "在法律问题的背后，是一个关于价值观的问题。有些人分享照片或教育资源，可能是希望人们能从中学习并在此基础上继续创作。但当这些作品被大规模吸收到商业系统中，导致其贡献变得难以追溯、署名消失，且收益似乎集中在少数人手中时，他们的想法可能会截然不同。对许多人来说，这种感觉就像是脚下的土地发生了动摇。"
+        },
+        {
+          "en": "Twenty-five years ago, people faced two bad choices. They could reuse a work and risk breaking the law, or leave it alone. Today, creators and institutions feel caught between two extremes again. They can keep sharing with little say over how their work is used at scale, or close off access altogether. Neither serves the commons. When openly shared works go behind a paywall or disappear from public view, the commons shrinks for everyone.",
+          "zh": "二十五年前，人们面临着两个糟糕的选择：重新使用作品并承担违法风险，或者干脆避而远之。如今，创作者和机构再次感到夹在两个极端之间：要么继续分享，但对其作品如何被大规模使用几乎没有话语权；要么彻底关闭获取渠道。这两种选择都不利于公共领域。当公开分享的作品被设为付费壁垒或从公众视野中消失时，所有人的公共领域都会随之缩小。"
+        },
+        {
+          "en": "CC was built for the space between two extremes, and that’s the work we’re doing again in the age of AI. The licenses remain essential to sharing. Giving collection stewards more say over bulk access while keeping collections open for public-interest uses calls for a complementary tool. That’s why we’re developing CC Signals, a legal tool and norms that would let stewards of openly shared collections set conditions for bulk access by AI developers. We’re starting with ways to keep sources visible, including requiring developers to be transparent about which collections they use for training and to reference relevant sources when their systems draw on outside materials to answer questions.",
+          "zh": "CC 诞生于两个极端之间的空间，而在 AI 时代，我们正再次致力于这项工作。这些许可协议对于共享依然至关重要。若要在保持藏品对公共利益用途开放的同时，赋予藏品管理者对批量访问更多的发言权，就需要一种补充性工具。正因如此，我们正在开发 CC Signals——这是一项法律工具与规范，允许公开共享藏品的管理者为 AI 开发者的批量访问设定条件。我们正从保持来源可见性的方法入手，包括要求开发者对自己用于训练的藏品保持透明，并在其系统引用外部材料回答问题时标注相关来源。"
+        },
+        {
+          "en": "We still believe in sharing. AI makes it more urgent to ask who gets a say in what happens after work is shared. The people and organizations who contribute to the commons should have a voice in how their work is used and reused. And those who benefit from the commons have a responsibility to contribute to help sustain it.",
+          "zh": "我们依然坚信共享的价值。人工智能（AI）使一个问题变得更加紧迫：作品被共享之后，谁拥有发言权？向共享资源做出贡献的人和组织，应当对其作品如何被使用和再利用拥有话语权。而从共享资源中受益的人，也有责任做出贡献以帮助维持其可持续发展。"
+        },
+        {
+          "en": "5. Finally, looking ahead: what are your hopes for the next 25 years, for CC and for the commons more broadly? What would you most like to see change?",
+          "zh": "5. 最后，展望未来：您对未来25年的CC（知识共享）以及更广泛的共享资源有什么期许？您最希望看到什么改变？"
+        },
+        {
+          "en": "We hope that over the next 25 years, the commons is increasingly recognized as shared infrastructure, like public libraries or roads, that needs sustained care, investment, and stewardship. We all benefit from equitable access to knowledge and culture, and we need to support the people and institutions that make that access possible for generations to come.",
+          "zh": "我们希望在未来25年中，共享资源日益被视为一种类似于公共图书馆或道路的共享基础设施，需要持续的关爱、投入与维护。我们都受益于公平获取知识和文化的机会，我们需要支持那些让子孙后代能够持续获得这种机会的人和机构。"
+        },
+        {
+          "en": "That means investing in the work behind sharing. This includes maintaining collections, developing educational resources, translating materials, and keeping open platforms running. We would like to see stronger commitments to sustaining that work, especially from those who benefit most from it.",
+          "zh": "这意味着需要对共享背后的工作进行投资。这包括维护馆藏与资源库、开发教育资源、翻译资料以及维持开放平台的持续运行。我们希望看到各方对维持这些工作做出更强有力的承诺，尤其是那些从中获益最多的人。"
+        },
+        {
+          "en": "We also hope people have more agency over how their knowledge is shared and used in the AI ecosystem. That includes Indigenous peoples and local communities and others whose knowledge has too often been taken without consent or shared without their involvement. Openness and data sovereignty can support one another when communities have the authority to make decisions about their knowledge, including what they wish to share and under what conditions.",
+          "zh": "我们还希望人们对自己知识在 AI 生态系统中的共享和使用方式拥有更大的自主权。这包括原住民、本地社区，以及其他知识屡屡在未经同意的情况下被取用或在其未参与的情况下被共享的人群。当社区有权就其知识做出决策（包括希望共享哪些内容以及在何种条件下共享）时，开放性与数据主权能够相互促进。"
+        },
+        {
+          "en": "For CC, we hope we continue to be a trusted steward of legal tools that power the commons and a thoughtful partner to members of our community, as technology evolves and people’s needs change across the whole spectrum of creativity and innovation. We know that means listening, learning, and building alongside our partners and community, so that more people can take part in the commons and everyone can keep benefiting from the knowledge humanity holds.",
+          "zh": "对 CC 而言，随着技术的演进以及人们在整个创意与创新领域需求的变化，我们希望继续做推动共享领域的法律工具值得信赖的管理者，并做社区成员贴心的合作伙伴。我们深知，这意味着要与合作伙伴和社区一同倾听、学习与建设，从而让更多人能够参与到共享领域中，让每个人都能持续从人类持有的知识中获益。"
+        },
+        {
+          "en": "Most of all, we hope that in the decades ahead, we stay curious about what sharing can make possible. Sharing is an act of optimism. It leaves room for someone we may never meet to see a possibility in our work that we couldn’t see ourselves. And when we give credit, share what we learn, or make our own work available for others to build on, we give someone else a reason to share, too.",
+          "zh": "最重要的是，我们希望在未来的数十年里，我们能始终对分享所能创造的可能保持好奇。分享是一种乐观的举动。它为那些我们可能素未谋面的人留出了空间，让他们能在我们的成果中发现我们自己未曾察觉的可能性。而当我们给予他人认可、分享所学，或将自己的成果开放供他人在此基础上继续拓展时，我们也同样给了其他人一个去分享的理由。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "underpin",
+      "phonetic": "/ˌʌndəˈpɪn/",
+      "meaning": "构成……的基础；巩固",
+      "example_en": "“Strategic overflight reconnaissance,” Hall argues, “eventually made possible verifiable arms control treaties and underpinned the tenuous peace between the United States and the Soviet Union...”",
+      "example_zh": "霍尔认为，“战略侦察飞行”最终使可核查的军备控制条约成为可能，并巩固了美苏之间脆弱的和平。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "concession",
+      "phonetic": "/kənˈseʃn/",
+      "meaning": "让步；妥协",
+      "example_en": "Eisenhower believed that intelligence was necessary for preventing nuclear war and was willing to make concessions.",
+      "example_zh": "艾森豪威尔认为，情报对于防止核战争至关重要，并愿意为此做出让步。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "benevolent",
+      "phonetic": "/bəˈnevələnt/",
+      "meaning": "仁慈的；慈善的",
+      "example_en": "I was taught to recognise the Canadian state as generous and benevolent.",
+      "example_zh": "我从小被教导要将加拿大这个国家视为慷慨且仁慈的。",
+      "source": "Aeon"
+    },
+    {
+      "word": "fanfare",
+      "phonetic": "/ˈfænfeə(r)/",
+      "meaning": "大张旗鼓的宣传；炫耀",
+      "example_en": "Like any good tool, it does its job without much fanfare.",
+      "example_zh": "就像任何好工具一样，它在履行职责时并没有太多的张扬。",
+      "source": "The Public Domain Review"
+    },
+    {
+      "word": "palpable",
+      "phonetic": "/ˈpælpəbl/",
+      "meaning": "明显的；易于察觉的",
+      "example_en": "The impact was palpable to Eric Eldred as a web publisher who put public domain literature online for free so people could enjoy those works.",
+      "example_zh": "对于将公有领域文学作品免费发布到网上供人们欣赏的网络出版商埃里克·埃尔德雷德来说，这种影响是显而易见的。",
+      "source": "The Public Domain Review"
+    }
+  ]
+}
