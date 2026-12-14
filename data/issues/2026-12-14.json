@@ -1,0 +1,438 @@
+{
+  "no": "015",
+  "date": "2026-12-14",
+  "display_date": "12月14日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "lang": "en",
+      "orig_title": "When I vanished",
+      "title": "当“我”消失时：癫痫、自我解构与意识革命",
+      "category": "神经科学与哲学",
+      "intro": "作者在十八岁时经历了一场突如其来的癫痫发作，伴随意识的短暂空白与“自我”的瓦解，这段体验彻底改变了他对生命和心灵的认知。文章从这一独特的神经医学现象出发，探讨了人类意识的本质、当代社会的“意识革命”以及构建“意识文化”的迫切性。",
+      "clues": [
+        "托马斯·梅青格（Thomas Metzinger）关于“自我隧道”与意识文化的理论",
+        "从神经科学、神秘主义到迷幻药探索：人类对非寻常意识状态的追寻"
+      ],
+      "read_time": "约 17 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "收听这篇文章"
+        },
+        {
+          "en": "22 minute listen",
+          "zh": "22分钟收听"
+        },
+        {
+          "en": "I was 18 years old the first time ‘I’ disappeared. It began with a small cluster of misfiring neurons, which set off a chain reaction throughout my brain. Within minutes, the whole system would be engulfed in an electrical firestorm, and I would succumb to a full-blown grand mal seizure, the kind that involves generalised convulsions and a loss of consciousness. But for the moment, something dazzling was happening: one by one, all that I’d hitherto identified as ‘me’ fell away, like leaves blown from a tree by a strong wind, revealing the sunlight beyond. I had no sense of past or future, just sheer, shining awareness of the present. My mind, usually a self-regarding, never-ending loop – Why did I do that? How do I look? What’s going to happen next? – became perfectly still. At one point, more curious than alarmed, I tried to remember my own name. I was amazed to discover that I couldn’t. ‘I’ was gone. And yet something remained.",
+          "zh": "我第一次“消失”时，年方十八。这一切始于一小簇异常放电的神经元，它们在我的大脑中引发了一场连锁反应。几分钟内，整个系统便会被一场电生理的风暴吞没，随后我会陷入全面的强直-阵挛发作——也就是那种伴随全身抽搐和意识丧失的发作。但在当时那一刻，某种耀眼的体验正在发生：我以往认作“我”的一切，开始像大风吹落树上的树叶般，一片接一片地剥落，露出了背后的阳光。我没有过去或未来的概念，只有对当下纯粹而闪耀的感知。我的大脑平日里总是陷入自我审视、永无止境的循环——我为什么要那样做？我看起来怎么样？接下来会发生什么？——此刻却变得死一般的寂静。那一刻，与其说是惊恐，倒不如说出于好奇，我试着去想自己的名字。令我震惊的是，我发现自己想不起来了。“我”消失了。然而，某种东西却留了下来。"
+        },
+        {
+          "en": "Those moments between the onset of the seizure and the second I lost consciousness – known as the aura – were the strangest of my life. All at once, without any intention on my part, my mental chatter went quiet, like a packed theatre collectively hushing when the curtains open. Make no mistake, it was traumatising: never before had I felt such a complete, sudden and inexplicable loss of control, and hardly a day has gone by since when I haven’t worried, at the slightest twinge of dizziness, that it’s happening again. But I’ve also never been able to shake the feeling that I was shown something beyond my ordinary conscious experience, something we all carry with us but seldom (if ever) actually notice.",
+          "zh": "从癫痫发作开始到我失去意识的那一秒——也就是所谓的先兆期——是我一生中最诡异的经历。刹那间，并非出于我的本意，我脑海中杂乱的思绪便安静了下来，就像座无虚席的剧场在帷幕拉开时全场肃静一般。坦白讲，这是一种创伤：我从未经历过如此彻底、突然且莫名其妙的失控感，自那以后，几乎没有哪天当我感到一丝头晕目眩时，不担心它会再次发生。但与此同时我也一直挥之不去这样一种感觉：我似乎窥见了某种超越我日常意识体验的东西，那是我们每个人都承载着、却极少（甚至从未）真正察觉到的东西。"
+        },
+        {
+          "en": "Looking back, one of the most curious aspects of the experience was its brevity: it felt like an eternity, yet the whole episode didn’t last more than a few minutes. When I woke up in an emergency room an hour or two later, bloodied but alert, my familiar ruminations about past and future were back in full force. But I was able to notice them now; before the aura, they’d been as invisible as the air I breathed.",
+          "zh": "回想起来，那次经历最奇特的地方之一就是它的短暂：感觉漫长得宛如永恒，但整个过程其实不过几分钟。一两个小时后，当我在急诊室醒来时，虽然满身是血却神志清醒，那些熟悉的、对过去与未来的反复思索又全力卷土重来。但如今我能够觉察到它们了；在出现先兆之前，它们就像我呼吸的空气一样无形无迹。"
+        },
+        {
+          "en": "The doctors ran a battery of tests, all of which came back normal. There was nothing in my brain scans or medical history to suggest I was at risk of developing epilepsy. As far as medical science was concerned, I’d suffered a serious but not uncommon neurological event, for which there was a precise treatment plan. Paperwork was filed. I was prescribed anticonvulsants and sent on my way. And for the past 15 years, I’ve been completely seizure-free. Case closed.",
+          "zh": "医生做了一连串检查，结果均显示正常。无论从我的脑部扫描还是既往病史来看，都没有任何迹象表明我有患癫痫的风险。就医学而言，我经历了一次严重但并不罕见的神经系统事件，并且对此有明确的治疗方案。办完手续，医生给我开了抗惊厥药便让我离开了。在过去的15年里，我完全没有再发作过。事情就此了结。"
+        },
+        {
+          "en": "Except, of course, it wasn’t – not for me, anyway. The experience had been much more than a system error in my brain. My entire consciousness had been radically shifted. The physicians treating me may have had a neat categorical box into which the episode could be snugly tucked away, but I had no way to make sense of what had happened to me in those few moments when my identity vanished, the chatter of my internal dialogue went silent and time itself seemed to collapse into an eternal present. If I were a strict materialist, perhaps I could’ve accepted my diagnosis and written the whole thing off as a hallucinatory trick of the mind. If I were religious, I might have chalked it up to some kind of divine revelation (as Fyodor Dostoyevsky did). But I’ve always considered myself somewhere between those two extremes. And so the utter inexplicability of it – and the fear that it might suddenly return, maybe while I’m behind the wheel of a car or alone in a locked room – very nearly drove me insane.",
+          "zh": "只是，事实当然并非如此——至少对我而言不是。那段经历远不止是大脑的一次系统错误，我的整个意识都发生了根本性的剧变。为我治疗的医生们或许有一套条理分明的分类框架，能将这次发作严丝合缝地归入其中，但我却完全无法理解，在自我身份消解、内心絮语归于沉寂、时间本身仿佛坍缩进永恒当下的那短短几瞬间里，自己究竟经历了什么。如果我是个严格的唯物主义者，或许就能接受诊断，把整件事当作心灵的一场幻象把戏置之不理。如果我是个有宗教信仰的人，我也许会把它归结为某种神圣启示（就像 Fyodor Dostoyevsky 那样）。但我一向认为自己介于这两个极端之间。因此，这一切的彻底不可解释——以及对它可能突然复发的恐惧，也许是在我手握方向盘开车时，抑或独自一人待在紧锁的房间里——几乎要把我逼疯了。"
+        },
+        {
+          "en": "For a while I tried banishing my sense of helplessness in alcoholic oblivion, which wasn’t an effective long-term solution. So I turned to books instead. I read about neuroscience, mysticism, religion, philosophy. I started meditating and dabbled in recreational psychedelic use. I didn’t realise it at the time, but my life slowly morphed into an obsessive mission to understand what had happened to me that day – and, more importantly, to find my way back to that silence. But the more I looked, the more lost I became.",
+          "zh": "有一段时间，我试图用酒精麻痹自己，以驱散内心的无力感，但这终究不是长远之计。于是，我转向了书籍。我阅读关于神经科学、神秘主义、宗教和哲学的著作；我开始练习冥想，甚至浅尝过娱乐性迷幻药。当时我并未意识到，自己的生活已悄然演变成一场近乎执念的追寻——只想弄清楚那天在我身上究竟发生了什么，而更重要的是，找到重回那份宁静的道路。然而，我探寻得越深，反而越发感到迷失。"
+        },
+        {
+          "en": "History is full of accounts of transcendent experiences, and their meaning has been explained in as many ways as there are human cultures. But more recently, they’ve tended to be explained away. Starting in 17th-century Europe, third-person observation displaced first-person experience as the ultimate guide to truth. In an epistemological framework that prioritises objective measurement above all else, what mattered in my own case was that I’d experienced a neurological abnormality, one that could be reliably treated with a carefully calibrated dose of pharmaceuticals. My subjective experience, strange as it may have been, was clinically irrelevant. No wonder I was depressed.",
+          "zh": "历史上充满了关于超验体验的记载，有多少种人类文化，便有多少种对其意义的阐释。但到了近代，人们却往往倾向于消解这些体验。从17世纪的欧洲开始，第三人称视角的观察取代了第一人称的体验，成为通往真理的终极指引。在一种将客观测量置于首位的认识论框架下，就我个人的情况而言，真正要紧的不过是我经历了一场神经异常，而这种异常可以通过精心调配剂量的药物得到可靠的治疗。我的主观体验纵然离奇，在临床上却无关紧要。难怪我会感到抑郁。"
+        },
+        {
+          "en": "As the years went by, I learned to do what so many other modern people have done when confronted with an incomprehensible altered state of consciousness: I shrugged it off, and tried to move on with my life. Reading about other people’s mystical experiences was interesting, but it always felt like a paradoxical trap (one I’m very mindful of as I try to recount my own experience here): how can ‘you’ credibly describe a conscious state in which ‘you’ were supposedly not there? It’s like trying to tackle your own shadow. ‘In other words,’ as the philosopher Alan Watts put it, ‘you can’t look at your eyes with your eyes. You can’t observe yourself in the act of observing. You can’t touch the tip of a finger with the tip of the same finger.’",
+          "zh": "随着岁月的流逝，我也学会了许多现代人在面对难以理解的意识改变状态时所采取的做法：耸耸肩随它去，并努力继续自己的生活。阅读他人的神秘体验固然有趣，但这总让人觉得像是一个自相矛盾的陷阱（在试图于此讲述我自己的经历时，我对此格外警惕）：如果在那样的意识状态中，“你”理应根本不在场，那么“你”又怎能令人信服地去描述它呢？这就像是试图扑倒自己的影子一样。正如哲学家 Alan Watts 所说：“换句话说，你无法用自己的眼睛看自己的眼睛。你无法在观察的同时观察自己。你无法用同一根手指的指尖去触碰这个指尖本身。”"
+        },
+        {
+          "en": "But every so often there have been glimmers – moments when that selfless calm suddenly comes back to me, not as a concept to be understood but as a mystery to be contemplated in the truest sense of that word. One of those came when I met the philosopher Thomas Metzinger.",
+          "zh": "但时不时总会有微光闪现——在那些时刻，那种无我的平静会突然重回心头；它并非一个有待理解的概念，而是在这个词最真实的意义上、一种有待沉思体悟的奥秘。其中一次，就发生在我遇到哲学家 Thomas Metzinger 时。"
+        },
+        {
+          "en": "I first interviewed Metzinger in early 2026 for an assignment I’d been working on about the history of how Western science has come to grips with altered states of consciousness. Like pretty much everything else I’ve written, it was partly motivated by a lingering desire to get some kind of intellectual purchase on my seizure experience. I went into the interview with some trepidation: even by the standards of philosophy of mind, Metzinger’s ideas about consciousness can be dauntingly abstract. Though he’s been a regular meditator for close to 50 years and has been heavily influenced by his own experiences with psychedelics, he also works in the analytic tradition of philosophy, which prioritises strict logical clarity and rigorous argument. He takes some of the most slippery concepts in philosophy and neuroscience – ideas like free will, agency and, most importantly for my purposes, the felt experience of the self – and tries to explain them neatly and formally. To give you an idea, here’s a line from his book The Ego Tunnel (2009), which he wrote for a general audience: ‘The conscious experience of will and of agency allows an organism to own the subpersonal processes in its brain responsible for the selection of action goals, the construction of specific movement patterns, and the control of feedback from the body.’ Needless to say, I had some questions.",
+          "zh": "2026年年初，我为了完成一篇关于西方科学如何逐步探究并理解“改变的意识状态”的历史稿件，第一次采访了Metzinger。就像我写过的几乎所有其他文章一样，这次采访在一定程度上也是源于一种挥之不去的渴望——我想在理性认知层面理解自己曾经历的癫痫发作。我是带着些许忐忑去赴约的：哪怕以心灵哲学的标准来衡量，Metzinger关于意识的观点也抽象得令人望而生畏。尽管他保持规律冥想已有近50年，且深受自身致幻剂体验的影响，但他的研究依然根植于注重极度清晰的逻辑与严密论证的分析哲学传统。他挑选了哲学和神经科学中一些最难以捉摸的概念——比如自由意志、能动性，以及就我的目的而言最重要的“自我的切身体验”——并试图以严整而形式化的方式去阐释它们。为了让你有个直观的了解，这里摘录了一句他在面向大众读者的著作《The Ego Tunnel》（2009）中所写的话：“意志和能动性的意识体验，让有机体能够认领其大脑中负责选择行动目标、构建特定运动模式以及控制身体反馈的亚人称过程。”显而易见，我当时满肚子都是疑问。"
+        },
+        {
+          "en": "Metzinger himself looks as tidy as his thinking. When we first spoke over a video call, he was clean-shaven, sporting close-cropped silver hair and futuristic eyeglasses. He looked to me like a cross between Steve Jobs and David Byrne. His modern taste in fashion contrasted with his office, which would have been well suited to a 19th-century Oxford don: an overflowing bookshelf, a desk littered with loose papers, and a woodstove to keep the place warm. Speaking slowly and with a lilting German accent, Metzinger proceeded to unravel everything I thought I knew about the self – and to show me that the years I’d spent trying to understand my experience hadn’t been in vain.",
+          "zh": "Metzinger 本人看起来就像他的思维一样严谨利落。当我们初次进行视频通话时，他胡须刮得干干净净，留着利落的银色短发，戴着一副极具未来感的眼镜。在我看来，他就像是 Steve Jobs 和 David Byrne 的结合体。他颇具现代感的时尚品味与他的办公室形成了鲜明反差，那间屋子倒很适合一位19世纪的牛津大学学者：塞得满满当当的书架、堆满凌乱纸张的书桌，还有一个用来取暖的燃木炉。Metzinger 语速缓慢，带着抑扬顿挫的德语口音，接着逐一解构了我自以为对“自我”所了解的一切——同时也让我明白，自己多年来为了理解自身体验所付出的心血并未白费。"
+        },
+        {
+          "en": "For Metzinger, any science or philosophy of mind that focuses solely on objective measurement is at best incomplete. Since experience is ultimately subjective, the tools we use to understand it must treat first-person reports as at least as relevant as, say, recordings of neurons firing in the brain. In Metzinger’s view, altered states – regarded for so long by mainstream science as deviations from a healthy baseline – are crucial if we are to build a more complete picture of the human mind. ‘Through the study of altered states,’ he told me, ‘one discovers the fine structure of the human phenomenal self-model – how many layers it has.’",
+          "zh": "对Metzinger而言，任何只专注于客观测量的心智科学或心灵哲学充其量都是不完整的。既然体验终究是主观的，那么我们用来理解它的工具，就必须将第一人称报告看得至少与（比方说）大脑神经元放电记录同等重要。在Metzinger看来，长期被主流科学视为偏离健康基线的意识改变状态，对于我们构建更完整的人类心智图景至关重要。“通过对意识改变状态的研究，”他告诉我，“人们可以发现人类现象自我模型的精细结构——它究竟包含多少层级。”"
+        },
+        {
+          "en": "I began to think of that seizure as my first real peek at the walls of my own ego tunnel",
+          "zh": "我开始将那次发作视为自己第一次真正窥见自身“自我隧道”的内壁。"
+        },
+        {
+          "en": "The ‘phenomenal self-model’ is one of the key ideas in The Ego Tunnel. For Metzinger, the ego – the felt sense we all have of being a stable someone, not an amalgamation of parts but a unified whole, with a captain directing the ship of our conscious experience and residing somewhere behind our eyes – is not an intrinsic fact of reality, like gravity or the speed of light. Rather, it’s a representation, a sort of interface with the world, honed by aeons of evolution, that has helped human beings navigate their physical and social environment. This is where the tunnel metaphor comes in: the reality we normally experience is not reality itself, but a model of it, shaped by our fundamental evolutionary needs to reproduce and climb social hierarchies. As Metzinger writes:",
+          "zh": "“现象自我模型”（phenomenal self-model）是《自我隧道》（The Ego Tunnel）中的核心观点之一。对 Metzinger 而言，所谓“自我”——即我们所有人都会感受到的、作为一个稳定个体的实存感：它并非零件的拼凑杂凑，而是一个统一的整体，仿佛有一位居于我们双眼之后的船长，掌舵着我们意识体验之舟——并不是像引力或光速那样属于现实的固有事实。相反，它是一种表征，一种与世界交互的界面；它历经漫长的演化打磨，旨在帮助人类应对其所处的物理与社会环境。这正是“隧道隐喻”的切入点：我们日常体验到的现实并非现实本身，而是由我们繁衍后代和攀登社会阶层这些根本的演化需求所塑造出来的现实模型。正如 Metzinger 所写："
+        },
+        {
+          "en": "What we see and hear, or what we feel and smell and taste, is only a small fraction of what actually exists out there. Our conscious model of reality is a low-dimensional projection of the inconceivably richer physical reality surrounding and sustaining us. Our sensory organs are limited: They evolved for reasons of survival, not for depicting the enormous wealth and richness of reality in all its unfathomable depth. Therefore, the ongoing process of conscious experience is not so much an image of reality as a tunnel through reality.",
+          "zh": "我们所看、所听，或所感、所嗅、所尝的一切，仅仅是外界实际存在之物中微不足道的一小部分。我们意识中构建的现实模型，只是环绕并维系着我们的、难以想象地丰饶的物理现实的一个低维投影。我们的感觉器官是有限的：它们的进化是为了生存，而不是为了描摹现实那深不可测的巨大丰富性。因此，意识体验的持续过程与其说是现实的一幅画像，倒不如说是穿越现实的一条隧道。"
+        },
+        {
+          "en": "At the centre of this tunnel, Metzinger argues, is the ego. And the scientific and philosophical value of altered states of consciousness is that they can – not always, but sometimes – fleetingly reshape the walls of that tunnel, allowing us to recognise them for what they are, and to do what human beings have always done best: explore the unknown.",
+          "zh": "Metzinger 认为，在这条隧道的中心正是自我。而意识改变状态的科学与哲学价值在于，它们能够——虽然并非总是，但有时确实可以——短暂地重塑那条隧道的洞壁，让我们得以看清它们的本质，并去做人类向来最擅长的事：探索未知。"
+        },
+        {
+          "en": "‘There’s this uncharted territory, and a large part of humankind [is] completely unaware of this ocean of possibilities that’s out there,’ Metzinger said during an interview at the 2024 Interdisciplinary Conference on Psychedelic Research in the Netherlands. ‘They just are fully immersed in their biological virtual reality and think: This is it.’ In Metzinger’s view, most of us – like the prisoners in Plato’s cave – mistake the evidence of our senses for reality as such; we’re what philosophers call ‘naive realists’. But crucially, we also have the capacity for a kaleidoscopic variety of altered states, which can produce real benefits both for our own psychological health and for our relationships.",
+          "zh": "“‘存在着这样一片未经探索的领域，而很大一部分人类完全没有意识到外面这片可能性的海洋，’Metzinger在荷兰举行的2024年致幻剂研究跨学科会议期间接受采访时表示。‘他们只是完全沉浸在自己的生物虚拟现实中，并以为：这就是全部了。’在Metzinger看来，我们中的大多数人——就像柏拉图洞穴里的囚徒一样——将感官提供的证据错当成了现实本身；我们就是哲学家所说的‘朴素现实主义者’。但关键在于，我们同样拥有体验如万花筒般千变万化的改变状态的能力，这能为我们自身的心理健康和人际关系带来切实的益处。”"
+        },
+        {
+          "en": "I began to think of that seizure as my first real peek at the walls of my own ego tunnel. Through some chance neurological quirk, my phenomenal self-model briefly gave way and the ego simply disappeared, a tiny drop of ink diffusing in a vast ocean. It was a little death, but also a profound, inexpressible relief.",
+          "zh": "我开始将那次发作视为自己第一次真正窥见自身“自我隧道”的壁垒。出于某种偶然的神经异样，我的现象自我模型短暂地瓦解了，自我随之消失无踪，宛如一滴微小的墨水在浩瀚的大海中弥散开来。那是一场微小的死亡，但也是一种深沉而难以言表的解脱。"
+        },
+        {
+          "en": "Metzinger’s philosophical career also began with an unexpected encounter with his own ego tunnel. In 1977, at the age of 19, he had an out-of-body experience (OBE) while lying in bed. ‘I seem to leave my physical body, rising slowly into an upright position,’ he recalls in The Ego Tunnel. ‘I feel a mixture of amazement and rising panic, sensations that eventually lead to something like a faint, and I find myself back in bed, once again locked into my physical body.’ For the young Metzinger, it seemed like irrefutable evidence that whatever his subjective sense of self was, it was separable from his body. He later came to believe that the idea of an immortal soul, as well as the Cartesian notion of an immaterial mind existing independently of the body, could be traced back to OBEs.",
+          "zh": "梅辛格的哲学生涯也是始于一次与他自己的“自我隧道”的意外遭遇。1977年，年仅19岁的他躺在床上时经历了一次出体体验（OBE）。“我似乎离开了自己的肉体，缓缓升起成直立姿势，”他在《自我隧道》中回忆道，“我感到一种惊奇与愈发强烈的恐慌交织在一起，这些感觉最终导致我类似于晕厥，随后我发现自己回到了床上，再次被锁在了自己的肉体之中。”对于年轻的梅辛格来说，这似乎是无可辩驳的证据，表明无论他的主观自我感是什么，它都是可以与肉体分离的。他后来逐渐认为，灵魂不朽的观念以及笛卡尔关于独立于肉体存在的非物质心灵的概念，都可以追溯到出体体验。"
+        },
+        {
+          "en": "Just as my seizure did for me, that adolescent OBE showed Metzinger that there was much more to the human experience than he’d previously believed. But rather than interpreting this as some kind of revelation – as so many self-styled gurus have – he took it as a lesson in philosophical and scientific humility, an indication of just how little we know about ourselves and the world at large. One of the dangers of the modern cultural embrace of psychedelics, he says, is that it can give people a powerful sense that they’ve witnessed some cosmic secret, which can reinforce rather than loosen the grip of the ego. ‘If you’ve had positive and deep experiences [with] LSD and psilocybin, there is a very deep and absolutely justified sense of: All these other people don’t know what they’re talking about – they don’t have an idea what is out there or how deep, how wild, how beautiful [it] can get,’ he told me during one of our conversations. ‘They have a certainty that they have seen something that sets them apart from the majority of the population.’",
+          "zh": "正如我的癫痫发作对我所做的那样，那次青少年时期的出体体验（OBE）向梅辛格表明，人类体验的内涵远比他先前所认为的要丰富得多。但他并没有像许多自封的大师那样将其解读为某种天启，而是将其视为一堂关于哲学与科学谦逊的课，表明我们对自己以及整个世界的了解是多么微乎其微。他说，现代文化对致幻剂的追捧存在危险，其中之一就是它会给人一种强烈的感知，以为自己见证了某种宇宙奥秘，而这反而会强化而非松开自我的束缚。“如果你对LSD和裸盖菇素有过积极而深刻的体验，就会产生一种非常深刻且完全理直气壮的感觉：所有其他那些人根本不知道自己在说什么——他们完全不知道外面的世界有什么，也不知道那个世界可以变得多么深邃、多么狂野、多么美妙，”在我们的其中一次对话中，他这样告诉我。“他们坚信自己看到了某种能让自己迥异于绝大多数人的东西。”"
+        },
+        {
+          "en": "For Metzinger, OBEs, psychedelic trips, seizures and other altered states of consciousness are individual data points that can help to reveal a larger picture. Since 2020, he’s been running the Minimal Phenomenal Experience (MPE) Project, which, through the collection of firsthand reports, aims to discover ‘the simplest form in which a state can be phenomenally conscious’, according to a definition by the philosopher Jennifer Windt, who coined the phrase ‘minimal phenomenal experience’ in 2015. Dreamless sleep and extremely deep states of meditation have been suggested as examples of MPE; consciousness is present, but the subjective ego – the feeling of an observing ‘I’ – is absent. Metzinger also uses the phrase ‘pure awareness’, which he described to me as ‘surfing the edge to the cessation of experience’. According to Windt and Metzinger, there are certain states of consciousness that are almost completely devoid of content, and these can teach us something important about the fundamental nature of consciousness.",
+          "zh": "对Metzinger而言，灵魂出窍体验（OBEs）、迷幻体验、癫痫发作以及其他意识改变状态，都是有助于揭示更宏大图景的独立数据点。自2020年起，他便一直在主持“最小现象体验”（Minimal Phenomenal Experience, MPE）项目。哲学家Jennifer Windt在2015年创造了“最小现象体验”这一术语，根据她的定义，该项目旨在通过收集第一手报告，去发现“一种状态具有现象意识的最简单形式”。无梦睡眠和极深度的冥想状态被认为是MPE的典型范例；在这些状态下，意识依然存在，但主观自我——即那个进行观察的“我”的感觉——却缺席了。Metzinger还使用了“纯粹觉知”（pure awareness）这一说法，他向我将其描述为“在体验走向终止的边缘冲浪”。在Windt和Metzinger看来，确实存在某些几乎完全没有任何内容的意识状态，而这些状态能让我们洞察到关于意识本质的重要启示。"
+        },
+        {
+          "en": "Without proper support, altered states can harm you as readily as they can make you a wiser, healthier person",
+          "zh": "若无适当的支持，意识改变状态既能让你变得更睿智、更健康，也同样可能对你造成伤害。"
+        },
+        {
+          "en": "Participants in the MPE Project complete an online questionnaire, which includes questions like: ‘Did you have thoughts?’ and ‘Did you feel more connected to everything?’ The idea is to quantitatively assess (on a scale of 0 to 100 for each question) states of consciousness that many scientists would dismiss as ineffable, or supernatural woo. Metzinger’s book The Elephant and the Blind (2024) gathers many hundreds of firsthand accounts from the MPE Project. The title is a reference to a fable: a group of blind men are touching an elephant, trying to identify what it is they’re feeling. One of the men, holding the elephant’s tail, concludes it’s a rope. Another, patting the elephant’s leg, declares it a tree trunk. They’re naive realists, mistaking the evidence of their senses for reality itself.",
+          "zh": "MPE 项目的参与者需要完成一份在线问卷，其中包括诸如“‘你当时有念头吗？’”和“‘你是否感到与万事万物的联系更加紧密了？’”之类的问题。其初衷在于对那些被许多科学家斥为不可言传或超自然玄学的意识状态进行定量评估（每个问题的评分范围为 0 到 100）。Metzinger 的著作《大象与盲人》（The Elephant and the Blind，2024）汇集了来自 MPE 项目的数百份第一手记录。书名源自一个寓言：一群盲人正在摸一头象，试图辨认自己摸到的究竟是什么。其中一人抓着象尾，断定那是一根绳子；另一个人拍着象腿，坚称那是一根树干。他们都是朴素实在论者，误将感官所呈现的表象当成了现实本身。"
+        },
+        {
+          "en": "Metzinger’s point is that pure awareness is like that elephant: every firsthand report is a single probing finger reaching out to discern the shape of some great beast ordinarily hidden from our view. Altered states, according to Metzinger, reveal to us the depth of our own psychic potential, which we as a species have barely begun to fathom. And, in doing so, they foster what he describes as ‘epistemic humility’ – a newfound sense of openness to alternative ways of relating to ourselves, to each other and to the planet. He also believes that the gathering of firsthand reports, as he has done so assiduously in The Elephant and the Blind, is only half the journey. At the end of the day, the only way for philosophers and scientists to truly grapple with the mystery of the human mind is to take the leap into the unknown and experience altered states for themselves: ‘You have to go into these places,’ he told me, ‘because it will shatter everything you thought, and all your stupid theories and assumptions.’",
+          "zh": "Metzinger 的观点是，纯粹意识就像那头大象：每一份第一手报告都像是一根探寻的手指，试图辨识出那头平时隐于我们视线之外的庞然大物的轮廓。Metzinger 认为，意识改变状态向我们揭示了自身精神潜力的深度，而作为人类物种，我们才刚刚开始洞悉这种深度。通过这种方式，这些状态培养了他所描述的“认识论上的谦逊”（epistemic humility）——一种对与自我、他人及地球相处的其他方式的全新开放感。他还认为，正如他在《The Elephant and the Blind》中如此勤勉地收集第一手报告那样，这仅仅是旅程的一半。归根结底，哲学家和科学家真正钻研人类心灵之谜的唯一途径，就是跃入未知，亲身体验意识改变状态：“你必须进入这些境地，”他告诉我，“因为这会粉碎你过去的一切想法，以及你所有愚蠢的理论和假设。”"
+        },
+        {
+          "en": "He’s no Timothy Leary, though. Metzinger stresses that the exploration of altered states is not to be taken lightly. Without proper support, such states can harm you as readily as they can make you a wiser, healthier person. I felt something of that duality in the moments before my seizure, when the deep and liberating sense of inner stillness – what I would now describe as pure awareness, or something very close to it – was nonetheless tinged with terror: a primal physical reaction to the suddenness and intensity of the cognitive shift that had come over me. It’s certainly not something I’d ever want to experience again, at least not in quite the same manner.",
+          "zh": "但他并不是 Timothy Leary。Metzinger 强调，对意识改变状态的探索绝不可掉以轻心。若没有妥善的支持，这类状态既能让你变得更睿智、更健康，也同样容易对你造成伤害。在我癫痫发作前的那些时刻，我体会到了这种双重性：当时那种深沉且令人解脱的内在宁静感——我现在会将其描述为“纯粹意识”，或极其接近它的某种状态——却依然透着一丝恐惧。这是一种原始的生理反应，源于我所经历的认知转变竟是如此突如其来且剧烈。这当然不是我想再次经历的事情，至少不愿再以完全相同的方式去体验。"
+        },
+        {
+          "en": "But what if there were a way to have an experience of pure awareness intentionally, carefully and under close supervision? What if the cultivation of epistemic humility, facilitated through the systematic exploration of consciousness, were something that our society cherished as much as the accumulation of technical know-how and wealth?",
+          "zh": "但是，如果有一种方法，能让人在严密监督下，有意且谨慎地去体验纯粹的意识，那会怎样？倘若通过系统探索意识而实现的“认知谦逊”的培养，能像技术知识与财富的积累一样被我们的社会所珍视，又会如何？"
+        },
+        {
+          "en": "Throughout history, certain discoveries have displaced humanity from what we previously regarded as our privileged place in the cosmos. Nicolaus Copernicus told us Earth was not at the centre of the Universe; Charles Darwin demonstrated that we descended from other animals rather than being specially created; Sigmund Freud and the psychoanalysts argued that we are not even the masters of our own psyche. Metzinger believes we’re currently living through another one of these epochal shifts, one that could prove as liberating – or as destabilising – as the Copernican, Darwinian or Freudian revolutions.",
+          "zh": "纵观历史，某些发现将人类从我们此前自认为在宇宙中所处的优越地位上拉了下来。Nicolaus Copernicus 告诉我们，地球并非宇宙的中心；Charles Darwin 证明了我们起源于其他动物，而非被特殊创造的产物；Sigmund Freud 和精神分析学家们则主张，我们甚至并非自身心理的主宰。Metzinger 认为，我们目前正经历着另一场类似的划时代变革，它可能被证明与 Copernican、Darwinian 或 Freudian 革命一样具有解放性——或者说同样具有颠覆性。"
+        },
+        {
+          "en": "The burgeoning ‘consciousness revolution’, as Metzinger calls it, will require each of us to confront our naively realistic view of our own minds. Just as our predecessors had to make peace with the fact that they’d been misled by their own senses into believing in the geocentric model of the Universe, we must now learn to recognise that our felt sense of being a stable, unified self is not an immutable fact of reality, but a construct of the human brain, honed by evolution.",
+          "zh": "正如 Metzinger 所称，这场蓬勃发展的“意识革命”将要求我们每个人直面自己对心智的天真现实主义看法。正如我们的前辈不得不接受这样一个事实——他们被自己的感官所误导，从而相信了宇宙的地心说模型——我们现在必须学会认识到，我们所感受到的那种稳定、统一的自我感并非现实中不可改变的事实，而是由进化磨炼出来的人脑构建产物。"
+        },
+        {
+          "en": "Metzinger has coined a word for the cultural shift he believes must now take place: Bewusstseinskultur – which translates roughly as ‘culture of consciousness’. Such a culture would rest on two core beliefs. First, some conscious states help alleviate suffering and are worth cultivating, while others increase it and should therefore be avoided. Second, in a genuinely free society, every person should be allowed to explore and cultivate their own psyche in whatever manner they choose, provided it doesn’t harm others.",
+          "zh": "Metzinger 为他认为现在必须发生的文化转变创造了一个词：Bewusstseinskultur——大致翻译为“意识文化”。这种文化将建立在两个核心信念之上。首先，某些意识状态有助于减轻痛苦，值得培养，而另一些意识状态则会增加痛苦，因此应当避免。其次，在一个真正自由的社会中，每个人都应该被允许以自己选择的任何方式探索和培养自己的心理，只要不伤害他人。"
+        },
+        {
+          "en": "The consciousness revolution is coming whether we’re ready for it or not",
+          "zh": "无论我们是否准备好，意识革命都即将到来。"
+        },
+        {
+          "en": "A true Bewusstseinskultur would also need to be geared towards fostering a kind of consciousness literacy among the population, according to Metzinger. Young children at school would practise meditation. The elderly, he suggests, would be able to undergo what would essentially be rehearsals for death – taking a large dose of psilocybin alongside trained therapists to practise letting go of the ego before it’s time to actually depart from their bodies and the world. Laws would be guided by an ‘ethics of consciousness’, based on the presupposition that some conscious states are more desirable and ethical than others.",
+          "zh": "根据Metzinger的观点，一种真正的Bewusstseinskultur还需要致力于在民众中培养一种意识素养。学校里的年幼孩子将练习冥想。他建议，老年人将能够进行本质上是“死亡预演”的体验——在受过专业培训的治疗师陪同下服用大剂量的裸盖菇素，以便在真正告别肉体与世界之前，练习如何放下自我。法律将受一种“意识伦理”的指导，其基础是这样一种预设：某些意识状态比其他状态更理想、更合乎伦理。"
+        },
+        {
+          "en": "Metzinger’s vision of a Bewusstseinskultur is also a warning. The consciousness revolution is coming whether we’re ready for it or not. New developments in cognitive science and neuroimaging are making the ego an increasingly untenable concept. Meanwhile, an ever-growing menu of powerful psychoactive drugs – many of them available on the dark web – has made it easier than ever for people to experience profound altered states without any kind of supportive framework.",
+          "zh": "Metzinger 对 Bewusstseinskultur 的构想也是一种警告。无论我们是否准备好，意识革命都即将到来。认知科学和神经成像的新进展正使“自我”成为一个日益站不住脚的概念。与此同时，种类不断增加的强效精神药物——其中许多可以在暗网上获得——使得人们比以往任何时候都更容易在没有任何支持性框架的情况下体验深刻的意识改变状态。"
+        },
+        {
+          "en": "A new freewheeling attitude towards the exploration of consciousness ‘is really permeating society, mostly through illegal drug use,’ Metzinger told me, ‘and also in ways that are not beneficial, or highly dubious … So there’s also a very dark side to it. But the number of people who have the feeling that altered states can be a valuable part of living a good life – a philosophically, maybe spiritually grounded life – has really grown.’",
+          "zh": "一种对意识探索的全新的、随心所欲的态度“正真正渗透到社会中，主要通过非法药物的使用，”Metzinger 告诉我，“而且也以一些无益或高度可疑的方式……所以它也有非常阴暗的一面。但是，那些觉得意识改变状态可以成为过上美好生活——一种在哲学上、或许在精神上有根基的生活——的有价值组成部分的人数确实增加了。”"
+        },
+        {
+          "en": "While it’s true that Metzinger’s call for a Bewusstseinskultur can at times smack of utopianism, I can’t fault him for aiming high, given the stakes. Faced with impending ecological catastrophe, the spectre of world war and the wholesale commodification of our attention driven by social media algorithms and AI chatbots (what has been called ‘human fracking’), many of us, I suspect, feel at a deep level that nothing short of a large-scale cultural awakening can save us from our current trajectory. But this feeling can itself breed helplessness. None of us can bring about civilisation-scale enlightenment alone. Perhaps the best way to usher in the consciousness revolution, then, is to start with oneself.",
+          "zh": "虽然 Metzinger 对 Bewusstseinskultur 的呼吁有时确实带有一丝乌托邦色彩，但考虑到事态之严峻，我无法责怪他志存高远。面对迫在眉睫的生态灾难、世界大战的阴霾，以及由社交媒体算法和 AI 聊天机器人驱动的对我们注意力的全面商品化（即所谓的 ‘human fracking’），我怀疑我们中的许多人都在内心深处感到，唯有大规模的文化觉醒才能将我们从目前的轨迹中拯救出来。但这种感觉本身也会滋生无助感。没有人能独自实现文明规模的启蒙。那么，开启这场意识革命的最佳方式，或许就是从自身做起。"
+        },
+        {
+          "en": "Fifteen years after my seizure experience, I’m no longer trying to recreate that perfect stillness. Because I’ve learned the point isn’t to escape the ego tunnel. It’s to learn to see it for what it is: not the only shape our experience can take, but one among many. There’s a whole wide world of unexplored territory within our own minds, entirely new ways of being that we haven’t even begun to imagine. That we can’t imagine – not unless we take the leap and see for ourselves.",
+          "zh": "在我那次癫痫发作经历的十五年后，我不再试图重现那种完美的宁静。因为我明白，重点并不在于逃离“自我隧道”，而在于学会看清它的本质：它并非我们体验所能呈现的唯一形态，而只是众多形态之一。在我们的心智深处，存在着一片广阔的、未经探索的领域，以及我们甚至还未开始想象的全新存在方式。那些我们无法想象的方式——除非我们纵身一跃，亲自去见证。"
+        }
+      ]
+    },
+    {
+      "source": "The Marginalian",
+      "link": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
+      "lang": "en",
+      "orig_title": "How Not to Waste Your Life",
+      "title": "如何不虚度一生",
+      "category": "哲学与人文",
+      "intro": "本文通过探讨19世纪作家纳撒尼尔·霍 Hawthorne 的日记与思想，反思了生命的真正意义不在于留下宏大的物质成就，而在于活在当下的觉知与真诚。文章指出，不虚度一生的关键在于摆脱世俗模板、信任自我、守护内心，并将看似闲暇的漫步与沉思视为滋养精神的必要途径。",
+      "clues": [
+        "了解亨利·詹姆斯关于如何停止等待、真正开始生活的哲学思考",
+        "重温纳撒尼尔·霍桑关于如何观察并真正看见世界的作品"
+      ],
+      "read_time": "约 5 分钟",
+      "paragraphs": [
+        {
+          "en": "How Not to Waste Your Life",
+          "zh": "如何不虚度一生"
+        },
+        {
+          "en": "By Maria Popova",
+          "zh": "作者：Maria Popova"
+        },
+        {
+          "en": "“Let me not seem to have lived in vain,” the Danish astronomer Tycho Brahe whispered on his deathbed, not realizing that the astronomical tables he was leaving behind would become the portal through which Kepler arrives at the laws of planetary motion; not realizing that the measure of an unwasted life is not what outlives it but how it was lived — how much integrity and authenticity and creative vitality filled these numbered days, these unrepeatable hours.",
+          "zh": "“愿我此生未曾白活，”丹麦天文学家第谷·布拉赫临终前呢喃道。他当时并未意识到，自己留下的天文数据将成为开普勒发现行星运动定律的门户；也未意识到，衡量一生是否虚度的标准并非身后能留下什么，而是这一生是如何度过的——在这有限的数日里、在这不可复制的光阴中，究竟注入了多少正直、真实与创造的活力。"
+        },
+        {
+          "en": "Most of us will not leave behind a revolutionary insight into the nature of the universe, but we too forget that no matter what we do leave behind — a line of DNA, a great book, a hospital wing — it is only, in poet Muriel Rukeyser’s shimmering words, in the living moment that “we touch life and all the energy of the past and future”; it is only, in poet Mario Benedetti’s shimmering words, when we cease sparing ourselves and start spending ourselves that we come truly alive.",
+          "zh": "我们大多数人不会留下对宇宙本质的革命性见解，但我们也常常忘记，无论我们最终留下了什么——是一段DNA、一本伟大的书，还是一座医院的侧翼——正如诗人缪里尔·鲁凯瑟（Muriel Rukeyser）那闪光的话语所言，只有在活在当下的那一刻，“我们才触及了生活以及过去和未来的所有能量”；正如诗人马里奥·贝内德蒂（Mario Benedetti）那闪光的话语所言，只有当我们不再吝啬自己、开始毫无保留地奉献自己时，我们才真正活得生动。"
+        },
+        {
+          "en": "The most prolific diarist of all the Transcendentalists, Nathaniel Hawthorne (July 4, 1804–May 19, 1864) takes up the question of what that means throughout his voluminous notebooks. Between story ideas (one of which became The Scarlet Letter), tender records of raising his young son, and lyrical accounts of his rambles in nature, he keeps reckoning with how to live in order not to look back with “a lament for life’s wasted sunshine.”",
+          "zh": "作为超验主义者中最多产的日记作家，纳撒尼尔·霍桑（1804年7月4日—1864年5月19日）在他那浩繁的笔记中，不断探讨着这意味着什么。在各种故事构思（其中一个后来成为了《红字》）、抚养年幼儿子的温情记录以及对自然漫步的诗意描述之间，他不断思索着该如何生活，才不至于在回首往事时发出“对生活中被浪费的阳光的哀叹”。"
+        },
+        {
+          "en": "Fatherless since the age of four, so achingly introverted he was reported to duck behind trees and rocks to avoid speaking with townspeople, described by Hermann Melville (who wrote him passionate love letters and dedicated Moby-Dick to him) as a man of “great, genial, comprehending silences,” Hawthorne felt deeply the brevity of life and the urgency of filling it with meaning — nowhere more movingly than in watching his young daughter interact with his dying mother. He understood that the haunting proximity of death is precisely why we can’t afford to live a short distance from alive; that while there are infinitely many kinds of beautiful lives, it falls on us to make ours beautiful.",
+          "zh": "霍桑四岁丧父，性格内向到令人心疼，据记载他常常躲在树木和岩石后面，以免跟镇上的人说话。赫尔曼·梅尔维尔（曾给他写过热烈的情书，并将《白鲸》题献给他）形容他是一个有着“伟大、亲切而包容的沉默”的人。霍桑深深感到生命的短暂以及用意义填满生命的紧迫感——这一点在他看着幼小的女儿与垂死的母亲互动时表现得尤为感人。他明白，死亡那挥之不去的迫近，恰恰是我们无法只活得“半死不活”的原因；尽管美丽的人生有无限多种，但让我们的生命变得美丽，是我们的责任。"
+        },
+        {
+          "en": "In a journal entry from his early thirties, Hawthorne writes:",
+          "zh": "霍桑在他三十出头时的一则日记中写道："
+        },
+        {
+          "en": "All sorts of persons, and every individual, has a place to fill in the world, and is important in some respects, whether he chooses to be so or not.",
+          "zh": "各类人等，乃至每一个个体，在世界上都有他要扮演的角色，并在某些方面占据着重要地位，无论他自己愿不愿意。"
+        },
+        {
+          "en": "In a sentiment Nietzsche would echo a generation later in his insistence that “no one can build you the bridge on which you, and only you, must cross the river of life,” Hawthorne observes that we must each make that choice for ourselves and find our own place, seeing past the values of our upbringing, the templates of our culture, and the permission slips of our epoch. To lose our “own aspect” in these imprints is for Hawthorne nothing less than “a mortal symptom of a person.” We can’t, he cautions, “use other people’s experience.” But in order to use our own, to learn from it so that our lives may broaden and deepen, we must first learn to trust ourselves, developing a “feeling within” of “what is true and what is false” without in order to have “the right perception of things.”",
+          "zh": "霍桑指出，我们必须为自己做出那种选择，去寻找属于自己的位置，看透成长环境赋予的价值观、文化的种种模具以及时代的通行证。尼采在后来的年代里也呼应了这种观点，他坚持认为“没有人能为你建造桥梁，只有你，也只有你，才能跨越生命之河”。在霍桑看来，在这些印记中失去我们的“自我面貌”，无异于一个人“致命的征兆”。他警告说，我们无法“借用别人的经验”。但为了运用我们自己的经验，为了从中汲取养分以使生命变得更加宽广和深邃，我们首先必须学会相信自己，在内心培养出一种“内在感觉”，以此来辨别外在的“真假虚实”，从而对事物有“正确的认知”。"
+        },
+        {
+          "en": "Because the mind is the crucible of experience and perception, there is no greater waste of life than the waste of mind. Admonishing against his era’s equivalent of scrolling a social media feed, Hawthorne writes:",
+          "zh": "由于心智是体验和认知的熔炉，人生最大的浪费莫过于心智的荒废。霍 Hawthorne 针对他那个时代相当于刷社交媒体的行为劝诫道："
+        },
+        {
+          "en": "The peculiar weariness and depression of spirits which is felt after a day wasted in turning over a magazine or other light miscellany, different from the state of the mind after severe study; because there has been no excitement, no difficulties to be overcome, but the spirits have evaporated insensibly.",
+          "zh": "翻阅杂志或其他轻量杂锦耗费了一天之后，所感到的那种特有的疲惫和抑郁，与苦读之后的精神状态截然不同；因为没有经历过兴奋，也没有需要克服的困难，精神就在不知不觉中消散了。"
+        },
+        {
+          "en": "(This is precisely why learning something is the best way to lift yourself up when the world gets you down.)",
+          "zh": "（这正是为什么当世界让你感到沮丧时，学习新知识是振作起来的最好方式。）"
+        },
+        {
+          "en": "A year into his thirties, not knowing he had already lived more than half his store of living, Hawthorne itemizes what it would take to have an unwasted life:",
+          "zh": "霍桑刚过完三十岁生日，还不知道自己的人生库存已经过半，他列举了过上不虚此生所需的东西："
+        },
+        {
+          "en": "Four precepts: To break off customs; to shake off spirits ill-disposed; to meditate on youth; to do nothing against one’s genius.",
+          "zh": "四条戒律：打破习俗；甩脱不良情绪；缅怀青春；不违背天性行事。"
+        },
+        {
+          "en": "In his time, the word “genius” retained more of its original Latin connotation, meaning not only one’s creative talent or intellectual prowess but one’s essential spirit. It is the body that trembles with aliveness, but it is the spirit that animates it with life. Hawthorne never lost sight of a fundamental truth our productivity-obsessed culture is continually negating at its own expense: What fortifies the spirit to do its work in the world, be it art or activism, often appears on the surface as wasted time — the hours spent walking in a forest and watching the clouds over the city skyline and pebble-hunting on the beach, the purposeless play of the mind daydreaming and body dancing, all the while ideas and fortitudes fermenting within.",
+          "zh": "在那个时代，“天才”（genius）一词更多地保留了其拉丁语的原始内涵，不仅指个人的创造才能或智力水平，更指其本质的精神。是躯体因充满生机而颤动，但赋予其生命的则是精神。霍桑从未忘记一个我们这个痴迷于生产力的文化正不断否定、自食其果的基本真理：支撑精神在世间完成其工作（无论是艺术还是行动主义）的力量，表面上看往往像是浪费时间——那些在森林中漫步、凝望城市天际线上的云卷云舒、在海滩上搜寻卵石的时光，那些任由心灵白日梦游、身体尽情起舞的无目的玩耍，而与此同时，种种想法与坚韧的意志正在内里悄然发酵。"
+        },
+        {
+          "en": "Reflecting on one such period of his life, filled with tending to his vegetable garden, reading, napping, walking with his wife, picking white lilies from the riverside and scarlet cardinal-flowers from the edge of the pond, Hawthorne writes:",
+          "zh": "霍桑在回忆他人生中的这样一段时期时——那段日子充满了打理菜园、读书、小睡、与妻子散步、从河畔采摘白百合以及从池塘边采摘深红色的半边莲——他写道："
+        },
+        {
+          "en": "My life, at this time, is more like that of a boy, externally, than it has been since I was really a boy… My business is merely to live and to enjoy; and whatever is essential to life and enjoyment will come as naturally as the dew from Heaven.",
+          "zh": "从外表上看，我这段时间的生活比我真正当男孩以来更像一个男孩……我的事务仅仅是生活和享受；而生活和享受所必需的一切，都会像来自天堂的甘露一样自然而然地降临。"
+        },
+        {
+          "en": "[…]",
+          "zh": "[…]"
+        },
+        {
+          "en": "I look back upon a day spent in what the world would call idleness, and for which I can myself suggest no more appropriate epithet; and which, nevertheless, I cannot feel to have been spent amiss. True; it might be a sin and shame, in such a world as ours, to spend a lifetime in this manner; but, for a few summer-weeks, it is good to live as if the world were Heaven. And so it is, and so it shall be; although, in a little while, a flitting shadow of earthly care and toil might mingle itself with our realities.",
+          "zh": "我回首度过的那一天，世人可能会称之为虚度光阴，我自己也找不出更贴切的形容词；然而，我却不觉得这一天过得毫无意义。诚然，在我们这样一个世界里，若把一生都耗费在这样的光景中，或许既是一种罪过又是一种耻辱；但对于短短的几个盛夏之周来说，像生活在天堂里一般活着，是件美好的事。事实的确如此，将来也当如此；尽管过不了多久，尘世忧虑与辛劳的掠影就会融入我们的现实之中。"
+        },
+        {
+          "en": "A century later, George Orwell would embody the same truth about the spirit, growing a rose garden while dismantling totalitarianism.",
+          "zh": "一个世纪后，乔治·奥威尔将以培育玫瑰园同时瓦解极权主义的方式，具体诠释了关于精神的同一真理。"
+        },
+        {
+          "en": "Couple with Henry James on how to stop waiting and start living, then revisit Hawthorne on how to look and really see.",
+          "zh": "结合亨利·詹姆斯的观点探讨如何停止等待并开始生活，然后重温霍桑关于如何观察并真正看清事物的论述。"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "Published December 9, 2026",
+          "zh": "发布于 2026年12月9日"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        },
+        {
+          "en": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
+          "zh": "https://www.themarginalian.org/2026/12/09/hawthorne-life/"
+        },
+        {
+          "en": "—",
+          "zh": "—"
+        }
+      ]
+    },
+    {
+      "source": "The Conversation · Politics & Society",
+      "link": "https://theconversation.com/where-do-your-political-donations-go-increasingly-to-asking-for-more-donations-291320",
+      "lang": "en",
+      "orig_title": "Where do your political donations go? Increasingly, to asking for more donations",
+      "title": "你的政治捐款去哪了？竞选活动正陷入“以钱生钱”的怪圈",
+      "category": "政治学",
+      "intro": "美国国会竞选支出日益高昂，但令人担忧的是，越来越多的竞选资金并未用于政策宣传，而是被投入到“筹款机器”中以获取更多捐款。这种“以钱生钱”的模式不仅消耗了资源，还通过虚假匹配承诺和高频骚扰式营销，透支了选民的信任。",
+      "clues": [
+        "“钩子与挤压”（Hook and Squeeze）筹款策略及其对选民信任的影响",
+        "美国竞选财务系统中“虚假匹配资金”（Phantom matching funds）的监管困境"
+      ],
+      "read_time": "约 4 分钟",
+      "paragraphs": [
+        {
+          "en": "The 2026 midterm elections were the most expensive congressional elections in American history. Multiple candidates raised over US$100 million.",
+          "zh": "2026年的中期选举是美国历史上耗资最巨的国会选举。多位候选人筹集了超过1亿美元的资金。"
+        },
+        {
+          "en": "What was all this money spent on?",
+          "zh": "所有这些钱都花在什么地方了？"
+        },
+        {
+          "en": "An analysis I conducted with co-authors in 2022 about congressional campaign expenditures uncovered a variety of outlets for congressional campaigns. For very competitive races in particular, candidates spend a significant majority of their campaign cash on advertising and communications.",
+          "zh": "我与合著者在2022年对国会竞选支出进行的一项分析发现，国会竞选活动的资金去向多种多样。特别是在竞争异常激烈的选区，候选人会将竞选资金的绝大部分用于广告和宣传。"
+        },
+        {
+          "en": "For campaigns that are for safer seats, one dollar out of every 10 raised is transferred to other, more vulnerable candidates they wish to support who presumably need the money more than they do. Other dollars are spent on polling and outside research; others, still, on “overhead,” such as campaign offices, staff and other supplies.",
+          "zh": "对于那些席位较稳固的竞选活动而言，每筹集到10美元，就会有1美元被转给他们希望支持的其他更易受冲击的候选人，因为这些人显然比他们更需要这笔钱。其他的资金则用于民意调查和外部研究；还有一些则用于“管理费用”，例如竞选办公室、员工及其他物资。"
+        },
+        {
+          "en": "These were all the expected, classic kinds of spending done by a political campaign.",
+          "zh": "这些都是竞选活动中预料之中的、典型的支出方式。"
+        },
+        {
+          "en": "But one expense that seems to be growing with every passing election cycle is the amount that campaigns are spending on fundraising itself. In other words, campaigns raise significant amounts of money, then they use that money to pay for donor lists, communications software and outside consultants whose job it is to go out and raise more money.",
+          "zh": "但有一项支出似乎随着每一个选举周期的过去而不断增长，那就是竞选活动在筹款本身上所花费的金额。换句话说，竞选团队筹集了大量资金，然后又用这些钱去支付捐赠者名单、通信软件以及外部顾问的费用，而这些顾问的工作就是去筹集更多的钱。"
+        },
+        {
+          "en": "Spending on fundraising efforts",
+          "zh": "筹款活动的支出"
+        },
+        {
+          "en": "My own research has estimated that one out of every 10 dollars spent on the average congressional campaign goes right back into efforts to raise even more money down the road. Other analysis from political scientist Adam Bonica has produced much higher estimates, closer to three or four dollars out of every 10 being used to raise more money.",
+          "zh": "我个人的研究估算，国会竞选活动中平均每花费10美元，就有1美元直接投入到了后续筹集更多资金的活动中。政治学家亚当·博尼卡（Adam Bonica）的其他分析得出的估算值要高得多，接近每10美元中有3到4美元被用于筹集更多资金。"
+        },
+        {
+          "en": "The real number can be difficult to perfectly approximate, since campaigns often pay firms for multiple services alongside fundraising, and campaigns don’t typically itemize these expenses. Additionally, campaigns send out emails and other political outreach that usually, but not always, center on fundraising.",
+          "zh": "由于竞选团队通常会向公司支付包含筹款在内的多项服务费用，且竞选团队通常不会对这些支出进行详细分类，因此很难准确估算真实数字。此外，竞选团队还会发送电子邮件和其他政治宣传信息，这些信息通常（但并非总是）以筹款为核心。"
+        },
+        {
+          "en": "Whatever the true number, Bonica’s research makes clear that the amount of money campaigns are dedicating to the fundraising apparatus is consistently increasing with each election cycle as a percentage of money raised.",
+          "zh": "无论确切数字是多少，Bonica的研究清楚地表明，竞选活动投入到筹款机制中的资金比例，在每一个选举周期中都在持续增加。"
+        },
+        {
+          "en": "Fundraising doesn’t happen all at once, and it’s natural that candidates need to repeatedly ask for money. In order to be viable in a competitive congressional race, for example, candidates need to raise lots of money early. Meanwhile, they concentrate their campaign spending toward the end of a campaign cycle when voters are most likely to be paying attention.",
+          "zh": "筹款并非一蹴而就，候选人需要反复寻求资金是很自然的。例如，为了在竞争激烈的国会竞选中保持竞争力，候选人需要在早期筹集大量资金。与此同时，他们会将竞选支出集中在竞选周期的末尾，即选民最可能关注的时候。"
+        },
+        {
+          "en": "But in recent cycles, both parties have embraced practices that seem designed to increase the churn of fundraising for the sake of fundraising, rather than demonstrating leanness and efficiency that donors typically expect from charities or other cause-based organizations.",
+          "zh": "但在近期的选举周期中，两党都采取了一些做法，这些做法似乎旨在为了筹款而增加筹款的周转率，而不是展现出捐赠者通常对慈善机构或其他公益组织所期望的那种精简与高效。"
+        },
+        {
+          "en": "Not least among these is the phenomenon of “phantom matching funds,” in which parties, candidates or outside groups solicit funds by promising that a donation will be doubled, quadrupled or even matched “400x” by unidentified entities. There is no way to check whether these promises are true.",
+          "zh": "其中最值得注意的现象是“虚假配捐资金”，即各政党、候选人或外部团体在筹款时承诺，捐款将由不明实体进行双倍、四倍甚至“400倍”的配捐。目前根本无法核实这些承诺是否属实。"
+        },
+        {
+          "en": "Then there is the frequency of these fundraising requests. According to the nonpartisan Archive of Political Emails, the federal campaign arms of the Democratic Party sent over 8,000 emails to donors over the past year, or 22 emails per day, while the Republican Party sent nearly 20,000, or 53 per day. PACs associated with President Donald Trump alone, who was not on the ballot this cycle, sent over 7,000, or 20 per day. Many of these appeals are sent to the same people.",
+          "zh": "此外，这些筹款请求的频率也高得惊人。据无党派机构“政治电子邮件档案”（Archive of Political Emails）显示，过去一年里，民主党的联邦竞选部门向捐赠者发送了超过8000封电子邮件，平均每天22封；而共和党发送了近2万封，平均每天53封。仅与唐纳德·特朗普总统相关的政治行动委员会（PAC）——尽管他本届并未参选——就发送了超过7000封邮件，平均每天20封。其中许多诉求都是发给同一批人的。"
+        },
+        {
+          "en": "Concern about money in politics",
+          "zh": "对政治资金问题的担忧"
+        },
+        {
+          "en": "Americans of all stripes have become increasingly worried about the outsize role that money – particularly money from the extremely wealthy – plays in campaigns and elections.",
+          "zh": "各行各业的美国人都越来越担心金钱——尤其是来自超级富豪的金钱——在竞选和选举中扮演的过大角色。"
+        },
+        {
+          "en": "Controversial tech titan Elon Musk spent or donated nearly half a billion dollars to Republican candidates in the 2026 midterms, only for many of them to lose.",
+          "zh": "备受争议的科技巨头埃隆·马斯克在2026年中期选举中为共和党候选人花费或捐赠了近五亿美元，然而其中许多候选人最终还是落选了。"
+        },
+        {
+          "en": "But the concerns about the influence of the extremely wealthy on politics via the U.S. campaign finance system are bipartisan.",
+          "zh": "但对于超级富豪通过美国竞选财务系统影响政治的担忧，是跨党派的共识。"
+        },
+        {
+          "en": "And grassroots campaign donations from regular Americans who support a candidate were also on full display in 2026, with high-engagement candidates such as James Talarico, a Texas Democrat, and Jon Ossoff, a Democratic senator from Georgia, raising huge amounts from small donors. Research has shown that voters look more favorably upon candidates whose funding comes substantially from the grassroots.",
+          "zh": "2026年，支持候选人的普通美国民众所提供的基层竞选捐款也得到了充分展现。诸如德克萨斯州民主党人詹姆斯·塔拉里科（James Talarico）和佐治亚州民主党参议员乔恩·奥索夫（Jon Ossoff）等高参与度的候选人，从小型捐赠者那里筹集了巨额资金。研究表明，选民对那些资金主要来自基层的候选人抱有更多好感。"
+        },
+        {
+          "en": "Candidates also understand that fundraising totals are often a signal of viability and strength, and they advertise these massive hauls at opportune moments.",
+          "zh": "候选人们也明白，筹款总额往往是竞选可行性和实力的象征，因此他们会在适当时机大肆宣传这些巨额筹款。"
+        },
+        {
+          "en": "But even these candidates and their allies, by raising such astounding sums via a constant barrage of videos, texts and emails begging prospective donors for cash, risk damaging the relationship of trust they’ve built with supporters. This risk increases as candidates engage in desperate and ethically questionable methods to wring additional dollars out of donors, what Bonica calls “hook and squeeze” begging tactics.",
+          "zh": "然而，即便是这些候选人及其盟友，通过不断轰炸视频、短信和电子邮件来向潜在捐赠者乞求资金，从而筹集到如此惊人的金额，也冒着破坏他们与支持者之间所建立的信任关系的风险。当候选人采取绝望且在道德上存在争议的手段来从捐赠者身上榨取更多资金时，这种风险就会增加，博尼卡（Bonica）将此称为“诱捕与挤压”式的乞讨策略。"
+        },
+        {
+          "en": "Candidates can’t stop super PACs or billionaires from spending their own money on elections, but they can change their fundraising practices to avoid presumptions of corruption or a lack of trustworthiness.",
+          "zh": "候选人无法阻止超级政治行动委员会（super PACs）或亿万富翁在选举中投入他们自己的资金，但他们可以改变自己的筹款方式，以避免被推定为腐败或缺乏诚信。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "succumb",
+      "phonetic": "/səˈkʌm/",
+      "meaning": "屈服，因（疾病等）而倒下",
+      "example_en": "I would succumb to a full-blown grand mal seizure, the kind that involves generalised convulsions and a loss of consciousness.",
+      "example_zh": "我会陷入一场全面爆发的癫痫大发作，即那种伴随全身抽搐和意识丧失的发作。",
+      "source": "Aeon"
+    },
+    {
+      "word": "ruminations",
+      "phonetic": "/ˌruːmɪˈneɪʃnz/",
+      "meaning": "沉思，反复思考",
+      "example_en": "When I woke up in an emergency room an hour or two later, bloodied but alert, my familiar ruminations about past and future were back in full force.",
+      "example_zh": "当我一两个小时后在急诊室醒来时，虽然浑身是血但意识清醒，我那些关于过去和未来的熟悉沉思又重新占据了脑海。",
+      "source": "Aeon"
+    },
+    {
+      "word": "authenticity",
+      "phonetic": "/ˌɔːθenˈtɪsəti/",
+      "meaning": "真实性，真诚",
+      "example_en": "how much integrity and authenticity and creative vitality filled these numbered days, these unrepeatable hours.",
+      "example_zh": "这些有限的日子、这些无法重来的时光里，充盈着多少正直、真诚与创造性的活力。",
+      "source": "The Marginalian"
+    },
+    {
+      "word": "crucible",
+      "phonetic": "/ˈkruːsɪbl/",
+      "meaning": "严峻的考验，熔炉（比喻思想或经验的形成场所）",
+      "example_en": "Because the mind is the crucible of experience and perception, there is no greater waste of life than the waste of mind.",
+      "example_zh": "因为心灵是经验与感知的熔炉，没有比浪费心灵更大的生命浪费了。",
+      "source": "The Marginalian"
+    },
+    {
+      "word": "viable",
+      "phonetic": "/ˈvaɪəbl/",
+      "meaning": "可行的，能生存的",
+      "example_en": "In order to be viable in a competitive congressional race, for example, candidates need to raise lots of money early.",
+      "example_zh": "例如，为了在竞争激烈的国会选举中保持竞争力，候选人需要尽早筹集大量资金。",
+      "source": "The Conversation · Politics & Society"
+    }
+  ]
+}
