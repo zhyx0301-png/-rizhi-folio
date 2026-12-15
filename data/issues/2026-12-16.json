@@ -1,0 +1,406 @@
+{
+  "no": "016",
+  "date": "2026-12-16",
+  "display_date": "12月16日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+      "lang": "en",
+      "orig_title": "Liberal absolutism",
+      "title": "自由主义的绝对化：路易斯·哈茨对美国政治文化的冷峻诊断",
+      "category": "政治思想史",
+      "intro": "路易斯·哈茨在《美国的自由主义传统》中指出，美国因缺乏封建传统而陷入了对自由资本主义的盲目崇拜，这种意识形态的单一性构成了某种‘自由主义绝对化’。尽管该书常被误认为是对美国例外论的歌颂，但它实际上是一份警示美国政治文化走向僵化与排他的深刻判词。",
+      "clues": [
+        "碎片理论（Fragment Theory）：哈茨如何将美国、澳大利亚及拉美等迁徙社会视为欧洲意识形态的‘碎片’进行比较研究。",
+        "共识史学的误读：探讨哈茨的激进批判如何被冷战时期的主流叙事收编，并导致其思想在后世被长期冷落。"
+      ],
+      "read_time": "约 26 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "收听这篇文章"
+        },
+        {
+          "en": "31 minute listen",
+          "zh": "收听时长 31 分钟"
+        },
+        {
+          "en": "There is an old and sometimes cited, but rarely read, study of US history that deserves to be rediscovered. The book is Louis Hartz’s The Liberal Tradition in America: An Interpretation of American Political Thought Since the Revolution (1955). Despite its dry title, The Liberal Tradition delivers in sparkling, witty, irreverent style a devastating historical diagnosis of the prevailing political culture of the United States.",
+          "zh": "有一部关于美国历史的旧作，虽偶被引述却鲜有人读，如今值得被重新发掘。这本书就是 Louis Hartz 的《美国的自由主义传统：自独立革命以来的美国政治思想阐释》（The Liberal Tradition in America: An Interpretation of American Political Thought Since the Revolution，1955）。尽管书名看似枯燥，《美国的自由主义传统》（The Liberal Tradition）却以生动诙谐、不拘一格的文风，对美国盛行的主流政治文化做出了极具冲击力的历史诊断。"
+        },
+        {
+          "en": "According to Hartz (1919-86), a young Harvard historian born in Ohio to Russian Jewish immigrants, an irrational attachment to liberal capitalism had become nationalised in the North American Republic and led to a dysfunctional form of politics. The dominant political order, he argued, was defined by a compulsive embrace of ‘democratic capitalism’ and a demonisation of socialism, a coupled dynamic on full display in the ongoing ‘red scare’. Writing during the early years of the Cold War, Hartz warned that this intolerant and intimidating way of doing politics left the US intellectually ill-equipped for the global ‘war of ideas’, as well as politically vulnerable to a terroristic, nationalistic denial of political dissent, a kind of ‘native fascism’. The Liberal Tradition was not without a sliver of hope, though, and in the end urged a transcendence of the nation’s traditional ideological absolutism. A new national consciousness, a deeper and broader way of social thought, Hartz believed, would be necessary for the US to avert catastrophe.",
+          "zh": "据哈茨（1919-86）——一位出生于俄亥俄州俄裔犹太移民家庭的年轻哈佛历史学家——所言，对自由资本主义的非理性依恋在北美共和国已然演变为一种全民共识，并引发了一种功能失调的政治形态。他主张，主导性的政治秩序是以对“民主资本主义”的偏执拥抱和对社会主义的妖魔化为特征的，这一双重联动在当时愈演愈烈的“红色恐慌”中展现得淋漓尽致。哈茨在冷战初期撰文警告称，这种不宽容且带有恐吓性质的政治运作方式，使美国在思想上难以应对全球性的“观念之战”，并在政治上极易陷入一种恐怖主义式、民族主义式否定政治异见的泥潭——即一种“本土法西斯主义”。不过，《自由主义传统》并非毫无一丝希望，它在结尾呼吁超越该国传统的意识形态绝对主义。哈茨相信，美国若要避免灾难，就必须建立一种全新的国家意识，以及一种更为深广的社会思考方式。"
+        },
+        {
+          "en": "Despite winning immediate acclaim and entering the canon, The Liberal Tradition has been gravely misapprehended, perverted even. The vast majority of reviewers have misadvertised Hartz’s blistering critique of the virtually uncontested hegemony of ‘liberalism’ and the absence of class consciousness in the US as a boosterish statement of US exceptionalism. Instead of an excoriation of the nation’s political tradition for its ideological narrowness, conventional wisdom quickly coalesced around the misrepresentation of the book as an example of the patriotic celebration associated with the so-called ‘consensus historians’ of the mid-20th century. Tarred with the vices of nationalism that it actually meant to expose, Hartz’s demoralising study of the totalising nationalistic triumph of capitalism descended into the intellectual ‘nether world’ where it was ritually invoked but rarely engaged. By the 1970s, The Liberal Tradition had become a ‘classic’ that students could and, indeed, should comfortably ignore. Tellingly, when it won Hartz the 1977 Benjamin E Lippincott Award (given to enduringly impactful works of political theory, and whose only previous winners were Hannah Arendt and Karl Popper), the prize committee felt compelled to set the record straight: The Liberal Tradition, it insisted, neither celebrated nor praised the nation’s political tradition and, indeed, ‘was never a safe book.’",
+          "zh": "尽管一经面世便赢得赞誉并被奉为经典，《自由主义传统》（The Liberal Tradition）却遭到了严重的误读，甚至是被歪曲。绝大多数评论家都误传了该书的主旨，将 Hartz 对美国“自由主义”（‘liberalism’）近乎无可挑战的霸权地位以及阶级意识缺失的尖锐批判，当成了对“美国例外论”的吹捧性宣示。这部著作本是对该国政治传统在意识形态上的狭隘性所作的痛斥，然而主流观点却迅速凝聚为一种歪曲认知，将其视作20世纪中叶所谓“共识史学家”（‘consensus historians’）那种爱国主义颂歌的典型。这项本意旨在揭露民族主义弊端、关于资本主义全面民族主义胜利的沉重研究，反倒被泼上了民族主义的脏水，就此沦入思想界的“幽冥之境”（‘nether world’）——人们例行公事般地提及它，却极少真正予以深入探究。到了20世纪70年代，《自由主义传统》（The Liberal Tradition）已然变成一部学生可以、而且确实理应心安理得置之不理的“经典”（‘classic’）。耐人寻味的是，当 Hartz 凭借此书荣获1977年 Benjamin E Lippincott Award（该奖项旨在表彰具有持久影响力的政治理论著作，此前仅有的获奖者是 Hannah Arendt 和 Karl Popper）时，评奖委员会觉得有必要正本清源：委员会坚称，《自由主义传统》（The Liberal Tradition）既未颂扬也未赞美该国的政治传统，而且事实上“从来都不是一本四平八稳的书”（‘was never a safe book.’）。"
+        },
+        {
+          "en": "Yet notable scholars of the US have continued to ignore the disenchanting thrust of Hartz’s interpretation. In recent years, commentators like Daniel Bessner and Steven Hahn have smeared The Liberal Tradition as a regrettable document of ‘Cold War liberalism’, a conservative if not reactionary variant of thought that led the US down the path to Trumpism. Jefferson Cowie in The New Republic went as far as to denounce Hartz’s perspective as ‘pernicious’. It is now past time to correct the record about what Hartz actually wrote in The Liberal Tradition. A deep and relentless indictment of US political culture, this is in fact a disturbing work, an ironic account alerting readers that a pervasive, historically conditioned faith in a Eurocentric liberalism predisposed the North American Republic to go down the path of illiberalism.",
+          "zh": "然而，著名的美国研究学者依然一再忽视哈茨（Hartz）解读中那股祛魅的锋芒。近年来，像 Daniel Bessner 和 Steven Hahn 这样的评论家更是抹黑《自由主义传统》（The Liberal Tradition），将其贬为“冷战自由主义”一份令人遗憾的文献——一种即使不属反动也堪称保守的思想变种，正是它将美国引向了特朗普主义的歧途。《新共和》（The New Republic）的 Jefferson Cowie 甚至痛批哈茨的视角是“有害的”（pernicious）。如今，早就该对哈茨在《自由主义传统》中究竟写了什么正本清源了。这部著作是对美国政治文化深刻而无情的控诉，实际上是一部发人深省、令人不安的作品；它以反讽的笔触警示读者：正是对一种以欧洲为中心、且受特定历史条件制约的自由主义所抱有的普遍信念，早已预先注定了这个北美共和国走向非自由主义的道路。"
+        },
+        {
+          "en": "In Hartz’s disapproving view, US history – relative to the western European experience – demonstrated very few challenges to liberal ideology. Deploring this lack of ideological alternatives to liberal capitalism, he demonstrated that it produced a dogmatically bourgeois, intellectually shallow and even anti-philosophical political culture. The only hope for the US, according to Hartz, lay in the possibility for greater global engagement occasioned by the Cold War era. Genuine contact with the rest of the world could spark a ‘new enlightenment’ in the US, a kind of renovation of its political culture that many contemporaries had begun to name ‘decolonisation’.",
+          "zh": "在持批判态度的Hartz看来，相较于西欧的经验，美国历史极少展现出对自由主义意识形态的挑战。他痛惜这种缺乏自由资本主义替代方案的现状，并指出它催生出了一种教条式的资产阶级、思想肤浅乃至反哲学的政治文化。在Hartz看来，美国的唯一希望在于冷战时代所带来的深化全球参与的可能性。与世界其他地区的真正接触可能会在美国激发一场‘new enlightenment’，即对其政治文化的一种革新，而当时的许多同代人已开始将这种革新称为‘decolonisation’。"
+        },
+        {
+          "en": "Admittedly, Hartz’s rhetorical style almost invites misreading. Hartz is anything but easy on his readers, and, as a literary performer, an acquired taste. Erudite and epigrammatic, he wrote as if his audience knew as much as he did, citing little-known figures (Babeuf? Berryer?) as if they were household names. ‘IYKYK’ could have been invented for his text; one frustrated academic reviewer (who evidently didn’t know enough) complained that reading The Liberal Tradition was an ‘intensive and joyless mental strain’.",
+          "zh": "不可否认，Hartz的修辞风格几乎是在招致误读。Hartz对读者绝不迁就，作为一名文字表演者，他的风格也需要慢慢适应才能懂得欣赏。他博学多识且喜用警句，下笔时仿佛读者与他同样见多识广，引用起那些鲜为人知的人物（Babeuf？Berryer？）时，就好像他们人尽皆知一样。‘IYKYK’（懂的都懂）简直像是专门为他的文本量身发明的词；一位倍感挫败的学术书评人（显然懂得不够多）曾抱怨道，阅读 The Liberal Tradition 简直是一场“高度紧绷且毫无乐趣的精神折磨”（‘intensive and joyless mental strain’）。"
+        },
+        {
+          "en": "Hartz also employed a tone of high irony likely to irritate patriotic US readers. A master of flamboyant mockery, he crafted a historical portrait of the US that at times verged on caricature. Albert Hirschman is one of the few commentators to discern the deep criticism in The Liberal Tradition, but he is misleading in describing Hartz’s text as a ‘long lament’. Aphoristic and funny, Hartz dropped jewels and jokes in the same passage – like when he compared the confused political thinking of 19th-century Whig and Jacksonian antagonists to ‘two boxers, swinging wildly, knocking each other down with accidental punches.’ Hartz’s lack of reverence for major, storied figures in US history could easily turn off those who take a certain pride in the intellectual achievements of US nationhood.",
+          "zh": "哈茨还使用了一种高度讽刺的基调，这很可能会激怒爱国的美国读者。作为一位擅长华丽讽刺的大师，他所勾勒出的美国历史画像有时甚至近乎夸张的漫画。阿尔伯特·赫希曼（Albert Hirschman）是为数不多能洞察到《自由主义传统》（The Liberal Tradition）中深刻批判的评论家之一，但他将哈茨的著作描述为“漫长的挽歌”，这一点却具有误导性。哈茨的语言精辟而风趣，常在同一段落里既抛出警句又夹杂玩笑——比如，他曾将19世纪辉格党与杰克逊派对手之间混乱的政治思想比作“两个胡乱挥拳的拳击手，靠着无意中打中对方的重拳将彼此击倒”。哈茨对美国历史上那些举足轻重、充满传奇色彩的人物缺乏敬畏，这很容易让那些为美国建国的思想成就感到自豪的人心生反感。"
+        },
+        {
+          "en": "Classless competition in the capitalist race became central to the US way of life",
+          "zh": "在资本主义的角逐中，无阶级之分的竞争成为了美国生活方式的核心。"
+        },
+        {
+          "en": "Yet this irreverence is key to comprehending his purpose in The Liberal Tradition. Hartz composed this work to deflate the nationalist romance that he discerned in the scholarship that prevailed as he came of age in the interwar US, the writings of the so-called ‘Progressive historians’ like Vernon Parrington, Frederick Jackson Turner, and Charles and Mary Beard. In Hartz’s view, they plotted accounts that exaggerated and dramatised conflict because their patriotism gave them great faith that these conflicts and resolutions brought national progress. Beard and the others ‘always had an American hero available to match any American villain they found, a Jefferson for every Hamilton,’ observed Hartz. Mocking their nationalistic approach, he quipped that the problem with Progressive history-writing is ‘not that it is Progressive but that it is American.’ In The Liberal Tradition, Hartz understood himself as working ‘in the shadow’ of these historians, and intended the text as an antidote to what he saw as their provincial patriotic imagination.",
+          "zh": "然而，这种解构与不敬的态度恰恰是理解他在《自由主义传统》（*The Liberal Tradition*）一书中写作意图的关键。哈茨撰写这部著作，旨在打破他在两次世界大战期间的美国成长时风行于学术界的民族主义浪漫情怀——即所谓的“进步派历史学家”（如弗农·帕林顿、弗雷德里克·杰克逊·特纳以及查尔斯与玛丽·比尔德）的著作。在哈茨看来，这些历史学家构思的叙事夸大并戏剧化了冲突，因为他们的爱国主义使他们坚信，正是这些冲突及其化解带来了国家的进步。哈茨注意到，比尔德等人“总能找到一个美国英雄来对抗他们发现的任何美国恶棍，每有一个汉密尔顿，就有一个杰斐逊”。在嘲讽他们这种民族主义式的研究路径时，他打趣道，进步派历史写作的问题“不在于它是进步主义的，而在于它是美国式的”。在《自由主义传统》中，哈茨自认为是在这些历史学家的“阴影下”展开写作，并意图将本书作为一种解毒剂，用以抵御在他看来属于他们那种狭隘的爱国主义想象。"
+        },
+        {
+          "en": "Hartz approached the US past from a detached, critically comparative perspective. From this ‘outside’ vantage, he told the story not of a political community that achieved eventual progress through consistent ideological conflict, but of a society immobilised by its virtually unanimous subscription to liberalism, shorthanded as ‘Lockianism’ throughout the text. Informed by Alexis de Tocqueville and Karl Marx, Hartz’s analysis foregrounded the New World material setting, stressing that North America was more or less free of feudal society and its oppressions. These circumstances encouraged not simply the normalisation but the naturalisation of John Locke’s assumptions about political economy, Hartz reasoned. Lockeanism was a kind of commonsense or default position in the US. And this natural acceptance of liberal ideology, this conceit of the society as ‘born equal’ (in Tocqueville’s phrase), produced a republic inhospitable to the cultivation of class consciousness and the ideological conflict theorised in Marxism. Here was the key contrast between western Europe and the US, according to Hartz. On the other side of the North Atlantic, liberalism was the product of ideological struggle, but on this North American side, it emerged as practically self-evident.",
+          "zh": "哈茨从一种超然且具有批判性比较的视角审视美国过去的历史。从这一“局外人”的视角出发，他讲述的并非一个通过持续的意识形态冲突最终实现进步的政治共同体的故事，而是一个因几乎所有人一致拥护自由主义——全书中简称为“洛克主义”——而陷入停滞的社会的故事。在亚历克西·德·托克维尔和卡尔·马克思思想的启发下，哈茨的分析突出了新大陆的物质环境，强调北美在很大程度上免于封建社会及其压迫。哈茨推论道，这些境况不仅推动了约翰·洛克关于政治经济学的假定走向常态化，更促成了其“自然化”。在美国，洛克主义构成了一种常识或默认立场。对自由主义意识形态的这种自然接受，以及这个社会自认“生而平等”（用托克维尔的话来说）的观念，造就了一个不利于培养阶级意识、也难以产生马克思主义所论述的意识形态冲突的共和国。在哈茨看来，这正是西欧与美国之间的关键差异所在。在北大西洋的另一端，自由主义是意识形态斗争的产物；但在北美这一端，它呈现出的却几乎是不言而喻的。"
+        },
+        {
+          "en": "The Liberal Tradition also emphasised the role played by the rise of nationalist cultural politics in the post-Civil War US. According to Hartz, capitalist elites in the late 19th century seized on the society’s past of Lockean devotion to capitalism, the widespread ‘bourgeois hungers’ and acquisitive desires, and promoted it as a compulsory element of nationalist mythology. Symbolised in the fictional creations of the American novelist Horatio Alger, ‘Americanism’ was advertised as synonymous with the hustling ethic of capitalism. In the dominant patriotic imagination, classless competition in the capitalist race became central to the US way of life.",
+          "zh": "《自由主义传统》还强调了南北战争后美国民族主义文化政治的兴起所发挥的作用。根据哈茨（Hartz）的观点，19世纪末的资本主义精英利用了该社会历史上对洛克式资本主义的热忱，以及广泛存在的“资产阶级渴望”和占有欲，并将其打造成民族主义神话中不可或缺的要素。以美国小说家 Horatio Alger 的虚构作品为象征，“美国主义”被宣传为与资本主义的拼搏伦理同义。在主流的爱国主义想象中，资本主义角逐中无阶级的竞争成为了美国生活方式的核心。"
+        },
+        {
+          "en": "This nationalist project had great ideological force, Hartz explained. Indeed, it helped to render the vast majority of US citizens imprisoned by the ‘charm’ of the American dream. In his view, the US masses were literally locked in. Moreover, any attempt to break out of this ideological confinement, especially when abetted by socialism, tended to produce moral panic, ‘redscare’ episodes that Hartz cast as ‘familiar American moments of national fright and national hysteria.’ The flipside of the patriotic ‘charm’ of Alger was the patriotic ‘terror’ of A Mitchell Palmer, the US attorney general who raided and arrested thousands, and deported hundreds, of US residents with alleged ties to communism in the years immediately following the First World War. The combined operation of consensus and coercion, The Liberal Tradition showed, produced a nation ideologically contained by liberal capitalism.",
+          "zh": "哈茨解释说，这一民族主义项目具有巨大的意识形态力量。事实上，它使得绝大多数美国公民都被困于美国梦的“魅力”之中。在他看来，美国大众可谓是被牢牢禁锢其中。此外，任何试图冲破这种意识形态禁锢的尝试——尤其是在社会主义的助推之下——往往会引发道德恐慌，即哈茨所描述的那些“美国人所熟知的国家恐惧与国家狂热时刻”的“红色恐慌”事件。阿尔杰爱国主义“魅力”的反面，则是A·米切尔·帕尔默爱国主义的“恐怖”——在第一次世界大战刚结束的那几年里，这位美国司法部长突袭并逮捕了数千名、驱逐了数百名据称与共产主义有牵连的美国居民。《自由主义传统》一书表明，共识与胁迫的共同作用，塑造出一个在意识形态上被自由资本主义牢牢禁锢的国家。"
+        },
+        {
+          "en": "Hartz begins the study in the era of US Independence, establishing that the society’s exclusive affair with Locke preceded the founding of the Republic. British North America presented a colonial milieu where Lockean ideas appeared to have a marvellous reality, he shows. With feudal institutions exerting relatively little historical force in these New World colonies, ‘the reality of atomistic social freedom’ that Europeans like Locke ‘dreamed of in theory’ assumed a certain empirical self-evidence. Even those who pretended to aristocratic status largely joined in ‘the capitalist race’, Hartz observed. Given this essentially liberal flavour of colonial life, the founding of the US in British North America would prove to be a largely conservative ideological affair. Having ‘inherited the freest society in the world’, according to Hartz, the new citizens of the US were not rejecting but fulfilling the past.",
+          "zh": "哈茨的研究始于美国独立时期，他确立了这样一个观点：该社会对洛克思想的专一钟情早于共和国的建立。他指出，英属北美展现出一种殖民地环境，洛克的思想在其中似乎具备了奇妙的现实性。由于封建制度在这些新大陆殖民地中所施加的历史力量相对微弱，像洛克这样的欧洲人在“理论中梦寐以求”的“原子化社会自由的现实”，便获得了一种经验上的自明性。哈茨观察到，即便是那些自诩拥有贵族身份的人，很大程度上也加入了这场“资本主义角逐”。鉴于殖民地生活这种本质上的自由主义色彩，美利坚合众国在英属北美的建立，最终被证明在很大程度上是一场意识形态上的保守主义事件。据哈茨所言，美国的新公民因“继承了世界上最自由的社会”，他们并非在摒弃过去，而是在实现过去。"
+        },
+        {
+          "en": "The Liberal Tradition deflated the American Revolution as remarkably unrevolutionary compared with the ‘great revolutions of Europe’. Refuting the claims of the Progressive historians, Hartz insisted that the ‘spirit of 1776’ precipitated no meaningful ideological innovation and no real ‘social revolution’. The events that made the North American Republic were hardly analogous to what occurred in France, he explained. American revolutionaries were outstanding for their ‘pragmatic’, ‘sober’ and un-utopian qualities. Interpreting the history of Independence in terms of ‘goals it did not need to achieve’, Hartz underlined that the patriotic protagonists in the US never ever had to destroy anything that they cared about (including Indigenous people, he wryly noted). No genuine proletarian consciousness emerged during the American Revolution, according to him. The ‘socialist dream’ in the US was ‘killed … here at its very bourgeois roots’. Shays’s Rebellion of 1787, an armed uprising by veterans of the American Revolutionary War, betrayed ‘the outermost limit of American radicalism’. Though ‘frightening’ to elites, its leader Daniel Shays was in reality what Hartz called a populist liberal with little interest in the kind of ‘class upheaval’ that the French revolutionary Gracchus Babeuf imagined in France. Federalist elites might have conjured up ‘phantom’ conflicts, but the US, Hartz argued, was a ‘land of solidarity’ compared with western Europe.",
+          "zh": "《自由主义传统》一书将美国革命去神话化，认为与“欧洲的伟大革命”相比，它极其缺乏革命性。在反驳进步派历史学家的主张时，哈茨坚持认为，“1776年精神”既没有促成任何有实质意义的思想创新，也未引发真正的“社会革命”。他解释道，缔造北美共和国的事件与发生在法国的事情完全不可同日而语。美国革命者以其“务实”、“清醒”和非乌托邦的特质而著称。哈茨从“无须实现的目标”这一角度解读独立的历史，并强调指出，美国的爱国主角们从未不得不去摧毁任何他们所关心的事物（他讽刺地指出，这并不包括原住民）。在他看来，美国革命期间并未产生真正的无产阶级意识。美国的“社会主义梦想”在“其最深层的资产阶级根基处便已被扼杀”。1787年的谢斯起义是由美国独立战争老兵发起的一场武装起义，它折射出了“美国激进主义的最外围边界”。尽管这场起义对精英阶层而言“令人胆寒”，但其领导者丹尼尔·谢斯实际上只是哈茨所说的民粹主义自由派，对法国革命者格拉古·巴贝夫在法国所设想的那种“阶级剧变”几乎毫无兴趣。哈茨主张，联邦党人精英也许凭空捏造了“虚幻的”冲突，但与西欧相比，美国依然是一片“团结之地”。"
+        },
+        {
+          "en": "Part two of The Liberal Tradition demonstrated that the ideological agreement on display at the founding only deepened during the first half of the 19th century. In Hartz’s telling, the eras of Jefferson and Jackson witnessed a widespread attraction to liberal capitalism that stood in sharp contrast to contemporary Europe and, for that reason, deeply impressed a French commentator like Tocqueville. Of course, Hartz does not deny the presence of spirited political conflict between the ‘capitalist Whiggery of Hamilton’ and the ‘democratic tradition of Jackson’. For him, however, these contests were, ideologically speaking, mere surface skirmishes, a fact obscured by Progressive historians like Arthur Schlesinger, who amped them up into deep battles. What was most outstanding, Hartz insisted, was the common ground between supposed ‘conservatives’ and ‘radicals’, specifically, their unspoken agreement around ‘democratic capitalism’. As he explained in his own signature style: ‘American politics was a romance in which the quarrel preceded the kiss.’",
+          "zh": "《自由主义传统》的第二部分表明，建国时期展现出的意识形态共识在19世纪上半叶不仅没有消退，反而进一步深化。据哈茨所述，杰斐逊和杰克逊时代见证了人们对自由资本主义的广泛拥护，这与同时代的欧洲形成了鲜明对比，也正因如此，给像托克维尔这样的法国评论家留下了深刻印象。当然，哈茨并未否认“汉密尔顿的资本主义辉格传统”与“杰克逊的民主传统”之间存在着激烈的政治冲突。然而在他看来，从意识形态的角度而言，这些争斗不过是表面的微小交锋；而像阿瑟·施莱辛格这样的进步主义历史学家却将它们渲染为深层次的激烈决战，从而掩盖了这一事实。哈茨强调，最突出的是所谓“保守派”与“激进派”之间的共同基础，具体而言，就是他们在“民主资本主义”问题上心照不宣的共识。正如他用自己标志性的风格所阐述的那样：“美国政治是一场浪漫剧，争吵总是发生在亲吻之前。”"
+        },
+        {
+          "en": "The majority of US citizens held the same ‘liberal fears’ and ‘capitalist dreams’ as their economic superiors",
+          "zh": "大多数美国公民与他们的经济上层人士一样，都持有相同的“自由主义恐惧”和“资本主义梦想”。"
+        },
+        {
+          "en": "Much of part two of The Liberal Tradition is spent explaining the failure of the early Republic’s major political combatants, Whigs and Democrats, to come together and realise their romantic affiliation around the capitalistic cultivation of individual wealth. The problem on the Whig side lay in a suicidal blindness, Hartz explained. These early 19th-century elites could not see that ‘all Americans were bitten with the capitalist ethos’. Blind to the ‘Tocquevillian facts of American life’, Whigs like Fisher Ames deluded themselves worrying about a putative ‘mob’ that was, in fact, as liberal as themselves. Meanwhile, the political opponents of these elites, a group that Hartz dubbed the ‘American Democrat’, betrayed a fatal inability to develop a consciousness of its class power. Made up of aristocrats (including Southern slaveholders), farmers and labourers, this ‘huge and hybrid figure’ was weakened by its uncertainty and confusion, according to him. The American Democrat was ‘Hercules with the brain of a Hamlet’. Though enormous, this coalition was ultimately unthreatening to the elite because of its essentially ‘petit-bourgeois’ character. The majority of US citizens bore the ‘mentality of an independent entrepreneur’, Hartz argued, and held the same ‘liberal fears’ and ‘capitalist dreams’ as their economic superiors. For this reason, the American Democrat was destined to become a ‘pushover’ for the Whigs once these elites recognised the pervasive and popular commitment to capitalism. This recognition of shared desire and consummation of interests would eventually happen in the decades after the Civil War, The Liberal Tradition showed.",
+          "zh": "《自由主义传统》第二部分的大部分篇幅都在解释早期共和国的主要政治对手——辉格党人与民主党人——为何未能走到一起，并围绕个人财富的资本主义经营来实现他们浪漫的契合。哈茨解释道，辉格党方面的问题在于一种自杀式的盲目。这些19世纪早期的精英们看不出“所有美国人都深受资本主义精神特质的熏陶”。像 Fisher Ames 这样的辉格党人对“美国生活的托克维尔式事实”视而不见，他们自欺欺人地担心所谓的“暴民”，而这些大众实际上和他们一样都是自由主义者。与此同时，这些精英的政治对手——被哈茨称为“American Democrat”的群体——则表现出一种致命的无能，无法形成对其阶级力量的意识。据他所说，这个由贵族（包括南方奴隶主）、农民和工人组成的“庞大而杂糅的形象”，因其自身的不确定性和困惑而削弱了力量。American Democrat 是“拥有哈姆雷特大脑的大力神赫拉克勒斯”。尽管这个联盟规模庞大，但由于其本质上的“小资产阶级”特性，最终对精英阶层并不构成威胁。哈茨认为，大多数美国公民都持有“独立企业家的心态”，并与他们的经济上层拥有相同的“自由主义式的恐惧”和“资本主义梦想”。因此，一旦这些精英意识到大众对资本主义普遍且广泛的信奉，American Democrat 注定会成为辉格党人眼中的“软柿子”。《自由主义传统》指出，这种对共同欲望的认可和利益的达成，最终将在内战后的几十年里实现。"
+        },
+        {
+          "en": "The Civil War era, in fact, played a pivotal role in Hartz’s account. In these years, he found emphatic evidence of the intellectual failure to develop a genuine alternative beyond the liberal traditions in the US. Even though articulate Southern thinkers launched a ‘conservative’ revolution in the interest of defending slave society, they could not escape the grip of Locke, Hartz underscored. When prominent intellectuals from the South like George Fitzhugh, John Calhoun and Henry Hughes essayed to deny their liberalism, they produced little more than fraud, confusion and fantasy. Pretending to be feudal patriarchs when they were in fact plantation capitalists, these Southerners generated a body of thought (referred to as a ‘Reactionary Enlightenment’) that, to Hartz, was bereft of logic and rife with racism. Their writing would be taken seriously in the following decade by Eugene Genovese, easily one of the most impactful and controversial 20th-century historians of the South, but, in The Liberal Tradition, it came in for endless mockery as a pathetic and contradictory effort to defend ‘a mixture of slavery and capitalism’. Eviscerating Calhoun and the rest of the clan as magical thinkers and madmen, Hartz remarked that they were deserving of a study ‘to be written in the psychiatric vein’.",
+          "zh": "事实上，内战时期在 Hartz 的论述中扮演了举足轻重的角色。在这些年份里，他发现了确凿的证据，表明美国在智识层面未能孕育出一种真正超越自由主义传统的替代方案。Hartz 强调，尽管口才雄辩的南方思想家为了捍卫奴隶制社会发起了一场“保守主义”革命，但他们始终无法摆脱 Locke 的束缚。当 George Fitzhugh、John Calhoun 和 Henry Hughes 等南方著名知识分子试图否认自身的自由主义倾向时，他们炮制出的东西无异于欺诈、混乱与幻想。这些南方人自诩为封建家长，实则是种植园资本家；他们构建了一套思想体系（被称为“反动的启蒙”），在 Hartz 看来，这套体系毫无逻辑且充斥着种族主义。他们的著作在随后的十年里受到了 Eugene Genovese 的重视——Genovese 堪称 20 世纪最具影响力和争议的南方历史学家之一——但在《自由主义传统》（The Liberal Tradition）一书中，这些作品却因其试图为“奴隶制与资本主义的混合体”辩护这种可悲且自相矛盾的努力，而遭到了无尽的嘲讽。Hartz 将 Calhoun 及其同伙痛斥为玄想家和疯子，并评论道，他们值得被纳入一项“以精神病学视角撰写”的研究中。"
+        },
+        {
+          "en": "While scholars who have not read The Liberal Tradition closely have disparaged Hartz as racially offensive, it is important to see that his analysis and perspective exposed white supremacy as essential to the gothic dream of the South. Hartz explained that, because Southern intellectuals shared in the Republic’s dominant liberal tradition, which was partial to the condition of freedom, they were compelled to cultivate the race idea as a rationalisation of their enslavement of, and denial of democracy to, people of African descent. Capturing what would soon be dubbed ‘Herrenvolk democracy’ – a rule in which equal political rights were restricted to the putatively superior racial group and denied to the allegedly inferior one – Hartz observed that, ‘in order to keep democracy for the whites, it was essential to develop a theory of separate races for the blacks and so the retention of a part of liberalism grounded itself on one of the most vicious and antiliberal doctrines of modern times.’ Racecraft, he showed, preoccupied a whole range of intellectuals in the ‘madhouse of Southern thought’, from planters to professors, and the result was a society enthralled by the ‘sentiment of common whitehood’.",
+          "zh": "尽管一些未曾细读《自由主义传统》（The Liberal Tradition）的学者抨击Hartz具有种族歧视倾向，但必须认识到，他的分析与视角揭示了白人至上主义是南方“哥特式梦想”的核心。Hartz解释道，由于南方知识分子同样信奉共和国占主导地位的、崇尚自由状态的自由主义传统，他们被迫构建种族观念，以此为其奴役非洲裔并剥夺其民主权利的行为辩护。Hartz敏锐地捕捉到了后来被称为“赫伦沃尔克民主”（Herrenvolk democracy）的现象——即平等的政治权利仅限于所谓的优等种族，而剥夺所谓的劣等种族的权利。他指出：“为了维持白人的民主，必须为黑人发展出一套种族隔离理论，因此，对部分自由主义的保留，竟是建立在现代最邪恶、最反自由的学说之一的基础之上的。”他展示了，从种植园主到教授，整个“南方思想疯人院”中的各界知识分子都沉迷于“种族技艺”（Racecraft），其结果便是整个社会都陶醉于一种“共同白人身份的情感”之中。"
+        },
+        {
+          "en": "The post-Civil War Gilded Age years constitute the defining moment of Hartz’s book. It was then, Hartz explains, that economic elites (Whigs) captured the masses by cultivating a nationalist cultural politics centred on ‘democratic capitalism’. Big capitalists ‘catered openly to the acquisitive dreams’ of the masses, projecting through the use of popular literary forms a nationalism in which the model/modal US citizen was a hustling entrepreneur, an individual whose ambition made them ‘impervious’ to the ‘European ethos of class and revolution’. Although this winning elite strategy was a post-Civil War innovation, it drew on the historical fact of ‘classlessness’, he stressed. Hence his framing of the victorious Whig nationalist manoeuvre as ‘the discovery of America’. The ruling capitalist elite had managed to transform ‘into a conscious ideology the very conditions of its success’. They finally saw what Tocqueville had seen, the widespread rejection of class hierarchy and embrace of individual equality, and they capitalised on it.",
+          "zh": "南北战争后的镀金时代构成了Hartz著作的决定性时刻。Hartz解释道，正是在那时，经济精英（Whigs）通过培育一种以“democratic capitalism”为核心的民族主义文化政治俘获了大众。大资本家“catered openly to the acquisitive dreams”的大众，通过使用通俗文学形式投射出一种民族主义，在这种民族主义中，典型/模范的US公民是奔忙的创业者，其个人野心使他们对“European ethos of class and revolution”具有“impervious”的免疫力。他强调，尽管这种获胜的精英策略是南北战争后的创新，但它利用了“classlessness”这一历史事实。因此，他将这种胜利的Whig民族主义策略界定为“the discovery of America”。统治性的资本主义精英成功地将“into a conscious ideology the very conditions of its success”。他们终于看到了Tocqueville曾见证的景象，即对阶级等级制度的普遍排斥和对个人平等的拥护，并利用了这一点。"
+        },
+        {
+          "en": "Hartz emphasised that the US nationalist project had two faces. The first side consisted of the charm that promised entrepreneurial success, and nothing better captured this aspect of ‘Americanism’ than the protagonists in Alger’s bestselling fiction. Here, according to Hartz, were narratives that featured the energetic individual in the Lockean race in a rewarding pursuit of material riches – accounts of Ragged Dick eventually coming into his ‘pot of American gold’. Yet there was another aspect, a dark side to US nationalism. This centred on anxious ideological policing to prevent Americans from venturing away from liberal capitalism. This face of ‘Americanism’ gave material expression to what Hartz understood as a basic patriotic maxim: ‘The word of Alger excluded the word of Marx.’ Irrationally intolerant of non-capitalist ideology, US nationalism treated ‘socialism’ as a ‘national heresy’, not as a matter of political philosophy but as a ‘technique of nationalist slander’. In this way, Hartz showed, Americanism legitimised the ‘terror tactic’ of an official like the attorney general Palmer, and lay at the root of the ‘redscare mentality’ unique to the US.",
+          "zh": "哈茨强调，美国的国家主义构建具有两面性。其第一面体现为承诺创业成功的魅力，而阿尔杰（Alger）畅销小说中的主角最完美地诠释了“美国主义”（Americanism）的这一侧面。按照哈茨的观点，这些叙事刻画了在洛克式竞争中充满活力的个体对物质财富的丰硕追求——即关于“破衣迪克”（Ragged Dick）最终获得属于他的“美国金罐”的描写。然而，美国的国家主义还有另一面，即其阴暗面。这一面集中体现为对意识形态的焦虑审查与管控，以防止美国人偏离自由资本主义。“美国主义”的这一侧面，具体彰显了哈茨眼中的一条基本爱国信条：“阿尔杰的话排除了马克思的话。”美国的国家主义对非资本主义意识形态怀有非理性的不宽容，将“社会主义”视为一种“国家异端”，不将其看作政治哲学议题，而是当作一种“国家主义污名化的手段”。哈茨由此揭示出，美国主义使司法部长帕尔默（Palmer）这类官员所使用的“恐怖策略”合法化，并构成了美国所独有的“红色恐惧心态”的根源。"
+        },
+        {
+          "en": "The final quarter of The Liberal Tradition explores how the dualistic power of this nationalism made a serious challenge to liberalism from the Left impossible. Both Progressives and socialists proved feckless in the face of Americanism’s charm and terror, according to Hartz. For the Progressives, the problem was their enchantment with the Alger nationalist myth. Having uncritically swallowed Americanism, they centred their politics on smashing trusts to make ‘Algerism’ achievable. The Progressives did have their achievements (like workmen’s compensation), Hartz admits, but these were ‘loose marginalia’ at best, compared with contemporary accomplishments in Europe. Undermining their ambition was a ‘tension’ between their nationalist desire to retain faith in competitive capitalist spirit and their critical discernment that this competition was farcically unfair. Progressives thus remained actively stuck, according to Hartz: ‘like pitchers forever winding up but never throwing the ball.’",
+          "zh": "《自由主义传统》的最后一部分探讨了这种民族主义的双重力量如何使左翼无法对自由主义构成实质性挑战。哈茨指出，面对“美利坚主义”的魅力与威慑，进步主义者和社会主义者都显得无能为力。对进步主义者而言，问题在于他们痴迷于阿尔杰式的民族主义神话。在全盘接受了美利坚主义之后，他们的政治核心便聚焦于打碎托拉斯，以使“阿尔杰主义”得以实现。哈茨承认，进步主义者确实取得过一些成就（例如工人赔偿），但与当时欧洲的成就相比，这些充其量不过是“零碎的边角注脚”。削弱他们雄心壮志的，是其内在的一股“张力”——一边是出于民族主义心态、渴望维持对竞争性资本主义精神的信仰，另一边则是清醒地意识到这种竞争其实荒谬至极、极不公平。因此在哈茨看来，进步主义者始终陷入一种徒劳的僵局：“就像投手一直在做准备动作，却始终没有把球投出去。”"
+        },
+        {
+          "en": "Compounding the problem for the US Left, he argued, was the complicity of Progressives in the nationalist rejection of the Marxian creed, which helped to isolate socialism. Radicals such as John Spargo, Daniel De Leon and Victor Berger, and many others, faced the repressive, terroristic side of US nationalism and wound up in ‘the wilderness’, explained Hartz. Casualties of the society’s ideological intolerance, they had even less impact on US politics than the Progressives, and left an impression that related to Western Marxism the way that a ‘postage stamp’ related to a ‘life-size portrait’. These Marxists were also intellectually guilty, he charged, insofar as they failed to contribute positively to the radical interpretation of US history. Socialist public intellectuals and party leaders like Max Lerner and William Z Foster betrayed a ‘simple refusal to face unpleasant facts’ and thus did not address the grim reality of solidarity between the masses and elites. ‘Activism vitiated understanding,’ Hartz observed. Had they confronted the actual experience of the popular classes, he suggested, they might have hit upon a concept akin to the Gramscian notion of ‘hegemony’.",
+          "zh": "他指出，对美国左翼而言，更雪上加霜的是进步派合谋参与了民族主义对马克思主义信条的排斥，这导致了社会主义被进一步孤立。哈茨解释道，诸如约翰·斯帕戈（John Spargo）、丹尼尔·德莱昂（Daniel De Leon）、维克多·伯格（Victor Berger）等激进分子及许多其他人，遭遇了美国民族主义高压和恐怖的一面，最终落得身处“荒野”的境地。作为该社会意识形态不宽容的牺牲品，他们对美国政治的影响甚至不及进步派；如果把西方马克思主义比作“等身肖像”，他们留下的印记不过相当于一枚“邮票”。他指责道，这些马克思主义者在知识层面同样难辞其咎，因为他们未能对美国历史的激进解释做出积极贡献。像麦克斯·勒纳（Max Lerner）和威廉·Z·福斯特（William Z Foster）这样的社会主义公共知识分子和政党领导人，表现出一种“干脆拒绝面对令人不快的事实”的态度，因而未能正视大众与精英团结一致这一严峻现实。“行动损害了认知，”哈茨指出。他认为，如果他们当时能够直面平民阶层的实际经验，或许就能悟出某种类似于葛兰西“霸权”概念的思想。"
+        },
+        {
+          "en": "In the North American Republic, fascism would appear not as a counter to class (as in Europe) but in the name of nationalism",
+          "zh": "在北美共和国，法西斯主义的出现并非如欧洲那样作为阶级的对立面，而是以民族主义之名。"
+        },
+        {
+          "en": "The final part of The Liberal Tradition brings Hartz’s critical analysis to his own mid-20th-century moment. Hartz notes that not even the immiserating circumstances of the Great Depression managed to undermine the patriotic attachment to liberalism and irrational fear of socialism in the US. The emergence of the Cold War, he warned, had made that situation unsustainable. Dismantling liberal hegemony had become urgent. Unless the nation moved beyond its ‘colossal liberal absolutism’, there was no surviving the ideological battle against Russian communism.",
+          "zh": "《自由主义传统》的最后一部分将 Hartz 的批判性分析带到了他所处的 20 世纪中叶。Hartz 指出，即便是在大萧条那般赤贫的境况下，也没能动摇美国对自由主义的爱国依恋以及对社会主义非理性的恐惧。他警告说，冷战的出现已使这种局面难以为继。瓦解自由主义霸权已变得刻不容缓。除非这个国家能够超越其‘colossal liberal absolutism’，否则无法在针对俄国共产主义的意识形态斗争中幸存。"
+        },
+        {
+          "en": "Hartz did not deny that the New Deal policies did involve significant departures – some radical – from Lockean premises. He maintained, however, that these reflected pragmatic improvisation rather than principled revision. Franklin Roosevelt never formulated his politics in ‘anticapitalist ideological terms’ and carefully avoided introducing the language of class consciousness, Hartz stressed. The New Deal consisted mainly of ‘bold and persistent experiments’. Moreover, he pointed out that some of Roosevelt’s ‘nonliberal innovations’ involved comic contradiction with the nationalist faith in Locke, as with the ‘rugged individualism of the American farmer who is supported on all sides by the state.’ New Dealers could get away with these contradictory policies because they faced little effective challenge from the Left, he explained.",
+          "zh": "Hartz 并不否认，新政政策确实包含了对洛克式前提的重大背离——其中一些甚至是激进的。然而，他坚持认为，这些反映的是务实的即兴发挥，而非原则性的修正。Hartz 强调，Franklin Roosevelt 从未以“反资本主义意识形态术语”来构建其政治学说，并刻意避免引入阶级意识的语言。新政主要由“大胆而持久的实验”组成。此外，他指出，Roosevelt 的一些“非自由主义创新”与对洛克的民族主义信仰之间存在滑稽的矛盾，正如“受到国家全方位支持的美国农民的‘粗犷个人主义’”。他解释说，新政推行者之所以能够推行这些矛盾的政策，是因为他们几乎没有面临来自左翼的有效挑战。"
+        },
+        {
+          "en": "The Right, meanwhile, responded to the New Deal largely with a nationalistic criticism that veered toward what Hartz called a mode of ‘native fascism’. In a few pages of analysis that seems especially germane in our time, he remarked upon the ‘nationalist thunder’ of legislators like William Randolph Hearst and Martin Dies, and stressed that, in the North American Republic, fascism would appear not as a counter to class (as in Europe) but in the name of nationalism. ‘The American “fascists”,’ he contended, ‘were all “Americanists” to the hilt …’",
+          "zh": "与此同时，右翼对“新政”的回应主要表现为一种民族主义式的批评，这种批评趋向于 Hartz 所称的一种“本土法西斯主义”模式。在几页对我们这个时代显得尤为贴切的分析中，他评述了 William Randolph Hearst 和 Martin Dies 等立法者的“民族主义雷鸣”，并强调在北美共和国，法西斯主义的出现并非如欧洲那样作为阶级的对立面，而是冠以民族主义之名。他主张：“美国的‘法西斯分子’……全都是彻头彻尾的‘美国主义者’……”"
+        },
+        {
+          "en": "Hartz closes his singular work by underscoring the desperate need for US society to abandon the traditional nationalist political culture in light of the emergent Cold War. After all, Hartz was convinced that the prevailing ideology of ‘Americanism’ riled up an ‘irrational anticommunist frenzy’, inducing a national blindness that made it difficult for US citizens to understand the outside world, especially those societies in pursuit of socialism. On the domestic front, he warned, this nationalism stirred up the habit of ‘identifying the alien with the unintelligible’ and inspired the ‘hysteria’ that comes from ‘the anxiety that unintelligible things produce’. For Hartz, these dynamics explained the ‘redscare mentality’ that ‘closes down on dissent’ and undermines democracy. This sort of hysterical response first appeared following the Bolshevik Revolution, he recalled, and expressed itself in the ‘first redscare’, and in the ‘Deportations Delirium’ that brought persecution down upon dissenters like Randolph Bourne and Emma Goldman. The nation could no longer afford this ‘antiradical fetishism’, according to The Liberal Tradition.",
+          "zh": "哈茨在他这部独树一帜的著作结尾处强调，鉴于冷战的兴起，美国社会迫切需要抛弃传统的民族主义政治文化。毕竟，哈茨深信，盛行的“美国主义”意识形态激起了一种“非理性的反共狂热”，导致了一种全民性的盲目，使美国公民难以理解外部世界，尤其是那些追求社会主义的社会。在国内方面，他警告说，这种民族主义煽动了一种“将异类等同于不可理喻之物”的习惯，并引发了源于“不可理喻之物所产生的焦虑”的“歇斯底里”。在哈茨看来，这些动态机制解释了那种“压制异议”并破坏民主的“红色恐慌心理”。他回顾道，这种歇斯底里的反应最初出现在布尔什维克革命之后，表现为“第一次红色恐慌”，以及对 Randolph Bourne 和 Emma Goldman 等异见人士进行迫害的“驱逐出境的狂热”。根据《自由主义传统》（The Liberal Tradition）一书，这个国家再也无法承受这种“反激进主义的迷信”了。"
+        },
+        {
+          "en": "Hartz urged a more thoughtful response, encouraging US society to seize the opportunity provided by the Cold War to open its mind and engage with the thought of the rest of the world. Only through this engagement was it possible for North Americans to arrive at ‘a new level of consciousness … in which an understanding of self and an understanding of others go hand in hand.’ The Liberal Tradition thus ended with Hartz voicing hope for a kind of intellectual revolution not inconsistent with the vision of many contemporary Third World radicals.",
+          "zh": "Hartz敦促采取一种更为深思熟虑的回应，鼓励美国社会抓住冷战提供的机遇，敞开思想，与世界其他地区的思想进行交流。只有通过这种交流，北美人才能达到“一种新的意识水平……在这种水平上，对自我的理解与对他人的理解相辅相成”。因此，《自由主义传统》以Hartz表达对某种智识革命的希望而告终，这种革命与许多当代第三世界激进分子的愿景并非不一致。"
+        },
+        {
+          "en": "Though it is much less well known, Hartz published a follow-up, a comparative, multi-authored work that expressed the postcolonial analysis latent in The Liberal Tradition. The Founding of New Societies: Studies in the History of the United States, Latin America, Canada, South Africa and Australia (1964) is rarely noticed in the US, though it has served as a touchstone for students in Canada and Australia. The oversight is unfortunate because this work, in principle and spirit, makes a mockery of accusations that Hartz was an ‘American exceptionalist’. In fact, The Founding makes a strong case for Hartz as a pioneer within the field of postcolonial/‘settler colonial’ studies.",
+          "zh": "尽管知名度要低得多，Hartz 后来还出版了一部续作，这是一部多人合著的比较研究著作，阐发了《自由主义传统》（The Liberal Tradition）中潜藏的后殖民分析。《新社会的建立：美国、拉丁美洲、加拿大、南非和澳大利亚历史研究》（The Founding of New Societies: Studies in the History of the United States, Latin America, Canada, South Africa and Australia，1964）在美国鲜为人知，尽管它已成为加拿大和澳大利亚学者的研究基石。这种忽略是遗憾的，因为这部作品在原则和精神上，让那些指责 Hartz 是“美国例外论者”（‘American exceptionalist’）的言论显得十分荒谬。事实上，《新社会的建立》（The Founding）有力地证明了 Hartz 是后殖民/“定居者殖民”（‘settler colonial’）研究领域的先驱。"
+        },
+        {
+          "en": "What matters most about his contribution is its embrace of an emancipatory cosmopolitan politics",
+          "zh": "他的贡献最重要之处在于，它秉持了一种解放性的世界主义政治。"
+        },
+        {
+          "en": "Whereas The Liberal Tradition was rooted in comparison between the US and European colonisers, The Founding pursued an ‘expansion of comparative analysis’ across ex-colonial societies – or what he dubbed ‘fragments’. In Hartz’s vocabulary, ‘fragments’ were polities, from Australia to Africa to the Americas, made out of modern Europe’s colonial project, and what they shared was the burden of being immobilised by their ‘partial embodiment of the European ideological complex’. These ‘new societies’, according to Hartz’s ‘general theory’, were challenged by the persistent power of Eurocentric political culture. Ideologically, they tended to be stuck. What was true for the conservation of ‘liberalism’ in British North America was true for ‘feudalism’ in Latin America and French Canada. Explicitly rejecting Turner, Hartz trained his comparative attention not on land and the ‘frontier’ but on ideas and politics. In particular, he proposed that ‘fragments’ like the US, Canada, Australia, South Africa and Latin American nations were amenable to comparative studies addressing historical issues of settler violence, racial slavery and nationalism. ‘Indian Wars and the Slavery Question’ was one of his key themes.",
+          "zh": "如果说《自由主义传统》（The Liberal Tradition）植根于美国与欧洲殖民母国之间的比较，那么《建国》（The Founding）则追求将“比较分析”扩展到前殖民社会——即他所谓的“碎片”（fragments）。在哈茨（Hartz）的语汇中，“碎片”是指从澳大利亚到非洲再到美洲，由现代欧洲殖民计划所塑造的政治体；它们的共同特征是，因“对欧洲意识形态复合体的局部体现”而陷入僵化的负担。根据哈茨的“一般理论”，这些“新社会”面临着以欧洲为中心的政治文化之持久力量的挑战。在意识形态上，它们往往趋于停滞。英属北美对“自由主义”的延续，同样体现于拉丁美洲和法属加拿大的“封建主义”之中。哈茨明确拒绝了特纳（Turner）的观点，他将比较的注意力从土地和“边疆”转向了思想与政治。他特别提出，美国、加拿大、澳大利亚、南非和拉美诸国等“碎片”社会，适合进行有关定居者暴力、种族奴隶制和民族主义等历史问题的比较研究。“印第安战争与奴隶制问题”便是其核心主题之一。"
+        },
+        {
+          "en": "Yet beyond the particulars of Hartz’s ‘fragment theory’, what matters most about his contribution to The Founding is its embrace of an emancipatory cosmopolitan politics. Sounding a revolutionary note in tune with the radicalism of the 1960s, Hartz concluded his chapters by calling on the youth in ‘fragment societies’ to reject their traditional nationalism and to, as it were, call the fragment a fragment. For US citizens, he explained, this rejection implied an anti-imperialist politics, a refusal of ‘the proposition that “Americanism” is the instinctive emotion of all humanity.’ For postcolonials everywhere – from Kansas to Cape Town, from Lima to Melbourne – Hartz wrote that this promised they would find ‘in the larger world … a richer life than the life they have lost.’",
+          "zh": "然而，抛开Hartz“碎片理论”（fragment theory）的具体细节不谈，他对《建国》（The Founding）最重要的贡献在于其对一种解放性的世界主义政治的接纳。Hartz的论述奏响了与1960s激进主义相契合的革命基调；在各章节的结尾，他号召“碎片社会”（fragment societies）的年轻人摒弃传统的民族主义，并且可以说，要认清“碎片”作为碎片的本质。他解释道，对于美国公民而言，这种摒弃意味着一种反帝国主义政治，即拒绝接受“‘美国精神’（Americanism）是全人类本能情感”这一命题。而对于世界各地的后殖民地人民——从堪萨斯到开普敦，从利马到墨尔本——Hartz写道，这预示着他们将在“更广阔的世界中……发现比他们所失去的更为丰富的生活”。"
+        },
+        {
+          "en": "With The Founding, we encounter the plain truth that Hartz, as a thinker, deserves to be esteemed as a New World(ly) radical rather than disregarded as a Cold War liberal. For Hartz, the ultimate object of criticism was not liberalism (or any particular ideology) but the general ideological limitations imposed on the globe in the wake of Europe’s imperial expansion. Fundamentally philosophical, he wanted readers, especially those in the US, to attain a new humbled consciousness of their place in the world, to understand the history they shared with, and still could make with, others.",
+          "zh": "通过《The Founding》，我们直面这样一个显而易见的事实：作为思想家的 Hartz 理应被尊崇为一名 New World(ly) 激进分子，而非被视为 Cold War 自由派而遭到忽视。对 Hartz 而言，批判的终极对象并非自由主义（或任何特定的意识形态），而是欧洲帝国扩张后强加给全球的普遍意识形态局限。从根本的哲学层面来看，他希望读者，尤其是美国的读者，能够对自己在世界中的地位产生一种全新的、谦逊的意识，去理解他们与他人共同拥有、且仍能共同创造的历史。"
+        },
+        {
+          "en": "Hartz died on 20 January 1986, in Istanbul. He had become a kind of wandering scholar during the 1970s, as mental health issues had driven him out of academe and increasingly away from friends and family. Before Turkey, there had been sojourns in London, New York and New Delhi. Hartz continued to research and write, but his major scholarly publishing ceased and his stated desire to produce a synthetic global history of philosophy seemed like too much even for a sane intellect.",
+          "zh": "Hartz 于 20 January 1986 在伊斯坦布尔去世。在 1970s，他成了一名流浪学者，心理健康问题迫使他离开了学术界，并日益远离亲友。在土耳其之前，他曾在伦敦、纽约和新德里逗留。Hartz 继续进行研究和写作，但他主要的学术出版工作已经停止，他所声称的撰写一部综合性全球哲学史的愿望，即便对于一个心智健全的人来说，似乎也显得过于宏大。"
+        },
+        {
+          "en": "In the end, it is easy to imagine Hartz’s life as a tragedy, the brilliant scholar who lost his mind and suffered in solitude. Yet it should be clear that, if tragedy is the appropriate mode for his story, then the tragedy encompasses us all as students of history. For we, too, have lost the mind of Hartz and have continued to suffer for it.",
+          "zh": "最终，人们很容易将 Hartz 的一生想象成一场悲剧：一位才华横溢的学者失去了理智，在孤独中受苦。然而，应当明确的是，如果悲剧是描述他故事的恰当方式，那么这场悲剧也涵盖了我们所有历史研究者。因为我们也失去了 Hartz 的思想，并为此继续承受着痛苦。"
+        }
+      ]
+    },
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/how-indian-textiles-changed-the-world/",
+      "lang": "en",
+      "orig_title": "How Indian Textiles Changed the World",
+      "title": "印度纺织品如何重塑现代世界",
+      "category": "全球史",
+      "intro": "长期以来，现代史叙事往往以欧洲为中心，但印度纺织品在18世纪的全球贸易中扮演了核心角色。通过对印度洋贸易网的考察，研究揭示了印度棉布如何不仅连接了亚非欧三大洲，还推动了白银货币化、城市兴起以及全球政治格局的变迁。",
+      "clues": [
+        "从美洲白银到印度棉布：早期全球贸易中的商品环流与货币化进程",
+        "工业革命的“前传”：英国如何通过模仿印度纺织技术实现产业转型"
+      ],
+      "read_time": "约 2 分钟",
+      "paragraphs": [
+        {
+          "en": "Histories of the modern era written in Europe and the US often consider places in other parts of the world primarily in terms of their contact with and colonization by European powers. Historians Prasannan Parthasarathi and Giorgio Riello instead look at the impact of European trade in the long eighteenth century across the entire interconnected Indian Ocean region.",
+          "zh": "在欧美撰写的现代史著作中，世界其他地区通常主要是从它们与欧洲列强的接触以及被其殖民的角度而被审视的。相反，历史学家 Prasannan Parthasarathi 和 Giorgio Riello 则着眼于在漫长的 18 世纪中，欧洲贸易对整个紧密相连的印度洋地区所产生的影响。"
+        },
+        {
+          "en": "Like the Mediterranean, Parthasarathi and Riello write, the Indian Ocean has connected people from many disparate cultures since ancient times. By the mid-seventeenth century, India had a well-developed fabric industry, selling cotton products across West Asia, East Africa, and Southeast Asia.",
+          "zh": "Parthasarathi 和 Riello 写道，与地中海一样，印度洋自古以来就将来自许多不同文化的人们联系在一起。到了 17 世纪中叶，印度已经拥有高度发达的纺织业，其棉织品远销西亚、东非和东南亚。"
+        },
+        {
+          "en": "Then, in the 1660s and 1670s, Europeans went wild for calico fabric, helping to fuel a boom in the Indian industry. Cotton was mostly grown and spun in the interior of the subcontinent and woven, bleached, and dyed in areas along the coast. So the industry’s expansion meant more land-based trade and transportation.",
+          "zh": "随后，在 17 世纪 60 年代和 70 年代，欧洲人对印花棉布（calico）掀起了狂热追捧，从而推动了印度纺织业的繁荣。棉花主要在次大陆内陆种植和纺线，并在沿海地区进行织布、漂白和染色。因此，该产业的扩张意味着更多的陆上贸易与运输。"
+        },
+        {
+          "en": "Europeans generally paid for the textiles in silver, largely from the Americas. And so, increasingly, did Ottomans, Persians, and Southeast Asians, who were experiencing an influx of the metal through their own trade with Europe. The rising availability of bullion greatly expanded the use of money as Indians turned the silver into coins used across the Indian Ocean region.",
+          "zh": "欧洲人购买这些纺织品通常使用白银支付，而这些白银大部分来自美洲。同样地，奥斯曼人、波斯人和东南亚人也日益如此，他们通过自身与欧洲的贸易迎来了大量白银的流入。随着贵金属供应量的不断增加，印度人将这些白银铸造成在整个印度洋地区流通的硬币，从而极大拓展了货币的使用。"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "探索更多"
+        },
+        {
+          "en": "Plant of the Month: Indigo",
+          "zh": "本月植物：木蓝"
+        },
+        {
+          "en": "While the maritime economy expanded, Parthasarathi and Riello write, land-based trade remained active. For example, the silver coin helped facilitate trade along the route from northwestern India through Central Asia and into Russia. Rising commerce, particularly between the Indian Ocean and Mediterranean regions, also facilitated the growth of cities such as Damascus and Cairo.",
+          "zh": "Parthasarathi 和 Riello 写道，在海洋经济扩张的同时，陆路贸易依然保持活跃。例如，银币促进了从印度西北部经由中亚通往俄罗斯这条路线上的贸易。不断增长的商业活动，尤其是印度洋与地中海地区之间的贸易往来，也推动了大马士革和开罗等城市的发展。"
+        },
+        {
+          "en": "Parthasarathi and Riello note that these changes were also disruptive. Rising European demand for cotton raised the commodity’s price while plentiful fabric imports from India reduced the price of finished cloth, squeezing Cairo’s weavers. And there were political effects as well. Newly wealthy local powers across northern India disrupted Mughal rule, and a similar shift happened within the Ottoman Empire, leading to greater autonomy for local elites.",
+          "zh": "Parthasarathi 和 Riello 指出，这些变化也具有破坏性。欧洲对棉花日益增长的需求推高了该原料的价格，而来自印度的大量织物进口又拉低了成品布料的价格，从而挤压了开罗纺织工人的生存空间。此外，这也带来了政治层面的影响。印度北部新富裕起来的地方势力冲击了莫卧儿帝国的统治，奥斯曼帝国内部也出现了类似的变化，致使地方精英获得了更大的自治权。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周简报"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填项"
+        },
+        {
+          "en": "Indian Ocean trade also had effects well beyond the region. For example, Indian cloth represented more than a third of the payments made by Europeans in exchange for enslaved West Africans.",
+          "zh": "印度洋贸易的影响也远超该地区。例如，在欧洲人为交换被奴役的西非人而支付的款项中，印度布料占了三分之一以上。"
+        },
+        {
+          "en": "Parthasarathi and Riello conclude their analysis in the early nineteenth century, as British imitations displaced Indian textiles in global markets, ending the commercial boom and ushering in a new chapter for the region and the world.",
+          "zh": "Parthasarathi 和 Riello 将他们的分析止于 19 世纪早期，当时英国的仿制品在全球市场上取代了印度纺织品，结束了商业繁荣，并为该地区和世界开启了新的篇章。"
+        }
+      ]
+    },
+    {
+      "source": "The Conversation · Politics & Society",
+      "link": "https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980",
+      "lang": "en",
+      "orig_title": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
+      "title": "1988年录像带法案如何成为美国最高法院遏制网络追踪的新武器",
+      "category": "法律与科技",
+      "intro": "美国最高法院近日裁定，1988年制定的《录像带隐私保护法》（VPPA）同样适用于现代网站的视频追踪技术。即使是订阅免费新闻通讯等非付费行为，用户也可能被纳入该法的保护范畴，从而限制网站在未经同意的情况下通过追踪代码共享用户观看记录。",
+      "clues": [
+        "Salazar v. Paramount Global 案及其对数字隐私诉讼的影响",
+        "从录像带租赁到追踪像素：旧法律如何应对现代互联网隐私挑战"
+      ],
+      "read_time": "约 7 分钟",
+      "paragraphs": [
+        {
+          "en": "The U.S. Supreme Court has found that a four-decade-old law written about videocassette rentals applies to websites that host videos and use behind-the-scenes technology to track what people watch, so long as those people have had some kind of transaction with the website. No money needs to change hands. Signing up for a free email newsletter, for example, can be enough. The ruling broadens the number of people protected by the law.",
+          "zh": "美国最高法院裁定，一项制定于四十年前、原本针对录像带租赁的法律，同样适用于那些托管视频并利用后台技术追踪用户观看行为的网站，前提是这些用户曾与该网站发生过某种形式的交易。交易并不一定涉及金钱往来，例如，注册一份免费的电子邮件通讯就可能足以构成交易。这一裁决扩大了受该法律保护的人群范围。"
+        },
+        {
+          "en": "The court ruled unanimously on Dec. 9, 2026, that signing up for, in this case, a free sports newsletter can bring someone under the Video Privacy Protection Act, or VPPA, a 1988 law that protects video viewing records.",
+          "zh": "2026年12月9日，法院作出一致裁决，认定在此案中，注册一份免费的体育通讯足以使个人受到《录像隐私保护法》（VPPA）的保护。该法颁布于1988年，旨在保护个人的视频观看记录。"
+        },
+        {
+          "en": "The VPPA was passed in the wake of news in 1987 about Supreme Court nominee Robert Bork’s video viewing after a reporter obtained his rental history from his local video store. The next year, Congress barred video providers from knowingly disclosing without informed consent information that identifies a customer and the specific videos they requested or obtained. A person whose information is shared can sue for at least US$2,500 in damages.",
+          "zh": "《录像隐私保护法》的通过源于1987年的一则新闻：当时最高法院提名人罗伯特·博克（Robert Bork）的视频观看记录被一名记者从当地录像带租赁店获取并曝光。次年，国会立法禁止视频提供商在未经知情同意的情况下，蓄意披露能够识别客户身份及其所点播或获取的特定视频的信息。个人如信息被泄露，可起诉要求至少2500美元的赔偿。"
+        },
+        {
+          "en": "In the Dec. 9 case, Salazar v. Paramount Global, Michael Salazar subscribed to a newsletter from Paramount’s college sports site, 247Sports, and watched video clips there. Sports clips may seem harmless, but viewing histories can also reveal your interest in a health condition, a religious community or a political cause, or even part of your identity.",
+          "zh": "在12月9日的Salazar诉Paramount Global一案中，迈克尔·萨拉查（Michael Salazar）订阅了派拉蒙（Paramount）旗下大学体育网站247Sports的时事通讯，并观看了该网站上的视频片段。体育片段看似无害，但观看记录却可能泄露你对某种健康状况、宗教团体、政治事业甚至个人身份认同的关注。"
+        },
+        {
+          "en": "The lawsuit said the site carried the Meta pixel, a snippet of tracking code that, Salazar alleged, let Facebook identify him and the videos he played. Lower courts dismissed his case, holding that the law protects people who subscribe to video, not to a newsletter. The Supreme Court’s unanimous decision widens who counts as a protected consumer but does not expand what the law protects or determine whether the online tracking at the center of the case is illegal.",
+          "zh": "诉讼称，该网站植入了Meta像素（Meta pixel），这是一种追踪代码片段。萨拉查指控称，该代码让Facebook能够识别出他及其播放的视频。下级法院驳回了他的诉讼，认为法律保护的是订阅视频内容的用户，而非订阅时事通讯的用户。最高法院的一致裁决扩大了受保护消费者的范围，但并未扩大法律保护的内容，也没有判定该案核心的在线追踪行为是否违法。"
+        },
+        {
+          "en": "More people are protected but not more info",
+          "zh": "受保护的人数增加了，但受保护的信息范围并未扩大。"
+        },
+        {
+          "en": "Writing for the court, Justice Neil Gorsuch held that a “consumer” is anyone who rents, buys or subscribes to any good or service from a video provider. To limit that to video, the court said, it “would have to pencil the word ‘video’ into the statute.”",
+          "zh": "尼尔·戈萨奇（Neil Gorsuch）大法官在代表法院撰写的判决意见中指出，“消费者”是指任何从视频提供商处租赁、购买或订阅任何商品或服务的人。法院表示，若将该定义局限于视频，则“必须在法规中强行加入‘视频’一词”。"
+        },
+        {
+          "en": "The court stopped short of an argument made by privacy advocates and the 7th Circuit in 2025: that personal data is itself a form of payment. The law protects only people who rent, buy or subscribe, for free, to something, not everyone who watches a video. Justice Gorsuch suggested reasons Congress might have drawn that line, including fairness: Congress might have wanted a company to owe damages only if it had first received “something of value.”",
+          "zh": "法院并未采纳隐私倡导者和第七巡回法院在2025年提出的论点，即个人数据本身就是一种支付形式。该法律仅保护那些租赁、购买或免费订阅某项内容的人，而非所有观看视频的人。戈萨奇大法官暗示了国会划定这一界限的原因，包括公平性：国会可能希望只有在公司首先获得“有价值的东西”时，才让其承担损害赔偿责任。"
+        },
+        {
+          "en": "When a newsletter is free, the reader’s data is arguably something of value. But Gorsuch drew the line. Being a consumer does not make all your information protected. The law still covers only information showing that you asked for or obtained specific videos. Buying candy at a video store makes you a consumer at that video store, but it does not make your candy purchase private.",
+          "zh": "当新闻通讯免费时，读者的个人数据可以说是有价值的。但戈萨奇划定了界限。成为消费者并不意味着你的所有信息都受到保护。该法律仍然只涵盖那些表明你请求或获取了特定视频的信息。在视频商店购买糖果会让你成为该商店的消费者，但这并不意味着你购买糖果的行为是私密的。"
+        },
+        {
+          "en": "Thus, the ruling does not turn a 1988 video law into a general privacy law.",
+          "zh": "因此，该裁决并未将1988年的视频法转变为一项通用的隐私法。"
+        },
+        {
+          "en": "But not every site with videos qualifies as a video provider under the law, and watching is not enough. The court said the law requires some transaction – renting, purchasing or subscribing – with the provider. Lawyers advising businesses already warn clients that a free newsletter, an account registration or a loyalty program may each count as making a site visitor a consumer.",
+          "zh": "但并非每个提供视频的网站都符合该法案下“视频提供商”的定义，且仅观看视频是不够的。法院表示，该法案要求用户与提供商之间存在某种交易行为，例如租赁、购买或订阅。为企业提供咨询的律师已经提醒客户，免费通讯订阅、账户注册或忠诚度计划，每一项都可能被视为将网站访问者转化为消费者。"
+        },
+        {
+          "en": "More litigation, or more ‘I agree’ buttons",
+          "zh": "更多的诉讼，或者更多的“我同意”按钮"
+        },
+        {
+          "en": "The court did not decide whether Paramount broke the law. That job falls to the lower courts the case is returning to. There, Paramount can argue that offering short sports clips doesn’t make it a video provider, or that it did not knowingly disclose information that identifies Salazar as the law defines it.",
+          "zh": "法院并未裁定派拉蒙（Paramount）是否触犯了法律。这项工作将由案件发回的下级法院来完成。届时，派拉蒙可以辩称，提供短体育片段并不使其成为视频提供商，或者辩称它并未按照法律定义，故意披露了能够识别萨拉查（Salazar）身份的信息。"
+        },
+        {
+          "en": "On the “knowingly” question, I think Paramount faces an uphill climb. A pixel is code that a site’s owner chooses to install, and Meta’s own brief to the court says developers decide whether to add it and what it sends. A company that installs a tool built to send viewing records will struggle to claim it didn’t know it was sending them.",
+          "zh": "关于“故意”这一问题，我认为派拉蒙面临的处境十分艰难。像素（pixel）是网站所有者选择安装的代码，Meta提交给法院的陈述书也指出，开发者决定是否添加该代码以及它发送什么内容。一家安装了旨在发送观看记录工具的公司，很难辩称自己不知道这些记录正在被发送。"
+        },
+        {
+          "en": "Or Paramount could settle and change how it tracks visitors. Justice Gorsuch himself named two ways to comply: “restricting the data it discloses or … securing consent before sharing.” Some companies may simply share less.",
+          "zh": "或者，派拉蒙也可以选择和解，并改变其追踪访问者的方式。戈萨奇（Gorsuch）大法官本人指出了两种合规途径：“限制其披露的数据，或……在共享前获得同意。”一些公司可能只会选择减少共享的数据量。"
+        },
+        {
+          "en": "In the U.S., consent usually means one more “I agree” button. The video privacy law asks for more: a separate, specific consent form that people can withdraw. Still, in 2023, 56% of Americans told the Pew Research Center that they often click “agree” on privacy policies without reading them. The real test of this ruling is whether it reduces invisible tracking or just adds more buttons to click.",
+          "zh": "在美国，同意通常意味着多点一下“我同意”按钮。而视频隐私法要求更高：必须提供一份单独的、具体的同意书，且用户可以撤回。尽管如此，皮尤研究中心（Pew Research Center）在2023年的一项调查显示，56%的美国人表示他们经常在不阅读的情况下就点击了隐私政策的“同意”按钮。这项裁决真正的考验在于，它究竟是减少了隐形追踪，还是仅仅增加了需要点击的按钮数量。"
+        },
+        {
+          "en": "However, Paramount and the wider ad industry have strong financial reasons to keep fighting. That is because data collected on other companies’ websites is valuable to advertisers. For instance, a 2025 study of more than 70,000 advertisers on Facebook and Instagram, run partly by Meta researchers, showed that losing that data would raise the median cost of winning a new customer from $38.16 to $49.93, a 31% increase, and lawsuits are costly too.",
+          "zh": "然而，派拉蒙（Paramount）及更广泛的广告行业有充分的财务理由继续抗争。这是因为在其他公司网站上收集的数据对广告商来说价值巨大。例如，一项由Meta研究人员参与、针对Facebook和Instagram上超过7万名广告商的2025年研究显示，失去这些数据会将获取新客户的中位成本从38.16美元提高到49.93美元，涨幅达31%，而且诉讼本身也代价高昂。"
+        },
+        {
+          "en": "Is being watched itself a harm?",
+          "zh": "被监视本身就是一种伤害吗？"
+        },
+        {
+          "en": "In a separate opinion, Justice Amy Coney Barrett addressed a question the court’s main opinion left unexplained. Privacy experts have long debated whether Salazar suffered an injury serious enough to bring his case in federal court. He does not claim he lost money or that anyone ever read his viewing history.",
+          "zh": "在另一份协同意见书中，艾米·科尼·巴雷特（Amy Coney Barrett）大法官探讨了法院主要意见中未予解释的一个问题。隐私专家长期以来一直在争论萨拉查（Salazar）所受的损害是否足以使其在联邦法院提起诉讼。他并未声称自己遭受了经济损失，也没有声称有人曾阅读过他的观看记录。"
+        },
+        {
+          "en": "Barrett concluded that, at this early stage, he had plausibly alleged such an injury. She rejected one theory, that his data was exposed to the public, because it went privately to one company. But she accepted another, that the pixel works like a wiretap or hidden listening device, which his complaint calls “automatic and invisible.” In her view, that kind of snooping can be a concrete harm even if the information is never made public and the person loses no money.",
+          "zh": "巴雷特认为，在诉讼的这一早期阶段，他已合理地指控了此类损害。她驳回了其中一种理论，即他的数据被公开暴露，因为数据仅私下传输给了一家公司。但她接受了另一种理论，即像素追踪的工作原理类似于窃听器或隐藏的监听设备，他的诉状将其称为“自动且隐蔽的”。在她看来，即便信息从未公开且当事人未蒙受经济损失，这种窥探行为本身也可能构成实质性损害。"
+        },
+        {
+          "en": "No other justice joined her opinion, so it does not bind other courts. And it decides only whether Salazar can sue, not whether he wins. But her answer, for getting into court, is that covert tracking itself can be enough. Whether courts and Congress come to treat being watched without permission as a harm in its own right is a question every internet user has a stake in.",
+          "zh": "没有其他大法官加入她的意见，因此该意见对其他法院不具约束力。此外，它仅决定了萨拉查是否有权起诉，而非他是否会胜诉。但就进入法院审理而言，她的回答是：隐蔽追踪本身就足以构成诉讼理由。法院和国会未来是否会将未经许可的监视视为一种独立的损害，这关系到每一位互联网用户的切身利益。"
+        },
+        {
+          "en": "Old laws, new technology",
+          "zh": "旧法律，新技术"
+        },
+        {
+          "en": "Finally, the ruling shows how the Supreme Court’s textualist approach, which focuses on the ordinary meaning of a law’s words in context, can shape privacy protections. Here, it produced a broad reading of who counts as a consumer, while keeping the law focused on information about videos.",
+          "zh": "最终，这一裁决表明，最高法院的文本主义方法——即关注法律条文在语境下的通常含义——是如何塑造隐私保护的。在此案中，这种方法对“消费者”的定义进行了宽泛解读，同时将法律的适用范围限定在与视频相关的信息上。"
+        },
+        {
+          "en": "That approach matters well beyond this case. Courts are increasingly asked to apply decades-old laws to technologies their authors might never have pictured, such as tracking pixels, targeted ads, streaming and now artificial intelligence and automated surveillance. As Justice Gorsuch wrote in Bostock v. Clayton County, a 2020 employment discrimination case, “the limits of the drafters’ imagination supply no reason to ignore the law’s demands.”",
+          "zh": "这种方法的影响远不止于此案。法院正越来越多地被要求将几十年前制定的法律应用于那些法律起草者可能从未设想过的技术，例如追踪像素、定向广告、流媒体，以及现在的各类人工智能和自动化监控。正如戈萨奇大法官（Justice Gorsuch）在2020年关于就业歧视的“博斯托克诉克莱顿县案”（Bostock v. Clayton County）中所写的那样：“起草者想象力的局限，并不能成为忽视法律要求的理由。”"
+        },
+        {
+          "en": "But stretching old laws is no substitute for writing new ones. Congress updated the VPPA in 2013 but only to let people give consent online and in advance. Its core protections still concern only video records.",
+          "zh": "然而，强行套用旧法律并不能替代制定新法律。国会在2013年更新了《录像带隐私保护法》（VPPA），但仅限于允许人们在线提前给予同意。其核心保护内容仍然仅限于视频记录。"
+        },
+        {
+          "en": "The United States has some sector-specific and state privacy laws but no comprehensive federal one. In 2023, 73% of American adults told the Pew Research Center they had little or no control over the data companies collect about them. A broader law could limit how much personal information companies collect and share in the first place, give people real ways to refuse unnecessary tracking and provide remedies when companies misuse their data.",
+          "zh": "美国拥有一些针对特定行业和州的隐私法律，但缺乏一部全面的联邦法律。2023年，73%的美国成年人告诉皮尤研究中心，他们对公司收集其数据几乎或完全没有控制权。一部更广泛的法律可以从源头上限制公司收集和共享个人信息的数量，为人们提供拒绝不必要追踪的切实途径，并在公司滥用其数据时提供补救措施。"
+        },
+        {
+          "en": "Until Congress acts, people are likely to have little recourse beyond turning to laws written for videocassettes to challenge how companies share their viewing histories.",
+          "zh": "在国会采取行动之前，人们在质疑公司如何共享其观看历史记录时，除了求助于为录像带时代编写的法律外，恐怕别无他法。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "hegemony",
+      "phonetic": "/hɪˈɡeməni/",
+      "meaning": "霸权，支配地位",
+      "example_en": "Hartz’s blistering critique of the virtually uncontested hegemony of ‘liberalism’ and the absence of class consciousness in the US.",
+      "example_zh": "哈茨对美国几乎不受挑战的“自由主义”霸权以及阶级意识缺失的严厉批评。",
+      "source": "Aeon"
+    },
+    {
+      "word": "indictment",
+      "phonetic": "/ɪnˈdaɪtmənt/",
+      "meaning": "控诉，谴责",
+      "example_en": "A deep and relentless indictment of US political culture, this is in fact a disturbing work.",
+      "example_zh": "这是一部对美国政治文化深刻而无情的控诉，事实上是一部令人不安的作品。",
+      "source": "Aeon"
+    },
+    {
+      "word": "disparate",
+      "phonetic": "/ˈdɪspərət/",
+      "meaning": "迥异的，完全不同的",
+      "example_en": "The Indian Ocean has connected people from many disparate cultures since ancient times.",
+      "example_zh": "自古以来，印度洋就将许多迥异的文化连接在一起。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "facilitate",
+      "phonetic": "/fəˈsɪlɪteɪt/",
+      "meaning": "促进，使便利",
+      "example_en": "Rising commerce, particularly between the Indian Ocean and Mediterranean regions, also facilitated the growth of cities such as Damascus and Cairo.",
+      "example_zh": "贸易的增长，特别是印度洋和地中海地区之间的贸易，也促进了大马士革和开罗等城市的发展。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "litigation",
+      "phonetic": "/ˌlɪtɪˈɡeɪʃn/",
+      "meaning": "诉讼",
+      "example_en": "More litigation, or more ‘I agree’ buttons.",
+      "example_zh": "更多的诉讼，或者更多的“我同意”按钮。",
+      "source": "The Conversation · Politics & Society"
+    }
+  ]
+}
