@@ -1,0 +1,398 @@
+{
+  "no": "024",
+  "date": "2026-12-24",
+  "display_date": "12月24日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "The Conversation · Politics & Society",
+      "link": "https://theconversation.com/what-congress-can-and-cant-do-to-investigate-the-trump-administration-297042",
+      "lang": "en",
+      "orig_title": "What Congress can – and can’t – do to investigate the Trump administration",
+      "title": "当监督撞上行政特权：国会如何调查特朗普政府？",
+      "category": "政治学",
+      "intro": "面对高涨的调查呼声，国会真能如愿对总统行政当局展开全面制衡吗？本文从法理与实务视角剖析了美国国会在调取证据与强制执行传票时面临的制度局限。作者指出，与其陷入漫长且易被行政特权封杀的高调对抗，国会唯有摒弃政治表演，转向针对金融机构、私营捐赠者及基层人员的务实调查，方能在有限时间内揭示真相。",
+      "clues": [
+        "美国宪法中‘默示监督权’（Implied Oversight Power）与‘行政特权’（Executive Privilege）的法律博弈",
+        "在行政分支掌控司法部的情形下，国会传票强制执行力的困境与替代性制衡杠杆"
+      ],
+      "read_time": "约 5 分钟",
+      "paragraphs": [
+        {
+          "en": "Starting in January 2027, the new Democratic majority in Congress will be able to use its oversight powers. Expectations have been raised by calls from incoming Democratic representatives that Trump administration officials, the president’s family members and associates should “lawyer up” and that “new forests” would be required for all the subpoenas that will be issued.",
+          "zh": "从2027年1月开始，国会中新占多数席位的民主党将能够行使其监督权。新当选的民主党代表呼吁特朗普政府官员、总统家属及其同僚“请好律师”，并称即将开出的所有传票将需要“一片新森林”，这些言论拉高了外界的期望。"
+        },
+        {
+          "en": "But what can oversight in a Democratic-majority Congress reasonably be expected to accomplish?",
+          "zh": "但是，合理来看，由民主党占多数的国会进行监督究竟能期望取得什么成效？"
+        },
+        {
+          "en": "I’m a former federal prosecutor and now teach and research criminal law, evidence and legal ethics. Based on my experience, I believe the answer depends on how the Democratic leadership deploys its power and whether it prioritizes substance over theatrics.",
+          "zh": "我曾担任联邦检察官，目前从事刑法、证据法和法律职业道德的教学与研究。根据我的经验，我认为答案取决于民主党领导层如何运用其权力，以及他们是否将注重实质置于政治作秀之上。"
+        },
+        {
+          "en": "First, to help you understand the context, here’s a primer on Congress’ oversight authority and how it might be exercised over a presidential administration that has signaled it will fight such investigations, claiming aggressive Democratic-led investigations “may cross the line into blatant criminality.”",
+          "zh": "首先，为了帮助您了解相关背景，本文简要介绍国会的监督权，以及国会如何对一个已暗示将抵制此类调查的总统政府行使该权力；该政府声称民主党主导的激进调查“可能越界，演变成公然的犯罪行为”。"
+        },
+        {
+          "en": "Enforcement takes time",
+          "zh": "强制执行需要时间"
+        },
+        {
+          "en": "The U.S. Constitution gives Congress the power to pass legislation and spend money, among other powers. The authority to investigate is not one of these enumerated powers.",
+          "zh": "《美国宪法》赋予了国会通过立法和支配财政开支等权力。调查权并不属于这些列举的权力之一。"
+        },
+        {
+          "en": "That said, the U.S. Supreme Court has long recognized that Congress has the implied power to gather facts necessary to determine what laws it should pass and how it should appropriate funds.",
+          "zh": "话虽如此，美国联邦最高法院长期以来一直承认，国会拥有收集必要事实的默示权力，以确定应当通过何种法律以及应当如何划拨资金。"
+        },
+        {
+          "en": "Congress’ oversight authority is broad, reaching any matter on which legislative branch action may be taken. Unlike prosecutors who generally can air evidence of wrongdoing only in connection with filed criminal charges, Congress can build a record to create a shared understanding of past events, enact laws to prevent their repetition and provide accountability for those at fault, including as a precursor to exercising its impeachment power.",
+          "zh": "国会的监督权力十分广泛，涵盖立法机关可以采取行动的任何事项。与通常只能在提出刑事指控时公开不当行为证据的检察官不同，国会可以通过建立记录来形成对过去事件的共同认知，制定法律以防范此类事件再次发生，并对责任人予以追责，包括将其作为行使弹劾权的前奏。"
+        },
+        {
+          "en": "But at the end of the day, Congress’ oversight authority is limited by a practical reality: Although Congress can issue subpoenas that impose a legal duty on the recipient to comply, it lacks a speedy mechanism to enforce them. Most disputes over congressional demands for information are resolved through negotiation. But when they are not, Congress has few options, especially in the face of a recalcitrant executive branch.",
+          "zh": "但归根结底，国会的监督权力受制于一个现实困境：虽然国会可以发出传票、赋予接收方配合的法律义务，但它缺乏快速强制执行传票的有效机制。关于国会索取信息要求的大多数争议都是通过谈判解决的。然而，一旦谈判破裂，国会便几乎别无选择，在面对顽固抗拒的行政部门时尤为如此。"
+        },
+        {
+          "en": "Can compliance be enforced?",
+          "zh": "能否强制要求遵守？"
+        },
+        {
+          "en": "In theory, Congress has the inherent power to hold a party in contempt on its own and impose sanctions, such as imprisonment and fines. This power has not been used in nearly a century and would be subject to legal challenge.",
+          "zh": "理论上，国会拥有固有权力，可自行判定当事人蔑视国会并实施制裁，例如监禁和罚款。这项权力已有近一个世纪未曾使用，且可能会面临法律挑战。"
+        },
+        {
+          "en": "Congress can seek prosecution for criminal contempt for willful failure to comply with its subpoenas. For example, former Trump advisers Stephen Bannon and Peter Navarro were indicted by the Department of Justice during the Biden administration, and sentenced to months in prison for defying congressional subpoenas related to its investigation of the Jan. 6 attack on the U.S. Capitol.",
+          "zh": "对于故意不遵守传票的行为，国会可以寻求以刑事蔑视罪提起起诉。例如，前 Trump 顾问 Stephen Bannon 和 Peter Navarro 在 Biden 政府时期被司法部起诉，并因拒绝服从与国会调查 1 月 6 日美国国会大厦袭击事件相关的传票，被判处数月监禁。"
+        },
+        {
+          "en": "However, the Department of Justice – part of the executive branch – retains the discretion not to prosecute, making Congress dependent on the executive branch for this sanction. The president’s power to pardon, even before a future administration could bring charges, further undermines the threat of a criminal contempt prosecution to deter noncompliance.",
+          "zh": "然而，作为行政部门一部分的司法部保留了不予起诉的自由裁量权，这使得国会在落实此类制裁时不得不依赖行政部门。此外，总统拥有赦免权——甚至在未来政府提起指控之前即可行使——这进一步削弱了以刑事藐视罪起诉来威慑拒不遵从行为的效力。"
+        },
+        {
+          "en": "Congress also can seek to enforce its subpoenas in federal court. If Congress prevails, the recipient is subject to court sanctions for violating its order.",
+          "zh": "国会也可以寻求在联邦法院强制执行其传票。如果国会胜诉，传票接收方若违反法院命令，将受到法院制裁。"
+        },
+        {
+          "en": "But that litigation can take years, notably when the dispute is between Congress and the president. Federal courts are loath to hear such disputes, preferring that the branches work out their differences through a process of accommodation and noting that Congress has other ways to exert leverage, such as withholding funds and refusing to confirm presidential appointments.",
+          "zh": "但这类诉讼可能耗时数年，尤其是在国会与总统之间产生争议时。联邦法院往往不愿审理此类争端，更希望各权力部门通过相互协调的过程自行化解分歧，并指出国会还有其他施压手段，例如扣留拨款以及拒绝批准总统任命的人选。"
+        },
+        {
+          "en": "When courts do consider such disputes, tricky preliminary legal questions often delay their reaching the merits.",
+          "zh": "当法院确实审理此类争议时，棘手的先决法律问题往往会延误其对案件实质问题的审理。"
+        },
+        {
+          "en": "For example, during the first Trump administration, a House committee sued former White House counsel Don McGahn to compel his testimony about alleged obstruction of justice. That litigation took two years and still left unresolved whether the president’s closest advisers enjoy immunity from compelled testimony and whether the House can sue to enforce its subpoenas.",
+          "zh": "例如，在特朗普第一任政府期间，众议院的一个委员会曾起诉前白宫法律顾问 Don McGahn，强制要求其就涉嫌妨碍司法公正一事作证。该诉讼耗时两年，却仍未解决总统的核心幕僚是否享有免于被强制作证的豁免权，以及众议院是否有权通过起诉来强制执行其传票的问题。"
+        },
+        {
+          "en": "Stymied by executive privilege",
+          "zh": "受阻于行政特权"
+        },
+        {
+          "en": "So where does this leave the 120th Congress that will be sworn in on Jan. 3, 2027? It must choose its targets and witnesses carefully if it will get anything done.",
+          "zh": "那么，这会让将于2027年1月3日宣誓就职的第120届国会何去何从？如果想要有所作为，它必须审慎选择调查目标和证人。"
+        },
+        {
+          "en": "Consider some of the subjects at the top of the incoming leadership’s oversight agenda, several of which address possible corruption and conflicts of interest:",
+          "zh": "不妨看看新一届领导层监督议程中位列前茅的一些议题，其中有几项涉及可能存在的腐败与利益冲突："
+        },
+        {
+          "en": "· Trump family members’ business interests, including cryptocurrency assets.",
+          "zh": "· 特朗普家族成员的商业利益，包括加密货币资产。"
+        },
+        {
+          "en": "· The business interests of Trump’s son-in-law and special envoy Jared Kushner and Commerce Secretary Howard Lutnick and his family’s investment firm.",
+          "zh": "· 特朗普的女婿兼特使贾里德·库什纳，以及商务部长霍华德·卢特尼克及其家族投资公司的商业利益。"
+        },
+        {
+          "en": "· Private donations for the construction of the new White House ballroom and other Trump projects.",
+          "zh": "· 用于修建白宫新宴会厅及特朗普其他项目的私人捐款。"
+        },
+        {
+          "en": "· Department of Homeland Security immigration and procurement policies.",
+          "zh": "· 国土安全部的移民与采购政策。"
+        },
+        {
+          "en": "Efforts to obtain information from senior administration officials on these and other matters are likely to meet with assertions of executive privilege, a qualified privilege that allows the president to keep certain communications and documents confidential to protect candid advice and internal deliberations within the executive branch. The administration will also likely object that these efforts exceed Congress’ oversight authority. The White House has made clear that it will come out swinging and will assert executive privilege broadly.",
+          "zh": "试图从政府高级官员处获取有关这些及其他事项的信息，很可能会遭遇行政特权的主张。这是一种有限度的特权，允许总统对特定通信和文件予以保密，以保护行政部门内部的坦诚建议和内部审议。政府还可能提出反对，理由是这些调查超出了国会的监督权限。白宫已明确表示将强势反击，并将广泛主张行政特权。"
+        },
+        {
+          "en": "If Congress keeps its requests narrow and tied to a clear legislative purpose, such as enacting new ethics, disclosure, immigration or government contracting laws, and lowers the temperature of its rhetoric, it will improve its chances of success in court if it has to litigate these claims. It might even get some information voluntarily through the accommodations process.",
+          "zh": "如果国会将调取请求限制在明确的范围内，并与具体的立法目的挂钩（例如制定新的职业道德、信息披露、移民或政府采购法律），同时降低言辞的对抗性，那么在不得不就这些要求诉诸法庭时，就能增加胜算。国会甚至有可能通过协商调解机制自愿获取部分信息。"
+        },
+        {
+          "en": "Congress also can direct its focus where it can anticipate less resistance.",
+          "zh": "国会还可以将焦点转向预期阻力较小的领域。"
+        },
+        {
+          "en": "Getting at the truth",
+          "zh": "探寻真相"
+        },
+        {
+          "en": "If President Donald Trump’s family members, advisers or Cabinet secretaries refuse to provide information about their business deals, Congress can seek it from their firms, employees and banks. It can subpoena their phone and messaging records and do the same for their investors and benefactors until it finds someone willing to provide the information.",
+          "zh": "如果唐纳德·特朗普总统的家人、顾问或内阁部长拒绝提供有关其商业交易的信息，国会可以向他们的公司、雇员和银行索取。国会可以传唤调取他们的电话和通讯记录，也可以对他们的投资者和资助者采取同样手段，直到找到愿意提供信息的人为止。"
+        },
+        {
+          "en": "Congress can pursue testimony from former federal officials, lower-level federal employees, state officials and private individuals with relevant information.",
+          "zh": "国会可以要求前联邦官员、基层联邦雇员、州政府官员以及掌握相关信息的私人个体提供证词。"
+        },
+        {
+          "en": "Congress can go directly to donors to the White House ballroom and other Trump projects and ask about their contributions and any benefits they received. It can subpoena the companies that received government contracts. If any individuals assert a Fifth Amendment privilege against self-incrimination, Congress can grant them immunity.",
+          "zh": "国会可以直接联系白宫宴会厅及其他特朗普项目的捐赠者，询问他们的捐款情况以及所获得的任何利益。国会可以传唤获得政府合同的公司。如果有任何个人主张宪法第五修正案免于自证其罪的权利，国会可以给予他们豁免权。"
+        },
+        {
+          "en": "Some witnesses may be reluctant in light of the Trump administration’s pattern of prosecuting perceived enemies and threat to condition government contracts on coordination with the White House. But many will cooperate because they recognize it is their duty or to avoid a prolonged and adversarial entanglement with Congress.",
+          "zh": "鉴于特朗普政府一贯起诉其认定的政敌，并威胁将政府合同与是否配合白宫挂钩，一些证人可能会有所顾虑。但许多人仍会选择配合，因为他们认识到这是自己的职责，或是为了避免与国会陷入长期且对抗性的纠缠。"
+        },
+        {
+          "en": "Hearings featuring such witnesses may be less dramatic than combative exchanges with top administration officials or railing against the empty chair of a witness who has not shown up. They may not vindicate Congress’ institutional interests the way that litigation could. But they stand a greater chance of being substantive and conducive to fact-finding in the time frame available.",
+          "zh": "由此类证人出席的听证会，其戏剧色彩或许不如与政府高官的针锋相对，或针对未到场证人的空椅子进行抨击那样浓厚。它们可能无法像诉讼那样捍卫国会的制度性利益，但在有限的时间内，此类听证更有可能具备实质内容并有助于查明事实。"
+        },
+        {
+          "en": "To be sure, condemnation and publicity can raise the political pressure on an administration to comply with congressional demands, particularly when Congress has broad public support. Litigation too can pressure an administration to settle and raise a dispute’s visibility.",
+          "zh": "诚然，公开谴责和舆论曝光可以加大政府顺从国会要求的政治压力，尤其是在国会拥有广泛公众支持的情况下。诉讼同样能够施压政府达成和解，并提高争议的关注度。"
+        },
+        {
+          "en": "But in the end, the quieter, more persistent form of oversight may be Congress’ most effective tool in a world of imperfect options.",
+          "zh": "但在各种选择皆不完美的现实中，那种更为低调、更为持久的监督形式，或许才是国会最有效的工具。"
+        },
+        {
+          "en": "If Congress focuses on gathering the facts and deploys its resources strategically, it just might get at the truth. Then it can decide what to do about it.",
+          "zh": "如果国会专注于收集事实并战略性地配置资源，就极有可能查明真相。届时，它便可以决定该如何应对。"
+        }
+      ]
+    },
+    {
+      "source": "澎湃新闻·思想市场",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34770839",
+      "lang": "zh",
+      "orig_title": "见微知沪｜一人公司，众人拾柴",
+      "title": "见微知沪｜一人公司，众人拾柴",
+      "category": "产业经济学",
+      "intro": "随着人工智能与智能体工具的普及，依靠人机协作跑通商业模式的“一人公司”（OPC）正在重塑创新创业逻辑。在概念热潮进入冷思考之际，上海适时推出首个针对OPC社区的市级政策与配套“沪十条”，以真金白银的词元补贴与空间扶持托举“超级个体”，展现出培育新型微观生产力组织的长期定力。",
+      "clues": [
+        "AI Agent（智能体）普及背景下，微型企业与自由职业者向“超级个体”演化的组织形态变革",
+        "地方产业政策从传统税收、租金优惠向算力配额、词元（Token）补贴等新型数字要素扶持的转向"
+      ],
+      "read_time": "约 3 分钟",
+      "paragraphs": [
+        {
+          "zh": "- +1",
+          "en": ""
+        },
+        {
+          "zh": "见微知沪｜一人公司，众人拾柴",
+          "en": ""
+        },
+        {
+          "zh": "2026年被很多人称为“OPC元年”，前不久“一人公司”也入选了《咬文嚼字》年度十大流行语。年末似是更该为这个“新词”去回顾盘点，但上海两纸文件却要翻开新的篇章。",
+          "en": ""
+        },
+        {
+          "zh": "近日，上海市政府办公厅印发《关于加快人工智能驱动创新创业生态建设的实施意见》（以下简称《实施意见》），市经济信息化委同步印发《关于加快人工智能驱动创新创业生态建设的若干措施》（以下简称“沪十条”）。前者是上海首个专门针对OPC社区的市级文件，后者作为配套措施也被称为OPC“沪十条”。",
+          "en": ""
+        },
+        {
+          "zh": "过去一年里，One Person Company的概念迅速闯进人们视野并引发一阵创新创业热潮。AI技术的快速迭代造就了人机协作的“超级个体”，也形成了这个时代独有的生产力组织方式和创业逻辑。一个人或者一支超小团队，加上智能体和自动化工具，便能够跑通一个商业模式，展露“千军万马”之姿。",
+          "en": ""
+        },
+        {
+          "zh": "热潮之中，这条赛道经历了“热运行”和“冷思考”的许久交锋。正因如此，在热度稍稍冷却之时，在所谓“元年”的年末，上海推出两份重要文件，便显得尤为值得关注。",
+          "en": ""
+        },
+        {
+          "zh": "政策发在这个时间点，一方面显示了这并非抢在行业热点刚出现时一股脑地“蹭热度”，另一方面也避免了一个新兴赛道逐渐淡出公众视野。此时发文，既是长期产业思考积淀后的务实结果，也是为产业赛道上千千万万创业者注入的一剂强心针。",
+          "en": ""
+        },
+        {
+          "zh": "“沪十条”具体全面、踏实落地，上海希望这条“一人公司”的赛道能够做到“众人拾柴火焰高”。“沪十条”从空间、要素、路径、服务等四方面都给出了具体的服务举措，包括对培育成效显著的OPC社区每年给予最高500万元奖励，对OPC给予词元补贴支持，每月为OPC提供最高5000元基础额度，每家OPC总计最高5万元等等。创业者的获益看得见摸得着，产业才能够加速跑起来。",
+          "en": ""
+        },
+        {
+          "zh": "《实施意见》侧重“建机制”，“沪十条”负责务实举措，两相叠加为上海建设成为全球OPC创业首选地补全了重要的政策拼图。作为全国人工智能发展高地，上海在产业框架上拥有从底层芯片、核心算法到智能终端的完整产业链，在人才方面集聚了近30万人工智能专业人才，应用场景上更是在制造、医疗、金融等各个领域皆有丰富的布局。",
+          "en": ""
+        },
+        {
+          "zh": "这些要素为OPC的集聚发展提供了丰沃的土壤，OPC过去一年多的时间里在上海也确如雨后春笋般涌现、生长。早在去年8月，临港新片区就发布了“超级个体288行动”方案，并提出“创业空间零租金、居住空间零租金”，12月临港“OPC首发社区”首期落地。去年11月，静安区打造“视听静界·π空间”OPC创新社区，推出一系列专属礼遇。再到今年，徐汇西岸、杨浦复兴岛、浦东张江等地OPC社区纷纷成势。",
+          "en": ""
+        },
+        {
+          "zh": "在这条赛道上，上海无疑是前瞻的，而在这个时间上的两份文件，进一步传递了一个信号：上海亦是笃定的、长期的。",
+          "en": ""
+        },
+        {
+          "zh": "政策的完善将为OPC的发展提供一条更清晰的轨道，让百花竞放的OPC社区有更统一的方针，在一致框架下更好地发挥各自优势。OPC在上海的基础已然铺就，市级政策指向的是提质升级，要在新的推动力下看到优质、特色和活力。此前就有加入社区的OPC创业者说，像有一双大手托住了自己。如今市级政策的发布，将成为伸向赛道上无数创业者的更坚实、更有力的一双手。",
+          "en": ""
+        },
+        {
+          "zh": "在盛极一时的热潮过去后，OPC的故事并没有讲完，这座城市再次竖起了一座灯塔，更号召众人拾柴。千帆过尽，OPC依然大有可为。",
+          "en": ""
+        },
+        {
+          "zh": "周寰 设计",
+          "en": ""
+        },
+        {
+          "zh": "- 报料热线: 021-962866",
+          "en": ""
+        },
+        {
+          "zh": "- 报料邮箱: news@thepaper.cn",
+          "en": ""
+        },
+        {
+          "zh": "互联网新闻信息服务许可证：31120170006",
+          "en": ""
+        },
+        {
+          "zh": "增值电信业务经营许可证：沪B2-2017116",
+          "en": ""
+        },
+        {
+          "zh": "© 2014-2026 上海东方报业有限公司",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "source": "JSTOR Daily",
+      "link": "https://daily.jstor.org/who-is-the-black-man-in-washington-crossing-the-delaware/",
+      "lang": "en",
+      "orig_title": "Who is the Black Man in Washington Crossing the Delaware?",
+      "title": "华盛顿横渡特拉华河：画作中的黑人是谁？",
+      "category": "历史",
+      "intro": "在伊manuel·洛伊茨（Emanuel Leutze）的标志性画作《华盛顿横渡特拉华河》中，华盛顿身旁站着的一位神秘黑人引发了长达百年的猜测。本文探讨了这位黑人士兵可能的身份，并剖析了这幅画作背后的历史矛盾与政治寓意。",
+      "clues": [
+        "普林斯·惠普尔（Prince Whipple）与奥利弗·克伦威尔（Oliver Cromwell）等独立战争中的黑人士兵",
+        "马萨诸塞州马布尔黑德多元化水手群体与废奴主义画家的创作动机"
+      ],
+      "read_time": "约 8 分钟",
+      "paragraphs": [
+        {
+          "en": "Few paintings are more iconic. The American flag slashes diagonally across its middle as the first president stands regally in profile, the oarsmen heave with all of their might, and the glassy ice floats in the green waters. From this one-sentence description, the reader can probably already guess the painting: Washington Crossing the Delaware.",
+          "zh": "几乎没有哪幅画作能比它更具标志性。画面中央，美国国旗斜贯而出，第一任总统庄严地伫立着，展现出侧影；桨手们竭尽全力划着桨，如镜面般的冰块浮在碧绿的河水中。仅凭这一句描述，读者大概就能猜出这幅画的名字：《华盛顿横渡特拉华河》。"
+        },
+        {
+          "en": "Two hundred fifty years ago, George Washington proved that his half-starved, rag-clad forces could decisively hold their own against Europe’s might with a surprise Christmas attack ahead of the Battle of Trenton. Washington opted to move his troops across the Delaware River in the dead of night to catch his enemy unawares, a strategy that garnered confidence in his leadership. One hundred seventy-five years ago, in 1851, as another war for the soul of America brewed, Emanuel Leutze chose to depict that scene from his studio in Düsseldorf, Germany.",
+          "zh": "250年前，乔治·华盛顿在特伦顿战役前夕发起圣诞奇袭，证明了他那支半饥半饱、衣衫褴褛的军队完全有能力果断地抗衡欧洲的强敌。华盛顿选择在深夜率军横渡特拉华河，打敌人个措手不及，这一策略巩固了人们对他领导力的信心。175年前的1851年，正当另一场关乎美国灵魂的战争酝酿之际，埃马纽埃尔·洛伊茨（Emanuel Leutze）在他位于德国杜塞尔多夫的工作室里，选择描绘了这一历史场景。"
+        },
+        {
+          "en": "Today, the painting hangs in the American Wing of the Metropolitan Museum of Art in New York City. Displayed in a massive gilt frame adorned with shields and eagles, it is a “destination painting,” drawing visitors from around the world to the museum, explains Sylvia Yount, the Lawrence A. Fleischman Curator in Charge of the American Wing. Yet for all the attention it has received, the painting holds an enduring mystery. Who is the Black man depicted next to Washington?",
+          "zh": "如今，这幅画悬挂在纽约市大都会艺术博物馆的美国翼展厅。大都会艺术博物馆美国翼的主管策展人（劳伦斯·A·弗莱施曼讲席）西尔维亚·扬特（Sylvia Yount）解释道，这幅画装裱在一个饰有盾牌和雄鹰的巨大镀金画框中，是一幅吸引世界各地游客专门前来瞻仰的“必看之作”。然而，尽管备受瞩目，这幅画依然包含着一个未解的谜团：画中华盛顿身旁的那位黑人男子究竟是谁？"
+        },
+        {
+          "en": "Black soldiers played an important but often overlooked role in the American Revolution. Slavery was legal and practiced in all of the thirteen colonies, and by some estimates, enslaved individuals comprised up to 20 percent of the total colonial population. The freedom sought by the likes of Washington and Thomas Jefferson, both enslavers, was deeply fraught and contradictory. By contrast, for many Black soldiers, the fight was primarily for their own emancipation, and they joined whichever side of the conflict they believed more likely to result in their liberty. Leutze’s painting offers few clues to the identity of the Black soldier. His face is turned away, and he wears simple clothing. His most distinctive feature is a gold hoop earring in his right ear.",
+          "zh": "黑人士兵在美国独立战争中发挥了重要但往往被忽视的作用。当时，奴隶制在所有十三个殖民地均属合法并得以施行；据估计，被奴役者占殖民地总人口的比例高达 20%。像 Washington 和 Thomas Jefferson 这样的人（两人皆为奴隶主）所追求的自由，本身就充满了复杂性与矛盾。相比之下，对许多黑人士兵而言，战斗的首要目的是为了自身的解放，他们会选择加入冲突中更可能让他们获得自由的一方。Leutze 的画作几乎没有提供关于这位黑人士兵身份的线索。他的脸侧向一边，穿着简朴。他最显著的特征是右耳戴着一只金色的圆环耳环。"
+        },
+        {
+          "en": "One popular theory is that the figure is Prince Whipple, a man who was born in Africa, sold into slavery in Portsmouth, New Hampshire, and joined the Continental Army after his enslaver, William Whipple, received an officer’s commission. The association of the figure with Whipple appears to have its roots in abolitionist writings from the 1850s. William C. Nell, a Black abolitionist from Boston, wrote in 1855 about Prince Whipple’s valor in the context of Delaware’s restrictions on the freedoms of Black people living in the state. His book lauded the contributions Black people made to the Revolution, contrasting those courageous efforts with their mistreatment in the lead-up to the Civil War. A school textbook from 1891 then identified Whipple as the figure in Leutze’s painting, as does the Met’s own bulletin.",
+          "zh": "一个广为流传的理论认为，画中人物是 Prince Whipple。他出生于非洲，在新罕布什尔州朴茨茅斯被卖为奴隶，并在其奴隶主 William Whipple 获得军官委任后加入了大陆军。将该人物与 Whipple 联系起来的做法，似乎起源于 19 世纪 50 年代的废奴主义著作。1855 年，来自波士顿的黑人废奴主义者 William C. Nell 在探讨特拉华州限制州内黑人自由的背景下，撰文记述了 Prince Whipple 的英勇事迹。他的书赞颂了黑人为美国革命所做的贡献，并将这些英勇努力与他们在南北战争前夕遭受的虐待进行了对比。随后，1891 年的一本学校教科书将 Whipple 认定为 Leutze 画作中的人物，大都会艺术博物馆（Met）自家的简报也持此观点。"
+        },
+        {
+          "en": "But Whipple was not the only Black soldier at the Battle of Trenton who purportedly crossed with Washington. Oliver Cromwell, a member of the New Jersey militia from Burlington, fought at Trenton and remained in service for most of the war. His descendants began campaigning for official recognition of his role in the fight for independence in 1905, finally securing an official historical marker in 2022. Though both men were present at the battle, there is no evidence to suggest that either Cromwell or Whipple was in the boat with Washington.",
+          "zh": "但 Whipple 并不是特伦顿战役中据称随 Washington 一同渡河的唯一黑人士兵。来自 Burlington 的新泽西民兵成员 Oliver Cromwell 参加了特伦顿战役，并在战争的大部分时间里持续服役。他的后代于 1905 年开始为他在独立战争中的贡献争取官方认可，最终在 2022 年获得了一块官方历史标志牌。尽管两人都参加了那场战斗，但没有证据表明 Cromwell 或 Whipple 曾与 Washington 同船。"
+        },
+        {
+          "en": "William “Billy” Lee, a man enslaved by Washington who famously accompanied him as a personal valet at many battles during the Revolutionary War, is sometimes identified as the man in the painting, despite limited evidence. Lee was depicted beside Washington in paintings by John Trumbull and was with the General at Yorktown, when the British surrendered. Lee’s proximity to Washington seems to have fueled this theory, as has the pernicious myth of “the Patriot Slave,” the notion that enslaved Black people willingly remained in bondage to serve the interests of the fledgling nation.",
+          "zh": "William “Billy” Lee 曾是 Washington 的奴隶，他在独立战争期间的许多战役中作为私人男仆随行而闻名。尽管证据有限，但他有时会被认定为画中的那个人。在 John Trumbull 的画作中，Lee 被描绘在 Washington 身边，并在英军投降时随将军一同出现在约克镇（Yorktown）。Lee 与 Washington 的亲近关系似乎助长了这一理论，同样助长这一理论的还有关于“the Patriot Slave”的有害神话，即认为被奴役的黑人甘愿维持奴隶身份，以服务于这个新生国家的利益。"
+        },
+        {
+          "en": "But despite all of the plausible candidates, historians have come to the consensus that the man depicted beside Washington is, in fact, an anonymous sailor with the “Marblehead Mariners,” who were tasked with ferrying Washington’s troops across the river that night. The man’s gold hoop earring lends some credence to this theory, as sailors were more likely to adorn their ears. The 14th Continental Regiment was a racially integrated unit from Marblehead, Massachusetts, under the leadership of Brigadier General John Glover. The Mariners counted among their ranks Black people, immigrants, and Native Americans, reflecting the diversity of many of the maritime towns of Massachusetts, where trade brought people together from around the world.",
+          "zh": "尽管存在诸多可能的候选人，但历史学家们已达成共识：画中描绘在 Washington 身边的那个人，实际上是“Marblehead Mariners”的一名无名水手，这支队伍负责在当晚摆渡 Washington 的军队过河。该男子佩戴的金耳环为这一观点提供了一定的佐证，因为水手通常更有可能装饰耳朵。大陆军第14团（14th Continental Regiment）是一支来自马萨诸塞州 Marblehead 的种族融合部队，由 Brigadier General John Glover 统领。这支水手队的成员包括黑人、移民和原住民，反映了马萨诸塞州许多沿海城镇的多样性，在这些城镇，贸易让来自世界各地的人们汇聚一堂。"
+        },
+        {
+          "en": "We may never be able to decisively identify the Black figure, who may well have been meant to represent the broader contributions of Black Americans to the Revolution. Perhaps the more revealing question is why we are so invested in the painting’s historical accuracy. Leutze, and history painters more generally, were expected to depict the past with a degree of attention to original source material, but were not strictly bound by historical fact.",
+          "zh": "我们可能永远无法确切地辨认出那个黑人形象，他很可能旨在代表美国黑人对革命所做的更广泛贡献。也许更有启发性的问题是，为什么我们如此执着于这幅画的历史准确性。Leutze 以及更广泛的历史画家，被期望在描绘过去时对原始素材保持一定程度的关注，但并不受历史事实的严格束缚。"
+        },
+        {
+          "en": "As such, the painting is by no means a historically faithful depiction of Washington’s Christmas crossing, nor was it intended to be. Its historical inaccuracies are numerous: the boats are facing the wrong direction and would not have been able to carry horses; the actual crossing took place at midnight amid a fierce snowstorm; and the flag is anachronistic.",
+          "zh": "因此，这幅画绝非对 Washington 圣诞节渡河的忠实历史描绘，其初衷也并非如此。它的历史错误不胜枚举：船只的方向错了，且无法承载马匹；实际的渡河发生在午夜的一场猛烈暴风雪中；而那面旗帜在时代上也是错误的。"
+        },
+        {
+          "en": "Weekly Newsletter",
+          "zh": "每周通讯"
+        },
+        {
+          "en": "\"*\" indicates required fields",
+          "zh": "“*”表示必填字段"
+        },
+        {
+          "en": "But while the painting is not historically faithful, it offers a revealing window into the era in which it was created. Working in Germany in 1851, Leutze was preoccupied with the failed revolutions that had gripped Europe in 1848, sending shock waves across the continent and beyond. Historians believe that, having witnessed the failure of democratic movements in Germany, Leutze painted Washington Crossing the Delaware as a political statement for the cause of liberty. As historian Jochen Wierich explains, “Leutze conceived of American history as a final stage in the progressive movement of world history.”",
+          "zh": "尽管这幅画并非忠于历史，但它为我们了解其创作时代提供了一个极具启发性的窗口。1851年，正在德国工作的 Leutze 深切关注着1848年席卷欧洲并给整个大陆及其他地区带来巨大冲击的那些失败革命。历史学家认为，在目睹了德国民主运动的失败后，Leutze 创作了《Washington Crossing the Delaware》，以此作为对自由事业的一种政治宣言。正如历史学家 Jochen Wierich 所解释的那样：“Leutze 将美国历史视为世界历史进步运动的最终阶段。”"
+        },
+        {
+          "en": "Leutze grew up in Philadelphia and spent time in Virginia early in his career. He was an abolitionist who observed the workings of slavery in both free and slaveholding states. He would not have been agnostic on the topic of racial equality. His inclusion of the Black oarsman in the boat, alongside a Scotsman and a figure sometimes identified as Native American, can be read as a statement both about whose blood and sweat built America and about who must be included in America’s story.",
+          "zh": "Leutze 在费城长大，并在职业生涯早期在弗吉尼亚州度过了一段时间。他是一名废奴主义者，曾观察过自由州和蓄奴州奴隶制的运作情况。在种族平等这一议题上，他绝非持不可知论态度。他在船中加入了一位黑人桨手，与一名苏格兰人和一名有时被认定为美洲原住民的人物并列，这既可以被解读为关于是谁的血汗造就了美国的宣言，也可以被解读为关于谁必须被纳入美国故事的宣言。"
+        },
+        {
+          "en": "More to Explore",
+          "zh": "更多探索"
+        },
+        {
+          "en": "The Cassette Tapes of the Great Migration",
+          "zh": "大迁徙的录音带"
+        },
+        {
+          "en": "Later, Leutze planned to paint an homage to the Emancipation Proclamation and completed a mural in the US Capitol in 1862 titled Westward the Course of Empire Takes Its Way. In that painting, Leutze conspicuously includes a Black figure in the westward march of the American empire, positioning him as an active participant in the national project of manifest destiny, an ideology that underwrote westward expansion and served as a unifying goal during the Civil War. Leutze himself was not exempt from nativist backlash, facing critics who faulted him for tackling American history as a German painter. Perhaps his own experiences help explain his commitment both to the Union cause and to including a diverse cast of figures in his work.",
+          "zh": "后来，罗伊茨计划创作一幅向《解放奴隶宣言》致敬的作品，并于1862在美国国会大厦完成了一幅名为《西进是帝国的主导方向》的壁画。在那幅画中，罗伊茨在美利坚帝国的西进队伍中显眼地融入了一位黑人形象，将其定位为“昭昭天命”这一国家宏图的积极参与者；正是这种意识形态，为西进运动提供了支撑，并在内战期间起到了凝聚目标的作用。罗伊茨本人也未能幸免于本土主义者的抨击，他面临着批评者的指责，认为他一个德国画家不该涉足美国历史。或许正是他自身的经历，有助于解释他为何既坚定地效忠联邦事业，又致力于在作品中融入丰富多元的人物形象。"
+        },
+        {
+          "en": "From the outset, the painting elicited intense reactions from viewers. As the 1851 catalogue stated, “This is a picture by the sight of which, in this weary and exhausted time, one can recover health and strength. … [it] has power to work upon the hearts, and inflame the spirits of all that behold it.” Despite Leutze’s personal politics, engravings of the painting circulated throughout the North and the South. In the years since, the painting has continued to resonate across political and ideological divides.",
+          "zh": "从一开始，这幅画就在观众中引发了强烈的反响。正如1851年的目录中所述：“在这疲惫不堪的时代里，这是一幅只需一眼就能让人恢复健康和力量的画作。……它具有触动人心、点燃所有观者精神的力量。”尽管有洛伊茨个人的政治立场，这幅画的版画仍在北方和南方广泛流传。此后多年里，这幅画一直在跨越政治和意识形态的分歧引起共鸣。"
+        },
+        {
+          "en": "Leutze’s work has been parodied, re-created, and riffed on by generations of artists. Jacob Lawrence, widely considered one of the most important Black artists of the twentieth century, created his own version, We Crossed the River…, which abstracts the figures, presenting an image that might be interpreted as a call for unity. Kent Monkman, a Cree artist, filled the boat with Indigenous women, and Robert Colescott’s George Washington Carver Crossing the Delaware, produced for the bicentennial in 1976, depicts all of the figures as grotesque racial stereotypes of Black people in what Yount describes as “an audacious burlesque.” Each of these reinterpretations invites us to reconsider the role of race in America’s founding and how we engage with the images that have shaped our understanding of it.",
+          "zh": "洛伊茨的作品被一代又一代的艺术家恶搞、再创作和解构。被广泛认为是20世纪最重要的黑人艺术家之一的雅各布·劳伦斯创作了他自己的版本《我们过河……》，该作品将人物抽象化，呈现出一个或许可被解读为团结呼吁的意象。克里族艺术家肯特·蒙克曼在船上画满了原住民女性；罗伯特·科利斯科特为1976年美国建国二百周年创作的《乔治·华盛顿·卡弗渡过特拉华河》，则将所有人物描绘成黑人的荒诞种族刻板印象，用荣特的话说，这是一场“大膽的滑稽戏”。这些重新诠释中的每一个都在邀请我们重新思考种族在美利坚建国过程中的角色，以及我们如何看待那些塑造了我们对这段历史理解的图像。"
+        },
+        {
+          "en": "The painting offers an opportunity to reckon with our most enduring national symbols—from the ship of state to George Washington himself—and to recognize the millions of people who helped shape the country as we know it, including immigrants, Native Americans, and Black people. As Yount explains, “It’s the people’s painting.” Today, as in every era, we are the people.",
+          "zh": "这幅画为我们提供了一个契机，去重新审视那些历久弥新的国家象征——从国家号巨轮到乔治·华盛顿本人——并致敬数百万塑造了我们今天所知的这个国家的各族人民，包括移民、美洲原住民和黑人。正如尤恩（Yount）所解释的那样：“这是属于人民的画作。”今天，和每一个时代一样，我们就是人民。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "oversight",
+      "phonetic": "/ˈoʊvərsaɪt/",
+      "meaning": "监督",
+      "example_en": "Starting in January 2027, the new Democratic majority in Congress will be able to use its oversight powers.",
+      "example_zh": "从2027年1月开始，国会中新的民主党多数派将能够行使其监督权力。",
+      "source": "The Conversation · Politics & Society"
+    },
+    {
+      "word": "prioritize",
+      "phonetic": "/praɪˈɔːrətaɪz/",
+      "meaning": "优先处理",
+      "example_en": "I believe the answer depends on how the Democratic leadership deploys its power and whether it prioritizes substance over theatrics.",
+      "example_zh": "我相信答案取决于民主党领导层如何运用其权力，以及它是优先考虑实质内容还是作秀。",
+      "source": "The Conversation · Politics & Society"
+    },
+    {
+      "word": "comply",
+      "phonetic": "/kəmˈplaɪ/",
+      "meaning": "遵守",
+      "example_en": "Although Congress can issue subpoenas that impose a legal duty on the recipient to comply, it lacks a speedy mechanism to enforce them.",
+      "example_zh": "尽管国会可以发出传票，强加给接收方遵守的法律义务，但它缺乏快速的执行机制。",
+      "source": "The Conversation · Politics & Society"
+    },
+    {
+      "word": "depict",
+      "phonetic": "/dɪˈpɪkt/",
+      "meaning": "描绘",
+      "example_en": "One hundred seventy-five years ago, in 1851, as another war for the soul of America brewed, Emanuel Leutze chose to depict that scene from his studio in Düsseldorf, Germany.",
+      "example_zh": "175年前的1851年，正当另一场争夺美国灵魂的战争酝酿之时，埃马纽埃尔·罗伊茨选择在他位于德国杜塞尔多夫的工作室里描绘那个场景。",
+      "source": "JSTOR Daily"
+    },
+    {
+      "word": "contradictory",
+      "phonetic": "/ˌkɑːntrəˈdɪktəri/",
+      "meaning": "矛盾的",
+      "example_en": "The freedom sought by the likes of Washington and Thomas Jefferson, both enslavers, was deeply fraught and contradictory.",
+      "example_zh": "像华盛顿和托马斯·杰斐逊这样本身也是奴隶主的人所追求的自由，充满了危机且自相矛盾。",
+      "source": "JSTOR Daily"
+    }
+  ]
+}
