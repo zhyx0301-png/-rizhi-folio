@@ -1,0 +1,558 @@
+{
+  "no": "025",
+  "date": "2026-12-25",
+  "display_date": "12月25日",
+  "count": 3,
+  "articles": [
+    {
+      "source": "Aeon",
+      "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "lang": "en",
+      "orig_title": "What is a non-foolish risk?",
+      "title": "何为“非愚蠢”的冒险？：重构风险与生命意义的关联",
+      "category": "哲学 / 伦理学",
+      "intro": "传统的风险观往往将其等同于失败的概率，但这无法解释为何像徒手攀岩这样的高难度挑战既充满风险又令人钦佩。本文提出了“脆弱性”风险理论，认为实现充盈人生的关键不在于规避风险，而在于通过周密的准备与技能，去承担那些为了追求真实自我而必须面对的“本真性风险”。",
+      "clues": [
+        "纪录片《徒手攀岩》（Free Solo）：通过亚历克斯·霍诺德的视角，直观感受文中提到的“高风险”与“极度准备”之间的张力。",
+        "纳西姆·塔勒布的《反脆弱》：进一步探讨在充满不确定性的世界中，如何通过理解脆弱性来构建更具韧性的生活决策。"
+      ],
+      "read_time": "约 13 分钟",
+      "paragraphs": [
+        {
+          "en": "Listen to this essay",
+          "zh": "收听这篇文章"
+        },
+        {
+          "en": "18 minute listen",
+          "zh": "收听时长 18 分钟"
+        },
+        {
+          "en": "Taking risks is an essential part of life. If we want to make the most of our lives – if we want to flourish – then risk is inescapable. The cautious life is one of deep regret at the adventurous paths not taken. This means that, if we want to live well, then we need to learn how to take risks well too. But to do that, we need to have the correct understanding of what risk is. Unfortunately, the standard way of thinking about risk doesn’t work, as it misses out a crucial dimension to risk. In doing so, it prevents us from making sense of the role that taking risks plays in a flourishing life.",
+          "zh": "冒险是生命不可或缺的一部分。如果我们想充分活出自我——如果我们想让生命绽放光彩——那么风险便是无法逃避的。谨小慎微的生活，往往充斥着因未曾踏上冒险之路而带来的深深遗憾。这意味着，如果我们想过好这一生，也需要学会如何妥善地去冒险。但要做到这一点，我们需要对究竟什么是风险有正确的理解。遗憾的是，看待风险的常规思维方式并不奏效，因为它遗漏了风险的一个关键维度。这样一来，它就阻碍了我们理解冒险在充实人生中所扮演的角色。"
+        },
+        {
+          "en": "When we are trying to decide whether an activity is risky, we have in mind a specific risk event that we want to avoid. Take juggling dynamite, for example. Here the risk event is easy to specify: being blown to pieces. According to the standard account of risk, the level of risk is determined by the probability of the risk event. So juggling dynamite is high risk, because the probability of the risk event is high. Repeat this activity 100 times, say, and in most of those scenarios you’ll be killed. In contrast, juggling oranges is low risk. Repeat this activity 100 times and you’ll be fine every time. No one gets blown up juggling oranges.",
+          "zh": "当我们试图判断一项活动是否存在风险时，脑海中都会有一个想要避免的具体风险事件。以用炸药玩杂耍为例，这里的风险事件很容易明确：被炸得粉身碎骨。根据对风险的标准解释，风险的高低是由风险事件发生的概率决定的。因此，用炸药玩杂耍属于高风险，因为该风险事件发生的概率极高。比方说，将这项活动重复100次，在大多数情况下你都会丧命。相比之下，用橙子玩杂耍则是低风险的。重复这项活动100次，你每一次都会安然无恙。毕竟，没有人会因为拿橙子玩杂耍而被炸飞。"
+        },
+        {
+          "en": "The problem is that this cannot be the full story about how to understand risk. In 2017, Alex Honnold became world famous as the first person to free solo climb the 1,000-metre face of El Capitan, a granite monolith in Yosemite National Park in California. What made this feat so astonishing was that, as a free solo climber, he didn’t use any ropes or protective equipment whatsoever. This meant that, at the slightest mistake, he would have fallen to his death. It was just him on the mountain, hanging onto the precipice, with a sheer drop beneath him. What could possibly be riskier?",
+          "zh": "问题在于，这并不能完全解释我们该如何理解风险。2017年，Alex Honnold 成为全球首位无保护单人徒手攀登加利福尼亚州 Yosemite National Park 内1000米高的花岗岩巨石 El Capitan 的人，由此闻名世界。这一壮举之所以如此令人惊叹，是因为作为一名徒手攀登者，他完全没有使用任何绳索或保护装备。这意味着，哪怕出现极其微小的失误，他都会坠落身亡。岩壁之上只有他孤身一人紧贴绝壁，脚下便是万丈深渊。还能有什么比这更具风险呢？"
+        },
+        {
+          "en": "If risk is just a matter of probabilities, however, then to treat Honnold’s ascent of El Capitan as high risk means that the likelihood of him dying on that mountain was very high. On this conception of risk, what Honnold did was on a par with juggling dynamite. Just as juggling dynamite will kill you most of the time, so would this climb have killed Honnold. Although Honnold happened to survive on this particular occasion, if we had repeated this scenario 100 times, then in most of those scenarios Honnold would have fallen to his death.",
+          "zh": "然而，如果风险仅仅关乎概率，那么将 Honnold 攀登 El Capitan 视作高风险，就意味着他在那座山上丧命的概率极高。按照这种风险观念，Honnold 的所作所为无异于杂耍玩弄炸药。就像杂耍炸药大多数时候都会要了你的命一样，这次攀登也理应让 Honnold 丧命。尽管 Honnold 在这一次碰巧活了下来，但如果我们把这个场景重复100次，那么在其中的绝大多数情况下，Honnold 都会坠落身亡。"
+        },
+        {
+          "en": "But that doesn’t seem right. For one thing, Honnold’s skill at this specialised type of climbing is second to none, and his preparations for this ascent – as depicted in the Oscar-winning documentary Free Solo (2018) – had been meticulous. Moreover, he undertakes climbs of this general kind – even if not at this level of difficulty – all the time, and yet he is still, thankfully, with us. For Honnold at least, free solo climbing is not like juggling dynamite. Besides, if we really believed that it was likely that he would fall to his death on that mountain, then surely we should have stopped him?",
+          "zh": "但这似乎说不通。一方面，Honnold 在这种专业性极强的攀岩领域的技艺无人能及，而且正如奥斯卡获奖纪录片《Free Solo》（2018）所展现的那样，他为此次攀登所做的准备极其周密。此外，他平日里一直都在进行这一大类的攀登——即便难度不及此次——而令人庆幸的是，他如今依然平安健在。至少对 Honnold 而言，徒手攀岩并不像玩弄炸药那般凶险。况且，如果我们真的认为他很有可能会在那座山上坠亡，那我们当初难道不应该去阻止他吗？"
+        },
+        {
+          "en": "There are thus good reasons to think that the likelihood of Honnold dying on that mountain was low. In particular, that if we re-ran his climb 100 times, then he’d survive most of those ascents too. If we take this line, however, then on the standard probabilistic account of risk that would mean that his climb wasn’t risky at all. But that’s absurd. The slightest mistake on that climb would have killed him. Remember that the only thing keeping Honnold from falling to his death from that mountain is his tenacious grip on the rockface. If that fails, then he is done for. If anything, free solo climbing is a paradigm case of an activity that is essentially high risk.",
+          "zh": "因此，我们有充分的理由认为，霍诺德死在那座山上的可能性其实很低。具体来说，哪怕我们将他的攀登重演100次，他在其中的绝大多数攀登中也都能幸存下来。然而，如果我们遵循这一思路，那么按照标准的风险概率解释，就意味着他的攀登根本没有任何风险。但这简直荒谬至极。在那次攀登中，哪怕出现一丝一毫的差错都会要了他的命。要知道，防止霍诺德从山崖坠落身亡的唯一屏障，仅仅是他对岩壁的紧紧抓握。一旦失手，他就彻底完了。甚至可以说，徒手独攀正是本质上属于高风险活动的一个典型范例。"
+        },
+        {
+          "en": "If there are lots of safeguards that would prevent the risk event from happening, then it isn’t fragile",
+          "zh": "如果存在许多防止风险事件发生的保障措施，那么它就不是脆弱的。"
+        },
+        {
+          "en": "Moreover, if we really think that what Honnold was doing is low risk, then why are so many people impressed by his achievement at being the first to free solo climb this mountain? Indeed, if you subtract the risk, then it becomes mysterious why anyone would bother to make a documentary chronicling Honnold’s attempt at this feat. Isn’t a big part of the reason why people are so interested in this achievement related to the immense risks that Honnold was taking? The risk is a central element of the story.",
+          "zh": "此外，如果我们真的认为 Honnold 所做的事情属于低风险，那么为什么会有这么多人对他成为首位徒手无保护独攀这座山的人所取得的成就感到惊叹呢？事实上，如果扣除风险因素，为什么会有人费尽心思制作一部纪录片来记录 Honnold 挑战这一壮举的过程，就变得令人费解了。人们之所以对这项成就如此感兴趣，很大一部分原因不正是与 Honnold 所承担的巨大风险密切相关吗？风险本就是这个故事的核心要素。"
+        },
+        {
+          "en": "The upshot is that thinking about risk in terms of probabilities, as we usually do, can’t make sense of Honnold’s undoubtedly risky ascent of El Capitan. Treating it as high risk would entail that what Honnold is doing is like juggling dynamite, in that he was likely to die. Yet, not only does he survive this climb but, even if he repeated this climb 100 times, he would survive in most of those scenarios too. Conversely, if we embrace the thought that Honnold’s remarkable skill and preparation mean he isn’t likely to die on that mountain, then we are forced to say that what he’s doing is low risk. This doesn’t seem right either.",
+          "zh": "归结起来，像我们通常那样以概率的视角来考量风险，并不能合理解释Honnold攀登El Capitan那场无可争议的极度危险之举。若将其定性为高风险，就意味着Honnold所做的无异于抛接炸药，极有可能丧命。然而，他不仅在这次攀登中安然生还，而且即便将这次攀登重复100次，在绝大多数情况下他也同样能活下来。反过来，如果我们认同Honnold精湛的技巧与充分的准备意味着他不太可能会死在那座山上，那我们又不得不说他所做的事情属于低风险。但这听起来同样不对。"
+        },
+        {
+          "en": "So how then should we understand risk, if it isn’t just a matter of probabilities? I argue that what determines the level of risk is fragility. Fragility is concerned with what could easily happen. In particular, the idea is that the level of risk is determined by how easily the risk event could occur. If it wouldn’t take much for it to happen, then it is fragile; things could easily go wrong. In that case, we are dealing with a high level of risk. In contrast, if the risk event couldn’t easily occur – if things couldn’t easily go wrong – then it isn’t fragile. If, for example, there are lots of safeguards that would prevent the risk event from happening, then it isn’t fragile. We are then dealing with a low level of risk.",
+          "zh": "那么，如果风险不仅仅是一个概率问题，我们究竟该如何理解它？我认为，决定风险高低的是脆弱性。脆弱性关乎的是什么事情容易发生。具体而言，核心观点在于风险的高低取决于风险事件发生的容易程度。如果轻而易举就会发生，那么它就是脆弱的；事情很容易出差错。在这种情况下，我们面对的便是高风险。相反，如果风险事件不容易发生——事情不容易出差错——那么它就不是脆弱的。例如，如果有许多防范措施能够防止风险事件的发生，那么它就不是脆弱的。此时，我们面对的便是低风险。"
+        },
+        {
+          "en": "Generally speaking, if the risk event could easily occur, then it’s likely that it will occur. This is why probability is usually a good guide to fragility. It’s highly likely that juggling sticks of dynamite would get you blown up. It’s also true that if you juggle sticks of dynamite, then you could easily get blown up. Dynamite has to be handled carefully or it’s liable to explode. Crucially, however, the likelihood of a risk event and its fragility are not the same thing, as there are lots of scenarios where they come apart. Sometimes a risk event that is unlikely to occur could nonetheless occur very easily.",
+          "zh": "一般来说，如果一个风险事件很容易发生，那么它就很可能会发生。这就是为什么概率通常可以作为判断脆弱性的良好依据。玩弄炸药棒极有可能把你炸飞；同理，如果你玩弄炸药棒，你也极其容易被炸飞。炸药必须小心妥善处理，否则极易发生爆炸。然而关键在于，风险事件发生的可能性与其脆弱性并不是一回事，因为在许多情况下这两者是相互脱节的。有时候，一个发生概率极低的风险事件，却依然极其容易发生。"
+        },
+        {
+          "en": "Honnold’s climb is a case in point. Free solo climbing, even when done by an expert like Honnold, is essentially high risk because the risk event is unavoidably fragile. It’s built into the very activity of free solo climbing that you could easily die on that mountain. If you put a foot wrong, or you lose your grip, or the part of the rockface you’re on begins to crumble, or any number of other things go wrong that could easily go wrong at any moment, then you will be hurtling to your death. You could dramatically lower the level of risk involved by introducing the safety equipment that other climbers use. That would ensure that the risk event of being killed on the mountain is no longer fragile. But the problem is that, if you make these changes, then what you are doing simply isn’t free solo climbing any more. This is why no amount of skill and preparation can change the inherent riskiness – the fragility – of free solo climbing, since the fact remains that it’s just you suspended there on that cliff face with nothing to prevent your fall if things go wrong.",
+          "zh": "霍诺德的攀登就是一个典型的例子。徒手独攀，即使是由像霍诺德这样的专家来进行，本质上也是极高风险的，因为风险事件不可避免地具有脆弱性。随时可能丧命于山崖之上，这本身就是徒手独攀这项运动所自带的属性。只要你踩错一步、手滑脱落、身下的岩壁开始崩塌，抑或在任何时刻发生其他任何极易发生的意外，你就会急速坠落，走向死亡。你固然可以通过使用其他攀登者所用的安全装备来大幅降低风险，从而确保在山上丧命这一风险事件不再那么脆弱。但问题在于，一旦你做出了这些改变，你所做的事情就根本不再是徒手独攀了。正因如此，无论拥有多么精湛的技术和多么充分的准备，都无法改变徒手独攀固有的风险性——亦即其脆弱性；因为事实依然是，唯有你一人悬挂在绝壁之上，一旦出现纰漏，没有任何东西能够阻止你坠落。"
+        },
+        {
+          "en": "Clearly, however, Honnold’s skill and preparation are relevant to the risks he’s taking, even if they can’t prevent this from being a high-risk activity. Far better to be doing a free solo climb with that expertise to draw upon than to be attempting it as an amateur. Here is where the probabilities become relevant. For, while the skill and preparation can’t eliminate the high level of risk involved in free solo climbing – nothing could do that – it can lower the likelihood that one dies on the mountain. This is why Honnold survives these climbs again and again, while someone who lacks his abilities would not be so fortunate.",
+          "zh": "然而，显而易见的是，霍诺德（Honnold）的技术与准备工作与他所承担的风险密切相关，即便这无法改变徒手独攀本身是一项高风险活动的事实。凭借如此精湛的专业技术去进行徒手独攀，显然比作为一个业余爱好者贸然尝试要好得多。正是在这一点上，概率发挥了作用。因为，尽管技术和准备工作无法消除徒手独攀自带的高风险——事实上没有任何东西能做到这一点——但它们却能降低攀登者丧命山野的概率。这正是霍诺德能够一次又一次在这些攀登中生还的原因，而换作缺乏他这种能力的人，绝不会如此幸运。"
+        },
+        {
+          "en": "For an amateur to attempt such a climb would be wildly irrational, but the same doesn’t apply to Honnold",
+          "zh": "对于业余爱好者而言，尝试这样的攀登简直是极其不理智的，但这对霍诺德并不适用。"
+        },
+        {
+          "en": "What Honnold’s skill and preparation are doing is not lowering the level of risk but the depth of risk. A free solo climb undertaken with his great skill and care is still a risky undertaking, because the risk event is fragile – he could easily die on that mountain. But his skill and care ensure that the depth of risk is low. Unlike someone who attempts this climb without this expertise, Honnold is unlikely to die on the mountain. Repeat the climb 100 times, and on most of those occasions, perhaps even all of them, he will survive. In contrast, an amateur climber who completely lacks Honnold’s unique abilities would assuredly perish on a consistent basis in every iteration of these 100 attempts. For the amateur, there is both a high level of risk and also a high depth of risk involved in attempting a free solo climb.",
+          "zh": "霍诺德的技术与准备工作所起到的作用，并非降低风险的等级，而是降低风险的深度。即便凭借他高超的技术和谨慎的态度，进行徒手独攀依然是一项高风险的尝试，因为风险事件极其脆弱——他随时可能死在那座山上。但他的技术与谨慎确保了风险的深度保持在较低水平。与那些缺乏这种专业能力却试图挑战此项攀登的人不同，霍诺德死在山上的概率极低。如果将这项攀登重复 100 次，在绝大多数情况下，甚至可能在所有 100 次中，他都能活下来。相比之下，一个完全缺乏霍诺德独特能力的业余攀登者，在这 100 次尝试的每一次重复中，都必然会丧命。对于业余者来说，尝试徒手独攀不仅包含着高水平的风险，也包含着极高的风险深度。"
+        },
+        {
+          "en": "This distinction between the level and depth of risk can help us make sense of why many are so impressed by Honnold’s climb. Thinking of the risks he’s taking simply in terms of probability meant either treating him as likely to die on that mountain or else as not really taking any significant risks at all. Neither makes sense. But once we understand that the level of risk is determined by the fragility of the risk event, then we can appreciate why what he is doing is essentially risky. That doesn’t mean that his skill and preparation are irrelevant to how we assess the risks he is taking. They are important not because they do the impossible task of eliminating the high level of risk involved in free solo climbing, but because they reduce the depth of risk in play, which is the likelihood that this climb will kill him.",
+          "zh": "区分风险的水平与深度，有助于我们理解为什么许多人对 Honnold 的攀登如此钦佩。如果仅仅从概率的角度来看待他所承担的风险，要么意味着认为他极有可能死在那座山上，要么意味着认为他根本没有承担任何重大风险。这两种说法都讲不通。但一旦我们理解了风险的水平取决于风险事件的脆弱性，就能明白为什么他所做的事在本质上是充满风险的。这并不意味着他的技术和准备工作与我们评估他所承担的风险无关。它们之所以重要，并不是因为它们能完成“消除无保护独攀（free solo climbing）所蕴含的高水平风险”这一不可能的任务，而是因为它们降低了其中涉及的风险深度——即这次攀登将他置于死地的可能性。"
+        },
+        {
+          "en": "Distinguishing between the level and the depth of the risk enables us to explain the contrast between the skilful risk-taking of Honnold and the cavalier risk-taking of someone who lacks his expertise. It also explains why we might watch, enthralled, as Honnold attacks this climb, but we would prevent a rank amateur from even attempting the same feat. It’s not because what Honnold is doing isn’t risky – obviously it is monumentally risky – but because we recognise that the skill and preparation involved have minimised the depth of risk. For an amateur to attempt such a climb would be wildly irrational, but the same doesn’t apply to Honnold.",
+          "zh": "区分风险的水平与深度，使我们能够解释 Honnold 熟练高超的冒险与缺乏其专业知识者鲁莽草率的冒险之间的鲜明对比。这也解释了为什么当 Honnold 发起这次攀登时，我们可能会着迷地观望，却会阻止一个毫无经验的新手去哪怕尝试同样的壮举。这并不是因为 Honnold 所做的事没有风险——显然，这具有极大的风险——而是因为我们意识到，其中所包含的技能和充分准备已将风险的深度降到了最低。业余爱好者若尝试这样的攀登将是极其不理智的，但对于 Honnold 来说则并非如此。"
+        },
+        {
+          "en": "Indeed, for many, Honnold’s risky free solo endeavours don’t just avoid the charge of irrationality, but are admirable. I count myself among them. Whether you find this plausible depends on whether you value what Honnold is trying to achieve. Is this a life-affirming achievement or is the risk of death so great that nothing could make it worthwhile? I’m in the former camp, but perhaps you’re inclined to the latter. Regardless, insofar as we do regard Honnold’s risk-taking as admirable, then it’s because we think he’s skilfully undertaking an essentially risky activity in pursuit of something that we recognise as worthy of this level of risk.",
+          "zh": "确实，在许多人看来，Honnold 冒着风险进行的徒手独攀尝试，不仅摆脱了“非理性”的指责，反而令人钦佩。我自己也在此列。你是否觉得这种观点站得住脚，取决于你是否认可 Honnold 所追求目标的价值。这究竟是一项彰显生命价值的成就，还是说死亡的风险大到没有任何理由足以使其显得值得？我属于前者这一阵营，但你或许更倾向于后者。无论如何，只要我们确实认为 Honnold 的冒险举动令人钦佩，那是因为我们认为，他是在凭借高超的技巧从事一项本质上极具风险的活动，以此去追求某种在我们看来值得承担如此巨大风险的事物。"
+        },
+        {
+          "en": "Once we understand these points about Honnold’s free solo exploits, then you can see similar examples everywhere. In fact, most sports illustrate the importance of thinking about risk in terms of fragility. The F1 racer who is driving his car at the absolute limit is taking huge risks. He could easily crash at any moment. If the front tyre misses the target point of the corner by just an inch, then the car is liable to go careering off into the barriers. But this high level of risk is a matter of fragility, not probability. Indeed, the exceptional skills of a top F1 driver ensure that failure is unlikely, in contrast to someone attempting to master an F1 car without the relevant expertise. Repeat this scenario 100 times, and in most of these iterations the expert F1 driver won’t crash. (Conversely, the non-expert will crash in most of them.) The depth of the risk is low, even if the kind of activity it is means that, just like free solo climbing, the level of risk is inevitably high. The prodigious skill involved that lowers the depth of risk explains why we find this risk-taking impressive. In fact, we may even find this skilful risk-taking admirable, if we think it is directed towards a goal that we regard as valuable enough to warrant the risks involved.",
+          "zh": "一旦我们理解了关于 Honnold 徒手独攀壮举的这些要点，就会发现类似的例子无处不在。事实上，大多数体育运动都体现了从脆弱性角度去思考风险的重要性。一位将赛车开到绝对极限的 F1 车手正在承担巨大的风险，随时都有可能发生撞车事故。前轮只要偏离入弯目标点一英寸，赛车就极易失控冲向护栏。但这种高风险关乎脆弱性，而非概率。事实上，顶级 F1 车手精湛的技艺确保了失败极少发生；相比之下，如果是一个缺乏相关专业知识的人试图去驾驭 F1 赛车，结果则截然相反。将这种情况重复 100 次，在绝大多数情况下，专业的 F1 车手都不会撞车。（反之，非专业人士在大多数情况下都会撞车。）尽管这种活动本身的性质决定了其风险水平必然很高（正如徒手独攀一样），但其风险的深度其实很低。正是这种降低了风险深度的惊人技艺，解释了为什么我们觉得这种冒险举动令人叹为观止。事实上，如果我们认为这种冒险行为是为了追求一个足够有价值、值得承担相应风险的目标，我们甚至会觉得这种凭高超技艺进行的冒险令人敬佩。"
+        },
+        {
+          "en": "With these kinds of examples in mind, you could be forgiven for thinking that understanding risk in terms of fragility doesn’t have any relevance to our day-to-day lives. If you’re a cautious person like me, then you don’t ever engage in the kinds of extreme risks that free solo climbers and F1 drivers routinely take. Nonetheless, the fragility theory of risk has application to us all. This is because, to flourish, we need to live authentic lives where we are true to the things that we care about most. But living authentic lives requires us to take authenticity risks. These are life-changing decisions made in pursuit of the things that matter most deeply to you. Examples include getting married (or divorced!), starting a family, switching career, and emigrating to another part of the world.",
+          "zh": "考虑到这类例子，如果你认为从脆弱性的角度来理解风险与我们的日常生活毫无关系，倒也情有可原。如果你像我一样是个谨慎的人，就绝不会去冒徒手独攀者和F1赛车手日常所承担的那种极端风险。然而，风险的脆弱性理论对我们每一个人都适用。这是因为，要想活得充实精彩，我们就需要过上真实的人生，忠于自己最在乎的事物。但过上真实的人生，需要我们去承担“真实性风险”。这些风险是在追求对你最为重要的事物时，所作出的足以改变人生的决定。例子包括结婚（或离婚！）、组建家庭、转换职业，以及移民到世界其他地方。"
+        },
+        {
+          "en": "The big decisions we make in life are inherently risky. This is because there are so many unknown variables in play that you can never be sure that things will work out as you hope, no matter how carefully you plan. As the saying goes, even the best-laid schemes of mice and men could easily go awry. Consider some people I know who quit their well-paid jobs back in 2019 to realise their life-long dreams of opening a restaurant. Who could have foreseen that the COVID-19 pandemic that hit in 2020 would reduce the restaurant sector to rubble? This is the problem with the future and why it resists all attempts to map it out with confidence: it is always full of surprises.",
+          "zh": "我们在人生中做出的重大决定本质上都伴随着风险。这是因为其中存在太多的未知变量，无论计划得多么周密，你都永远无法确信事情会完全如你所愿发展。正如俗话所说，“老鼠和人计划得再好，也容易出差错。”想想我认识的一些人，他们在2019年辞去了高薪工作，去实现开餐厅的终身梦想。可谁又能预料到，2020年突如其来的COVID-19疫情会让整个餐饮业化为废墟？这正是未来的难预测之处，也是为什么一切想要胸有成竹地规划未来的尝试都会落空：它总是充满着意外。"
+        },
+        {
+          "en": "Prompted by the inherent risk involved in making these life-altering choices, one might be tempted by a cautious life that assiduously avoids taking any authenticity risks. But the price of caution is a heavy one. It means watching your dreams drift away from you, to live with regret at what could have been. In short, caution is a barrier to our flourishing.",
+          "zh": "做出这些改变人生的选择伴随着固有风险，人们或许会因此倾向于过一种谨慎的生活，刻意规避任何追求真实的风险。然而，谨慎的代价是沉重的。那意味着只能眼睁睁看着梦想离你远去，终生沉浸在“本可以”的遗憾中。简言之，过度谨慎阻碍了我们的自我实现。"
+        },
+        {
+          "en": "Authenticity risks can be not only reasonable but also admirable",
+          "zh": "追求真实的风险不仅可以是合理的，甚至可以是令人钦佩的。"
+        },
+        {
+          "en": "Once we realise how Honnold can take reasonable – possibly even admirable – risks on that mountain, however, then we also understand how we should take authenticity risks. Like Honnold, we need to accept the inherent riskiness of what we are doing. Just as there is nothing that Honnold can do to prevent free solo climbing from being high risk, so there is nothing that we can do to change the fact that authenticity risks are, well, risky. No amount of preparation can prevent the fragility involved in taking an authenticity risk, as the case of the new restaurateurs of 2019 illustrates.",
+          "zh": "然而，一旦我们理解了霍诺德（Honnold）是如何在那座山上承担合理——甚至令人钦佩——的风险，我们就会明白自己该如何面对追求真实的风险。像霍诺德一样，我们需要接受自己所做之事本身固有的风险性。正如霍诺德无法改变徒手独攀高风险的本质一样，我们也无法改变追求真实的风险——嗯，确实充满风险——这一事实。正如2019年那些新开餐馆者的案例所表明的那样，再充分的准备也无法消除承担追求真实的风险所带来的脆弱性。"
+        },
+        {
+          "en": "But that doesn’t mean that we are powerless in the face of this risk. Through his skill and preparation, Honnold can reduce the depth of the risk he is taking. Similarly, we can reduce the depth of our authenticity risks by exercising due diligence. This will lower the likelihood that things go wrong, even if it cannot remove the essential fragility of what we are doing. We are not completely helpless riders on the wings of fate. Authenticity risks can be taken well or badly. But we must remember that these decisions are always risky.",
+          "zh": "但这也并不意味着我们在这种风险面前只能束手无策。凭借精湛的技术和充分的准备，霍诺尔德（Honnold）可以降低他所承担风险的深度。同样，我们也可以通过谨慎行事来降低自身真实性风险的深度。这能降低出差错的概率，即便它无法消除我们所做之事本质上的脆弱性。我们绝非只能听凭命运裹挟的无助者。真实性风险可以承担得很好，也可以承担得很糟。但我们必须记住，做出这些决定始终伴随着风险。"
+        },
+        {
+          "en": "Understanding authenticity risks in this way explains how these risks can be admirable. This is because authenticity risks are aimed at something that we tend to think is of great value, which is living an authentic life. Of course, as with any question of value, one might question whether we should value the authentic life in this way. But, insofar as we do, then that would explain how authenticity risks can be not only reasonable but also admirable. What’s crucial is whether you skilfully take your authenticity risk to realise this valuable goal.",
+          "zh": "以这种方式来理解真实性风险，就能解释为何此类风险会令人赞叹。因为真实性风险所追求的是我们通常认为极具价值的事物，即过上真实的人生。当然，正如对待任何价值问题一样，人们可能会质疑我们是否应当如此看重真实的人生。但是，只要我们确实看重它，便能解释为何承担真实性风险不仅合理，而且值得赞赏。关键在于，你是否能够巧妙地承担真实性风险，以实现这一宝贵的目标。"
+        },
+        {
+          "en": "If you quit your well-paid job purely on a whim because you’ve convinced yourself that you can write the Great American Novel, then we are unlikely to admire you. Perhaps this looks like a good life strategy in a Hollywood movie, but in real life it would be very unwise. The crux is that, for authenticity risks to be admirable, they must be done conscientiously, just like Honnold’s climb. On this matter (as with others), the movies are an unreliable guide to life. One should not take authenticity risks without thinking things through, any more than one should impulsively embark on a free solo climb. Both require skill, preparation and good judgment. When authenticity risks are done with due care, however, then they can contribute to our flourishing. These kinds of authenticity risks can be admirable.",
+          "zh": "如果你仅仅因为自以为能写出《伟大的美国小说》，就凭一时冲动辞掉高薪工作，我们恐怕很难对此表示钦佩。也许这在好莱坞电影里看起来是个不错的人生策略，但在现实生活中却极其不明智。问题的关键在于，追求真实的风险若要令人钦佩，就必须像霍诺德的攀岩那样，经过审慎严谨的对待。在这个问题上（正如在其他许多问题上一样），电影并不是可靠的人生指南。正如人不该冲动地去尝试徒手无保护攀岩一样，在未深思熟虑之前，也不应盲目去冒追求真实的风险。这两者都需要技巧、准备和明智的判断。然而，只要以应有的审慎态度去承担追求真实的风险，它们就能促进人生的蓬勃发展。这类追求真实的风险才是值得钦佩的。"
+        },
+        {
+          "en": "These points about risk and flourishing should remind us of something important about our human condition. We are fallible creatures, with limited control over the world around us. That’s why our best-laid schemes are always liable to go awry. Such is the fragility inherent in our lives. To try to avoid risk altogether is a fool’s errand. It would guarantee that your life is full of regret. But that doesn’t mean that we should embrace recklessness instead. We flourish not by avoiding authenticity risks or by taking them in a slapdash fashion, but by treating them with the seriousness that they deserve. Like Honnold on that mountain, we must adroitly trace our steps with care, as the success of our endeavour is inevitably fragile.",
+          "zh": "关于风险与蓬勃生活的这些观点，应当提醒我们关于人类境况的一些重要事实。我们是易于犯错的生物，对周围世界的掌控力有限。正因如此，哪怕是我们最周密的筹划，也总是难免会出岔子。这就是生命中固有的脆弱性。试图完全规避风险是徒劳之举，那只会确保你的生活充满遗憾。但这并不意味着我们应当转而拥抱鲁莽。我们之所以能实现人生的兴盛，既不是通过规避真实性风险，也不是以草率的方式承担风险，而是通过以应有的严肃态度来对待它们。就像在那座山上的 Honnold 一样，我们必须小心翼翼且熟练地迈出每一步，因为我们努力的成功必然是脆弱的。"
+        }
+      ]
+    },
+    {
+      "source": "澎湃新闻·思想市场",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34769788",
+      "lang": "zh",
+      "orig_title": "“中兴通讯ICT学院”十年账：一所山区高校的2445万元仲裁",
+      "title": "“中兴通讯ICT学院”十年账：一所山区高校的2445万元仲裁",
+      "category": "高等教育管理 / 产教融合",
+      "intro": "三明学院因挂牌“中兴通讯ICT学院”陷入2445万元的仲裁纠纷，揭示了校企合作中企业以品牌进场、服务却严重缩水的普遍困局。调查发现，多所高校在产教融合项目中面临师资资质不达标、就业承诺落空及收费标准显失公平等问题，暴露出“高收费、宽约束”的合同陷阱。",
+      "clues": [
+        "校企合作中的“贴牌”乱象：探讨第三方外包机构如何利用大厂品牌背书，在实际履约中规避教学质量监管与责任。",
+        "产教融合的法律边界与风险防控：分析公办高校在签订长期合作协议时，如何量化考核指标以应对“服务外包”带来的法律纠纷。"
+      ],
+      "read_time": "约 11 分钟",
+      "paragraphs": [
+        {
+          "zh": "- +1",
+          "en": ""
+        },
+        {
+          "zh": "“中兴通讯ICT学院”十年账：一所山区高校的2445万元仲裁",
+          "en": ""
+        },
+        {
+          "zh": "2015年，三明学院挂牌成立“中兴通讯ICT学院”，冲着的是中兴通讯这块招牌。十一年后，牌子还在，学校却收到一张2445万元的仲裁通知。",
+          "en": ""
+        },
+        {
+          "zh": "2026年12月初，“三明学院-中兴通讯ICT学院”的标识依然存在。 澎湃新闻记者 王选辉 图",
+          "en": ""
+        },
+        {
+          "zh": "该项目外包服务机构已于2024年6月经批准去掉“中兴”二字，由“中兴新思职业技能培训中心”更名为“新思职业技能培训中心”（下称“新思培训中心”）。",
+          "en": ""
+        },
+        {
+          "zh": "2026年9月，该中心向北京仲裁委员会申请仲裁，要求三明学院支付教育服务费1989.68万元、逾期利息及违约金447.88万元、律师费7.5万元。",
+          "en": ""
+        },
+        {
+          "zh": "对这所山区高校而言，这不是一笔小钱。三明学院位于闽中地区，是福建省政府举办的全日制普通本科高校，办学经费以财政拨款为主。该校2025年度一般公共预算拨款收入约2.19亿元，此次索赔额约相当于拨款收入的九分之一。",
+          "en": ""
+        },
+        {
+          "zh": "校方没有沉默：2026年12月2日，三明学院向三明市中级人民法院申请确认仲裁协议效力并获立案；第二天，北京仲裁委通知中止仲裁程序。",
+          "en": ""
+        },
+        {
+          "zh": "澎湃新闻采访发现，不止三明学院，多地高校在该项合作中曾与企业方对簿公堂。这些纠纷反复指向同一个问题：校企合作的边界在哪里？企业以品牌进场、按人头收费，服务外包后教学质量与履约责任由谁界定、如何约束，正是这类合作绕不开的命题。",
+          "en": ""
+        },
+        {
+          "zh": "教室外展示了不少中兴通讯的技术发展情况。澎湃新闻记者 王选辉 图",
+          "en": ""
+        },
+        {
+          "zh": "从“牵手”到算账",
+          "en": ""
+        },
+        {
+          "zh": "故事的起点是一个愿景美好的全国性项目。",
+          "en": ""
+        },
+        {
+          "zh": "2014年12月，教育部与中兴通讯签订战略合作协议，共建“ICT产教融合创新基地”，定位为高校转型发展背景下第一个产教“深度融合”项目，发挥标杆效应。2015年，首批30所院校入选，三明学院在列。",
+          "en": ""
+        },
+        {
+          "zh": "当时的三明学院校领导看重中兴通讯的品牌与资源。该校信息工程学院院长刘持标向澎湃新闻表示，在2015年前后的技术风口上，ICT（Information and communications technology）被视为下一个爆发点，“就像现在人人谈大模型”。学校期待借助中兴通讯这一平台培养“具有超级能力的高水平应用型人才”；而企业方宣传“学生可到中兴通讯这样的大企业实习甚至就业”也让学校心动。",
+          "en": ""
+        },
+        {
+          "zh": "但签约乙方不是中兴通讯，而是深圳市盐田区中兴新思职业技能培训中心（下称“中兴新思”）。教育部和中兴通讯的合作框架显示，中兴新思和深圳清大协力科技有限公司（下称“清大协力”）为中兴通讯教育外包服务机构，由两机构承担本项目教育服务的实施交付工作。",
+          "en": ""
+        },
+        {
+          "zh": "2015年7月8日，三明学院与中兴新思签署协议，合作十届学生，共建“中兴通讯ICT学院”，校方按每生每学年3800元支付服务费。",
+          "en": ""
+        },
+        {
+          "zh": "头几年账面上一切正常。校方付款记录显示，2015学年-2016学年支付152.38万元；2017学年-2018学年在暂扣1.52万元、7.22万元后支付432.82万元；截至2018年累计付款585.2万元。",
+          "en": ""
+        },
+        {
+          "zh": "转折发生在此后。刘持标说，虽然挂着“中兴通讯ICT学院”的招牌，但发现“中兴通讯和这个项目似乎没有太大关系”——学生无法再到中兴实习，中兴工程师也不再派驻，实际教学由培训机构从社会招聘的本科甚至专科人员承担。",
+          "en": ""
+        },
+        {
+          "zh": "2019年首届学生毕业，他直言学生能力“没发现多大提升”，就业“也没多好”，“没有一个学生到中兴通讯去实习，也没有一个学生到中兴就业”。",
+          "en": ""
+        },
+        {
+          "zh": "这一年，三明学院开始暂缓支付服务费。",
+          "en": ""
+        },
+        {
+          "zh": "三明学院发函称，培训机构履约不到位、合作目标未实现，故暂停付款。",
+          "en": ""
+        },
+        {
+          "zh": "“不值这么多钱”",
+          "en": ""
+        },
+        {
+          "zh": "停付的直接触发点是一次内部会议。",
+          "en": ""
+        },
+        {
+          "zh": "刘持标说，省委巡视后学校规范大额支出，二级学院重大支出须经党政联席会讨论。2019年9月前后，近300万元服务费摆上信息工程学院党政联席会。",
+          "en": ""
+        },
+        {
+          "zh": "教师逐条对照协议，认为企业投入与约定不符，主要停留在课堂教学，而企业参观、顶岗实习、行业技能认证等内容未实质提供。有教师算账：校外讲师一节课约150-180元，而企业派驻人员“连个硕士学位都没有”，“怎么要付那么多钱”。会议未通过该笔款项。",
+          "en": ""
+        },
+        {
+          "zh": "收费的另一面是钱的来处：合作专业学生每学年学费4800元，其中3800元作为服务费付给企业，约占学费80%。校方称，协议对验收标准、考核指标、违约责任缺乏量化约定，属于“高收费、宽约束”，“显失公平”。",
+          "en": ""
+        },
+        {
+          "zh": "校方归纳三项问题：企业派驻人员22人次，学历“几乎都是本科，还有专科”，均无高校教师资格证；培养方案160学分，企业实际提供课程在10学分至44学分间波动；协议约定“力争每年产生价值500万元的行业应用成果”，但实际上，十年间到校总经费仅300余万元。",
+          "en": ""
+        },
+        {
+          "zh": "企业方在往来函中给出不同说法。",
+          "en": ""
+        },
+        {
+          "zh": "2025年4月21日，新思培训中心发《通知函》，称截至4月17日校方欠款1768.14万元，要求10日内付清。校方4月27日回函称履约不到位、合作目标未实现，故暂停付款。",
+          "en": ""
+        },
+        {
+          "zh": "企业5月12日回函称校方对25项指标“存在错误评估”，企业“严格按照协议约定，全面履行了己方义务”，同时表示愿意继续合作、寻求解决方案。",
+          "en": ""
+        },
+        {
+          "zh": "涉事培训机构表示，校方要求“超出了双方协议约定的合同内容”，并重申已“完全履行”。",
+          "en": ""
+        },
+        {
+          "zh": "2025年11月，三明学院信息工程学院发函，要求企业授课人员须是具备相关学科硕士及以上学历的工程师，或本科学历且从事该领域的高级工程师。企业12月回函称这一要求“超出了双方协议约定的合同内容”，并重申已“完全履行”。",
+          "en": ""
+        },
+        {
+          "zh": "刘持标对澎湃新闻解释，2024年前后教育主管部门对校企合作重新提出师资要求，省委巡视后学校又被指出授课教师学历不达标，据此发函。目前这些培训教师不再上专业课，只保留带毕业设计、综合实践；留在学校的4人中“最高学历就是本科”。",
+          "en": ""
+        },
+        {
+          "zh": "三明学院会议纪要显示，在更早的2020年11月协商会上，新思培训中心总经理姜善永曾回应称校方反馈的问题“确实存在”，并代表企业道歉，双方形成共识，要尽快签署一份可量化考核的补充协议。此后形成的草案把服务费与履约完成率挂钩，教学、团队、就业、横向项目分别占35%、25%、20%、20%。但这份协议最终没有签署。",
+          "en": ""
+        },
+        {
+          "zh": "“原来的协议很难量化……唯一不模糊的地方，就是什么时候该付给他们多少钱，晚一天扣多少罚金。”刘持标说。此后双方继续沟通，2026年1月赴深圳面谈未果，11月仲裁申请送达。",
+          "en": ""
+        },
+        {
+          "zh": "12月14日，澎湃新闻联系上新思培训中心派驻三明学院负责人熊亮。熊亮称自己和团队还在学校服务，对双方仲裁官司“并不清楚”，对师资学历、学生能否到中兴实习等问题，他称公司未授权，“不方便回答”。",
+          "en": ""
+        },
+        {
+          "zh": "随后记者联系上该机构总经理姜善永，他称项目经过教育部批准立项、授权没问题；“我们的服务从来没打折扣”，“学校认为这事有问题，比如说我们服务不达标，为什么不立即停止双方的合作？我们到现在还在服务。”",
+          "en": ""
+        },
+        {
+          "zh": "三明学院一校领导向澎湃新闻坦言，当年觉得有相关部门背书、相信大企业招牌，没有想着防范风险、把条款细化，如今看来这种合作方式“确实存在问题”。发现问题后，只想着协商没有及时叫停项目。目前，校方并未放弃谈判，希望按实际课酬等测算，愿意承担一部分费用。",
+          "en": ""
+        },
+        {
+          "zh": "不只三明学院",
+          "en": ""
+        },
+        {
+          "zh": "三明学院一度以为自己是孤例。2026年11月，该校派人赴江西某省属高校了解情况，发现该校同样因履约争议停付、被提起仲裁。",
+          "en": ""
+        },
+        {
+          "zh": "该高校同为教育部项目首批院校。2015年6月26日，该高校与中兴新思签约共建“中兴通讯信息工程学院”，合作十年六届学生。",
+          "en": ""
+        },
+        {
+          "zh": "不同于三明的是，协议约定学生每年全额学费4255元作为教育培训费支付。2015至2020年付款后，该高校暂停付款，之后4个学年未付。",
+          "en": ""
+        },
+        {
+          "zh": "澎湃新闻从当地仲裁委的裁决书处了解到，2025年4月，新思培训中心提起仲裁，请求支付教育培训费959.08万元、逾期利息502.29万元、律师费7.5万元。",
+          "en": ""
+        },
+        {
+          "zh": "校方抗辩与三明高度相似：派驻老师学历学位偏低、无高校教师资格证、缺乏工程项目经验，“还不如学校的外聘老师”；合作总目标——“中兴通讯信息学院”建设成为江西地区应用型本科高校转型发展示范基地、打造一流省级或者国家级特色专业或学科——也未实现；合作学生3637人次，按每人4255元计约1547.54万元，“学校付款项远超应付”。",
+          "en": ""
+        },
+        {
+          "zh": "企业回应同样熟悉：此前多年校方均按约付款；“合作目标”只是“期望”与“愿景”，不能直接等同合同义务；付款条款未与合作目标挂钩；派驻的是有工程经验的工程师，法律不强制其持有教师资格证。",
+          "en": ""
+        },
+        {
+          "zh": "2026年5月，当地仲裁委裁决：涉事高校十年内未提出总目标是否达标，且已付前五年费用，故未达目标学校应负主要责任，新思培训中心负10%责任；校方关于师资的意见因合作期间未提异议，不予支持。裁决校方支付教育培训费863.17万元及利息。",
+          "en": ""
+        },
+        {
+          "zh": "之后，该高校以“超越仲裁范围、违背社会公共利益”申请撤裁，称在企业仅担责10%的情况下裁决“显失公平”，公办高校合作目标未达成却承担高额费用违背社会公共利益。9月14日，法院终审驳回申请。",
+          "en": ""
+        },
+        {
+          "zh": "对于新思培训中心和一些高校存在的仲裁、诉讼的情况，姜善永称，“我们合作那么多学校，有争议也就是个别学校，都是因为它们的付款问题。”至于该项目目前和中兴通讯的关系、参与程度等问题，姜善永称，可以将相关问题发传真或邮箱。截至发稿，姜善永未给记者提供传真和邮箱信息。",
+          "en": ""
+        },
+        {
+          "zh": "履约与收费曾数次引争议",
+          "en": ""
+        },
+        {
+          "zh": "澎湃新闻注意到，过去十年，中兴通讯ICT产业项目的履约和收费问题曾数次引起争议。",
+          "en": ""
+        },
+        {
+          "zh": "衡阳师范学院2017年11月发布专项评估通知，将“教育部—中兴通讯ICT产教融合创新基地”项目评为“合格”，但报告直言企业方“履约践诺效果较差”：派驻人数与协议相差较大、教师资质把关不严且流动性高；未接纳校方教师挂职锻炼，免费培训人数不足；合作方投入经费几乎为零；特色项目“项目巡视制”只是把常规学生管理考评列入，“项目特色内涵低”。",
+          "en": ""
+        },
+        {
+          "zh": "报告建议厘清校企权责，建立明确清单，并厘清中兴通讯与北京华晟经世信息技术股份有限公司（下称“华晟经世”）的关系，强化中兴通讯责任。",
+          "en": ""
+        },
+        {
+          "zh": "2018年，该校整改“回头看”专家组认为有进展，但创新创业、产教科融合、特色打造仍需加强，希望校企双方重新审视各自的责权，加强履约践诺，强化产教融合；2020年度评估仍指出派驻师资硕士及以上较少、职业资格证比例偏低、队伍不稳定。",
+          "en": ""
+        },
+        {
+          "zh": "收费争议同样存在。2023年5月，一名乐山职业技术学院学生通过“问政四川”平台反映，校企合作专业除学费外还被分阶段收取“技能培训费”，每人每阶段3500元。校方回复确认，2013年起与中兴通讯合作，中兴通讯授权华晟经世开展合作办学，2015年入选“教育部—中兴通讯ICT行业创新基地”，收费写入上报省教育考试院的招生简章。",
+          "en": ""
+        },
+        {
+          "zh": "2023年6月20日，四川省教育厅回复称“经乐山职业技术学院调查反馈，校企合作专业违规收费属实”，已督促退费；7月10日再次表示已督促整改、清退。",
+          "en": ""
+        },
+        {
+          "zh": "华晟经世也承认直接向学生收费不合规。其2022年12月该公司披露的《公开转让说明书（更正后）》显示，2020年度、2021年度校企合作中存在以公司名义直接向学生收费的项目，收入分别占当年营业收入的6.04%和1.77%，因“不符合相关规定”进行了整改。",
+          "en": ""
+        },
+        {
+          "zh": "12月14日，澎湃新闻致电中兴通讯投资者热线咨询涉事项目的情况。工作人员答复称，媒体采访需联系公司品牌部，让记者通过总机转接。而总机工作人员则对记者称，总机处并无公司品牌部相关联系方式，也无法帮忙转达采访申请。",
+          "en": ""
+        },
+        {
+          "zh": "12月中旬，澎湃新闻向多地省级教育行政部门咨询该项目在当地的落地情况。陕西省政府热线中心则答复称，高校依法自主办学，校企合作协议的签订、执行及争议处理由各高校依据合同约定和内容管理制度具体负责，需向高校咨询。另一省份的教委工作人员答复称，该项目系由教育部学校规划建设发展中心负责，该省份教育行政部门不了解其中的情况，建议向主管部门或高校了解。",
+          "en": ""
+        },
+        {
+          "zh": "- 报料热线: 021-962866",
+          "en": ""
+        },
+        {
+          "zh": "- 报料邮箱: news@thepaper.cn",
+          "en": ""
+        },
+        {
+          "zh": "互联网新闻信息服务许可证：31120170006",
+          "en": ""
+        },
+        {
+          "zh": "增值电信业务经营许可证：沪B2-2017116",
+          "en": ""
+        },
+        {
+          "zh": "© 2014-2026 上海东方报业有限公司",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "source": "One Useful Thing",
+      "link": "https://www.oneusefulthing.org/p/the-shape-of-the-thing",
+      "lang": "en",
+      "orig_title": "The Shape of the Thing",
+      "title": "事物的形状：AI代理时代与指数级变革",
+      "category": "人工智能",
+      "intro": "随着人工智能进入代理（Agents）时代，人类与AI的关系正从早期的“共智”协作转变为“管理AI”。本文探讨了AI能力呈指数级增长的现状，分析了其对工作方式、市场格局以及全球治理带来的剧烈冲击与不确定性。",
+      "clues": [
+        "AI代理与自主软件工厂对传统就业和组织架构的颠覆",
+        "递归自我改进（RSI）对未来技术发展曲线的潜在加速效应"
+      ],
+      "read_time": "约 9 分钟",
+      "paragraphs": [
+        {
+          "en": "In October of 2023, I wrote about the “Shape of the Shadow of the Thing,” speculating on the Thing that AI might turn into in the coming years. I think we can see the Thing much more clearly now, and some of the consequences that come with it. As I have been discussing in recent posts, we have entered a new phase of AI. After ChatGPT was introduced, human-AI work took the form of what I called co-intelligence, where humans would prompt AI back-and-forth to get help on tasks. Starting in late 2025, we entered a new era thanks to AI agents like Claude Code, OpenAI’s Codex, and OpenClaw. These are AI systems that you can just give work to, sometimes hours of human work, and get back reasonable and useful results in minutes. This is an era of managing AIs, rather than working with them.",
+          "zh": "2023年10月，我写了一篇关于“Shape of the Shadow of the Thing”的文章，推测了AI在未来几年可能演变成的“Thing”。我想我们现在可以更清晰地看到这个“Thing”了，以及随之而来的一些后果。正如我最近在文章中所讨论的，我们已经进入了AI的一个新阶段。在ChatGPT推出之后，人机协作采取了我称之为“co-intelligence”的形式，即人类通过与AI的来回提示交互来获得任务上的帮助。从2025年末开始，得益于Claude Code、OpenAI’s Codex和OpenClaw等AI智能体（AI agents），我们进入了一个新时代。在这些AI系统中，你只需将工作交给它们——有时是长达数小时的人类工作量——便能在几分钟内获得合理且有用的结果。这是一个管理AI而非与其协作的时代。"
+        },
+        {
+          "en": "This new approach to AI is the outcome of the rapid exponential improvement in AI abilities. That means you can’t understand where we are, and where we might be going, without understanding the increasing capability of AI.",
+          "zh": "这种人工智能的新方法是 AI 能力快速指数级提升的结果。这意味着，如果不了解 AI 不断增强的能力，你就无法理解我们现状如何，以及未来可能走向何方。"
+        },
+        {
+          "en": "Riding up the Exponential",
+          "zh": "顺着指数曲线攀升"
+        },
+        {
+          "en": "Exponential improvements are hard to visualize, so rather than charts or graphs, I want to start with otters. If you have followed my writing on AI, you know about my Otter Test, where I challenge various AI image models to show a picture of an “otter on a plane using wifi.” As you can see below, the progress from 2022 (the year ChatGPT launched) to 2025 was rapid and remarkable.",
+          "zh": "指数级的进步很难直观想象，所以与其看图表，我想从水獭开始。如果你一直关注我关于 AI 的文章，你就会知道我的“水獭测试”，即我要求各种 AI 图像模型展示一张“水獭在飞机上使用 wifi”的图片。如下所示，从 2022 年（ChatGPT 发布的那一年）到 2025 年，其进步是迅速且显著的。"
+        },
+        {
+          "en": "So, what has happened in the time since that April, 2025 image? With nearly perfect images, video has become the new frontier and has also seen exponential gains. To demonstrate, I gave the most advanced (and still unreleased in the US) AI video model from TikTok maker Bytedance, the prompt: A documentary about how otters view Ethan Mollick's \"Otter Test\" which judges AIs by their ability to create images of otters sitting in planes. This is the very first result — definitely turn on your sound:",
+          "zh": "那么，自 2025 年 4 月的那张图片以来发生了什么？随着图像质量趋于完美，视频已成为新的前沿领域，并同样经历了指数级的增长。为了演示，我给来自 TikTok 制造商 Bytedance 的最先进（且尚未在美国发布）的 AI 视频模型输入了这样一段提示词：一部关于水獭如何看待 Ethan Mollick 的 \"Otter Test\" 的纪录片，该测试通过 AI 生成水獭坐在飞机上的图像的能力来评判 AI。这是第一个生成结果——请务必打开声音："
+        },
+        {
+          "en": "Aside from a single pronunciation mistake, this is pretty perfect, down to the fact that the otters are animated to have human-like expressions. Of course, video models are cool, but they are not necessarily indicative of what useful agentic AI can do. So, what if we look at the benchmarks of AI ability, do we see the same exponential curve?",
+          "zh": "除了一个发音错误外，这段视频几乎完美，甚至连水獭都被赋予了拟人化的表情。当然，视频模型很酷，但它们并不一定能代表实用的智能体 AI（agentic AI）的能力。那么，如果我们看看 AI 能力的基准测试，是否也能看到同样的指数曲线呢？"
+        },
+        {
+          "en": "We certainly do in the most famous evaluation in AI today, the METR Long Tasks graph. It tries to measure AI progress by seeing how much human work an AI can complete autonomously with some measure of reliability. It has attracted its share of critics, and even METR has pointed out potential issues. But if you don’t like the METR graph, you will find most graphs of AI ability have that same curve.",
+          "zh": "在当今 AI 领域最著名的评估——METR Long Tasks 图表中，我们确实看到了这一点。它试图通过观察 AI 在一定可靠性下能自主完成多少人类工作来衡量 AI 的进步。它吸引了不少批评者，甚至 METR 自己也指出了潜在的问题。但如果你不喜欢 METR 图表，你会发现大多数反映 AI 能力的图表都呈现出同样的曲线。"
+        },
+        {
+          "en": "As an example, I picked four hard and diverse AI tests and graphed progress over time in the image below. In the upper left are the scores on the Google-Proof Q&A benchmark, a test of knowledge where graduate students using Google only score 34% outside their field and 70% or so inside of it, but the best AIs now score 94%. Or look at GDPval, where industry experts judge AI versus experienced human performance on complex tasks, and where the latest AIs now reach or exceed parity with top-performing humans 82% of the time. The same pattern holds for Humanity’s Last Exam, a set of very hard problems written by college professors that require considerable expertise to answers. Or we can even use the ability of AI to solve puzzles (you can try the puzzles here, they are fun!). Each shows a similar rapid gain in ability with few signs of slowdown, at least until they reach the top possible score on the test.",
+          "zh": "举个例子，我挑选了四个难度高且各不相同的AI测试，并将它们随时间取得的进展绘制在下图。左上角是Google-Proof Q&A基准测试的得分，这是一项知识测试，研究生使用谷歌搜索在本专业领域外只能得34%的分数，在专业领域内大约得70%，而最优秀的AI现在能得94%。再看GDPval，行业专家在此项测试中对AI与经验丰富的成年人类在复杂任务上的表现进行评估，最新的AI在82%的情况下已经达到或超过了顶尖人类的表现。同样的模式也适用于“人类的最后一场考试”（Humanity’s Last Exam），这是一套由大学教授编写、需要相当高的专业知识才能解答的极难题目。或者我们甚至可以利用AI解谜的能力（你可以在这里尝试这些谜题，它们很有趣！）。每一项测试都显示出类似的能力飞跃式增长，且几乎没有放缓的迹象，至少在它们达到测试的最高可能得分之前是这样。"
+        },
+        {
+          "en": "Exponential graphs aside, it is important to recognize that all of these tests have their own flaws, and that AI remains jagged, capable of some tasks at a high level, while messing up others. Further, despite these amazing capabilities in tests, companies are still very early in adopting AI, meaning that, as of yet, remarkably little has changed in most organizations. But “most organizations” doesn’t mean every organization. We are already starting to see the first appearances of new approaches to organizing that take advantage of the new abilities of AI agents.",
+          "zh": "抛开指数图表不谈，我们必须认识到，所有这些测试都有其自身的缺陷，而且人工智能仍然参差不齐：它能够以高水平完成某些任务，同时又会把其他任务搞砸。此外，尽管在测试中表现出这些惊人的能力，但企业在采用人工智能方面仍处于早期阶段，这意味着到目前为止，大多数组织内部的改变其实微乎其微。但“大多数组织”并不意味着“所有组织”。我们已经开始看到新的组织方式的雏形，它们开始利用人工智能代理的新能力。"
+        },
+        {
+          "en": "Radical Changes to Work",
+          "zh": "工作的根本变革"
+        },
+        {
+          "en": "A few weeks ago, a three-person team at StrongDM, a security software company focusing on access control, announced they had built a Software Factory — a way of working with AI agents that relied entirely on the AI to write, test, and ship production software without human involvement. The process included two (quite radical) rules: “Code must not be written by humans” and “Code must not be reviewed by humans.” To power the factory, each human engineer is expected to spend amounts equivalent to their salary on AI tokens, at least $1,000 a day.",
+          "zh": "几周前，专注于访问控制的安全软件公司 StrongDM 的一个三人团队宣布，他们构建了一个“软件工厂”——这是一种与人工智能代理合作的工作方式，完全依靠人工智能来编写、测试和发布生产软件，无需人类参与。该过程包括两条（相当激进的）规则：“代码不得由人类编写”和“代码不得由人类审查”。为了维持该工厂的运转，每位人类工程师预计需要花费与其薪资相当的资金购买 AI 令牌（tokens），每天至少花费 1,000 美元。"
+        },
+        {
+          "en": "The basic idea of the Factory is that it takes future product roadmaps, written by humans, and turns those into products. Coding agents use those roadmaps to build software while testing agents try out the software in a simulated customer environment (which the testing agents build as needed). The sets of agents provide feedback to each other, looping back-and-forth until the results satisfy the AI. Then humans review the finished product and the results are shipped to customers without anyone every touching, or even seeing, the underlying code.",
+          "zh": "Factory 的基本理念是，它获取人类编写的未来产品路线图，并将其转化为产品。编码智能体利用这些路线图来构建软件，而测试智能体则在模拟的客户环境中（由测试智能体按需构建）对软件进行测试。这两组智能体相互提供反馈，不断来回循环，直到结果让 AI 满意为止。随后，人类会对成品进行审查，并将结果交付给客户，而自始至终没有人去触碰、甚至看到底层代码。"
+        },
+        {
+          "en": "There are obviously a lot of details here that make this approach work, and the StrongDM team has shared a lot of them publicly. They also invited in some smart outside observers to watch the Factory in operation and comment on what they saw, so you can read the accounts of Simon Willison and Dan Shapiro to get a better sense of the strengths and weaknesses of their approaches. In many ways, however, the particular details of the Software Factory matter less than the fact that such radical experimentation into how we work is now not only possible, but likely necessary. AI is good enough to change how organizations operate, and the experimentation is just getting started, even as models continue to improve.",
+          "zh": "显而易见，这里有许多细节让这种方法得以行之有效，StrongDM 团队也已经公开分享了其中的许多内容。他们还邀请了一些精明的外部观察员来观察“工厂”的运行情况并发表见解，因此你可以阅读西蒙·威利森（Simon Willison）和丹·夏皮罗（Dan Shapiro）的记述，以更好地了解他们方法的优势与不足。然而在许多方面，“软件工厂”的具体细节并不如以下事实重要：即这种对我们工作方式的激进实验，如今不仅成为可能，而且很可能是必要的。人工智能已经足够强大，足以改变组织的运作方式，而尽管模型仍在不断进步，这方面的实验才刚刚开始。"
+        },
+        {
+          "en": "Rolling Disruption",
+          "zh": "持续动荡"
+        },
+        {
+          "en": "Practical agents, jagged exponential improvement, and the ability to radically experiment with the nature of work combine to form a sort of rolling and unpredictable environment for AI advances. As AI capability crosses thresholds, it unlocks radical new use cases that change people’s views, sometimes overnight, about what AI can do. At the same time, organizations experimenting with AI will figure out how to make it work for them, leading to sudden announcements about new strategies or large-scale shifts in which kinds of employees companies value most. Plus, as AI continues to improve, more policymakers will become interested in AI governance, creating conflicts with AI companies.",
+          "zh": "实用型智能体、参差不齐的指数级进步，以及对工作本质进行根本性实验的能力，三者结合在一起，为人工智能的发展营造了一种动荡且不可预测的环境。随着人工智能能力突破各个临界点，它将开启全新的颠覆性应用场景，有时甚至会在一夜之间改变人们对人工智能能力的可-期许。与此同时，进行人工智能实验的组织将摸索出最适合自己的应用方式，从而引发关于新战略的突发宣布，或是对企业最看重哪类员工产生大规模的转变。此外，随着人工智能的不断进步，会有更多的决策者对人工智能治理产生兴趣，这从而将与人工智能公司产生冲突。"
+        },
+        {
+          "en": "This isn’t speculation because we saw this all happen in a single week. On February 22nd, a little-known financial firm, Citrini Research, published a fictional scenario about how AI adoption might destroy a number of established businesses by 2028. There were many elements in the piece that were clearly farfetched, but it struck a nerve on Wall Street, leading to major stock market price shifts. On February 26, financial services company Block announced 40% layoffs, implying this was due to AI. It is likely that the role of AI was greatly exaggerated, and AI was merely used as cover for large-scale layoffs. And then, to cap off the week, on February 27 a very public conflict occurred between the Pentagon and AI company Anthropic over who should be able to control the rules for how Claude could be used by the government.",
+          "zh": "这并不是推测，因为这一切都在短短一周内发生了。2月22日，一家名不见经传的金融研究机构Citrini Research发布了一个虚构的情景，预测人工智能的普及将如何在2028年前摧毁许多老牌企业。这篇文章中的许多元素显然有些牵强，但它却触动了华尔街的敏感神经，导致股市价格大幅波动。2月26日，金融服务公司Block宣布裁员40%，并暗示此举是受人工智能影响。人工智能在其中扮演的角色很可能被大大夸大了，它只是被用作大规模裁员的遮羞布。接着，为这戏剧性的一周画上句号的是，2月27日，五角大楼与人工智能公司Anthropic公开爆发冲突，双方就是否应由政府来控制Claude使用规则的问题争执不下。"
+        },
+        {
+          "en": "In a lot of ways, each of those cases were not what they first appeared to be. The Citrini report was a fictional scenario, the Block layoffs were not about AI, and the conflict over AI at war revolved around a number of complicated issues that are still not completely clear. But I think that single week is a good illustration of what the near future will feel like. Sudden revelations about AI capability leading to rapid market reactions. Increasingly real impacts of AI on jobs (even if there is a lot of debate over whether those impacts will be good or bad in the short term). And increasing entanglement between AI companies and policymaking around the world. As the stakes go up, it is likely things will feel even more unstable.",
+          "zh": "在很多方面，这其中的每一个案例都并非最初看上去的那样。Citrini 报告是一个虚构的情景，Block 的裁员并非因为人工智能，而围绕人工智能战争的冲突则交织着许多至今仍未完全明朗的复杂问题。但我认为，那短短的一周很好地诠释了不久的将来会是怎样一种体验：关于人工智能能力突如其来的揭露引发了市场的快速反应；人工智能对工作岗位的影响日益真实（尽管对于这些影响在短期内是好是坏，仍存在激烈的争论）；以及人工智能公司与全球决策制定之间日益纠缠的深度交织。随着利害关系不断增加，局势可能会显得更加动荡不安。"
+        },
+        {
+          "en": "It is possible, of course, that things settle down. Maybe AI improvement hits a wall, organizations absorb the changes gradually, and the rolling disruptions become more manageable as people learn what AI can and can’t do. History is full of technologies that were supposed to change everything overnight but instead took decades to fully reshape the economy.",
+          "zh": "当然，情况也有可能会逐渐平息。也许人工智能的发展遇到了瓶颈，各组织逐渐消化了这些变化，随着人们摸清了人工智能的能耐与极限，这种接连不断的冲击也变得更容易应对。历史上有很多这样的技术，本被认为会一夜之间改变一切，但实际上却花了数十年时间才彻底重塑经济。"
+        },
+        {
+          "en": "But I wouldn’t bet on it.",
+          "zh": "但我可不敢打这个赌。"
+        },
+        {
+          "en": "One reason is that AI companies are telling us, fairly explicitly, what comes next: recursive self-improvement, or RSI. This is the idea that AI systems are increasingly being used to build better AI systems, creating a feedback loop that could accelerate the very curves I showed you above. At Davos in January, Anthropic’s Dario Amodei explained that if you make models that are good at coding and good at AI research, you can use them to build the next generation of models, speeding up the loop. He noted that engineers within Anthropic barely write code themselves anymore. When OpenAI released its latest Codex model in February, the company stated it was “our first model that was instrumental in creating itself.” And Google DeepMind’s Demis Hassabis acknowledged at the same Davos panel that closing the self-improvement loop is something all the major labs are actively working on, even as he warned there are still missing capabilities and real risks.",
+          "zh": "原因之一是，人工智能公司相当明确地告诉了我们接下来会发生什么：递归自我改进（RSI）。这一理念指的是，人工智能系统正日益被用来构建更好的人工智能系统，从而形成一个反馈循环，这可能会加速我上面向大家展示的那些发展曲线。今年1月在达沃斯，Anthropic公司的达里奥·阿莫代伊（Dario Amodei）解释说，如果你制造出擅长编程和人工智能研究的模型，你就可以用它们来构建下一代模型，从而加速这一循环。他指出，Anthropic内部的工程师现在几乎不自己编写代码了。2月，当OpenAI发布其最新的Codex模型时，该公司表示，这是“我们的第一个在自身创建过程中发挥了关键作用的模型”。谷歌深度思维（Google DeepMind）的德米斯·哈萨比斯（Demis Hassabis）在同一场达沃斯小组讨论中也承认，闭合自我改进的循环是所有主要实验室都在积极致力于实现的目标，尽管他也警告说，目前仍存在缺失的能力和真实的风险。"
+        },
+        {
+          "en": "We don’t know how far this goes. RSI has been a theoretical concept for decades, and the labs may hit bottlenecks, whether in compute, in data, or in the sheer difficulty of AI research. We also don’t know whether LLM-based AIs will eventually hit a ceiling where they cannot get any better, or where the jagged frontier never smooths out. I don’t think we know anything for certain, but I also think we are past the point where recursive self-improvement is science fiction. Instead, it is an explicit item on the roadmap of every major AI company. If the loop does close, the exponential curves we’ve been watching would get steeper, with an uncertain endpoint.",
+          "zh": "我们不知道这会发展到什么地步。递归自我改进（RSI）几十年来一直是一个理论概念，各大实验室可能会遇到瓶颈，无论是在算力、数据方面，还是在人工智能研究本身的巨大难度上。我们也不知道基于大语言模型的人工智能最终是否会触及天花板，无法再取得任何进步，或者其参差不齐的能力边界永远无法平滑。我认为我们对任何事情都无法确知，但我也认为，递归自我改进已经不再是科幻小说。相反，它是各大人工智能公司路线图上明确的一项任务。如果这个循环真的闭合了，我们一直在观察的指数级曲线将会变得更加陡峭，而终点却难以预测。"
+        },
+        {
+          "en": "So here is where we are today: the instability of that single week in February was a preview of what it feels like when the increasing ability of AI starts to interact with markets, jobs, and governments all at once. That feeling of uncertainty will likely only spread further. But uncertainty is not the same as helplessness. When a technology is this powerful and this unsettled, the choices that individuals and organizations make right now matter more. We can see the shape of the Thing now, but we can still influence the Thing itself, and what it means for all of us. We clearly don’t have rules or role models for how AI gets used at work, in schools, or in government. That’s a problem, but it also means that every organization figuring out a good way to use AI right now is setting a precedent for everyone else. The window to shape the Thing may not last long, but it is here now.",
+          "zh": "所以，这就是我们当下的处境：2月那短短一周的不稳定性，正是当人工智能日益增强的能力开始同时与市场、工作和政府产生交互时，我们所感受到的那种冲击的预演。这种不确定感很可能只会进一步蔓延。但不确定并不等于无能为力。当一项技术如此强大又如此动荡不安时，个人与组织当下所做出的选择就显得格外重要。我们现在已经能看到这个“庞然大物”的轮廓，但我们依然能够影响它本身，以及它对我们所有人的意义。显然，对于人工智能如何在工作、学校或政府部门中被使用，我们还没有现成的规则或榜样可循。这是一个问题，但这也意味着，任何正在摸索出人工智能良好使用之道的组织，都在为其他人树立先例。塑造这个“庞然大物”的窗口期或许不会持续太久，但它现在正摆在我们面前。"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "inescapable",
+      "phonetic": "/ˌɪnɪˈskeɪpəbl/",
+      "meaning": "逃不掉的，不可避免的",
+      "example_en": "If we want to make the most of our lives – if we want to flourish – then risk is inescapable.",
+      "example_zh": "如果我们想充分利用生命——如果我们想要繁荣发展——那么风险是不可避免的。",
+      "source": "Aeon"
+    },
+    {
+      "word": "meticulous",
+      "phonetic": "/məˈtɪkjələs/",
+      "meaning": "一丝不苟的，极仔细的",
+      "example_en": "Moreover, his preparations for this ascent had been meticulous.",
+      "example_zh": "此外，他为这次攀登做出的准备是一丝不苟的。",
+      "source": "Aeon"
+    },
+    {
+      "word": "paradigm",
+      "phonetic": "/ˈpærədaɪm/",
+      "meaning": "典范，典型示范",
+      "example_en": "If anything, free solo climbing is a paradigm case of an activity that is essentially high risk.",
+      "example_zh": "若要说的话，无保护徒手攀岩本质上是高风险活动的一个典型案例。",
+      "source": "Aeon"
+    },
+    {
+      "word": "consequence",
+      "phonetic": "/ˈkɒnsɪkwəns/",
+      "meaning": "后果，影响",
+      "example_en": "I think we can see the Thing much more clearly now, and some of the consequences that come with it.",
+      "example_zh": "我认为我们现在能更清楚地看到这个事物，以及随之而来的一些影响。",
+      "source": "One Useful Thing"
+    },
+    {
+      "word": "autonomous",
+      "phonetic": "/ɔːˈtɒnəməs/",
+      "meaning": "自主的，独立运作的",
+      "example_en": "It tries to measure AI progress by seeing how much human work an AI can complete autonomously with some measure of reliability.",
+      "example_zh": "它试图通过观察人工智能在具备一定可靠性的前提下能自主完成多少人类工作来衡量其进展。",
+      "source": "One Useful Thing"
+    }
+  ]
+}
